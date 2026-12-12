@@ -2,9 +2,9 @@
 
 Viticci：一条提示词 8 分钟做出 App 宣传片（提示词以图片形式发在回复里）
 
-[![Video preview](../previews/viticci-278683.jpg)](https://video.twimg.com/amplify_video/2131481831010660352/vid/avc1/1920x1080/Dcdfi3c09pYDTcVD.mp4)
+[![Video preview](../previews/viticci-278683.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/viticci-278683.mp4)
 
-[@viticci on X](https://x.com/viticci/status/2131481874816278683) · [MP4](https://video.twimg.com/amplify_video/2131481831010660352/vid/avc1/1920x1080/Dcdfi3c09pYDTcVD.mp4) · [Prompt source / 来源](https://x.com/viticci/status/2131481970534424983)
+[@viticci on X](https://x.com/viticci/status/2131481874816278683) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/viticci-278683.mp4) · [Prompt source / 来源](https://x.com/viticci/status/2131481970534424983)
 
 ## Prompt image / 提示词图片
 

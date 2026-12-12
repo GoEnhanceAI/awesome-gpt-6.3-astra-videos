@@ -2,9 +2,9 @@
 
 一小时做出的空间站穿梭镜头，无外部素材
 
-[![Video preview](../previews/notjazii-460956.jpg)](https://video.twimg.com/amplify_video/2131506427000995840/vid/avc1/1920x1080/0Fpd3IE2VMeqprxi.mp4)
+[![Video preview](../previews/notjazii-460956.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notjazii-460956.mp4)
 
-[@notjazii on X](https://x.com/notjazii/status/2131508389771460956) · [MP4](https://video.twimg.com/amplify_video/2131506427000995840/vid/avc1/1920x1080/0Fpd3IE2VMeqprxi.mp4) · [Prompt source / 来源](https://x.com/notjazii/status/2131508389771460956)
+[@notjazii on X](https://x.com/notjazii/status/2131508389771460956) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notjazii-460956.mp4) · [Prompt source / 来源](https://x.com/notjazii/status/2131508389771460956)
 
 ## Paraphrase / 作者转述（非原文）
 

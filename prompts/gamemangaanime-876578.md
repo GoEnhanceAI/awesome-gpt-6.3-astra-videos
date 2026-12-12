@@ -2,9 +2,9 @@
 
 日本作者：把街霸 6 对战剪成体育解说视频，配 TTS 语音
 
-[![Video preview](../previews/gamemangaanime-876578.jpg)](https://video.twimg.com/amplify_video/2131524507374694400/vid/avc1/1366x768/ix_ebtEGn65D6UIt.mp4)
+[![Video preview](../previews/gamemangaanime-876578.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gamemangaanime-876578.mp4)
 
-[@gamemangaanime on X](https://x.com/gamemangaanime/status/2131524861654876578) · [MP4](https://video.twimg.com/amplify_video/2131524507374694400/vid/avc1/1366x768/ix_ebtEGn65D6UIt.mp4) · [Prompt source / 来源](https://x.com/gamemangaanime/status/2131527247022751897)
+[@gamemangaanime on X](https://x.com/gamemangaanime/status/2131524861654876578) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gamemangaanime-876578.mp4) · [Prompt source / 来源](https://x.com/gamemangaanime/status/2131527247022751897)
 
 ## Original prompt / 提示词原文
 

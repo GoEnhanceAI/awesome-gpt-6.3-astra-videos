@@ -2,9 +2,9 @@
 
 一条提示词 + persistent 模式跑 24 小时做出的赛车游戏
 
-[![Video preview](../previews/skirano-726622.jpg)](https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4)
+[![Video preview](../previews/skirano-726622.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/skirano-726622.mp4)
 
-[@skirano on X](https://x.com/skirano/status/2131468244158726622) · [MP4](https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4) · [Prompt source / 来源](https://x.com/skirano/status/2131470009197342729)
+[@skirano on X](https://x.com/skirano/status/2131468244158726622) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/skirano-726622.mp4) · [Prompt source / 来源](https://x.com/skirano/status/2131470009197342729)
 
 ## Original prompt / 提示词原文
 

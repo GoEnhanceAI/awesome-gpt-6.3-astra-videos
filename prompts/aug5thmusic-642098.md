@@ -2,9 +2,9 @@
 
 用 LilyPond 写巴赫风管风琴赋格并出音频
 
-[![Video preview](../previews/aug5thmusic-642098.jpg)](https://video.twimg.com/amplify_video/2131500339186814976/vid/avc1/1920x1080/nFLISetuGWsnqKCR.mp4)
+[![Video preview](../previews/aug5thmusic-642098.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aug5thmusic-642098.mp4)
 
-[@aug5thmusic on X](https://x.com/aug5thmusic/status/2131501359803642098) · [MP4](https://video.twimg.com/amplify_video/2131500339186814976/vid/avc1/1920x1080/nFLISetuGWsnqKCR.mp4) · [Prompt source / 来源](https://x.com/aug5thmusic/status/2131501359803642098)
+[@aug5thmusic on X](https://x.com/aug5thmusic/status/2131501359803642098) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aug5thmusic-642098.mp4) · [Prompt source / 来源](https://x.com/aug5thmusic/status/2131501359803642098)
 
 ## Original prompt / 提示词原文
 

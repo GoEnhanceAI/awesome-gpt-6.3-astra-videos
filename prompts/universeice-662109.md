@@ -2,9 +2,9 @@
 
 一句话生成 15 秒 1080p60 细胞吞噬动画，含配乐音效
 
-[![Video preview](../previews/universeice-662109.jpg)](https://video.twimg.com/amplify_video/2131562484897325056/vid/avc1/1920x1080/JUAb6fWjcB6iGD4r.mp4)
+[![Video preview](../previews/universeice-662109.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/universeice-662109.mp4)
 
-[@UniverseIce on X](https://x.com/UniverseIce/status/2131562578136662109) · [MP4](https://video.twimg.com/amplify_video/2131562484897325056/vid/avc1/1920x1080/JUAb6fWjcB6iGD4r.mp4) · [Prompt source / 来源](https://x.com/UniverseIce/status/2131562578136662109)
+[@UniverseIce on X](https://x.com/UniverseIce/status/2131562578136662109) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/universeice-662109.mp4) · [Prompt source / 来源](https://x.com/UniverseIce/status/2131562578136662109)
 
 ## Paraphrase / 作者转述（非原文）
 

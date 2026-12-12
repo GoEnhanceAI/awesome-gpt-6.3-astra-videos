@@ -2,9 +2,9 @@
 
 日本作者：用 Codex 的 SVG & 3D 插件从原画做出 VRM 模型
 
-[![Video preview](../previews/hajimetwi3-844483.jpg)](https://video.twimg.com/amplify_video/2131530942410014720/vid/avc1/898x730/xwezclfgmi-9l_Ov.mp4)
+[![Video preview](../previews/hajimetwi3-844483.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-844483.mp4)
 
-[@hajimetwi3 on X](https://x.com/hajimetwi3/status/2131531270819844483) · [MP4](https://video.twimg.com/amplify_video/2131530942410014720/vid/avc1/898x730/xwezclfgmi-9l_Ov.mp4) · [Prompt source / 来源](https://x.com/hajimetwi3/status/2131551347434778739)
+[@hajimetwi3 on X](https://x.com/hajimetwi3/status/2131531270819844483) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-844483.mp4) · [Prompt source / 来源](https://x.com/hajimetwi3/status/2131551347434778739)
 
 ## Follow-ups only / 仅后续指令
 

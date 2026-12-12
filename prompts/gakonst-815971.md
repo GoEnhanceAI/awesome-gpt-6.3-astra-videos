@@ -2,9 +2,9 @@
 
 对 Hendrix 现场视频逐音标注并同步指板/六线谱
 
-[![Video preview](../previews/gakonst-815971.jpg)](https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1920x1080/hXHN6crTBfiZrBbw.mp4)
+[![Video preview](../previews/gakonst-815971.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gakonst-815971.mp4)
 
-[@gakonst on X](https://x.com/gakonst/status/2131513729556815971) · [MP4](https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1920x1080/hXHN6crTBfiZrBbw.mp4) · [Prompt source / 来源](https://x.com/gakonst/status/2131516434417398239)
+[@gakonst on X](https://x.com/gakonst/status/2131513729556815971) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gakonst-815971.mp4) · [Prompt source / 来源](https://x.com/gakonst/status/2131516434417398239)
 
 ## Original prompt / 提示词原文
 

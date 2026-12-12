@@ -5,6 +5,7 @@ const input = process.argv[2] ?? 'data/videos.json';
 assert(existsSync(input), 'Provide the local dataset: node scripts/build.mjs <path-to-json>');
 const data = JSON.parse(readFileSync(input, 'utf8'));
 const videos = data.cases;
+const clipUrl = v => `https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/${v.id}.mp4`;
 const groups = [
   ['motion graphics', 'motion'],
   ['3D scene', '3d'],
@@ -47,14 +48,15 @@ function label(v, t) {
 for (const v of videos) {
   assert(groups.some(([key]) => key === v.category));
   assert(existsSync(`previews/${v.id}.jpg`), v.id);
-  assert(v.post_url.endsWith('/' + v.post_id) && v.media.video_url && v.description && v.note_zh, v.id);
+  assert(existsSync(`clips/${v.id}.mp4`), v.id);
+  assert(v.post_url.endsWith('/' + v.post_id) && v.description && v.note_zh, v.id);
   assert.equal(v.prompt_source === 'none', !v.prompt.trim(), v.id);
   if (!v.prompt && !v.prompt_image_url) continue;
   const source = v.prompt_source_post_url || v.prompt_note?.match(/https:\/\/x\.com\/\w+\/status\/\d+/)?.[0];
   assert(source, v.id);
   const lines = [`# ${v.title}`, v.note_zh,
-    `[![Video preview](../previews/${v.id}.jpg)](${v.media.video_url})`,
-    `[@${v.author_handle} on X](${v.post_url}) · [MP4](${v.media.video_url}) · [Prompt source / 来源](${source})`,
+    `[![Video preview](../previews/${v.id}.jpg)](${clipUrl(v)})`,
+    `[@${v.author_handle} on X](${v.post_url}) · [MP4](${clipUrl(v)}) · [Prompt source / 来源](${source})`,
     `## ${label(v, locales[0])} / ${label(v, locales[languages.indexOf('zh-CN')])}`];
   if (v.prompt_partial) lines.push(v.prompt_note + ' 未公开初始提示词。');
   if (v.prompt_image_url) {
@@ -74,7 +76,7 @@ function card(v, t) {
   const title = t.titles[v.id];
   const prompt = v.prompt || v.prompt_image_url ? ' · ' + link(`prompts/${v.id}.md`, label(v, t)) : '';
   return `<td width="33%" valign="top">
-<a href="${esc(v.media.video_url)}"><img width="100%" src="previews/${v.id}.jpg" alt="${esc(title)}"></a><br>
+<a href="${esc(clipUrl(v))}"><img width="100%" src="previews/${v.id}.jpg" alt="${esc(title)}"></a><br>
 <b>${esc(title)}</b><br>
 <sub>${link(v.post_url, '@' + v.author_handle)} · ${time}${prompt}</sub>
 </td>`;

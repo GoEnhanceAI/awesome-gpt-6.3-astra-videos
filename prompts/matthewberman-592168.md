@@ -2,9 +2,9 @@
 
 整活：让它做“最 AI slop 的视频”，提示词一句话
 
-[![Video preview](../previews/matthewberman-592168.jpg)](https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/1080x1920/5cHKICPQ-2_9VP92.mp4)
+[![Video preview](../previews/matthewberman-592168.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/matthewberman-592168.mp4)
 
-[@MatthewBerman on X](https://x.com/MatthewBerman/status/2131483662709592168) · [MP4](https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/1080x1920/5cHKICPQ-2_9VP92.mp4) · [Prompt source / 来源](https://x.com/MatthewBerman/status/2131483662709592168)
+[@MatthewBerman on X](https://x.com/MatthewBerman/status/2131483662709592168) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/matthewberman-592168.mp4) · [Prompt source / 来源](https://x.com/MatthewBerman/status/2131483662709592168)
 
 ## Original prompt / 提示词原文
 

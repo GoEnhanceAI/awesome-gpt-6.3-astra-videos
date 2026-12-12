@@ -2,9 +2,9 @@
 
 Three.js 黑暗奇幻 RPG，哥特教堂和披风骑士
 
-[![Video preview](../previews/tokengremlin-446770.jpg)](https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4)
+[![Video preview](../previews/tokengremlin-446770.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tokengremlin-446770.mp4)
 
-[@TokenGremlin on X](https://x.com/TokenGremlin/status/2131539183445446770) · [MP4](https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4) · [Prompt source / 来源](https://x.com/TokenGremlin/status/2131542310315835418)
+[@TokenGremlin on X](https://x.com/TokenGremlin/status/2131539183445446770) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tokengremlin-446770.mp4) · [Prompt source / 来源](https://x.com/TokenGremlin/status/2131542310315835418)
 
 ## Original prompt / 提示词原文
 

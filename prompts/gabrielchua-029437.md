@@ -2,9 +2,9 @@
 
 一镜到底的自我介绍短片，完整提示词公开
 
-[![Video preview](../previews/gabrielchua-029437.jpg)](https://video.twimg.com/amplify_video/2131508087584690176/vid/avc1/1920x1080/xXtDBZNaMOiA_lEt.mp4)
+[![Video preview](../previews/gabrielchua-029437.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gabrielchua-029437.mp4)
 
-[@gabrielchua on X](https://x.com/gabrielchua/status/2131510090822029437) · [MP4](https://video.twimg.com/amplify_video/2131508087584690176/vid/avc1/1920x1080/xXtDBZNaMOiA_lEt.mp4) · [Prompt source / 来源](https://x.com/gabrielchua/status/2131510093833531459)
+[@gabrielchua on X](https://x.com/gabrielchua/status/2131510090822029437) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gabrielchua-029437.mp4) · [Prompt source / 来源](https://x.com/gabrielchua/status/2131510093833531459)
 
 ## Original prompt / 提示词原文
 

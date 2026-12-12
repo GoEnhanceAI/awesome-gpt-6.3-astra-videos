@@ -2,9 +2,9 @@
 
 persistent 6 小时、自写 GPU 渲染器的车内视角森林驾驶
 
-[![Video preview](../previews/dkundel-684464.jpg)](https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/4096x1716/P0WTFgDbdnYx4eHS.mp4)
+[![Video preview](../previews/dkundel-684464.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dkundel-684464.mp4)
 
-[@dkundel on X](https://x.com/dkundel/status/2131537806073684464) · [MP4](https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/4096x1716/P0WTFgDbdnYx4eHS.mp4) · [Prompt source / 来源](https://x.com/dkundel/status/2131537806073684464)
+[@dkundel on X](https://x.com/dkundel/status/2131537806073684464) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dkundel-684464.mp4) · [Prompt source / 来源](https://x.com/dkundel/status/2131537806073684464)
 
 ## Original prompt / 提示词原文
 

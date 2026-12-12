@@ -2,9 +2,9 @@
 
 经典测试：猫把水杯推下桌，展示音视频理解
 
-[![Video preview](../previews/gabrielchua-555620.jpg)](https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4)
+[![Video preview](../previews/gabrielchua-555620.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gabrielchua-555620.mp4)
 
-[@gabrielchua on X](https://x.com/gabrielchua/status/2131479019971555620) · [MP4](https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4) · [Prompt source / 来源](https://x.com/gabrielchua/status/2131479019971555620)
+[@gabrielchua on X](https://x.com/gabrielchua/status/2131479019971555620) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gabrielchua-555620.mp4) · [Prompt source / 来源](https://x.com/gabrielchua/status/2131479019971555620)
 
 ## Paraphrase / 作者转述（非原文）
 

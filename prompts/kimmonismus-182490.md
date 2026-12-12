@@ -2,9 +2,9 @@
 
 Blender + Three.js 的 90 年代风平台跳跃游戏，一次成型
 
-[![Video preview](../previews/kimmonismus-182490.jpg)](https://video.twimg.com/amplify_video/2131530257274425344/vid/avc1/1920x1080/NK0MXIz2tQLqWqpQ.mp4)
+[![Video preview](../previews/kimmonismus-182490.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kimmonismus-182490.mp4)
 
-[@kimmonismus on X](https://x.com/kimmonismus/status/2131531545668182490) · [MP4](https://video.twimg.com/amplify_video/2131530257274425344/vid/avc1/1920x1080/NK0MXIz2tQLqWqpQ.mp4) · [Prompt source / 来源](https://x.com/kimmonismus/status/2131531545668182490)
+[@kimmonismus on X](https://x.com/kimmonismus/status/2131531545668182490) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kimmonismus-182490.mp4) · [Prompt source / 来源](https://x.com/kimmonismus/status/2131531545668182490)
 
 ## Paraphrase / 作者转述（非原文）
 

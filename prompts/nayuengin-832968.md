@@ -2,9 +2,9 @@
 
 日本作者：写词、用 Suno MCP 作曲再做 MV，一次出
 
-[![Video preview](../previews/nayuengin-832968.jpg)](https://video.twimg.com/amplify_video/2131495228163162112/vid/avc1/1920x1080/0JxBwgnwTb31GBSj.mp4)
+[![Video preview](../previews/nayuengin-832968.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-832968.mp4)
 
-[@nayuengin on X](https://x.com/nayuengin/status/2131495293971832968) · [MP4](https://video.twimg.com/amplify_video/2131495228163162112/vid/avc1/1920x1080/0JxBwgnwTb31GBSj.mp4) · [Prompt source / 来源](https://x.com/nayuengin/status/2131495293971832968)
+[@nayuengin on X](https://x.com/nayuengin/status/2131495293971832968) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-832968.mp4) · [Prompt source / 来源](https://x.com/nayuengin/status/2131495293971832968)
 
 ## Original prompt / 提示词原文
 

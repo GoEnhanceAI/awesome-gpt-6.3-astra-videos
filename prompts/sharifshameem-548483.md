@@ -2,9 +2,9 @@
 
 根据历史图纸和老照片在 Blender 复原已焚毁的浴场
 
-[![Video preview](../previews/sharifshameem-548483.jpg)](https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4)
+[![Video preview](../previews/sharifshameem-548483.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sharifshameem-548483.mp4)
 
-[@sharifshameem on X](https://x.com/sharifshameem/status/2131470229683548483) · [MP4](https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4) · [Prompt source / 来源](https://x.com/sharifshameem/status/2131472455046930477)
+[@sharifshameem on X](https://x.com/sharifshameem/status/2131470229683548483) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sharifshameem-548483.mp4) · [Prompt source / 来源](https://x.com/sharifshameem/status/2131472455046930477)
 
 ## Paraphrase / 作者转述（非原文）
 

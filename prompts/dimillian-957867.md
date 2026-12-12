@@ -2,9 +2,9 @@
 
 巴黎地铁 1:1 模拟，接实时数据，可坐车也可开车
 
-[![Video preview](../previews/dimillian-957867.jpg)](https://video.twimg.com/amplify_video/2131296453607690240/vid/avc1/3840x1800/kr6atGJPJoUCX6xQ.mp4)
+[![Video preview](../previews/dimillian-957867.jpg)](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dimillian-957867.mp4)
 
-[@Dimillian on X](https://x.com/Dimillian/status/2131480908460957867) · [MP4](https://video.twimg.com/amplify_video/2131296453607690240/vid/avc1/3840x1800/kr6atGJPJoUCX6xQ.mp4) · [Prompt source / 来源](https://x.com/Dimillian/status/2131480914714931497)
+[@Dimillian on X](https://x.com/Dimillian/status/2131480908460957867) · [MP4](https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dimillian-957867.mp4) · [Prompt source / 来源](https://x.com/Dimillian/status/2131480914714931497)
 
 ## Original prompt / 提示词原文
 
