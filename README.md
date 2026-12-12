@@ -1,19 +1,19 @@
 <div align="center">
 <h1>Awesome GPT-6.3 Astra Videos</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-57-18181b">
-<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-14-00796b">
-<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-5-b45309">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-103-18181b">
+<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-25-00796b">
+<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-9-b45309">
 <p><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
 </div>
 
 From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, explore what creators made with GPT-6.3 Astra. Open a cover for the MP4 or a creator’s name for the post on X. Paraphrases are not verbatim prompts.
 
-<a href="#motion">Motion graphics 15</a> · <a href="#3d">3D scenes 13</a> · <a href="#games">Games 13</a> · <a href="#editing">Video editing 7</a> · <a href="#physics">Physics simulations 4</a> · <a href="#audio">Music &amp; audio 3</a> · <a href="#ui">UI animation 2</a>
+<a href="#motion">Motion graphics 30</a> · <a href="#3d">3D scenes 28</a> · <a href="#games">Games 17</a> · <a href="#editing">Video editing 14</a> · <a href="#physics">Physics simulations 5</a> · <a href="#audio">Music &amp; audio 6</a> · <a href="#ui">UI animation 3</a>
 
 <a id="motion"></a>
 
-## Motion graphics (15)
+## Motion graphics (30)
 
 <table>
 <tr>
@@ -79,12 +79,17 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 <sub><a href="https://x.com/UniverseIce/status/2131562578136662109">@UniverseIce</a> · 0:15 · <a href="prompts/universeice-662109.md">Paraphrase</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/makeryinc-074517.mp4"><img width="100%" src="previews/makeryinc-074517.jpg" alt="Seamless loop animation from a single illustration"></a><br>
+<b>Seamless loop animation from a single illustration</b><br>
+<sub><a href="https://x.com/makeryinc/status/2131618364045074517">@makeryinc</a> · 0:24 · <a href="prompts/makeryinc-074517.md">Original prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studiomasakaki-977959.mp4"><img width="100%" src="previews/studiomasakaki-977959.jpg" alt="Opening sequence for an original manga"></a><br>
 <b>Opening sequence for an original manga</b><br>
 <sub><a href="https://x.com/studiomasakaki/status/2131552933556977959">@studiomasakaki</a> · 0:46</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/viticci-278683.mp4"><img width="100%" src="previews/viticci-278683.jpg" alt="Promo video for a keyboard and dictation app"></a><br>
 <b>Promo video for a keyboard and dictation app</b><br>
@@ -95,17 +100,97 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 <b>Animated 3D character</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131546833864610236">@higgsfield_ai</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/universeice-729475.mp4"><img width="100%" src="previews/universeice-729475.jpg" alt="10-second surprise video in code"></a><br>
 <b>10-second surprise video in code</b><br>
 <sub><a href="https://x.com/UniverseIce/status/2131554583587729475">@UniverseIce</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-656823.mp4"><img width="100%" src="previews/nayuengin-656823.jpg" alt="Two-minute self-showcase video with SFX and BGM"></a><br>
+<b>Two-minute self-showcase video with SFX and BGM</b><br>
+<sub><a href="https://x.com/nayuengin/status/2131480155390656823">@nayuengin</a> · 2:00 · <a href="prompts/nayuengin-656823.md">Original prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-193778.mp4"><img width="100%" src="previews/nayuengin-193778.jpg" alt="Rainy future city at night, rendered to MP4"></a><br>
+<b>Rainy future city at night, rendered to MP4</b><br>
+<sub><a href="https://x.com/nayuengin/status/2131481616233193778">@nayuengin</a> · 0:36 · <a href="prompts/nayuengin-193778.md">Original prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-166902.mp4"><img width="100%" src="previews/nayuengin-166902.jpg" alt="Sailing ship in a night storm, single-HTML code animation"></a><br>
+<b>Sailing ship in a night storm, single-HTML code animation</b><br>
+<sub><a href="https://x.com/nayuengin/status/2131482349670166902">@nayuengin</a> · 0:58 · <a href="prompts/nayuengin-166902.md">Original prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_screening-789149.mp4"><img width="100%" src="previews/ai_screening-789149.jpg" alt="3D cyclist animation in Three.js"></a><br>
+<b>3D cyclist animation in Three.js</b><br>
+<sub><a href="https://x.com/AI_Screening/status/2131476818129789149">@AI_Screening</a> · 0:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nalltama-505614.mp4"><img width="100%" src="previews/nalltama-505614.jpg" alt="Hyper 3D animation for 'dopagaki' viewers"></a><br>
+<b>Hyper 3D animation for 'dopagaki' viewers</b><br>
+<sub><a href="https://x.com/nalltama/status/2131716515460505614">@nalltama</a> · 0:19 · <a href="prompts/nalltama-505614.md">Original prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hinoki_kai_-572360.mp4"><img width="100%" src="previews/hinoki_kai_-572360.jpg" alt="Architecture exam study animation, all AI-made"></a><br>
+<b>Architecture exam study animation, all AI-made</b><br>
+<sub><a href="https://x.com/hinoki_kai_/status/2131657021833572360">@hinoki_kai_</a> · 1:06</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goaimode-344736.mp4"><img width="100%" src="previews/goaimode-344736.jpg" alt="One-minute GPT-6.3 Astra promo video"></a><br>
+<b>One-minute GPT-6.3 Astra promo video</b><br>
+<sub><a href="https://x.com/goaimode/status/2131492420529344736">@goaimode</a> · 1:00 · <a href="prompts/goaimode-344736.md">Original prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/seirahisada-241863.mp4"><img width="100%" src="previews/seirahisada-241863.jpg" alt="Still images brought to life with code animation"></a><br>
+<b>Still images brought to life with code animation</b><br>
+<sub><a href="https://x.com/SeiraHisada/status/2131556421909241863">@SeiraHisada</a> · 0:16</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dansanburu-812087.mp4"><img width="100%" src="previews/dansanburu-812087.jpg" alt="Cute character animation with a custom Python 3D engine"></a><br>
+<b>Cute character animation with a custom Python 3D engine</b><br>
+<sub><a href="https://x.com/dansanburu/status/2131623413311812087">@dansanburu</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/v3code_editor-500847.mp4"><img width="100%" src="previews/v3code_editor-500847.jpg" alt="Live 3D jet engine explainer in Nock"></a><br>
+<b>Live 3D jet engine explainer in Nock</b><br>
+<sub><a href="https://x.com/v3code_editor/status/2131492649001500847">@v3code_editor</a> · 1:07 · <a href="prompts/v3code_editor-500847.md">Paraphrase</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kem_type_sigma-017265.mp4"><img width="100%" src="previews/kem_type_sigma-017265.jpg" alt="30-second short anime drawn in Python"></a><br>
+<b>30-second short anime drawn in Python</b><br>
+<sub><a href="https://x.com/kem_type_sigma/status/2131597630577017265">@kem_type_sigma</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vel_vega_os-442470.mp4"><img width="100%" src="previews/vel_vega_os-442470.jpg" alt="10-minute 3D explainer on F1 slipstream"></a><br>
+<b>10-minute 3D explainer on F1 slipstream</b><br>
+<sub><a href="https://x.com/vel_vega_os/status/2131737083769442470">@vel_vega_os</a> · 10:00 · <a href="prompts/vel_vega_os-442470.md">Original prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kamatani19557-813267.mp4"><img width="100%" src="previews/kamatani19557-813267.jpg" alt="70,000 light particles with original BGM"></a><br>
+<b>70,000 light particles with original BGM</b><br>
+<sub><a href="https://x.com/kamatani19557/status/2131540613778813267">@kamatani19557</a> · 0:12 · <a href="prompts/kamatani19557-813267.md">Original prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/is_r05-295902.mp4"><img width="100%" src="previews/is_r05-295902.jpg" alt="'Something humans would like'"></a><br>
+<b>'Something humans would like'</b><br>
+<sub><a href="https://x.com/is_r05/status/2131518645780295902">@is_r05</a> · 0:26 · <a href="prompts/is_r05-295902.md">Paraphrase</a></sub>
 </td>
 </tr>
 </table>
 
 <a id="3d"></a>
 
-## 3D scenes (13)
+## 3D scenes (28)
 
 <table>
 <tr>
@@ -171,23 +256,108 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 <sub><a href="https://x.com/notjazii/status/2131508389771460956">@notjazii</a> · 1:30 · <a href="prompts/notjazii-460956.md">Paraphrase</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-560344.mp4"><img width="100%" src="previews/higgsfield_ai-560344.jpg" alt="Full Blender shot from a single prompt, wireframe to render"></a><br>
+<b>Full Blender shot from a single prompt, wireframe to render</b><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131500862757560344">@higgsfield_ai</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-700214.mp4"><img width="100%" src="previews/higgsfield_ai-700214.jpg" alt="An entire city built by Astra"></a><br>
+<b>An entire city built by Astra</b><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aigeboku-611876.mp4"><img width="100%" src="previews/aigeboku-611876.jpg" alt="Blender shot made in 30 minutes"></a><br>
 <b>Blender shot made in 30 minutes</b><br>
 <sub><a href="https://x.com/aigeboku/status/2131544224730611876">@aigeboku</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dwhitedesign-700018.mp4"><img width="100%" src="previews/dwhitedesign-700018.jpg" alt="Porsche 930 made of flat pixel slices"></a><br>
 <b>Porsche 930 made of flat pixel slices</b><br>
 <sub><a href="https://x.com/dwhitedesign/status/2131530777359700018">@dwhitedesign</a> · 0:17</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-076718.mp4"><img width="100%" src="previews/higgsfield_ai-076718.jpg" alt="Code-only 3D shot with lighting and reflections"></a><br>
+<b>Code-only 3D shot with lighting and reflections</b><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131520535398076718">@higgsfield_ai</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/intelligence_ai-220860.mp4"><img width="100%" src="previews/intelligence_ai-220860.jpg" alt="Detailed seaside village scene vs GPT-6.2 Astra"></a><br>
+<b>Detailed seaside village scene vs GPT-6.2 Astra</b><br>
+<sub><a href="https://x.com/Intelligence_ai/status/2131484300965220860">@Intelligence_ai</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_masaou-828499.mp4"><img width="100%" src="previews/ai_masaou-828499.jpg" alt="One-shot Blender 3D scene"></a><br>
+<b>One-shot Blender 3D scene</b><br>
+<sub><a href="https://x.com/AI_masaou/status/2131512759380828499">@AI_masaou</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akakuma0219-828162.mp4"><img width="100%" src="previews/akakuma0219-828162.jpg" alt="Illustration to animated Blender 3D model"></a><br>
+<b>Illustration to animated Blender 3D model</b><br>
+<sub><a href="https://x.com/akakuma0219/status/2131667015366828162">@akakuma0219</a> · 0:21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alina_aalx-406069.mp4"><img width="100%" src="previews/alina_aalx-406069.jpg" alt="Reference image recreated as an interactive Three.js world"></a><br>
+<b>Reference image recreated as an interactive Three.js world</b><br>
+<sub><a href="https://x.com/alina_aalx/status/2131513993315406069">@alina_aalx</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iryhacodex-416305.mp4"><img width="100%" src="previews/iryhacodex-416305.jpg" alt="3D monkey: Astra vs Claude Opus 5.6"></a><br>
+<b>3D monkey: Astra vs Claude Opus 5.6</b><br>
+<sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">@IryhaCodex</a> · 0:21</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/codewithsravya-170855.mp4"><img width="100%" src="previews/codewithsravya-170855.jpg" alt="Philadelphia Experiment scenes recreated"></a><br>
+<b>Philadelphia Experiment scenes recreated</b><br>
+<sub><a href="https://x.com/CodeWithSravya/status/2131501779259170855">@CodeWithSravya</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lepadphone-067623.mp4"><img width="100%" src="previews/lepadphone-067623.jpg" alt="Floating Chinese palace built purely in code"></a><br>
+<b>Floating Chinese palace built purely in code</b><br>
+<sub><a href="https://x.com/lepadphone/status/2131520908150067623">@lepadphone</a> · 1:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/icarusz01-362515.mp4"><img width="100%" src="previews/icarusz01-362515.jpg" alt="10 km mountain flight film that is also a web game"></a><br>
+<b>10 km mountain flight film that is also a web game</b><br>
+<sub><a href="https://x.com/Icarusz01/status/2131559473760362515">@Icarusz01</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mocchimocchi991-196116.mp4"><img width="100%" src="previews/mocchimocchi991-196116.jpg" alt="Rigged car driving along a coastline in Blender"></a><br>
+<b>Rigged car driving along a coastline in Blender</b><br>
+<sub><a href="https://x.com/mocchimocchi991/status/2131704432698196116">@mocchimocchi991</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yusuke_neologic-635682.mp4"><img width="100%" src="previews/yusuke_neologic-635682.jpg" alt="Photoreal scene from pure code, no engines or assets"></a><br>
+<b>Photoreal scene from pure code, no engines or assets</b><br>
+<sub><a href="https://x.com/yusuke_neologic/status/2131695700920635682">@yusuke_neologic</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noiceninja-801373.mp4"><img width="100%" src="previews/noiceninja-801373.jpg" alt="Precise 3D hand matched to real video (Three.js)"></a><br>
+<b>Precise 3D hand matched to real video (Three.js)</b><br>
+<sub><a href="https://x.com/noiceninja/status/2131730638474801373">@noiceninja</a> · 0:14</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ddgx28-544121.mp4"><img width="100%" src="previews/ddgx28-544121.jpg" alt="Car model built in 14 minutes"></a><br>
+<b>Car model built in 14 minutes</b><br>
+<sub><a href="https://x.com/DDGX28/status/2131519452709544121">@DDGX28</a> · 1:01</sub>
+</td>
+</tr>
 </table>
 
 <a id="games"></a>
 
-## Games (13)
+## Games (17)
 
 <table>
 <tr>
@@ -264,12 +434,34 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 <b>90s Spyro-style platformer</b><br>
 <sub><a href="https://x.com/kimmonismus/status/2131531545668182490">@kimmonismus</a> · 2:00 · <a href="prompts/kimmonismus-182490.md">Paraphrase</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vraserx-455851.mp4"><img width="100%" src="previews/vraserx-455851.jpg" alt="FOUNDRY SHIFT, a 6v6 robot shooter"></a><br>
+<b>FOUNDRY SHIFT, a 6v6 robot shooter</b><br>
+<sub><a href="https://x.com/VraserX/status/2131466276329455851">@VraserX</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andromedaalien3-844419.mp4"><img width="100%" src="previews/andromedaalien3-844419.jpg" alt="One-shot racing game, 865 KB"></a><br>
+<b>One-shot racing game, 865 KB</b><br>
+<sub><a href="https://x.com/AndromedaAlien3/status/2131556517937844419">@AndromedaAlien3</a> · 1:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanpi_dev-148791.mp4"><img width="100%" src="previews/kanpi_dev-148791.jpg" alt="FPS character modeled and animated in ~10 minutes"></a><br>
+<b>FPS character modeled and animated in ~10 minutes</b><br>
+<sub><a href="https://x.com/kanpi_dev/status/2131724087991148791">@kanpi_dev</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/imiokamil-702146.mp4"><img width="100%" src="previews/imiokamil-702146.jpg" alt="Raccoon image to animated game character"></a><br>
+<b>Raccoon image to animated game character</b><br>
+<sub><a href="https://x.com/ImioKamil/status/2131530214383702146">@ImioKamil</a> · 0:16 · <a href="prompts/imiokamil-702146.md">Paraphrase</a></sub>
+</td>
 </tr>
 </table>
 
 <a id="editing"></a>
 
-## Video editing (7)
+## Video editing (14)
 
 <table>
 <tr>
@@ -312,12 +504,51 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 <b>Flag football highlight reel</b><br>
 <sub><a href="https://x.com/toyotamasan/status/2131512331918258258">@toyotamasan</a> · 0:39</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ya8328-928920.mp4"><img width="100%" src="previews/ya8328-928920.jpg" alt="Hype edit of a rhythm-game hand-cam video"></a><br>
+<b>Hype edit of a rhythm-game hand-cam video</b><br>
+<sub><a href="https://x.com/Ya8328/status/2131526707152928920">@Ya8328</a> · 2:58 · <a href="prompts/ya8328-928920.md">Paraphrase</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nakazakifam-579462.mp4"><img width="100%" src="previews/nakazakifam-579462.jpg" alt="AI avatar video with voice-reactive code ocean"></a><br>
+<b>AI avatar video with voice-reactive code ocean</b><br>
+<sub><a href="https://x.com/nakazakifam/status/2131548712438579462">@nakazakifam</a> · 0:39</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/chriscoffee-224687.mp4"><img width="100%" src="previews/chriscoffee-224687.jpg" alt="Full YouTube review video edited by Astra"></a><br>
+<b>Full YouTube review video edited by Astra</b><br>
+<sub><a href="https://x.com/ChrisCoffee/status/2131513264186224687">@ChrisCoffee</a> · 9:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tsyn18-052158.mp4"><img width="100%" src="previews/tsyn18-052158.jpg" alt="ChatGPT how-to video from screenshots with Remotion"></a><br>
+<b>ChatGPT how-to video from screenshots with Remotion</b><br>
+<sub><a href="https://x.com/tsyn18/status/2131505879640052158">@tsyn18</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/devafter5-717702.mp4"><img width="100%" src="previews/devafter5-717702.jpg" alt="5-second TikTok-style reel attempt"></a><br>
+<b>5-second TikTok-style reel attempt</b><br>
+<sub><a href="https://x.com/DevAfter5/status/2131503409727717702">@DevAfter5</a> · 0:05 · <a href="prompts/devafter5-717702.md">Original prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/eriko_adachi-400348.mp4"><img width="100%" src="previews/eriko_adachi-400348.jpg" alt="Astra's own feature intro video"></a><br>
+<b>Astra's own feature intro video</b><br>
+<sub><a href="https://x.com/Eriko_Adachi/status/2131705412546400348">@Eriko_Adachi</a> · 2:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/danielmr81192-534803.mp4"><img width="100%" src="previews/danielmr81192-534803.jpg" alt="AMV made with Astra vs Sonnet 5.6"></a><br>
+<b>AMV made with Astra vs Sonnet 5.6</b><br>
+<sub><a href="https://x.com/DanielMr81192/status/2131519728338534803">@DanielMr81192</a> · 3:42</sub>
+</td>
 </tr>
 </table>
 
 <a id="physics"></a>
 
-## Physics simulations (4)
+## Physics simulations (5)
 
 <table>
 <tr>
@@ -343,12 +574,17 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 <b>200 gummy bears melt into one giant bear (vs Fable 5.2)</b><br>
 <sub><a href="https://x.com/0xRhinoX/status/2131500967778553909">@0xRhinoX</a> · 0:21 · <a href="prompts/0xrhinox-553909.md">Original prompt</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikura_no_oyaji-996038.mp4"><img width="100%" src="previews/ikura_no_oyaji-996038.jpg" alt="Pythagorean-device style chain reaction"></a><br>
+<b>Pythagorean-device style chain reaction</b><br>
+<sub><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">@ikura_no_oyaji</a> · 0:36</sub>
+</td>
 </tr>
 </table>
 
 <a id="audio"></a>
 
-## Music & audio (3)
+## Music & audio (6)
 
 <table>
 <tr>
@@ -368,11 +604,28 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 <sub><a href="https://x.com/aug5thmusic/status/2131501359803642098">@aug5thmusic</a> · 3:19 · <a href="prompts/aug5thmusic-642098.md">Original prompt</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shotatykr-071546.mp4"><img width="100%" src="previews/shotatykr-071546.jpg" alt="Original song and lyric-synced music video"></a><br>
+<b>Original song and lyric-synced music video</b><br>
+<sub><a href="https://x.com/shotatykr/status/2131595702426071546">@shotatykr</a> · 3:17</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-964619.mp4"><img width="100%" src="previews/hajimetwi3-964619.jpg" alt="Interactive jellyfish ocean that plays music (Three.js)"></a><br>
+<b>Interactive jellyfish ocean that plays music (Three.js)</b><br>
+<sub><a href="https://x.com/hajimetwi3/status/2131486529419964619">@hajimetwi3</a> · 1:00 · <a href="prompts/hajimetwi3-964619.md">Original prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mgeorgi-242365.mp4"><img width="100%" src="previews/mgeorgi-242365.jpg" alt="Song written by Astra with a Blender music video"></a><br>
+<b>Song written by Astra with a Blender music video</b><br>
+<sub><a href="https://x.com/mgeorgi/status/2131537823153242365">@mgeorgi</a> · 1:03</sub>
+</td>
+</tr>
 </table>
 
 <a id="ui"></a>
 
-## UI animation (2)
+## UI animation (3)
 
 <table>
 <tr>
@@ -385,6 +638,11 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-210187.mp4"><img width="100%" src="previews/nayuengin-210187.jpg" alt="Forest parallax website with Nano Banana 3"></a><br>
 <b>Forest parallax website with Nano Banana 3</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131488846974210187">@nayuengin</a> · 0:34</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akira_papa_it-903588.mp4"><img width="100%" src="previews/akira_papa_it-903588.jpg" alt="Five 3D landing page designs"></a><br>
+<b>Five 3D landing page designs</b><br>
+<sub><a href="https://x.com/akira_papa_IT/status/2131513243801903588">@akira_papa_IT</a> · 0:12 · <a href="prompts/akira_papa_it-903588.md">Original prompt</a></sub>
 </td>
 </tr>
 </table>
