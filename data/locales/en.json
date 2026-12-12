@@ -1,0 +1,21 @@
+{
+  "name": "English",
+  "heading": "Awesome GPT-6.3 Astra Videos",
+  "groups": [
+    "Motion graphics",
+    "3D scenes",
+    "Games",
+    "Video editing",
+    "Physics simulations",
+    "Music & audio",
+    "UI animation"
+  ],
+  "labels": [
+    "Original prompt",
+    "Paraphrase",
+    "Follow-ups only",
+    "Prompt image"
+  ],
+  "intro": "From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, explore what creators made with GPT-6.3 Astra. Open a cover for the MP4 or a creator’s name for the post on X. Paraphrases are not verbatim prompts.",
+  "footer": "Sorted within categories by likes at collection time. Videos, previews and prompts belong to their creators. For corrections or removal, open an issue with the source URL."
+}

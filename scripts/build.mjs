@@ -1,0 +1,105 @@
+import assert from 'node:assert/strict';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+
+const input = process.argv[2] ?? 'data/videos.json';
+assert(existsSync(input), 'Provide the local dataset: node scripts/build.mjs <path-to-json>');
+const data = JSON.parse(readFileSync(input, 'utf8'));
+const videos = data.cases;
+const groups = [
+  ['motion graphics', 'motion'],
+  ['3D scene', '3d'],
+  ['game', 'games'],
+  ['video editing', 'editing'],
+  ['physics sim', 'physics'],
+  ['music & audio', 'audio'],
+  ['UI animation', 'ui'],
+];
+const esc = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const link = (url, label) => `<a href="${esc(url)}">${esc(label)}</a>`;
+const counts = key => Object.fromEntries(Object.entries(Object.groupBy(videos, v => v[key])).map(([k, a]) => [k, a.length]));
+assert.equal(videos.length, data.count);
+assert.deepEqual(counts('category'), data.categories);
+assert.deepEqual(counts('prompt_source'), data.prompt_source_counts);
+for (const key of ['id', 'post_id']) assert.equal(new Set(videos.map(v => v[key])).size, data.count);
+mkdirSync('prompts', { recursive: true });
+
+const languages = ['en', 'es', 'pt', 'ja', 'ko', 'de', 'fr', 'it', 'tr', 'ru', 'zh-CN', 'zh-TW'];
+const locales = languages.map(code => {
+  const t = JSON.parse(readFileSync(`data/locales/${code}.json`, 'utf8'));
+  assert.equal(t.groups.length, groups.length);
+  assert.equal(t.labels.length, 4);
+  if (code === 'en') t.titles = Object.fromEntries(videos.map(v => [v.id, v.title]));
+  if (code === 'zh-CN') t.titles = Object.fromEntries(videos.map(v => [v.id, v.note_zh]));
+  for (const v of videos) assert(t.titles[v.id]?.trim(), `${code}: ${v.id}`);
+  return { ...t, file: code === 'en' ? 'README.md' : `README.${code}.md` };
+});
+
+function switcher(prefix = '') {
+  return locales.map(t => link(prefix + t.file, t.name)).join(' · ');
+}
+
+function label(v, t) {
+  if (v.prompt_image_url) return t.labels[3];
+  if (v.prompt_partial) return t.labels[2];
+  return t.labels[v.prompt_source === 'paraphrased' ? 1 : 0];
+}
+
+for (const v of videos) {
+  assert(groups.some(([key]) => key === v.category));
+  assert(existsSync(`previews/${v.id}.jpg`), v.id);
+  assert(v.post_url.endsWith('/' + v.post_id) && v.media.video_url && v.description && v.note_zh, v.id);
+  assert.equal(v.prompt_source === 'none', !v.prompt.trim(), v.id);
+  if (!v.prompt && !v.prompt_image_url) continue;
+  const source = v.prompt_source_post_url || v.prompt_note?.match(/https:\/\/x\.com\/\w+\/status\/\d+/)?.[0];
+  assert(source, v.id);
+  const lines = [`# ${v.title}`, v.note_zh,
+    `[![Video preview](../previews/${v.id}.jpg)](${v.media.video_url})`,
+    `[@${v.author_handle} on X](${v.post_url}) · [MP4](${v.media.video_url}) · [Prompt source / 来源](${source})`,
+    `## ${label(v, locales[0])} / ${label(v, locales[languages.indexOf('zh-CN')])}`];
+  if (v.prompt_partial) lines.push(v.prompt_note + ' 未公开初始提示词。');
+  if (v.prompt_image_url) {
+    lines.push('Shared in a reply, not transcribed. 作者回复中的图片，未转写。', `![Prompt image](${v.prompt_image_url})`);
+  } else if (v.prompt_source === 'paraphrased') {
+    lines.push('The creator described the request. This is not the verbatim prompt.', v.prompt);
+  } else {
+    lines.push(['```text', v.prompt, '```'].join('\n'));
+  }
+  lines.push(switcher('../'));
+  writeFileSync(`prompts/${v.id}.md`, lines.join('\n\n') + '\n');
+}
+
+function card(v, t) {
+  const seconds = Math.round(v.media.duration_ms / 1000);
+  const time = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
+  const title = t.titles[v.id];
+  const prompt = v.prompt || v.prompt_image_url ? ' · ' + link(`prompts/${v.id}.md`, label(v, t)) : '';
+  return `<td width="33%" valign="top">
+<a href="${esc(v.media.video_url)}"><img width="100%" src="previews/${v.id}.jpg" alt="${esc(title)}"></a><br>
+<b>${esc(title)}</b><br>
+<sub>${link(v.post_url, '@' + v.author_handle)} · ${time}${prompt}</sub>
+</td>`;
+}
+
+for (const t of locales) {
+  const { original, paraphrased } = data.prompt_source_counts;
+  const nav = groups.map(([key, id], index) => link('#' + id, t.groups[index] + ' ' + data.categories[key])).join(' · ');
+  const out = [`<div align="center">
+<h1>${esc(t.heading)}</h1>
+<img alt="Videos" src="https://img.shields.io/badge/Videos-${data.count}-18181b">
+<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-${original}-00796b">
+<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-${paraphrased}-b45309">
+<p>${switcher()}</p>
+<p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
+</div>`,
+    t.intro, nav];
+  for (const [index, [key, id]] of groups.entries()) {
+    const items = videos.filter(v => v.category === key).sort((a,b) => b.metrics.likes - a.metrics.likes);
+    const rows = [];
+    for (let i = 0; i < items.length; i += 3) {
+      rows.push('<tr>\n' + items.slice(i, i + 3).map(v => card(v, t)).join('\n') + '\n</tr>');
+    }
+    out.push(`<a id="${id}"></a>\n\n## ${t.groups[index]} (${items.length})\n\n<table>\n${rows.join('\n')}\n</table>`);
+  }
+  out.push(t.footer, 'X · ' + data.collected_at_taipei);
+  writeFileSync(t.file, out.join('\n\n') + '\n');
+}
