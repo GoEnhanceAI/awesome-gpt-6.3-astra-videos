@@ -1,19 +1,19 @@
 <div align="center">
 <h1>GPT-6.3 Astra 视频精选</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-103-18181b">
-<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-25-00796b">
-<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-9-b45309">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-156-18181b">
+<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-32-00796b">
+<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-22-b45309">
 <p><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
 </div>
 
 从伦敦水晶宫的 3D 复原到逐音符吉他课，这里收录了创作者在 X 分享的 GPT-6.3 Astra 作品。点击封面播放 MP4，点击作者查看原帖。作者转述不是提示词原文。
 
-<a href="#motion">动态图形 30</a> · <a href="#3d">3D 场景 28</a> · <a href="#games">游戏 17</a> · <a href="#editing">视频剪辑 14</a> · <a href="#physics">物理模拟 5</a> · <a href="#audio">音乐与音频 6</a> · <a href="#ui">界面动效 3</a>
+<a href="#motion">动态图形 40</a> · <a href="#3d">3D 场景 47</a> · <a href="#games">游戏 28</a> · <a href="#editing">视频剪辑 17</a> · <a href="#physics">物理模拟 5</a> · <a href="#audio">音乐与音频 14</a> · <a href="#ui">界面动效 5</a>
 
 <a id="motion"></a>
 
-## 动态图形 (30)
+## 动态图形 (40)
 
 <table>
 <tr>
@@ -96,12 +96,17 @@
 <sub><a href="https://x.com/viticci/status/2131481874816278683">@viticci</a> · 0:30 · <a href="prompts/viticci-278683.md">提示词图片</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nnanchi_uma-871500.mp4"><img width="100%" src="previews/nnanchi_uma-871500.jpg" alt="用 Astra 做的赛马娘三人组搞笑短动画"></a><br>
+<b>用 Astra 做的赛马娘三人组搞笑短动画</b><br>
+<sub><a href="https://x.com/nnanchi_uma/status/2131725749719871500">@nnanchi_uma</a> · 0:11</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-610236.mp4"><img width="100%" src="previews/higgsfield_ai-610236.jpg" alt="Higgsfield：3D 角色动画，水和沙子遵循物理"></a><br>
 <b>Higgsfield：3D 角色动画，水和沙子遵循物理</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131546833864610236">@higgsfield_ai</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/universeice-729475.mp4"><img width="100%" src="previews/universeice-729475.jpg" alt="让它自由发挥做 10 秒纯代码短片，创意由模型自己想"></a><br>
 <b>让它自由发挥做 10 秒纯代码短片，创意由模型自己想</b><br>
@@ -112,47 +117,98 @@
 <b>一句话提示让 Astra 自己做 2 分钟炫技视频，含音效和配乐</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131480155390656823">@nayuengin</a> · 2:00 · <a href="prompts/nayuengin-656823.md">提示词原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-193778.mp4"><img width="100%" src="previews/nayuengin-193778.jpg" alt="详细提示词生成雨夜未来都市 MP4，代码渲染+编码全由 Astra 完成"></a><br>
 <b>详细提示词生成雨夜未来都市 MP4，代码渲染+编码全由 Astra 完成</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131481616233193778">@nayuengin</a> · 0:36 · <a href="prompts/nayuengin-193778.md">提示词原文</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kloss_xyz-634217.mp4"><img width="100%" src="previews/kloss_xyz-634217.jpg" alt="只有播放时才看得见的奔马错觉动画，提示词在回复里"></a><br>
+<b>只有播放时才看得见的奔马错觉动画，提示词在回复里</b><br>
+<sub><a href="https://x.com/kloss_xyz/status/2131917480549634217">@kloss_xyz</a> · 0:16 · <a href="prompts/kloss_xyz-634217.md">提示词原文</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-166902.mp4"><img width="100%" src="previews/nayuengin-166902.jpg" alt="单 HTML 无外部库的电影感动画：暴风雨中的帆船到日出"></a><br>
 <b>单 HTML 无外部库的电影感动画：暴风雨中的帆船到日出</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131482349670166902">@nayuengin</a> · 0:58 · <a href="prompts/nayuengin-166902.md">提示词原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_screening-789149.mp4"><img width="100%" src="previews/ai_screening-789149.jpg" alt="Three.js 3D 骑行者动画首测"></a><br>
 <b>Three.js 3D 骑行者动画首测</b><br>
 <sub><a href="https://x.com/AI_Screening/status/2131476818129789149">@AI_Screening</a> · 0:19</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nalltama-505614.mp4"><img width="100%" src="previews/nalltama-505614.jpg" alt="一句话让 Astra 做高刺激 3D 动画"></a><br>
-<b>一句话让 Astra 做高刺激 3D 动画</b><br>
-<sub><a href="https://x.com/nalltama/status/2131716515460505614">@nalltama</a> · 0:19 · <a href="prompts/nalltama-505614.md">提示词原文</a></sub>
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/grmchn4ai-044124.mp4"><img width="100%" src="previews/grmchn4ai-044124.jpg" alt="一张图让角色动起来的实验"></a><br>
+<b>一张图让角色动起来的实验</b><br>
+<sub><a href="https://x.com/grmchn4ai/status/2131913181648044124">@grmchn4ai</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_yebisu-309423.mp4"><img width="100%" src="previews/studio_yebisu-309423.jpg" alt="用代码渲染的 Astra 用法解说视频"></a><br>
+<b>用代码渲染的 Astra 用法解说视频</b><br>
+<sub><a href="https://x.com/studio_yebisu/status/2131948631620309423">@studio_yebisu</a> · 0:49</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/taa0802-096843.mp4"><img width="100%" src="previews/taa0802-096843.jpg" alt="穿过雪林飞向灯火城市的 30 秒 PV，纯代码"></a><br>
+<b>穿过雪林飞向灯火城市的 30 秒 PV，纯代码</b><br>
+<sub><a href="https://x.com/taa0802/status/2131721986741096843">@taa0802</a> · 0:30 · <a href="prompts/taa0802-096843.md">提示词原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nalltama-505614.mp4"><img width="100%" src="previews/nalltama-505614.jpg" alt="一句话让 Astra 做高刺激 3D 动画"></a><br>
+<b>一句话让 Astra 做高刺激 3D 动画</b><br>
+<sub><a href="https://x.com/nalltama/status/2131716515460505614">@nalltama</a> · 0:19 · <a href="prompts/nalltama-505614.md">提示词原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/FerdyFennec-880226.mp4"><img width="100%" src="previews/FerdyFennec-880226.jpg" alt="不同推理级别的熊大战巨蟹 SVG 动画对比"></a><br>
+<b>不同推理级别的熊大战巨蟹 SVG 动画对比</b><br>
+<sub><a href="https://x.com/FerdyFennec/status/2131726006792880226">@FerdyFennec</a> · 1:10 · <a href="prompts/FerdyFennec-880226.md">提示词原文</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikasumi_works-461050.mp4"><img width="100%" src="previews/ikasumi_works-461050.jpg" alt="用旅行照片做的阈限空间风视频"></a><br>
+<b>用旅行照片做的阈限空间风视频</b><br>
+<sub><a href="https://x.com/ikasumi_works/status/2131913706485461050">@ikasumi_works</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noclipepe-188082.mp4"><img width="100%" src="previews/noclipepe-188082.jpg" alt="让模型给自己做发布预告片的对比"></a><br>
+<b>让模型给自己做发布预告片的对比</b><br>
+<sub><a href="https://x.com/noclipepe/status/2131729088335188082">@noclipepe</a> · 0:30 · <a href="prompts/noclipepe-188082.md">作者转述（非原文）</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hinoki_kai_-572360.mp4"><img width="100%" src="previews/hinoki_kai_-572360.jpg" alt="一级建筑师考试教材动画，策划到剪辑全由 AI 完成"></a><br>
 <b>一级建筑师考试教材动画，策划到剪辑全由 AI 完成</b><br>
 <sub><a href="https://x.com/hinoki_kai_/status/2131657021833572360">@hinoki_kai_</a> · 1:06</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Layton_Gott-626372.mp4"><img width="100%" src="previews/Layton_Gott-626372.jpg" alt="关于开源权重 AI 的 30 秒短片"></a><br>
+<b>关于开源权重 AI 的 30 秒短片</b><br>
+<sub><a href="https://x.com/Layton_Gott/status/2131954650966626372">@Layton_Gott</a> · 0:30 · <a href="prompts/Layton_Gott-626372.md">作者转述（非原文）</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/DrNassiriAfshar-063031.mp4"><img width="100%" src="previews/DrNassiriAfshar-063031.jpg" alt="纯代码做的心脏病发作医学动画"></a><br>
+<b>纯代码做的心脏病发作医学动画</b><br>
+<sub><a href="https://x.com/DrNassiriAfshar/status/2131913666778063031">@DrNassiriAfshar</a> · 0:31</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goaimode-344736.mp4"><img width="100%" src="previews/goaimode-344736.jpg" alt="一句提示做的 1 分钟 Astra 宣传片"></a><br>
 <b>一句提示做的 1 分钟 Astra 宣传片</b><br>
 <sub><a href="https://x.com/goaimode/status/2131492420529344736">@goaimode</a> · 1:00 · <a href="prompts/goaimode-344736.md">提示词原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/seirahisada-241863.mp4"><img width="100%" src="previews/seirahisada-241863.jpg" alt="GPT Images 静态图+Astra 代码动画（IK、着色器），无视频模型"></a><br>
 <b>GPT Images 静态图+Astra 代码动画（IK、着色器），无视频模型</b><br>
 <sub><a href="https://x.com/SeiraHisada/status/2131556421909241863">@SeiraHisada</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dansanburu-812087.mp4"><img width="100%" src="previews/dansanburu-812087.jpg" alt="Astra 自写 Python 3D 动画系统做的可爱角色动画"></a><br>
 <b>Astra 自写 Python 3D 动画系统做的可爱角色动画</b><br>
@@ -163,13 +219,13 @@
 <b>在 Nock 里实时搭建的 3D 喷气发动机讲解</b><br>
 <sub><a href="https://x.com/v3code_editor/status/2131492649001500847">@v3code_editor</a> · 1:07 · <a href="prompts/v3code_editor-500847.md">作者转述（非原文）</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kem_type_sigma-017265.mp4"><img width="100%" src="previews/kem_type_sigma-017265.jpg" alt="纯 Python 代码绘制的 30 秒短篇动画"></a><br>
 <b>纯 Python 代码绘制的 30 秒短篇动画</b><br>
 <sub><a href="https://x.com/kem_type_sigma/status/2131597630577017265">@kem_type_sigma</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vel_vega_os-442470.mp4"><img width="100%" src="previews/vel_vega_os-442470.jpg" alt="随口一句做出 10 分钟 F1 尾流 3D 讲解视频"></a><br>
 <b>随口一句做出 10 分钟 F1 尾流 3D 讲解视频</b><br>
@@ -180,6 +236,8 @@
 <b>一句「做个厉害的视频」得到 7 万光粒子+原创配乐</b><br>
 <sub><a href="https://x.com/kamatani19557/status/2131540613778813267">@kamatani19557</a> · 0:12 · <a href="prompts/kamatani19557-813267.md">提示词原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/is_r05-295902.mp4"><img width="100%" src="previews/is_r05-295902.jpg" alt="让 Astra「做点人类会喜欢的东西」的结果"></a><br>
 <b>让 Astra「做点人类会喜欢的东西」的结果</b><br>
@@ -190,7 +248,7 @@
 
 <a id="3d"></a>
 
-## 3D 场景 (28)
+## 3D 场景 (47)
 
 <table>
 <tr>
@@ -285,14 +343,31 @@
 <sub><a href="https://x.com/higgsfield_ai/status/2131520535398076718">@higgsfield_ai</a> · 0:22</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-877584.mp4"><img width="100%" src="previews/rewind02-877584.jpg" alt="Astra 配合 Blender 做的电影感 3D 场景"></a><br>
+<b>Astra 配合 Blender 做的电影感 3D 场景</b><br>
+<sub><a href="https://x.com/rewind02/status/2131727221823877584">@rewind02</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/intelligence_ai-220860.mp4"><img width="100%" src="previews/intelligence_ai-220860.jpg" alt="DesignArena 对比：6.3 生成的海边小镇细节远超 6.2"></a><br>
 <b>DesignArena 对比：6.3 生成的海边小镇细节远超 6.2</b><br>
 <sub><a href="https://x.com/Intelligence_ai/status/2131484300965220860">@Intelligence_ai</a> · 0:22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/IMAX_cinema-280497.mp4"><img width="100%" src="previews/IMAX_cinema-280497.jpg" alt="可在浏览器里逛 IMAX 影厅的 3D 网站"></a><br>
+<b>可在浏览器里逛 IMAX 影厅的 3D 网站</b><br>
+<sub><a href="https://x.com/IMAX_cinema/status/2131909783947280497">@IMAX_cinema</a> · 0:17</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_masaou-828499.mp4"><img width="100%" src="previews/ai_masaou-828499.jpg" alt="日本作者：一次生成的 Blender 3D 场景"></a><br>
 <b>日本作者：一次生成的 Blender 3D 场景</b><br>
 <sub><a href="https://x.com/AI_masaou/status/2131512759380828499">@AI_masaou</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SahilPanhotra-492583.mp4"><img width="100%" src="previews/SahilPanhotra-492583.jpg" alt="同一提示词对比：第一人称 3D 骑行，单个 HTML 文件"></a><br>
+<b>同一提示词对比：第一人称 3D 骑行，单个 HTML 文件</b><br>
+<sub><a href="https://x.com/SahilPanhotra/status/2131733931049492583">@SahilPanhotra</a> · 0:46 · <a href="prompts/SahilPanhotra-492583.md">作者转述（非原文）</a></sub>
 </td>
 </tr>
 <tr>
@@ -314,9 +389,43 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/realEstateTrent-132587.mp4"><img width="100%" src="previews/realEstateTrent-132587.jpg" alt="查理·芒格办公室 3D 参观"></a><br>
+<b>查理·芒格办公室 3D 参观</b><br>
+<sub><a href="https://x.com/realEstateTrent/status/2131938811169132587">@realEstateTrent</a> · 0:30 · <a href="prompts/realEstateTrent-132587.md">作者转述（非原文）</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/superalesha-573447.mp4"><img width="100%" src="previews/superalesha-573447.jpg" alt="SpaceX 猛禽 3 发动机剖面广告片，纯 Three.js"></a><br>
+<b>SpaceX 猛禽 3 发动机剖面广告片，纯 Three.js</b><br>
+<sub><a href="https://x.com/superalesha/status/2131936067129573447">@superalesha</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noclipepe-024738.mp4"><img width="100%" src="previews/noclipepe-024738.jpg" alt="圣诞雪橇但驯鹿换成骑车鹈鹕的多模型对比"></a><br>
+<b>圣诞雪橇但驯鹿换成骑车鹈鹕的多模型对比</b><br>
+<sub><a href="https://x.com/noclipepe/status/2131056499271024738">@noclipepe</a> · 0:26 · <a href="prompts/noclipepe-024738.md">作者转述（非原文）</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/codewithsravya-170855.mp4"><img width="100%" src="previews/codewithsravya-170855.jpg" alt="重现费城实验场景，多模型对比"></a><br>
 <b>重现费城实验场景，多模型对比</b><br>
 <sub><a href="https://x.com/CodeWithSravya/status/2131501779259170855">@CodeWithSravya</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-763812.mp4"><img width="100%" src="previews/hajimetwi3-763812.jpg" alt="纯 C++ 写的雨夜赛博朋克城市漫步"></a><br>
+<b>纯 C++ 写的雨夜赛博朋克城市漫步</b><br>
+<sub><a href="https://x.com/hajimetwi3/status/2131909211382763812">@hajimetwi3</a> · 0:28 · <a href="prompts/hajimetwi3-763812.md">提示词原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/KanaWorks_AI-950264.mp4"><img width="100%" src="previews/KanaWorks_AI-950264.jpg" alt="无模型无贴图的 24 秒盐湖飞车追逐"></a><br>
+<b>无模型无贴图的 24 秒盐湖飞车追逐</b><br>
+<sub><a href="https://x.com/KanaWorks_AI/status/2131946503723950264">@KanaWorks_AI</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/srikanthvaluri-369929.mp4"><img width="100%" src="previews/srikanthvaluri-369929.jpg" alt="浏览器 3D 空客直升机，Max 与 High 对比"></a><br>
+<b>浏览器 3D 空客直升机，Max 与 High 对比</b><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2131735191685369929">@srikanthvaluri</a> · 0:38 · <a href="prompts/srikanthvaluri-369929.md">作者转述（非原文）</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lepadphone-067623.mp4"><img width="100%" src="previews/lepadphone-067623.jpg" alt="纯代码程序化生成的悬浮中式宫殿，310 万三角面实时运行"></a><br>
@@ -324,12 +433,68 @@
 <sub><a href="https://x.com/lepadphone/status/2131520908150067623">@lepadphone</a> · 1:15</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-584444.mp4"><img width="100%" src="previews/mizugame_22-584444.jpg" alt="凌晨两点门铃响的全 CG 恐怖短片"></a><br>
+<b>凌晨两点门铃响的全 CG 恐怖短片</b><br>
+<sub><a href="https://x.com/mizugame_22/status/2131751578214584444">@mizugame_22</a> · 0:33</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/LeeLinAI123-747748.mp4"><img width="100%" src="previews/LeeLinAI123-747748.jpg" alt="水面和光影细致的 3D 波士顿"></a><br>
+<b>水面和光影细致的 3D 波士顿</b><br>
+<sub><a href="https://x.com/LeeLinAI123/status/2131941704743747748">@LeeLinAI123</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/majidmanzarpour-452278.mp4"><img width="100%" src="previews/majidmanzarpour-452278.jpg" alt="太阳朋克世界里的蒸汽朋克养蜂人"></a><br>
+<b>太阳朋克世界里的蒸汽朋克养蜂人</b><br>
+<sub><a href="https://x.com/majidmanzarpour/status/2131928116293452278">@majidmanzarpour</a> · 1:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-888407.mp4"><img width="100%" src="previews/mizugame_22-888407.jpg" alt="Blender 重建 1987 年九龙城寨，画面音乐全由 Astra 做"></a><br>
+<b>Blender 重建 1987 年九龙城寨，画面音乐全由 Astra 做</b><br>
+<sub><a href="https://x.com/mizugame_22/status/2131902869825888407">@mizugame_22</a> · 0:50</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/eter_inquirer-990179.mp4"><img width="100%" src="previews/eter_inquirer-990179.jpg" alt="看原片后重现《星际穿越》场景"></a><br>
+<b>看原片后重现《星际穿越》场景</b><br>
+<sub><a href="https://x.com/eter_inquirer/status/2131924794555990179">@eter_inquirer</a> · 0:21 · <a href="prompts/eter_inquirer-990179.md">作者转述（非原文）</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/icarusz01-362515.mp4"><img width="100%" src="previews/icarusz01-362515.jpg" alt="香蕉3画山+代码扩成 570 座 3D 山峰，既是影片也是可飞行网页游戏"></a><br>
 <b>香蕉3画山+代码扩成 570 座 3D 山峰，既是影片也是可飞行网页游戏</b><br>
 <sub><a href="https://x.com/Icarusz01/status/2131559473760362515">@Icarusz01</a> · 0:30</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Nikoru2024-630816.mp4"><img width="100%" src="previews/Nikoru2024-630816.jpg" alt="圣诞小镇 3D 场景"></a><br>
+<b>圣诞小镇 3D 场景</b><br>
+<sub><a href="https://x.com/Nikoru2024/status/2131941934998630816">@Nikoru2024</a> · 0:28</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/BilalGreyrat-013282.mp4"><img width="100%" src="previews/BilalGreyrat-013282.jpg" alt="35 分钟做出的便利店 3D 场景"></a><br>
+<b>35 分钟做出的便利店 3D 场景</b><br>
+<sub><a href="https://x.com/BilalGreyrat/status/2131936997858013282">@BilalGreyrat</a> · 0:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/AIloveU3333333-516431.mp4"><img width="100%" src="previews/AIloveU3333333-516431.jpg" alt="Codex Cloud 加 Blender 做的 Vlog 风视频"></a><br>
+<b>Codex Cloud 加 Blender 做的 Vlog 风视频</b><br>
+<sub><a href="https://x.com/AIloveU3333333/status/2131951741973516431">@AIloveU3333333</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aakkshhayy-642677.mp4"><img width="100%" src="previews/aakkshhayy-642677.jpg" alt="35 分钟用 three.js 重建杜得萨加尔瀑布"></a><br>
+<b>35 分钟用 three.js 重建杜得萨加尔瀑布</b><br>
+<sub><a href="https://x.com/aakkshhayy/status/2131724496847642677">@aakkshhayy</a> · 0:51 · <a href="prompts/aakkshhayy-642677.md">作者转述（非原文）</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/combatsheep-643177.mp4"><img width="100%" src="previews/combatsheep-643177.jpg" alt="20 分钟的 Blender 即兴飞车追逐"></a><br>
+<b>20 分钟的 Blender 即兴飞车追逐</b><br>
+<sub><a href="https://x.com/combatsheep/status/2131923294215643177">@combatsheep</a> · 0:30</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mocchimocchi991-196116.mp4"><img width="100%" src="previews/mocchimocchi991-196116.jpg" alt="Blender 建车+绑定+海岸行驶镜头，含配乐音效"></a><br>
 <b>Blender 建车+绑定+海岸行驶镜头，含配乐音效</b><br>
@@ -340,13 +505,13 @@
 <b>不用任何引擎和素材，纯代码做出写实画面</b><br>
 <sub><a href="https://x.com/yusuke_neologic/status/2131695700920635682">@yusuke_neologic</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noiceninja-801373.mp4"><img width="100%" src="previews/noiceninja-801373.jpg" alt="纯 Three.js 代码 3D 手部，与真实视频几乎一致"></a><br>
 <b>纯 Three.js 代码 3D 手部，与真实视频几乎一致</b><br>
 <sub><a href="https://x.com/noiceninja/status/2131730638474801373">@noiceninja</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ddgx28-544121.mp4"><img width="100%" src="previews/ddgx28-544121.jpg" alt="14 分钟做出 3D 汽车模型"></a><br>
 <b>14 分钟做出 3D 汽车模型</b><br>
@@ -357,7 +522,7 @@
 
 <a id="games"></a>
 
-## 游戏 (17)
+## 游戏 (28)
 
 <table>
 <tr>
@@ -435,22 +600,85 @@
 <sub><a href="https://x.com/kimmonismus/status/2131531545668182490">@kimmonismus</a> · 2:00 · <a href="prompts/kimmonismus-182490.md">作者转述（非原文）</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/uncledoomer-534890.mp4"><img width="100%" src="previews/uncledoomer-534890.jpg" alt="把一段视频变成可玩的写实游戏世界"></a><br>
+<b>把一段视频变成可玩的写实游戏世界</b><br>
+<sub><a href="https://x.com/uncledoomer/status/2131909712530534890">@uncledoomer</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/DistinctLee-730654.mp4"><img width="100%" src="previews/DistinctLee-730654.jpg" alt="南非电动车赛车游戏，14 小时做成可玩版本"></a><br>
+<b>南非电动车赛车游戏，14 小时做成可玩版本</b><br>
+<sub><a href="https://x.com/DistinctLee/status/2131724303699730654">@DistinctLee</a> · 1:39</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vraserx-455851.mp4"><img width="100%" src="previews/vraserx-455851.jpg" alt="早期测试者用 Astra 做的 6v6 机器人射击游戏，音效与配乐也由代码生成"></a><br>
 <b>早期测试者用 Astra 做的 6v6 机器人射击游戏，音效与配乐也由代码生成</b><br>
 <sub><a href="https://x.com/VraserX/status/2131466276329455851">@VraserX</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/bijanbowen-763219.mp4"><img width="100%" src="previews/bijanbowen-763219.jpg" alt="26 分钟做出完整 3D FPS 的录屏证明"></a><br>
+<b>26 分钟做出完整 3D FPS 的录屏证明</b><br>
+<sub><a href="https://x.com/bijanbowen/status/2131933827689763219">@bijanbowen</a> · 4:58</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/JamesMalsawm-619006.mp4"><img width="100%" src="previews/JamesMalsawm-619006.jpg" alt="Three.js 暗黑奇幻 RPG，50 分钟做成"></a><br>
+<b>Three.js 暗黑奇幻 RPG，50 分钟做成</b><br>
+<sub><a href="https://x.com/JamesMalsawm/status/2131864167623619006">@JamesMalsawm</a> · 0:56 · <a href="prompts/JamesMalsawm-619006.md">作者转述（非原文）</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/AshizawaKamome-419215.mp4"><img width="100%" src="previews/AshizawaKamome-419215.jpg" alt="通宵打磨的浏览器开放世界游戏和预告片"></a><br>
+<b>通宵打磨的浏览器开放世界游戏和预告片</b><br>
+<sub><a href="https://x.com/AshizawaKamome/status/2131911246832419215">@AshizawaKamome</a> · 0:54</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/luccacerf-921451.mp4"><img width="100%" src="previews/luccacerf-921451.jpg" alt="小英雄找回小镇歌声的 MMORPG"></a><br>
+<b>小英雄找回小镇歌声的 MMORPG</b><br>
+<sub><a href="https://x.com/luccacerf/status/2131918502650921451">@luccacerf</a> · 1:00 · <a href="prompts/luccacerf-921451.md">作者转述（非原文）</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yugiriworks-179332.mp4"><img width="100%" src="previews/yugiriworks-179332.jpg" alt="街景、敌人模型和 UI 都由 Astra 做的游戏"></a><br>
+<b>街景、敌人模型和 UI 都由 Astra 做的游戏</b><br>
+<sub><a href="https://x.com/yugiriworks/status/2131917329609179332">@yugiriworks</a> · 2:54</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/talkaboutdesign-421743.mp4"><img width="100%" src="previews/talkaboutdesign-421743.jpg" alt="基于真实地图的全球漫游，可走路骑车开车飞行"></a><br>
+<b>基于真实地图的全球漫游，可走路骑车开车飞行</b><br>
+<sub><a href="https://x.com/talkaboutdesign/status/2131915898340421743">@talkaboutdesign</a> · 1:40</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SuguruKun_ai-204072.mp4"><img width="100%" src="previews/SuguruKun_ai-204072.jpg" alt="Persistent 模式 6 小时做出的涩谷版 GTA"></a><br>
+<b>Persistent 模式 6 小时做出的涩谷版 GTA</b><br>
+<sub><a href="https://x.com/SuguruKun_ai/status/2131953259095204072">@SuguruKun_ai</a> · 0:43 · <a href="prompts/SuguruKun_ai-204072.md">作者转述（非原文）</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/koharu_ai_diary-007096.mp4"><img width="100%" src="previews/koharu_ai_diary-007096.jpg" alt="Codex 加 Astra 做的 10 分钟可通关 3D 游戏"></a><br>
+<b>Codex 加 Astra 做的 10 分钟可通关 3D 游戏</b><br>
+<sub><a href="https://x.com/koharu_ai_diary/status/2131720724952007096">@koharu_ai_diary</a> · 0:16</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jigyodebug-975433.mp4"><img width="100%" src="previews/jigyodebug-975433.jpg" alt="一小时复刻 6 款平成时代小游戏"></a><br>
+<b>一小时复刻 6 款平成时代小游戏</b><br>
+<sub><a href="https://x.com/jigyodebug/status/2131909098488975433">@jigyodebug</a> · 0:35</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andromedaalien3-844419.mp4"><img width="100%" src="previews/andromedaalien3-844419.jpg" alt="一次生成的赛车游戏，车城雨声全代码，仅 865KB"></a><br>
 <b>一次生成的赛车游戏，车城雨声全代码，仅 865KB</b><br>
 <sub><a href="https://x.com/AndromedaAlien3/status/2131556517937844419">@AndromedaAlien3</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanpi_dev-148791.mp4"><img width="100%" src="previews/kanpi_dev-148791.jpg" alt="10 分钟做出 FPS 角色：建模动画灯光音乐"></a><br>
 <b>10 分钟做出 FPS 角色：建模动画灯光音乐</b><br>
 <sub><a href="https://x.com/kanpi_dev/status/2131724087991148791">@kanpi_dev</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/imiokamil-702146.mp4"><img width="100%" src="previews/imiokamil-702146.jpg" alt="一张浣熊图变成 Blender 动画游戏角色"></a><br>
 <b>一张浣熊图变成 Blender 动画游戏角色</b><br>
@@ -461,7 +689,7 @@
 
 <a id="editing"></a>
 
-## 视频剪辑 (14)
+## 视频剪辑 (17)
 
 <table>
 <tr>
@@ -517,9 +745,26 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/masahirochaen-311182.mp4"><img width="100%" src="previews/masahirochaen-311182.jpg" alt="给梅西进球视频，30 分钟出战术解说片"></a><br>
+<b>给梅西进球视频，30 分钟出战术解说片</b><br>
+<sub><a href="https://x.com/masahirochaen/status/2131928242781311182">@masahirochaen</a> · 1:30 · <a href="prompts/masahirochaen-311182.md">作者转述（非原文）</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/chriscoffee-224687.mp4"><img width="100%" src="previews/chriscoffee-224687.jpg" alt="整支 YouTube 评测视频由 Astra 剪辑"></a><br>
 <b>整支 YouTube 评测视频由 Astra 剪辑</b><br>
 <sub><a href="https://x.com/ChrisCoffee/status/2131513264186224687">@ChrisCoffee</a> · 9:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/GargEtisha-234547.mp4"><img width="100%" src="previews/GargEtisha-234547.jpg" alt="同一段素材 Opus 5.5 与 Astra 剪辑对比"></a><br>
+<b>同一段素材 Opus 5.5 与 Astra 剪辑对比</b><br>
+<sub><a href="https://x.com/GargEtisha/status/2131815144091234547">@GargEtisha</a> · 0:47</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/m316jp2-646533.mp4"><img width="100%" src="previews/m316jp2-646533.jpg" alt="一句话让 Astra 剪辑孩子拧魔方的视频"></a><br>
+<b>一句话让 Astra 剪辑孩子拧魔方的视频</b><br>
+<sub><a href="https://x.com/m316jp2/status/2131609975340646533">@m316jp2</a> · 0:13 · <a href="prompts/m316jp2-646533.md">提示词原文</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tsyn18-052158.mp4"><img width="100%" src="previews/tsyn18-052158.jpg" alt="Astra+Remotion 把截图做成操作讲解视频"></a><br>
@@ -584,7 +829,7 @@
 
 <a id="audio"></a>
 
-## 音乐与音频 (6)
+## 音乐与音频 (14)
 
 <table>
 <tr>
@@ -611,9 +856,26 @@
 <sub><a href="https://x.com/shotatykr/status/2131595702426071546">@shotatykr</a> · 3:17</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-176153.mp4"><img width="100%" src="previews/nayuengin-176153.jpg" alt="偶像风歌曲 MV，用静态图做了口型同步"></a><br>
+<b>偶像风歌曲 MV，用静态图做了口型同步</b><br>
+<sub><a href="https://x.com/nayuengin/status/2131609650802176153">@nayuengin</a> · 3:36</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-964619.mp4"><img width="100%" src="previews/hajimetwi3-964619.jpg" alt="模糊提示下 Astra 做出可交互的水母海洋乐器（Three.js 单文件）"></a><br>
 <b>模糊提示下 Astra 做出可交互的水母海洋乐器（Three.js 单文件）</b><br>
 <sub><a href="https://x.com/hajimetwi3/status/2131486529419964619">@hajimetwi3</a> · 1:00 · <a href="prompts/hajimetwi3-964619.md">提示词原文</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notoro_ai-193733.mp4"><img width="100%" src="previews/notoro_ai-193733.jpg" alt="一首歌加一张插画，30 分钟做出 3 分 45 秒歌词 MV"></a><br>
+<b>一首歌加一张插画，30 分钟做出 3 分 45 秒歌词 MV</b><br>
+<sub><a href="https://x.com/notoro_ai/status/2131923256752193733">@notoro_ai</a> · 3:45 · <a href="prompts/notoro_ai-193733.md">提示词原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kabumaru555-332130.mp4"><img width="100%" src="previews/kabumaru555-332130.jpg" alt="让 Astra 调用海量文字特效和着色器做的歌词 MV"></a><br>
+<b>让 Astra 调用海量文字特效和着色器做的歌词 MV</b><br>
+<sub><a href="https://x.com/kabumaru555/status/2131914929280332130">@kabumaru555</a> · 4:00</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mgeorgi-242365.mp4"><img width="100%" src="previews/mgeorgi-242365.jpg" alt="Astra 写歌并用 Blender 做 MV，音乐 90 秒完成"></a><br>
@@ -621,11 +883,40 @@
 <sub><a href="https://x.com/mgeorgi/status/2131537823153242365">@mgeorgi</a> · 1:03</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ritsuto_NFT_Vt-605567.mp4"><img width="100%" src="previews/ritsuto_NFT_Vt-605567.jpg" alt="149 个镜头的和风卡拉 OK MV 加练习播放器"></a><br>
+<b>149 个镜头的和风卡拉 OK MV 加练习播放器</b><br>
+<sub><a href="https://x.com/ritsuto_NFT_Vt/status/2131932120620605567">@ritsuto_NFT_Vt</a> · 0:29 · <a href="prompts/ritsuto_NFT_Vt-605567.md">提示词原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nanami_leo4-560520.mp4"><img width="100%" src="previews/nanami_leo4-560520.jpg" alt="一张图加一段音乐做出的动漫风 MV"></a><br>
+<b>一张图加一段音乐做出的动漫风 MV</b><br>
+<sub><a href="https://x.com/nanami_leo4/status/2131728040862560520">@nanami_leo4</a> · 3:55 · <a href="prompts/nanami_leo4-560520.md">作者转述（非原文）</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/zero_band2022-013241.mp4"><img width="100%" src="previews/zero_band2022-013241.jpg" alt="10 分钟做出的完整动漫风 MV"></a><br>
+<b>10 分钟做出的完整动漫风 MV</b><br>
+<sub><a href="https://x.com/zero_band2022/status/2131935521912013241">@zero_band2022</a> · 3:52</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Bkjuy4SlLP86047-464360.mp4"><img width="100%" src="previews/Bkjuy4SlLP86047-464360.jpg" alt="全面重制的《Boom Boom Bang》MV"></a><br>
+<b>全面重制的《Boom Boom Bang》MV</b><br>
+<sub><a href="https://x.com/Bkjuy4SlLP86047/status/2131555779916464360">@Bkjuy4SlLP86047</a> · 2:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/guriham_lab-577833.mp4"><img width="100%" src="previews/guriham_lab-577833.jpg" alt="44 个文字镜头的恋爱歌曲 MV"></a><br>
+<b>44 个文字镜头的恋爱歌曲 MV</b><br>
+<sub><a href="https://x.com/guriham_lab/status/2131935621845577833">@guriham_lab</a> · 1:00</sub>
+</td>
+</tr>
 </table>
 
 <a id="ui"></a>
 
-## 界面动效 (3)
+## 界面动效 (5)
 
 <table>
 <tr>
@@ -640,6 +931,18 @@
 <sub><a href="https://x.com/nayuengin/status/2131488846974210187">@nayuengin</a> · 0:34</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/DeryaTR_-921185.mp4"><img width="100%" src="previews/DeryaTR_-921185.jpg" alt="25 种蝴蝶的交互式 3D 图鉴"></a><br>
+<b>25 种蝴蝶的交互式 3D 图鉴</b><br>
+<sub><a href="https://x.com/DeryaTR_/status/2131924562853921185">@DeryaTR_</a> · 2:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Web3Niels-133711.mp4"><img width="100%" src="previews/Web3Niels-133711.jpg" alt="可切换天气和音乐的 lo-fi 交互网站"></a><br>
+<b>可切换天气和音乐的 lo-fi 交互网站</b><br>
+<sub><a href="https://x.com/Web3Niels/status/2131924022531133711">@Web3Niels</a> · 0:18</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akira_papa_it-903588.mp4"><img width="100%" src="previews/akira_papa_it-903588.jpg" alt="一条提示生成 5 套 3D 落地页设计"></a><br>
 <b>一条提示生成 5 套 3D 落地页设计</b><br>
 <sub><a href="https://x.com/akira_papa_IT/status/2131513243801903588">@akira_papa_IT</a> · 0:12 · <a href="prompts/akira_papa_it-903588.md">提示词原文</a></sub>
@@ -649,4 +952,4 @@
 
 各分类按采集时的点赞数排序。视频、封面及提示词归原作者所有。如需更正或移除，请在 Issues 附上原帖链接。
 
-X · 2026-12-12 21:15 (UTC+8)
+X · 2026-12-13 11:50 (UTC+8)
