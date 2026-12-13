@@ -52,7 +52,9 @@ for (const v of videos) {
   assert(v.post_url.endsWith('/' + v.post_id) && v.description && v.note_zh, v.id);
   assert.equal(v.prompt_source === 'none', !v.prompt.trim(), v.id);
   if (!v.prompt && !v.prompt_image_url) continue;
-  const source = v.prompt_source_post_url || v.prompt_note?.match(/https:\/\/x\.com\/\w+\/status\/\d+/)?.[0];
+  const source = v.prompt_source_post_url
+    || v.prompt_note?.match(/https:\/\/x\.com\/\w+\/status\/\d+/)?.[0]
+    || (v.prompt && v.post_text?.includes(v.prompt) && v.post_url);
   assert(source, v.id);
   const lines = [`# ${v.title}`, v.note_zh,
     `[![Video preview](../previews/${v.id}.jpg)](${clipUrl(v)})`,
