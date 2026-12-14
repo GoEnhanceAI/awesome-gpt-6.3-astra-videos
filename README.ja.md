@@ -1,19 +1,19 @@
 <div align="center">
 <h1>GPT-6.3 Astra 動画事例集</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-181-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-207-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-33-00796b">
-<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-24-b45309">
+<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-26-b45309">
 <p><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
 </div>
 
 GPT-6.3 Astra で制作された動画を紹介します。サムネイルから動画を、作者名から X の投稿を開けます。要約はプロンプトの原文ではありません。
 
-<a href="#motion">モーショングラフィックス 41</a> · <a href="#3d">3Dシーン 59</a> · <a href="#games">ゲーム 36</a> · <a href="#editing">動画編集 18</a> · <a href="#physics">物理シミュレーション 6</a> · <a href="#audio">音楽と音声 15</a> · <a href="#ui">UIアニメーション 6</a>
+<a href="#motion">モーショングラフィックス 49</a> · <a href="#3d">3Dシーン 74</a> · <a href="#games">ゲーム 37</a> · <a href="#editing">動画編集 19</a> · <a href="#physics">物理シミュレーション 7</a> · <a href="#audio">音楽と音声 15</a> · <a href="#ui">UIアニメーション 6</a>
 
 <a id="motion"></a>
 
-## モーショングラフィックス (41)
+## モーショングラフィックス (49)
 
 <table>
 <tr>
@@ -52,6 +52,11 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/bratdotai-372608.mp4"><img width="100%" src="previews/bratdotai-372608.jpg" alt="一時停止でサメが消える錯視"></a><br>
+<b>一時停止でサメが消える錯視</b><br>
+<sub><a href="https://x.com/BratDotAI/status/2132075566635372608">@BratDotAI</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/miyayu_jp-576700.mp4"><img width="100%" src="previews/miyayu_jp-576700.jpg" alt="棒人間で再現したダンス"></a><br>
 <b>棒人間で再現したダンス</b><br>
 <sub><a href="https://x.com/miyayu_jp/status/2131530719952576700">@miyayu_jp</a> · 0:18</sub>
@@ -61,13 +66,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>コードで描く映画のワンカット</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131507598625255747">@higgsfield_ai</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notjazii-515461.mp4"><img width="100%" src="previews/notjazii-515461.jpg" alt="コードだけのモーションデザイン"></a><br>
 <b>コードだけのモーションデザイン</b><br>
 <sub><a href="https://x.com/notjazii/status/2131490904997515461">@notjazii</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gabrielchua-029437.mp4"><img width="100%" src="previews/gabrielchua-029437.jpg" alt="ワンカットで届ける Astra の挨拶"></a><br>
 <b>ワンカットで届ける Astra の挨拶</b><br>
@@ -78,13 +83,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>細菌を取り込む免疫細胞</b><br>
 <sub><a href="https://x.com/UniverseIce/status/2131562578136662109">@UniverseIce</a> · 0:15 · <a href="prompts/universeice-662109.md">作者による要約</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/makeryinc-074517.mp4"><img width="100%" src="previews/makeryinc-074517.jpg" alt="一枚絵からループアニメ"></a><br>
 <b>一枚絵からループアニメ</b><br>
 <sub><a href="https://x.com/makeryinc/status/2131618364045074517">@makeryinc</a> · 0:24 · <a href="prompts/makeryinc-074517.md">原文</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studiomasakaki-977959.mp4"><img width="100%" src="previews/studiomasakaki-977959.jpg" alt="オリジナル漫画のオープニング"></a><br>
 <b>オリジナル漫画のオープニング</b><br>
@@ -95,13 +100,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>キーボードと音声入力アプリの紹介</b><br>
 <sub><a href="https://x.com/viticci/status/2131481874816278683">@viticci</a> · 0:30 · <a href="prompts/viticci-278683.md">画像のプロンプト</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nnanchi_uma-871500.mp4"><img width="100%" src="previews/nnanchi_uma-871500.jpg" alt="ウマ娘の最速トリオの短編アニメ"></a><br>
 <b>ウマ娘の最速トリオの短編アニメ</b><br>
 <sub><a href="https://x.com/nnanchi_uma/status/2131725749719871500">@nnanchi_uma</a> · 0:11</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-610236.mp4"><img width="100%" src="previews/higgsfield_ai-610236.jpg" alt="3Dキャラクターアニメ"></a><br>
 <b>3Dキャラクターアニメ</b><br>
@@ -112,6 +117,18 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>コードで作る10秒の驚き</b><br>
 <sub><a href="https://x.com/UniverseIce/status/2131554583587729475">@UniverseIce</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akakuma0219-619677.mp4"><img width="100%" src="previews/akakuma0219-619677.jpg" alt="リリックモーションMV『はなさないで』"></a><br>
+<b>リリックモーションMV『はなさないで』</b><br>
+<sub><a href="https://x.com/akakuma0219/status/2132079815230619677">@akakuma0219</a> · 4:40</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/motion_so-927525.mp4"><img width="100%" src="previews/motion_so-927525.jpg" alt="AstraとOpus 5.5のモーションデザイン比較"></a><br>
+<b>AstraとOpus 5.5のモーションデザイン比較</b><br>
+<sub><a href="https://x.com/motion_so/status/2132323066671927525">@motion_so</a> · 0:16</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-656823.mp4"><img width="100%" src="previews/nayuengin-656823.jpg" alt="音楽と効果音付きの2分間の自己紹介"></a><br>
 <b>音楽と効果音付きの2分間の自己紹介</b><br>
@@ -119,6 +136,11 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/athrix_codes-346459.mp4"><img width="100%" src="previews/athrix_codes-346459.jpg" alt="Apparaの発表映像を再現"></a><br>
+<b>Apparaの発表映像を再現</b><br>
+<sub><a href="https://x.com/athrix_codes/status/2132174044355346459">@athrix_codes</a> · 0:30</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-193778.mp4"><img width="100%" src="previews/nayuengin-193778.jpg" alt="雨の未来都市の夜"></a><br>
 <b>雨の未来都市の夜</b><br>
@@ -128,6 +150,18 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kloss_xyz-634217.mp4"><img width="100%" src="previews/kloss_xyz-634217.jpg" alt="止めると消える疾走馬の錯視"></a><br>
 <b>止めると消える疾走馬の錯視</b><br>
 <sub><a href="https://x.com/kloss_xyz/status/2131917480549634217">@kloss_xyz</a> · 0:16 · <a href="prompts/kloss_xyz-634217.md">原文</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ryanvogel-597388.mp4"><img width="100%" src="previews/ryanvogel-597388.jpg" alt="短編アニメ『Blood Motion』"></a><br>
+<b>短編アニメ『Blood Motion』</b><br>
+<sub><a href="https://x.com/ryanvogel/status/2132469105680597388">@ryanvogel</a> · 0:27</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ghentomusic-397635.mp4"><img width="100%" src="previews/ghentomusic-397635.jpg" alt="Remotionで解説するテセウスの船"></a><br>
+<b>Remotionで解説するテセウスの船</b><br>
+<sub><a href="https://x.com/GhentoMusic/status/2132085607950397635">@GhentoMusic</a> · 2:11</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-166902.mp4"><img width="100%" src="previews/nayuengin-166902.jpg" alt="単一HTMLで描く嵐の帆船"></a><br>
@@ -147,17 +181,29 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <sub><a href="https://x.com/grmchn4ai/status/2131913181648044124">@grmchn4ai</a> · 0:12</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/designabe1-436080.mp4"><img width="100%" src="previews/designabe1-436080.jpg" alt="建築パースの作画タイムラプス"></a><br>
+<b>建築パースの作画タイムラプス</b><br>
+<sub><a href="https://x.com/Designabe1/status/2132080848388436080">@Designabe1</a> · 0:22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_yebisu-309423.mp4"><img width="100%" src="previews/studio_yebisu-309423.jpg" alt="コードだけのAstra解説動画"></a><br>
 <b>コードだけのAstra解説動画</b><br>
 <sub><a href="https://x.com/studio_yebisu/status/2131948631620309423">@studio_yebisu</a> · 0:49</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mr__zeey-446192.mp4"><img width="100%" src="previews/mr__zeey-446192.jpg" alt="コードで作った30秒のノートPC広告"></a><br>
+<b>コードで作った30秒のノートPC広告</b><br>
+<sub><a href="https://x.com/Mr__Zeey/status/2132460541960446192">@Mr__Zeey</a> · 0:30</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/taa0802-096843.mp4"><img width="100%" src="previews/taa0802-096843.jpg" alt="雪の森から明かりの街へ"></a><br>
 <b>雪の森から明かりの街へ</b><br>
 <sub><a href="https://x.com/taa0802/status/2131721986741096843">@taa0802</a> · 0:30 · <a href="prompts/taa0802-096843.md">原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Miguel07Code-689786.mp4"><img width="100%" src="previews/Miguel07Code-689786.jpg" alt="HyperFramesで作る2分間のアニメ"></a><br>
 <b>HyperFramesで作る2分間のアニメ</b><br>
@@ -168,13 +214,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>ドパガキ向け3Dアニメ</b><br>
 <sub><a href="https://x.com/nalltama/status/2131716515460505614">@nalltama</a> · 0:19 · <a href="prompts/nalltama-505614.md">原文</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/FerdyFennec-880226.mp4"><img width="100%" src="previews/FerdyFennec-880226.jpg" alt="重装甲の熊と巨大ガニのSVG対決"></a><br>
 <b>重装甲の熊と巨大ガニのSVG対決</b><br>
 <sub><a href="https://x.com/FerdyFennec/status/2131726006792880226">@FerdyFennec</a> · 1:10 · <a href="prompts/FerdyFennec-880226.md">原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikasumi_works-461050.mp4"><img width="100%" src="previews/ikasumi_works-461050.jpg" alt="旅の写真からリミナルスペースへ"></a><br>
 <b>旅の写真からリミナルスペースへ</b><br>
@@ -185,13 +231,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>AstraとFableの自作予告編</b><br>
 <sub><a href="https://x.com/noclipepe/status/2131729088335188082">@noclipepe</a> · 0:30 · <a href="prompts/noclipepe-188082.md">作者による要約</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hinoki_kai_-572360.mp4"><img width="100%" src="previews/hinoki_kai_-572360.jpg" alt="一級建築士試験の学習アニメ"></a><br>
 <b>一級建築士試験の学習アニメ</b><br>
 <sub><a href="https://x.com/hinoki_kai_/status/2131657021833572360">@hinoki_kai_</a> · 1:06</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Layton_Gott-626372.mp4"><img width="100%" src="previews/Layton_Gott-626372.jpg" alt="重み公開型AIを描く30秒の短編"></a><br>
 <b>重み公開型AIを描く30秒の短編</b><br>
@@ -202,13 +248,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>心筋梗塞の仕組みを描く医療アニメ</b><br>
 <sub><a href="https://x.com/DrNassiriAfshar/status/2131913666778063031">@DrNassiriAfshar</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goaimode-344736.mp4"><img width="100%" src="previews/goaimode-344736.jpg" alt="Astra の1分間の宣伝映像"></a><br>
 <b>Astra の1分間の宣伝映像</b><br>
 <sub><a href="https://x.com/goaimode/status/2131492420529344736">@goaimode</a> · 1:00 · <a href="prompts/goaimode-344736.md">原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/seirahisada-241863.mp4"><img width="100%" src="previews/seirahisada-241863.jpg" alt="静止画をコードで動かす"></a><br>
 <b>静止画をコードで動かす</b><br>
@@ -219,13 +265,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>自作Pythonエンジンのキャラアニメ</b><br>
 <sub><a href="https://x.com/dansanburu/status/2131623413311812087">@dansanburu</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/v3code_editor-500847.mp4"><img width="100%" src="previews/v3code_editor-500847.jpg" alt="Nock でジェットエンジンを3D解説"></a><br>
 <b>Nock でジェットエンジンを3D解説</b><br>
 <sub><a href="https://x.com/v3code_editor/status/2131492649001500847">@v3code_editor</a> · 1:07 · <a href="prompts/v3code_editor-500847.md">作者による要約</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kem_type_sigma-017265.mp4"><img width="100%" src="previews/kem_type_sigma-017265.jpg" alt="Pythonで描く30秒アニメ"></a><br>
 <b>Pythonで描く30秒アニメ</b><br>
@@ -236,13 +282,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>F1のスリップストリームを3D解説</b><br>
 <sub><a href="https://x.com/vel_vega_os/status/2131737083769442470">@vel_vega_os</a> · 10:00 · <a href="prompts/vel_vega_os-442470.md">原文</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kamatani19557-813267.mp4"><img width="100%" src="previews/kamatani19557-813267.jpg" alt="7万の光の粒とオリジナル曲"></a><br>
 <b>7万の光の粒とオリジナル曲</b><br>
 <sub><a href="https://x.com/kamatani19557/status/2131540613778813267">@kamatani19557</a> · 0:12 · <a href="prompts/kamatani19557-813267.md">原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/is_r05-295902.mp4"><img width="100%" src="previews/is_r05-295902.jpg" alt="人間が好きそうな何か"></a><br>
 <b>人間が好きそうな何か</b><br>
@@ -253,7 +299,7 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 
 <a id="3d"></a>
 
-## 3Dシーン (59)
+## 3Dシーン (74)
 
 <table>
 <tr>
@@ -326,6 +372,11 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/meghanaagnur-969231.mp4"><img width="100%" src="previews/meghanaagnur-969231.jpg" alt="寺院を3Dで再現"></a><br>
+<b>寺院を3Dで再現</b><br>
+<sub><a href="https://x.com/meghanaagnur/status/2132364231676969231">@meghanaagnur</a> · 1:06</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-700214.mp4"><img width="100%" src="previews/higgsfield_ai-700214.jpg" alt="Astra が街を丸ごと制作"></a><br>
 <b>Astra が街を丸ごと制作</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 0:25</sub>
@@ -335,13 +386,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>30分で作った Blender の映像</b><br>
 <sub><a href="https://x.com/aigeboku/status/2131544224730611876">@aigeboku</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dwhitedesign-700018.mp4"><img width="100%" src="previews/dwhitedesign-700018.jpg" alt="ピクセルの層で作るポルシェ930"></a><br>
 <b>ピクセルの層で作るポルシェ930</b><br>
 <sub><a href="https://x.com/dwhitedesign/status/2131530777359700018">@dwhitedesign</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sankakuten91256-455063.mp4"><img width="100%" src="previews/sankakuten91256-455063.jpg" alt="Blenderの路地に2,294個のオブジェクト"></a><br>
 <b>Blenderの路地に2,294個のオブジェクト</b><br>
@@ -352,13 +403,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>一枚絵からBlenderで赤い竜を再現</b><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2132044261692698654">@Stefan_3D_AI</a> · 0:31</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-076718.mp4"><img width="100%" src="previews/higgsfield_ai-076718.jpg" alt="コードで描く光と反射"></a><br>
 <b>コードで描く光と反射</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131520535398076718">@higgsfield_ai</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-877584.mp4"><img width="100%" src="previews/rewind02-877584.jpg" alt="Blenderで描く映画風の映像"></a><br>
 <b>Blenderで描く映画風の映像</b><br>
@@ -369,13 +420,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>海辺の村を Astra 6.2 と比較</b><br>
 <sub><a href="https://x.com/Intelligence_ai/status/2131484300965220860">@Intelligence_ai</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/IMAX_cinema-280497.mp4"><img width="100%" src="previews/IMAX_cinema-280497.jpg" alt="歩いて探索するIMAXシアター"></a><br>
 <b>歩いて探索するIMAXシアター</b><br>
 <sub><a href="https://x.com/IMAX_cinema/status/2131909783947280497">@IMAX_cinema</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_masaou-828499.mp4"><img width="100%" src="previews/ai_masaou-828499.jpg" alt="一度で作った Blender の3Dシーン"></a><br>
 <b>一度で作った Blender の3Dシーン</b><br>
@@ -386,22 +437,51 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>Three.jsとWebGPUで描く毛が100万本の猫</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131971943192772865">@KanaWorks_AI</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/KanaWorks_AI-565228.mp4"><img width="100%" src="previews/KanaWorks_AI-565228.jpg" alt="Godotの水族館にジンベエザメと1,455匹の魚"></a><br>
 <b>Godotの水族館にジンベエザメと1,455匹の魚</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131960036964565228">@KanaWorks_AI</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SahilPanhotra-492583.mp4"><img width="100%" src="previews/SahilPanhotra-492583.jpg" alt="一人称の3DサイクリングでGeminiと比較"></a><br>
 <b>一人称の3DサイクリングでGeminiと比較</b><br>
 <sub><a href="https://x.com/SahilPanhotra/status/2131733931049492583">@SahilPanhotra</a> · 0:46 · <a href="prompts/SahilPanhotra-492583.md">作者による要約</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arata_fukoe-124089.mp4"><img width="100%" src="previews/arata_fukoe-124089.jpg" alt="18台のGoProで撮った4DGSをBlenderで編集"></a><br>
+<b>18台のGoProで撮った4DGSをBlenderで編集</b><br>
+<sub><a href="https://x.com/Arata_Fukoe/status/2132220663373124089">@Arata_Fukoe</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jamesmalsawm-032435.mp4"><img width="100%" src="previews/jamesmalsawm-032435.jpg" alt="野原の侍対決でOpus 5.5と比較"></a><br>
+<b>野原の侍対決でOpus 5.5と比較</b><br>
+<sub><a href="https://x.com/JamesMalsawm/status/2132317153068032435">@JamesMalsawm</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akakuma0219-828162.mp4"><img width="100%" src="previews/akakuma0219-828162.jpg" alt="イラストを Blender で3Dアニメ化"></a><br>
 <b>イラストを Blender で3Dアニメ化</b><br>
 <sub><a href="https://x.com/akakuma0219/status/2131667015366828162">@akakuma0219</a> · 0:21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-105881.mp4"><img width="100%" src="previews/envoldev-105881.jpg" alt="鉄橋を渡る列車を3モデルで比較"></a><br>
+<b>鉄橋を渡る列車を3モデルで比較</b><br>
+<sub><a href="https://x.com/EnvolDev/status/2132183269882105881">@EnvolDev</a> · 0:25</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mr_salio-588775.mp4"><img width="100%" src="previews/mr_salio-588775.jpg" alt="猫の写真を3D化してOpus 5.5と比較"></a><br>
+<b>猫の写真を3D化してOpus 5.5と比較</b><br>
+<sub><a href="https://x.com/Mr_Salio/status/2132116393432588775">@Mr_Salio</a> · 0:21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanaworks_ai-252534.mp4"><img width="100%" src="previews/kanaworks_ai-252534.jpg" alt="実写135コマから猫のふみふみを再現"></a><br>
+<b>実写135コマから猫のふみふみを再現</b><br>
+<sub><a href="https://x.com/KanaWorks_AI/status/2132079941500252534">@KanaWorks_AI</a> · 0:18</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alina_aalx-406069.mp4"><img width="100%" src="previews/alina_aalx-406069.jpg" alt="参考画像を Three.js で動く世界に"></a><br>
@@ -438,9 +518,26 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <sub><a href="https://x.com/thegreatest_sv/status/2132093428347404408">@thegreatest_sv</a> · 0:25 · <a href="prompts/thegreatest_sv-404408.md">作者による要約</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/derrickcchoi-821239.mp4"><img width="100%" src="previews/derrickcchoi-821239.jpg" alt="空撮写真からゴールデンゲートブリッジを再現"></a><br>
+<b>空撮写真からゴールデンゲートブリッジを再現</b><br>
+<sub><a href="https://x.com/derrickcchoi/status/2132461460676821239">@derrickcchoi</a> · 0:25</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/realEstateTrent-132587.mp4"><img width="100%" src="previews/realEstateTrent-132587.jpg" alt="チャーリー・マンガーのオフィス見学"></a><br>
 <b>チャーリー・マンガーのオフィス見学</b><br>
 <sub><a href="https://x.com/realEstateTrent/status/2131938811169132587">@realEstateTrent</a> · 0:30 · <a href="prompts/realEstateTrent-132587.md">作者による要約</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whizz_xd-643338.mp4"><img width="100%" src="previews/whizz_xd-643338.jpg" alt="3時間で作った独自の3D世界"></a><br>
+<b>3時間で作った独自の3D世界</b><br>
+<sub><a href="https://x.com/whizz_xD/status/2132470935097643338">@whizz_xD</a> · 1:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shota7180-943453.mp4"><img width="100%" src="previews/shota7180-943453.jpg" alt="金の糸で四季をつなぐ架空の通信会社のCM"></a><br>
+<b>金の糸で四季をつなぐ架空の通信会社のCM</b><br>
+<sub><a href="https://x.com/shota7180/status/2132430416866943453">@shota7180</a> · 0:40</sub>
 </td>
 </tr>
 <tr>
@@ -448,6 +545,23 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/superalesha-573447.mp4"><img width="100%" src="previews/superalesha-573447.jpg" alt="ラプター3エンジンの断面を見せるCM"></a><br>
 <b>ラプター3エンジンの断面を見せるCM</b><br>
 <sub><a href="https://x.com/superalesha/status/2131936067129573447">@superalesha</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/n1njacodex-603616.mp4"><img width="100%" src="previews/n1njacodex-603616.jpg" alt="ゼリー島の日本庭園でOpus 5.5と比較"></a><br>
+<b>ゼリー島の日本庭園でOpus 5.5と比較</b><br>
+<sub><a href="https://x.com/N1njaCodex/status/2132469601086603616">@N1njaCodex</a> · 0:20 · <a href="prompts/n1njacodex-603616.md">作者による要約</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/soichi1208tenko-900203.mp4"><img width="100%" src="previews/soichi1208tenko-900203.jpg" alt="bpyの3DCGをCyclesでレンダリング"></a><br>
+<b>bpyの3DCGをCyclesでレンダリング</b><br>
+<sub><a href="https://x.com/soichi1208tenko/status/2132461864038900203">@soichi1208tenko</a> · 4:14</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shuminchuuu-405220.mp4"><img width="100%" src="previews/shuminchuuu-405220.jpg" alt="雪降る秋葉原"></a><br>
+<b>雪降る秋葉原</b><br>
+<sub><a href="https://x.com/shuminchuuu/status/2132077473110405220">@shuminchuuu</a> · 1:09</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noclipepe-024738.mp4"><img width="100%" src="previews/noclipepe-024738.jpg" alt="自転車のペリカンが引くサンタのそり"></a><br>
@@ -482,6 +596,23 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tQuietEngineer-939363.mp4"><img width="100%" src="previews/tQuietEngineer-939363.jpg" alt="独自の大域照明で遊べるブラウザ3D空間"></a><br>
 <b>独自の大域照明で遊べるブラウザ3D空間</b><br>
 <sub><a href="https://x.com/tQuietEngineer/status/2132015170750939363">@tQuietEngineer</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/muku_sns-412882.mp4"><img width="100%" src="previews/muku_sns-412882.jpg" alt="Blenderの忍びの隠れ里をFable 5.2と比較"></a><br>
+<b>Blenderの忍びの隠れ里をFable 5.2と比較</b><br>
+<sub><a href="https://x.com/muku_sns/status/2132422643970412882">@muku_sns</a> · 0:30 · <a href="prompts/muku_sns-412882.md">作者による要約</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/codex_jisen-953680.mp4"><img width="100%" src="previews/codex_jisen-953680.jpg" alt="本能寺の変をOpus 5.5とAstraで比較"></a><br>
+<b>本能寺の変をOpus 5.5とAstraで比較</b><br>
+<sub><a href="https://x.com/Codex_jisen/status/2132302036674953680">@Codex_jisen</a> · 0:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/niramayo2096-168796.mp4"><img width="100%" src="previews/niramayo2096-168796.jpg" alt="Three.jsの3Dシーン"></a><br>
+<b>Three.jsの3Dシーン</b><br>
+<sub><a href="https://x.com/niramayo2096/status/2132081851569168796">@niramayo2096</a> · 0:20</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-763812.mp4"><img width="100%" src="previews/hajimetwi3-763812.jpg" alt="C++で雨のサイバーパンク都市を歩く"></a><br>
@@ -595,7 +726,7 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 
 <a id="games"></a>
 
-## ゲーム (36)
+## ゲーム (37)
 
 <table>
 <tr>
@@ -770,6 +901,11 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lastergd2-066672.mp4"><img width="100%" src="previews/lastergd2-066672.jpg" alt="Geometry Dashのステージ"></a><br>
+<b>Geometry Dashのステージ</b><br>
+<sub><a href="https://x.com/lastergd2/status/2132075846064066672">@lastergd2</a> · 1:20</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SuguruKun_ai-204072.mp4"><img width="100%" src="previews/SuguruKun_ai-204072.jpg" alt="Persistentモードで渋谷版GTA"></a><br>
 <b>Persistentモードで渋谷版GTA</b><br>
 <sub><a href="https://x.com/SuguruKun_ai/status/2131953259095204072">@SuguruKun_ai</a> · 0:43 · <a href="prompts/SuguruKun_ai-204072.md">作者による要約</a></sub>
@@ -779,13 +915,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>Codexで作った10分で遊べる3Dゲーム</b><br>
 <sub><a href="https://x.com/koharu_ai_diary/status/2131720724952007096">@koharu_ai_diary</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jigyodebug-975433.mp4"><img width="100%" src="previews/jigyodebug-975433.jpg" alt="平成のミニゲーム6種をリメイク"></a><br>
 <b>平成のミニゲーム6種をリメイク</b><br>
 <sub><a href="https://x.com/jigyodebug/status/2131909098488975433">@jigyodebug</a> · 0:35</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andromedaalien3-844419.mp4"><img width="100%" src="previews/andromedaalien3-844419.jpg" alt="865KBのレースゲーム"></a><br>
 <b>865KBのレースゲーム</b><br>
@@ -796,6 +932,8 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>10分で作るFPSキャラクター</b><br>
 <sub><a href="https://x.com/kanpi_dev/status/2131724087991148791">@kanpi_dev</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/imiokamil-702146.mp4"><img width="100%" src="previews/imiokamil-702146.jpg" alt="アライグマの画像をゲームキャラに"></a><br>
 <b>アライグマの画像をゲームキャラに</b><br>
@@ -806,7 +944,7 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 
 <a id="editing"></a>
 
-## 動画編集 (18)
+## 動画編集 (19)
 
 <table>
 <tr>
@@ -838,12 +976,17 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <sub><a href="https://x.com/romainhuet/status/2131499393945899177">@romainhuet</a> · 2:31</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/midori_tatsuta-446262.mp4"><img width="100%" src="previews/midori_tatsuta-446262.jpg" alt="After Effectsを使わずコードで編集したMV"></a><br>
+<b>After Effectsを使わずコードで編集したMV</b><br>
+<sub><a href="https://x.com/midori_tatsuta/status/2132086464129446262">@midori_tatsuta</a> · 0:32</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/manju_summoner-659731.mp4"><img width="100%" src="previews/manju_summoner-659731.jpg" alt="YMM4 MCP で自己紹介"></a><br>
 <b>YMM4 MCP で自己紹介</b><br>
 <sub><a href="https://x.com/manju_summoner/status/2131546948188659731">@manju_summoner</a> · 0:42</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/toyotamasan-258258.mp4"><img width="100%" src="previews/toyotamasan-258258.jpg" alt="フラッグフットボール名場面集"></a><br>
 <b>フラッグフットボール名場面集</b><br>
@@ -854,13 +997,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>ユメステ手元動画のドパガキ編集</b><br>
 <sub><a href="https://x.com/Ya8328/status/2131526707152928920">@Ya8328</a> · 2:58 · <a href="prompts/ya8328-928920.md">作者による要約</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nakazakifam-579462.mp4"><img width="100%" src="previews/nakazakifam-579462.jpg" alt="声に反応する波とAIアバター"></a><br>
 <b>声に反応する波とAIアバター</b><br>
 <sub><a href="https://x.com/nakazakifam/status/2131548712438579462">@nakazakifam</a> · 0:39</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/masahirochaen-311182.mp4"><img width="100%" src="previews/masahirochaen-311182.jpg" alt="メッシのゴールを戦術分析"></a><br>
 <b>メッシのゴールを戦術分析</b><br>
@@ -871,13 +1014,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>灰色の岩礁をPixVerseで海中映像に</b><br>
 <sub><a href="https://x.com/PixVerse/status/2132083404447555994">@PixVerse</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/chriscoffee-224687.mp4"><img width="100%" src="previews/chriscoffee-224687.jpg" alt="Astra が編集した YouTube レビュー"></a><br>
 <b>Astra が編集した YouTube レビュー</b><br>
 <sub><a href="https://x.com/ChrisCoffee/status/2131513264186224687">@ChrisCoffee</a> · 9:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/GargEtisha-234547.mp4"><img width="100%" src="previews/GargEtisha-234547.jpg" alt="同じ素材をOpus 5.5とAstraで編集"></a><br>
 <b>同じ素材をOpus 5.5とAstraで編集</b><br>
@@ -888,13 +1031,13 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>7×7のルービックキューブ動画編集</b><br>
 <sub><a href="https://x.com/m316jp2/status/2131609975340646533">@m316jp2</a> · 0:13 · <a href="prompts/m316jp2-646533.md">原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tsyn18-052158.mp4"><img width="100%" src="previews/tsyn18-052158.jpg" alt="Remotion で ChatGPT 操作解説"></a><br>
 <b>Remotion で ChatGPT 操作解説</b><br>
 <sub><a href="https://x.com/tsyn18/status/2131505879640052158">@tsyn18</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/devafter5-717702.mp4"><img width="100%" src="previews/devafter5-717702.jpg" alt="5秒のTikTok風動画"></a><br>
 <b>5秒のTikTok風動画</b><br>
@@ -905,6 +1048,8 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <b>Astra 自身による機能紹介</b><br>
 <sub><a href="https://x.com/Eriko_Adachi/status/2131705412546400348">@Eriko_Adachi</a> · 2:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/danielmr81192-534803.mp4"><img width="100%" src="previews/danielmr81192-534803.jpg" alt="AMVを Sonnet 5.6 と比較"></a><br>
 <b>AMVを Sonnet 5.6 と比較</b><br>
@@ -915,7 +1060,7 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 
 <a id="physics"></a>
 
-## 物理シミュレーション (6)
+## 物理シミュレーション (7)
 
 <table>
 <tr>
@@ -942,10 +1087,17 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 <sub><a href="https://x.com/0xRhinoX/status/2131500967778553909">@0xRhinoX</a> · 0:21 · <a href="prompts/0xrhinox-553909.md">原文</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-937596.mp4"><img width="100%" src="previews/envoldev-937596.jpg" alt="海に流れ込む溶岩をFable 5.2と比較"></a><br>
+<b>海に流れ込む溶岩をFable 5.2と比較</b><br>
+<sub><a href="https://x.com/EnvolDev/status/2132149296094937596">@EnvolDev</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ItsmeAjayKV-044994.mp4"><img width="100%" src="previews/ItsmeAjayKV-044994.jpg" alt="Three.jsの水面でMiniMax M4とAstraを比較"></a><br>
 <b>Three.jsの水面でMiniMax M4とAstraを比較</b><br>
 <sub><a href="https://x.com/ItsmeAjayKV/status/2132085624505044994">@ItsmeAjayKV</a> · 0:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikura_no_oyaji-996038.mp4"><img width="100%" src="previews/ikura_no_oyaji-996038.jpg" alt="ピタゴラ装置風の連鎖反応"></a><br>
 <b>ピタゴラ装置風の連鎖反応</b><br>
@@ -1089,4 +1241,4 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 
 各カテゴリ内は収集時のいいね数順です。権利は各作者に帰属します。修正や削除の依頼は元の投稿のリンクを添えて Issues へ。
 
-X · 2026-12-13 (UTC+8)
+X · 2026-12-14 (UTC+8)
