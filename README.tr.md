@@ -1,19 +1,19 @@
 <div align="center">
 <h1>GPT-6.3 Astra Videoları</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-207-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-240-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-33-00796b">
-<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-26-b45309">
+<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-29-b45309">
 <p><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
 </div>
 
 GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa, X gönderisi için yazarın adına tıklayın. Özetler birebir alıntı değildir.
 
-<a href="#motion">Hareketli grafikler 49</a> · <a href="#3d">3B sahneler 74</a> · <a href="#games">Oyunlar 37</a> · <a href="#editing">Video düzenleme 19</a> · <a href="#physics">Fizik simülasyonları 7</a> · <a href="#audio">Müzik ve ses 15</a> · <a href="#ui">Arayüz animasyonu 6</a>
+<a href="#motion">Hareketli grafikler 52</a> · <a href="#3d">3B sahneler 91</a> · <a href="#games">Oyunlar 42</a> · <a href="#editing">Video düzenleme 21</a> · <a href="#physics">Fizik simülasyonları 8</a> · <a href="#audio">Müzik ve ses 20</a> · <a href="#ui">Arayüz animasyonu 6</a>
 
 <a id="motion"></a>
 
-## Hareketli grafikler (49)
+## Hareketli grafikler (52)
 
 <table>
 <tr>
@@ -130,12 +130,17 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/motion_so/status/2132323066671927525">@motion_so</a> · 0:16</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/itnavi2022-769291.mp4"><img width="100%" src="previews/itnavi2022-769291.jpg" alt="Aritmetik tensör geometrisi"></a><br>
+<b>Aritmetik tensör geometrisi</b><br>
+<sub><a href="https://x.com/itnavi2022/status/2132539812091769291">@itnavi2022</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-656823.mp4"><img width="100%" src="previews/nayuengin-656823.jpg" alt="Müzik ve efektlerle iki dakikalık gösteri"></a><br>
 <b>Müzik ve efektlerle iki dakikalık gösteri</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131480155390656823">@nayuengin</a> · 2:00 · <a href="prompts/nayuengin-656823.md">Özgün istem</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/athrix_codes-346459.mp4"><img width="100%" src="previews/athrix_codes-346459.jpg" alt="Appara lansman videosunun yeniden yapımı"></a><br>
 <b>Appara lansman videosunun yeniden yapımı</b><br>
@@ -146,13 +151,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Yağmurlu gelecek şehri</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131481616233193778">@nayuengin</a> · 0:36 · <a href="prompts/nayuengin-193778.md">Özgün istem</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kloss_xyz-634217.mp4"><img width="100%" src="previews/kloss_xyz-634217.jpg" alt="Duraklatınca kaybolan at"></a><br>
 <b>Duraklatınca kaybolan at</b><br>
 <sub><a href="https://x.com/kloss_xyz/status/2131917480549634217">@kloss_xyz</a> · 0:16 · <a href="prompts/kloss_xyz-634217.md">Özgün istem</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ryanvogel-597388.mp4"><img width="100%" src="previews/ryanvogel-597388.jpg" alt="Blood Motion animasyonu"></a><br>
 <b>Blood Motion animasyonu</b><br>
@@ -163,17 +168,29 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Remotion ile Theseus’un Gemisi</b><br>
 <sub><a href="https://x.com/GhentoMusic/status/2132085607950397635">@GhentoMusic</a> · 2:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-166902.mp4"><img width="100%" src="previews/nayuengin-166902.jpg" alt="HTML ile fırtınada yelkenli"></a><br>
 <b>HTML ile fırtınada yelkenli</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131482349670166902">@nayuengin</a> · 0:58 · <a href="prompts/nayuengin-166902.md">Özgün istem</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_screening-789149.mp4"><img width="100%" src="previews/ai_screening-789149.jpg" alt="Three.js ile 3B bisikletçi"></a><br>
 <b>Three.js ile 3B bisikletçi</b><br>
 <sub><a href="https://x.com/AI_Screening/status/2131476818129789149">@AI_Screening</a> · 0:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/he_lennn-738521.mp4"><img width="100%" src="previews/he_lennn-738521.jpg" alt="Tek istemle 3B spor araba"></a><br>
+<b>Tek istemle 3B spor araba</b><br>
+<sub><a href="https://x.com/He_Lennn/status/2132782495095738521">@He_Lennn</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aanggaamc-795000.mp4"><img width="100%" src="previews/aanggaamc-795000.jpg" alt="60 saniyede insan uygarlığı"></a><br>
+<b>60 saniyede insan uygarlığı</b><br>
+<sub><a href="https://x.com/aanggaamc/status/2132440748238795000">@aanggaamc</a> · 1:33</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/grmchn4ai-044124.mp4"><img width="100%" src="previews/grmchn4ai-044124.jpg" alt="Tek resimden karakter animasyonu"></a><br>
@@ -299,7 +316,7 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 
 <a id="3d"></a>
 
-## 3B sahneler (74)
+## 3B sahneler (91)
 
 <table>
 <tr>
@@ -365,12 +382,17 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/notjazii/status/2131508389771460956">@notjazii</a> · 1:30 · <a href="prompts/notjazii-460956.md">Yazarın özeti</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/van_ynwa-833750.mp4"><img width="100%" src="previews/van_ynwa-833750.jpg" alt="Kaihin-Makuhari İstasyonu’nda 3B tur"></a><br>
+<b>Kaihin-Makuhari İstasyonu’nda 3B tur</b><br>
+<sub><a href="https://x.com/VAN_YNWA/status/2132653415058833750">@VAN_YNWA</a> · 1:57</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-560344.mp4"><img width="100%" src="previews/higgsfield_ai-560344.jpg" alt="Blender: tel kafesten son görüntüye"></a><br>
 <b>Blender: tel kafesten son görüntüye</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131500862757560344">@higgsfield_ai</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/meghanaagnur-969231.mp4"><img width="100%" src="previews/meghanaagnur-969231.jpg" alt="Tapınağın 3B canlandırması"></a><br>
 <b>Tapınağın 3B canlandırması</b><br>
@@ -381,18 +403,25 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Astra ile koca bir şehir</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-638157.mp4"><img width="100%" src="previews/rewind02-638157.jpg" alt="Three.js ile Tokyo peronunda gezinti"></a><br>
+<b>Three.js ile Tokyo peronunda gezinti</b><br>
+<sub><a href="https://x.com/rewind02/status/2132508769573638157">@rewind02</a> · 0:20 · <a href="prompts/rewind02-638157.md">Yazarın özeti</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aigeboku-611876.mp4"><img width="100%" src="previews/aigeboku-611876.jpg" alt="30 dakikada Blender sahnesi"></a><br>
 <b>30 dakikada Blender sahnesi</b><br>
 <sub><a href="https://x.com/aigeboku/status/2131544224730611876">@aigeboku</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dwhitedesign-700018.mp4"><img width="100%" src="previews/dwhitedesign-700018.jpg" alt="Piksel katmanlarından Porsche 930"></a><br>
 <b>Piksel katmanlarından Porsche 930</b><br>
 <sub><a href="https://x.com/dwhitedesign/status/2131530777359700018">@dwhitedesign</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sankakuten91256-455063.mp4"><img width="100%" src="previews/sankakuten91256-455063.jpg" alt="Blender’da 2.294 nesneli Japon sokağı"></a><br>
 <b>Blender’da 2.294 nesneli Japon sokağı</b><br>
@@ -403,6 +432,11 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Tek görselden Blender’da kırmızı ejderha</b><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2132044261692698654">@Stefan_3D_AI</a> · 0:31</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-437277.mp4"><img width="100%" src="previews/envoldev-437277.jpg" alt="Üç modelle karlı Wheel dünyası"></a><br>
+<b>Üç modelle karlı Wheel dünyası</b><br>
+<sub><a href="https://x.com/EnvolDev/status/2132513253599437277">@EnvolDev</a> · 0:25</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -411,22 +445,34 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/higgsfield_ai/status/2131520535398076718">@higgsfield_ai</a> · 0:22</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/norio-609654.mp4"><img width="100%" src="previews/norio-609654.jpg" alt="Sıra dışı Three.js sahnesi"></a><br>
+<b>Sıra dışı Three.js sahnesi</b><br>
+<sub><a href="https://x.com/norio/status/2132530014067609654">@norio</a> · 0:41</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-877584.mp4"><img width="100%" src="previews/rewind02-877584.jpg" alt="Blender ile sinematik sahne"></a><br>
 <b>Blender ile sinematik sahne</b><br>
 <sub><a href="https://x.com/rewind02/status/2131727221823877584">@rewind02</a> · 0:16</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nagi_aiwatch-060765.mp4"><img width="100%" src="previews/nagi_aiwatch-060765.jpg" alt="Blender Python ile Sumire"></a><br>
+<b>Blender Python ile Sumire</b><br>
+<sub><a href="https://x.com/nagi_aiwatch/status/2132449523977060765">@nagi_aiwatch</a> · 0:12 · <a href="prompts/nagi_aiwatch-060765.md">Yazarın özeti</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/intelligence_ai-220860.mp4"><img width="100%" src="previews/intelligence_ai-220860.jpg" alt="Sahil köyü: Astra 6.2 ile karşılaştırma"></a><br>
 <b>Sahil köyü: Astra 6.2 ile karşılaştırma</b><br>
 <sub><a href="https://x.com/Intelligence_ai/status/2131484300965220860">@Intelligence_ai</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/IMAX_cinema-280497.mp4"><img width="100%" src="previews/IMAX_cinema-280497.jpg" alt="Sanal IMAX turu"></a><br>
 <b>Sanal IMAX turu</b><br>
 <sub><a href="https://x.com/IMAX_cinema/status/2131909783947280497">@IMAX_cinema</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_masaou-828499.mp4"><img width="100%" src="previews/ai_masaou-828499.jpg" alt="Tek seferde Blender sahnesi"></a><br>
 <b>Tek seferde Blender sahnesi</b><br>
@@ -437,17 +483,22 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>WebGPU ile bir milyondan fazla tüylü kedi</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131971943192772865">@KanaWorks_AI</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/KanaWorks_AI-565228.mp4"><img width="100%" src="previews/KanaWorks_AI-565228.jpg" alt="Godot akvaryumunda balina köpekbalığı ve 1.455 balık"></a><br>
 <b>Godot akvaryumunda balina köpekbalığı ve 1.455 balık</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131960036964565228">@KanaWorks_AI</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SahilPanhotra-492583.mp4"><img width="100%" src="previews/SahilPanhotra-492583.jpg" alt="Bisiklet sürüşü: Astra ve Gemini"></a><br>
 <b>Bisiklet sürüşü: Astra ve Gemini</b><br>
 <sub><a href="https://x.com/SahilPanhotra/status/2131733931049492583">@SahilPanhotra</a> · 0:46 · <a href="prompts/SahilPanhotra-492583.md">Yazarın özeti</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/8ap-407707.mp4"><img width="100%" src="previews/8ap-407707.jpg" alt="Pune’nin tarihi yerlerinde tur"></a><br>
+<b>Pune’nin tarihi yerlerinde tur</b><br>
+<sub><a href="https://x.com/8ap/status/2132793093657407707">@8ap</a> · 1:40</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arata_fukoe-124089.mp4"><img width="100%" src="previews/arata_fukoe-124089.jpg" alt="Blender’da 4DGS düzenleme"></a><br>
@@ -462,6 +513,18 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/JamesMalsawm/status/2132317153068032435">@JamesMalsawm</a> · 0:28</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iryhacodex-824087.mp4"><img width="100%" src="previews/iryhacodex-824087.jpg" alt="Ada ve deniz altı dünyası: Astra ve Opus 5.6"></a><br>
+<b>Ada ve deniz altı dünyası: Astra ve Opus 5.6</b><br>
+<sub><a href="https://x.com/IryhaCodex/status/2132592582328824087">@IryhaCodex</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sarischerika-835980.mp4"><img width="100%" src="previews/sarischerika-835980.jpg" alt="Angels’ Apple Panic kısa animasyonu"></a><br>
+<b>Angels’ Apple Panic kısa animasyonu</b><br>
+<sub><a href="https://x.com/sarischerika/status/2132481893660835980">@sarischerika</a> · 0:40</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akakuma0219-828162.mp4"><img width="100%" src="previews/akakuma0219-828162.jpg" alt="Çizimden Blender animasyonuna"></a><br>
 <b>Çizimden Blender animasyonuna</b><br>
 <sub><a href="https://x.com/akakuma0219/status/2131667015366828162">@akakuma0219</a> · 0:21</sub>
@@ -470,6 +533,11 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-105881.mp4"><img width="100%" src="previews/envoldev-105881.jpg" alt="Üç modelden viyadükte tren sahnesi"></a><br>
 <b>Üç modelden viyadükte tren sahnesi</b><br>
 <sub><a href="https://x.com/EnvolDev/status/2132183269882105881">@EnvolDev</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanaworks_ai-911120.mp4"><img width="100%" src="previews/kanaworks_ai-911120.jpg" alt="44 saniyelik Shinjuku Port, Car 17"></a><br>
+<b>44 saniyelik Shinjuku Port, Car 17</b><br>
+<sub><a href="https://x.com/KanaWorks_AI/status/2132651347631911120">@KanaWorks_AI</a> · 0:44</sub>
 </td>
 </tr>
 <tr>
@@ -501,17 +569,29 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/pr0mptcat/status/2132058194914505163">@pr0mptcat</a> · 0:25</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yumu19-361226.mp4"><img width="100%" src="previews/yumu19-361226.jpg" alt="ES CON FIELD HOKKAIDO 3B modeli"></a><br>
+<b>ES CON FIELD HOKKAIDO 3B modeli</b><br>
+<sub><a href="https://x.com/yumu19/status/2132514521663361226">@yumu19</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-531664.mp4"><img width="100%" src="previews/rewind02-531664.jpg" alt="Tek görselden Blender’da GTA 6 karakteri Jason Duval"></a><br>
 <b>Tek görselden Blender’da GTA 6 karakteri Jason Duval</b><br>
 <sub><a href="https://x.com/rewind02/status/2132097248649531664">@rewind02</a> · 0:24 · <a href="prompts/rewind02-531664.md">Yazarın özeti</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kawai_design-753964.mp4"><img width="100%" src="previews/kawai_design-753964.jpg" alt="Sesli ve hareketli 3B karakter"></a><br>
+<b>Sesli ve hareketli 3B karakter</b><br>
+<sub><a href="https://x.com/kawai_design/status/2132467748999753964">@kawai_design</a> · 0:12</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iryhacodex-416305.mp4"><img width="100%" src="previews/iryhacodex-416305.jpg" alt="3B maymun: Astra ve Opus 5.6"></a><br>
 <b>3B maymun: Astra ve Opus 5.6</b><br>
 <sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">@IryhaCodex</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/thegreatest_sv-404408.mp4"><img width="100%" src="previews/thegreatest_sv-404408.jpg" alt="27 kemikli hareketli el anatomisi"></a><br>
 <b>27 kemikli hareketli el anatomisi</b><br>
@@ -522,34 +602,56 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Drone görüntülerinden Golden Gate Köprüsü</b><br>
 <sub><a href="https://x.com/derrickcchoi/status/2132461460676821239">@derrickcchoi</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/realEstateTrent-132587.mp4"><img width="100%" src="previews/realEstateTrent-132587.jpg" alt="Charlie Munger’ın ofis turu"></a><br>
 <b>Charlie Munger’ın ofis turu</b><br>
 <sub><a href="https://x.com/realEstateTrent/status/2131938811169132587">@realEstateTrent</a> · 0:30 · <a href="prompts/realEstateTrent-132587.md">Yazarın özeti</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/flowith-106100.mp4"><img width="100%" src="previews/flowith-106100.jpg" alt="Titanik: enkazdan son geceye"></a><br>
+<b>Titanik: enkazdan son geceye</b><br>
+<sub><a href="https://x.com/flowith/status/2132441062451106100">@flowith</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/b1rkh0ff-058669.mp4"><img width="100%" src="previews/b1rkh0ff-058669.jpg" alt="24 saatte 4K çözünürlüklü 3B dünya"></a><br>
+<b>24 saatte 4K çözünürlüklü 3B dünya</b><br>
+<sub><a href="https://x.com/b1rkh0ff/status/2132683631714058669">@b1rkh0ff</a> · 2:30</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whizz_xd-643338.mp4"><img width="100%" src="previews/whizz_xd-643338.jpg" alt="Üç saatte özgün 3B dünya"></a><br>
 <b>Üç saatte özgün 3B dünya</b><br>
 <sub><a href="https://x.com/whizz_xD/status/2132470935097643338">@whizz_xD</a> · 1:30</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanaworks_ai-118718.mp4"><img width="100%" src="previews/kanaworks_ai-118718.jpg" alt="Tripo ve Blender ile koi sarayı"></a><br>
+<b>Tripo ve Blender ile koi sarayı</b><br>
+<sub><a href="https://x.com/KanaWorks_AI/status/2132790257821118718">@KanaWorks_AI</a> · 0:30 · <a href="prompts/kanaworks_ai-118718.md">Yazarın özeti</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shota7180-943453.mp4"><img width="100%" src="previews/shota7180-943453.jpg" alt="Japonya’nın dört mevsimini bağlayan altın iplik"></a><br>
 <b>Japonya’nın dört mevsimini bağlayan altın iplik</b><br>
 <sub><a href="https://x.com/shota7180/status/2132430416866943453">@shota7180</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/superalesha-573447.mp4"><img width="100%" src="previews/superalesha-573447.jpg" alt="Raptor 3 motor kesiti reklamı"></a><br>
 <b>Raptor 3 motor kesiti reklamı</b><br>
 <sub><a href="https://x.com/superalesha/status/2131936067129573447">@superalesha</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/n1njacodex-603616.mp4"><img width="100%" src="previews/n1njacodex-603616.jpg" alt="Jöle adasında Japon bahçesi: Astra ve Opus 5.5"></a><br>
 <b>Jöle adasında Japon bahçesi: Astra ve Opus 5.5</b><br>
 <sub><a href="https://x.com/N1njaCodex/status/2132469601086603616">@N1njaCodex</a> · 0:20 · <a href="prompts/n1njacodex-603616.md">Yazarın özeti</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yasei_no_otoko-304204.mp4"><img width="100%" src="previews/yasei_no_otoko-304204.jpg" alt="24 dakikada Three.js sahnesinden mobil WebXR’a"></a><br>
+<b>24 dakikada Three.js sahnesinden mobil WebXR’a</b><br>
+<sub><a href="https://x.com/yasei_no_otoko/status/2132763534199304204">@yasei_no_otoko</a> · 2:41</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/soichi1208tenko-900203.mp4"><img width="100%" src="previews/soichi1208tenko-900203.jpg" alt="Cycles ile bpy sahnesi"></a><br>
@@ -581,17 +683,22 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/renoiseai/status/2131960681121603648">@renoiseai</a> · 0:22</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/javpixel_art-446269.mp4"><img width="100%" src="previews/javpixel_art-446269.jpg" alt="The Champ: Three.js ile boks"></a><br>
+<b>The Champ: Three.js ile boks</b><br>
+<sub><a href="https://x.com/javpixel_art/status/2132828053256446269">@javpixel_art</a> · 0:46</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/codewithsravya-170855.mp4"><img width="100%" src="previews/codewithsravya-170855.jpg" alt="Philadelphia Deneyi"></a><br>
 <b>Philadelphia Deneyi</b><br>
 <sub><a href="https://x.com/CodeWithSravya/status/2131501779259170855">@CodeWithSravya</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-470798.mp4"><img width="100%" src="previews/mizugame_22-470798.jpg" alt="Tek çekimde havai fişeklerin içinden drone uçuşu"></a><br>
 <b>Tek çekimde havai fişeklerin içinden drone uçuşu</b><br>
 <sub><a href="https://x.com/mizugame_22/status/2132090662145470798">@mizugame_22</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tQuietEngineer-939363.mp4"><img width="100%" src="previews/tQuietEngineer-939363.jpg" alt="Özel küresel aydınlatmalı 3B tarayıcı sahnesi"></a><br>
 <b>Özel küresel aydınlatmalı 3B tarayıcı sahnesi</b><br>
@@ -602,18 +709,25 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Blender’da gizli ninja köyü: Astra ve Fable 5.2</b><br>
 <sub><a href="https://x.com/muku_sns/status/2132422643970412882">@muku_sns</a> · 0:30 · <a href="prompts/muku_sns-412882.md">Yazarın özeti</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/codex_jisen-953680.mp4"><img width="100%" src="previews/codex_jisen-953680.jpg" alt="Honnō-ji Olayı: Opus 5.5 ve Astra"></a><br>
 <b>Honnō-ji Olayı: Opus 5.5 ve Astra</b><br>
 <sub><a href="https://x.com/Codex_jisen/status/2132302036674953680">@Codex_jisen</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/niramayo2096-168796.mp4"><img width="100%" src="previews/niramayo2096-168796.jpg" alt="Three.js sahnesi"></a><br>
 <b>Three.js sahnesi</b><br>
 <sub><a href="https://x.com/niramayo2096/status/2132081851569168796">@niramayo2096</a> · 0:20</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/meaningful-512658.mp4"><img width="100%" src="previews/meaningful-512658.jpg" alt="Kandy Diş Tapınağı’nın 3B modeli"></a><br>
+<b>Kandy Diş Tapınağı’nın 3B modeli</b><br>
+<sub><a href="https://x.com/meaningful/status/2132814971071512658">@meaningful</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-763812.mp4"><img width="100%" src="previews/hajimetwi3-763812.jpg" alt="C++ ile yağmurlu siberpunk yürüyüşü"></a><br>
 <b>C++ ile yağmurlu siberpunk yürüyüşü</b><br>
@@ -624,13 +738,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Tuz gölünde kovalamaca</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131946503723950264">@KanaWorks_AI</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/srikanthvaluri-369929.mp4"><img width="100%" src="previews/srikanthvaluri-369929.jpg" alt="Airbus helikopteri: Max ve High"></a><br>
 <b>Airbus helikopteri: Max ve High</b><br>
 <sub><a href="https://x.com/srikanthvaluri/status/2131735191685369929">@srikanthvaluri</a> · 0:38 · <a href="prompts/srikanthvaluri-369929.md">Yazarın özeti</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lepadphone-067623.mp4"><img width="100%" src="previews/lepadphone-067623.jpg" alt="Kodla uçan Çin sarayı"></a><br>
 <b>Kodla uçan Çin sarayı</b><br>
@@ -641,13 +755,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Korku: gece ikide kapı zili</b><br>
 <sub><a href="https://x.com/mizugame_22/status/2131751578214584444">@mizugame_22</a> · 0:33</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/LeeLinAI123-747748.mp4"><img width="100%" src="previews/LeeLinAI123-747748.jpg" alt="Üç boyutlu Boston"></a><br>
 <b>Üç boyutlu Boston</b><br>
 <sub><a href="https://x.com/LeeLinAI123/status/2131941704743747748">@LeeLinAI123</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/majidmanzarpour-452278.mp4"><img width="100%" src="previews/majidmanzarpour-452278.jpg" alt="Solarpunk dünyasında steampunk arıcı"></a><br>
 <b>Solarpunk dünyasında steampunk arıcı</b><br>
@@ -658,13 +772,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Blender ile 1987’de Kowloon</b><br>
 <sub><a href="https://x.com/mizugame_22/status/2131902869825888407">@mizugame_22</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/eter_inquirer-990179.mp4"><img width="100%" src="previews/eter_inquirer-990179.jpg" alt="Interstellar sahnesinin yeniden yapımı"></a><br>
 <b>Interstellar sahnesinin yeniden yapımı</b><br>
 <sub><a href="https://x.com/eter_inquirer/status/2131924794555990179">@eter_inquirer</a> · 0:21 · <a href="prompts/eter_inquirer-990179.md">Yazarın özeti</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/icarusz01-362515.mp4"><img width="100%" src="previews/icarusz01-362515.jpg" alt="Dağlarda 10 km uçuş ve oyun"></a><br>
 <b>Dağlarda 10 km uçuş ve oyun</b><br>
@@ -675,13 +789,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Noel kasabası</b><br>
 <sub><a href="https://x.com/Nikoru2024/status/2131941934998630816">@Nikoru2024</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/BilalGreyrat-013282.mp4"><img width="100%" src="previews/BilalGreyrat-013282.jpg" alt="Üç boyutlu market"></a><br>
 <b>Üç boyutlu market</b><br>
 <sub><a href="https://x.com/BilalGreyrat/status/2131936997858013282">@BilalGreyrat</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/AIloveU3333333-516431.mp4"><img width="100%" src="previews/AIloveU3333333-516431.jpg" alt="Codex Cloud ve Blender ile vlog"></a><br>
 <b>Codex Cloud ve Blender ile vlog</b><br>
@@ -692,13 +806,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Three.js ile Dudhsagar Şelalesi</b><br>
 <sub><a href="https://x.com/aakkshhayy/status/2131724496847642677">@aakkshhayy</a> · 0:51 · <a href="prompts/aakkshhayy-642677.md">Yazarın özeti</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/combatsheep-643177.mp4"><img width="100%" src="previews/combatsheep-643177.jpg" alt="Blender ile araba kovalamacası"></a><br>
 <b>Blender ile araba kovalamacası</b><br>
 <sub><a href="https://x.com/combatsheep/status/2131923294215643177">@combatsheep</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mocchimocchi991-196116.mp4"><img width="100%" src="previews/mocchimocchi991-196116.jpg" alt="Blender ile kıyı yolculuğu"></a><br>
 <b>Blender ile kıyı yolculuğu</b><br>
@@ -709,13 +823,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Yalnızca kodla gerçekçi sahne</b><br>
 <sub><a href="https://x.com/yusuke_neologic/status/2131695700920635682">@yusuke_neologic</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noiceninja-801373.mp4"><img width="100%" src="previews/noiceninja-801373.jpg" alt="Three.js ile gerçek elin kopyası"></a><br>
 <b>Three.js ile gerçek elin kopyası</b><br>
 <sub><a href="https://x.com/noiceninja/status/2131730638474801373">@noiceninja</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ddgx28-544121.mp4"><img width="100%" src="previews/ddgx28-544121.jpg" alt="14 dakikada 3B araba"></a><br>
 <b>14 dakikada 3B araba</b><br>
@@ -726,7 +840,7 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 
 <a id="games"></a>
 
-## Oyunlar (37)
+## Oyunlar (42)
 
 <table>
 <tr>
@@ -816,6 +930,11 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aymducking-147162.mp4"><img width="100%" src="previews/aymducking-147162.jpg" alt="Müzik, efektler ve anlatımla Fallen City"></a><br>
+<b>Müzik, efektler ve anlatımla Fallen City</b><br>
+<sub><a href="https://x.com/aymducking/status/2132478705075147162">@aymducking</a> · 3:00</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/DistinctLee-730654.mp4"><img width="100%" src="previews/DistinctLee-730654.jpg" alt="Volt Rush: Güney Afrika’da elektrikli araç yarışı"></a><br>
 <b>Volt Rush: Güney Afrika’da elektrikli araç yarışı</b><br>
 <sub><a href="https://x.com/DistinctLee/status/2131724303699730654">@DistinctLee</a> · 1:39</sub>
@@ -825,18 +944,25 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>FOUNDRY SHIFT: 6’ya 6 robotlar</b><br>
 <sub><a href="https://x.com/VraserX/status/2131466276329455851">@VraserX</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aieaiillust-862941.mp4"><img width="100%" src="previews/aieaiillust-862941.jpg" alt="Hava savaşından dev uçağa robot oyunu"></a><br>
+<b>Hava savaşından dev uçağa robot oyunu</b><br>
+<sub><a href="https://x.com/AieAiillust/status/2132801303000862941">@AieAiillust</a> · 1:30</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Stefan_3D_AI-712415.mp4"><img width="100%" src="previews/Stefan_3D_AI-712415.jpg" alt="Fotoğraftan bitki örtüsü üreten Unity eklentisi"></a><br>
 <b>Fotoğraftan bitki örtüsü üreten Unity eklentisi</b><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2132073866931712415">@Stefan_3D_AI</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/bijanbowen-763219.mp4"><img width="100%" src="previews/bijanbowen-763219.jpg" alt="26 dakikada 3B FPS"></a><br>
 <b>26 dakikada 3B FPS</b><br>
 <sub><a href="https://x.com/bijanbowen/status/2131933827689763219">@bijanbowen</a> · 4:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/masahirochaen-042049.mp4"><img width="100%" src="previews/masahirochaen-042049.jpg" alt="1,3 MB HTML dosyasında 3B oyun"></a><br>
 <b>1,3 MB HTML dosyasında 3B oyun</b><br>
@@ -847,13 +973,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Three.js ile karanlık fantastik RPG</b><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2131864167623619006">@JamesMalsawm</a> · 0:56 · <a href="prompts/JamesMalsawm-619006.md">Yazarın özeti</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kikanbou_dob-616699.mp4"><img width="100%" src="previews/kikanbou_dob-616699.jpg" alt="RPG Maker MZ ile kısa oyun"></a><br>
 <b>RPG Maker MZ ile kısa oyun</b><br>
 <sub><a href="https://x.com/kikanbou_dob/status/2131962519086616699">@kikanbou_dob</a> · 0:54</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/RezAIT00-104007.mp4"><img width="100%" src="previews/RezAIT00-104007.jpg" alt="HTML’de 10.000 yılının açık dünya şehri"></a><br>
 <b>HTML’de 10.000 yılının açık dünya şehri</b><br>
@@ -864,13 +990,30 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Kumda yelkenli araç yarışı: Astra ve Sonnet 5.6</b><br>
 <sub><a href="https://x.com/yohakujpn/status/2132057175883411889">@yohakujpn</a> · 1:00</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/chongdashu-283598.mp4"><img width="100%" src="previews/chongdashu-283598.jpg" alt="Unreal 5.9 ile uzay görevi ve bölüm sonu savaşı"></a><br>
+<b>Unreal 5.9 ile uzay görevi ve bölüm sonu savaşı</b><br>
+<sub><a href="https://x.com/chongdashu/status/2132463734996283598">@chongdashu</a> · 0:47</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/insomnia_vip-154805.mp4"><img width="100%" src="previews/insomnia_vip-154805.jpg" alt="Neon şehir yarışı: Astra ve Fable 5.2"></a><br>
+<b>Neon şehir yarışı: Astra ve Fable 5.2</b><br>
+<sub><a href="https://x.com/insomnia_vip/status/2132792619579154805">@insomnia_vip</a> · 0:23</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mocochan_ouj-872956.mp4"><img width="100%" src="previews/mocochan_ouj-872956.jpg" alt="Unreal, fal ve Blender ile oynanabilir kasaba"></a><br>
+<b>Unreal, fal ve Blender ile oynanabilir kasaba</b><br>
+<sub><a href="https://x.com/mocochan_ouj/status/2132681797091872956">@mocochan_ouj</a> · 0:57</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/AshizawaKamome-419215.mp4"><img width="100%" src="previews/AshizawaKamome-419215.jpg" alt="Açık dünya oyunu fragmanı"></a><br>
 <b>Açık dünya oyunu fragmanı</b><br>
 <sub><a href="https://x.com/AshizawaKamome/status/2131911246832419215">@AshizawaKamome</a> · 0:54</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/insomnia_vip-453078.mp4"><img width="100%" src="previews/insomnia_vip-453078.jpg" alt="Motosiklet yarışı fragmanları: Astra 6.3 ve 6.2"></a><br>
 <b>Motosiklet yarışı fragmanları: Astra 6.3 ve 6.2</b><br>
@@ -881,13 +1024,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>@earthtojake imzalı 3B tarayıcı oyunu</b><br>
 <sub><a href="https://x.com/thesoragirls/status/2131970109547639269">@thesoragirls</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/luccacerf-921451.mp4"><img width="100%" src="previews/luccacerf-921451.jpg" alt="Küçük kahramanın MMORPG’si"></a><br>
 <b>Küçük kahramanın MMORPG’si</b><br>
 <sub><a href="https://x.com/luccacerf/status/2131918502650921451">@luccacerf</a> · 1:00 · <a href="prompts/luccacerf-921451.md">Yazarın özeti</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yugiriworks-179332.mp4"><img width="100%" src="previews/yugiriworks-179332.jpg" alt="Astra tasarımlı şehir nişancı oyunu"></a><br>
 <b>Astra tasarımlı şehir nişancı oyunu</b><br>
@@ -898,13 +1041,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Gerçek haritalarla dünya turu</b><br>
 <sub><a href="https://x.com/talkaboutdesign/status/2131915898340421743">@talkaboutdesign</a> · 1:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lastergd2-066672.mp4"><img width="100%" src="previews/lastergd2-066672.jpg" alt="Geometry Dash bölümü"></a><br>
 <b>Geometry Dash bölümü</b><br>
 <sub><a href="https://x.com/lastergd2/status/2132075846064066672">@lastergd2</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SuguruKun_ai-204072.mp4"><img width="100%" src="previews/SuguruKun_ai-204072.jpg" alt="Kalıcı modda GTA tarzı Şibuya"></a><br>
 <b>Kalıcı modda GTA tarzı Şibuya</b><br>
@@ -915,13 +1058,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Codex ile 3B oyun</b><br>
 <sub><a href="https://x.com/koharu_ai_diary/status/2131720724952007096">@koharu_ai_diary</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jigyodebug-975433.mp4"><img width="100%" src="previews/jigyodebug-975433.jpg" alt="Heisei döneminden altı mini oyun"></a><br>
 <b>Heisei döneminden altı mini oyun</b><br>
 <sub><a href="https://x.com/jigyodebug/status/2131909098488975433">@jigyodebug</a> · 0:35</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andromedaalien3-844419.mp4"><img width="100%" src="previews/andromedaalien3-844419.jpg" alt="865 KB yarış oyunu"></a><br>
 <b>865 KB yarış oyunu</b><br>
@@ -932,8 +1075,6 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>10 dakikada FPS karakteri</b><br>
 <sub><a href="https://x.com/kanpi_dev/status/2131724087991148791">@kanpi_dev</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/imiokamil-702146.mp4"><img width="100%" src="previews/imiokamil-702146.jpg" alt="Rakun görselinden oyun karakterine"></a><br>
 <b>Rakun görselinden oyun karakterine</b><br>
@@ -944,7 +1085,7 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 
 <a id="editing"></a>
 
-## Video düzenleme (19)
+## Video düzenleme (21)
 
 <table>
 <tr>
@@ -993,17 +1134,29 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/toyotamasan/status/2131512331918258258">@toyotamasan</a> · 0:39</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/visualsbyayra-728699.mp4"><img width="100%" src="previews/visualsbyayra-728699.jpg" alt="Sinematik enerji içeceği reklamı"></a><br>
+<b>Sinematik enerji içeceği reklamı</b><br>
+<sub><a href="https://x.com/visualsbyAyra/status/2132482313388728699">@visualsbyAyra</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ya8328-928920.mp4"><img width="100%" src="previews/ya8328-928920.jpg" alt="Yumesute için hızlı kurgu"></a><br>
 <b>Yumesute için hızlı kurgu</b><br>
 <sub><a href="https://x.com/Ya8328/status/2131526707152928920">@Ya8328</a> · 2:58 · <a href="prompts/ya8328-928920.md">Yazarın özeti</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/monetizationdon-079613.mp4"><img width="100%" src="previews/monetizationdon-079613.jpg" alt="Lights On Me müzik filmi"></a><br>
+<b>Lights On Me müzik filmi</b><br>
+<sub><a href="https://x.com/MonetizationDon/status/2132750389850079613">@MonetizationDon</a> · 1:23</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nakazakifam-579462.mp4"><img width="100%" src="previews/nakazakifam-579462.jpg" alt="Sese tepki veren dalgalar ve avatar"></a><br>
 <b>Sese tepki veren dalgalar ve avatar</b><br>
 <sub><a href="https://x.com/nakazakifam/status/2131548712438579462">@nakazakifam</a> · 0:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/masahirochaen-311182.mp4"><img width="100%" src="previews/masahirochaen-311182.jpg" alt="Messi’nin golünün taktik analizi"></a><br>
 <b>Messi’nin golünün taktik analizi</b><br>
@@ -1014,13 +1167,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>PixVerse ile gri resiften gerçekçi deniz altına</b><br>
 <sub><a href="https://x.com/PixVerse/status/2132083404447555994">@PixVerse</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/chriscoffee-224687.mp4"><img width="100%" src="previews/chriscoffee-224687.jpg" alt="Astra kurgusuyla YouTube incelemesi"></a><br>
 <b>Astra kurgusuyla YouTube incelemesi</b><br>
 <sub><a href="https://x.com/ChrisCoffee/status/2131513264186224687">@ChrisCoffee</a> · 9:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/GargEtisha-234547.mp4"><img width="100%" src="previews/GargEtisha-234547.jpg" alt="Kurgu: Opus 5.5 ve Astra"></a><br>
 <b>Kurgu: Opus 5.5 ve Astra</b><br>
@@ -1031,13 +1184,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Rubik küpü videosunun kurgusu</b><br>
 <sub><a href="https://x.com/m316jp2/status/2131609975340646533">@m316jp2</a> · 0:13 · <a href="prompts/m316jp2-646533.md">Özgün istem</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tsyn18-052158.mp4"><img width="100%" src="previews/tsyn18-052158.jpg" alt="Remotion ile ChatGPT rehberi"></a><br>
 <b>Remotion ile ChatGPT rehberi</b><br>
 <sub><a href="https://x.com/tsyn18/status/2131505879640052158">@tsyn18</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/devafter5-717702.mp4"><img width="100%" src="previews/devafter5-717702.jpg" alt="Beş saniyelik TikTok"></a><br>
 <b>Beş saniyelik TikTok</b><br>
@@ -1048,8 +1201,6 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Astra özelliklerini tanıtıyor</b><br>
 <sub><a href="https://x.com/Eriko_Adachi/status/2131705412546400348">@Eriko_Adachi</a> · 2:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/danielmr81192-534803.mp4"><img width="100%" src="previews/danielmr81192-534803.jpg" alt="AMV: Astra ve Sonnet 5.6"></a><br>
 <b>AMV: Astra ve Sonnet 5.6</b><br>
@@ -1060,7 +1211,7 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 
 <a id="physics"></a>
 
-## Fizik simülasyonları (7)
+## Fizik simülasyonları (8)
 
 <table>
 <tr>
@@ -1087,17 +1238,22 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/0xRhinoX/status/2131500967778553909">@0xRhinoX</a> · 0:21 · <a href="prompts/0xrhinox-553909.md">Özgün istem</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dobokuya77-964046.mp4"><img width="100%" src="previews/dobokuya77-964046.jpg" alt="Gerçekçi moloz akışı simülasyonu"></a><br>
+<b>Gerçekçi moloz akışı simülasyonu</b><br>
+<sub><a href="https://x.com/dobokuya77/status/2132581975898964046">@dobokuya77</a> · 0:35</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-937596.mp4"><img width="100%" src="previews/envoldev-937596.jpg" alt="Denize akan lav: Astra ve Fable 5.2"></a><br>
 <b>Denize akan lav: Astra ve Fable 5.2</b><br>
 <sub><a href="https://x.com/EnvolDev/status/2132149296094937596">@EnvolDev</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ItsmeAjayKV-044994.mp4"><img width="100%" src="previews/ItsmeAjayKV-044994.jpg" alt="Three.js su yüzeyi: MiniMax M4 ve Astra"></a><br>
 <b>Three.js su yüzeyi: MiniMax M4 ve Astra</b><br>
 <sub><a href="https://x.com/ItsmeAjayKV/status/2132085624505044994">@ItsmeAjayKV</a> · 0:38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikura_no_oyaji-996038.mp4"><img width="100%" src="previews/ikura_no_oyaji-996038.jpg" alt="Zincirleme tepki düzeneği"></a><br>
 <b>Zincirleme tepki düzeneği</b><br>
@@ -1108,7 +1264,7 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 
 <a id="audio"></a>
 
-## Müzik ve ses (15)
+## Müzik ve ses (20)
 
 <table>
 <tr>
@@ -1135,21 +1291,38 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/shotatykr/status/2131595702426071546">@shotatykr</a> · 3:17</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/unkogpt-216551.mp4"><img width="100%" src="previews/unkogpt-216551.jpg" alt="Windows sesleriyle otoMAD"></a><br>
+<b>Windows sesleriyle otoMAD</b><br>
+<sub><a href="https://x.com/UNKOGPT/status/2132735448720216551">@UNKOGPT</a> · 4:30</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-176153.mp4"><img width="100%" src="previews/nayuengin-176153.jpg" alt="Dudak senkronlu pop klibi"></a><br>
 <b>Dudak senkronlu pop klibi</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131609650802176153">@nayuengin</a> · 3:36</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/serafinsanchez_-376206.mp4"><img width="100%" src="previews/serafinsanchez_-376206.jpg" alt="Üç synthesizer ile sanal stüdyo"></a><br>
+<b>Üç synthesizer ile sanal stüdyo</b><br>
+<sub><a href="https://x.com/serafinsanchez_/status/2132620698640376206">@serafinsanchez_</a> · 0:20</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-964619.mp4"><img width="100%" src="previews/hajimetwi3-964619.jpg" alt="Three.js ile müzikli denizanaları"></a><br>
 <b>Three.js ile müzikli denizanaları</b><br>
 <sub><a href="https://x.com/hajimetwi3/status/2131486529419964619">@hajimetwi3</a> · 1:00 · <a href="prompts/hajimetwi3-964619.md">Özgün istem</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rascal8023-180772.mp4"><img width="100%" src="previews/rascal8023-180772.jpg" alt="Suno MCP ile şarkı sözü klibi"></a><br>
 <b>Suno MCP ile şarkı sözü klibi</b><br>
 <sub><a href="https://x.com/rascal8023/status/2131959400462180772">@rascal8023</a> · 1:30 · <a href="prompts/rascal8023-180772.md">Özgün istem</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shadowninjaa-254789.mp4"><img width="100%" src="previews/shadowninjaa-254789.jpg" alt="Etkileşimli FUZZBUDS LIVE konseri"></a><br>
+<b>Etkileşimli FUZZBUDS LIVE konseri</b><br>
+<sub><a href="https://x.com/shadowninjaa/status/2132441724614254789">@shadowninjaa</a> · 0:43</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notoro_ai-193733.mp4"><img width="100%" src="previews/notoro_ai-193733.jpg" alt="Tek çizimden şarkı sözü klibi"></a><br>
@@ -1157,17 +1330,29 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/notoro_ai/status/2131923256752193733">@notoro_ai</a> · 3:45 · <a href="prompts/notoro_ai-193733.md">Özgün istem</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rundscape-832902.mp4"><img width="100%" src="previews/rundscape-832902.jpg" alt="Kulaktan çıkarılan Blessing ve klibi"></a><br>
+<b>Kulaktan çıkarılan Blessing ve klibi</b><br>
+<sub><a href="https://x.com/rundscape/status/2132672584986832902">@rundscape</a> · 0:51</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kabumaru555-332130.mp4"><img width="100%" src="previews/kabumaru555-332130.jpg" alt="JIZURA ve Shadertoy ile şarkı sözleri"></a><br>
 <b>JIZURA ve Shadertoy ile şarkı sözleri</b><br>
 <sub><a href="https://x.com/kabumaru555/status/2131914929280332130">@kabumaru555</a> · 4:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mgeorgi-242365.mp4"><img width="100%" src="previews/mgeorgi-242365.jpg" alt="Astra şarkısı ve Blender klibi"></a><br>
 <b>Astra şarkısı ve Blender klibi</b><br>
 <sub><a href="https://x.com/mgeorgi/status/2131537823153242365">@mgeorgi</a> · 1:03</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rezait00-952483.mp4"><img width="100%" src="previews/rezait00-952483.jpg" alt="Anima: yaylı çalgılar kasabası"></a><br>
+<b>Anima: yaylı çalgılar kasabası</b><br>
+<sub><a href="https://x.com/RezAIT00/status/2132828176459952483">@RezAIT00</a> · 0:40</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ritsuto_NFT_Vt-605567.mp4"><img width="100%" src="previews/ritsuto_NFT_Vt-605567.jpg" alt="Japon karaokesi ve oynatıcı"></a><br>
 <b>Japon karaokesi ve oynatıcı</b><br>
@@ -1178,13 +1363,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Tek resimden anime klibi</b><br>
 <sub><a href="https://x.com/nanami_leo4/status/2131728040862560520">@nanami_leo4</a> · 3:55 · <a href="prompts/nanami_leo4-560520.md">Yazarın özeti</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/zero_band2022-013241.mp4"><img width="100%" src="previews/zero_band2022-013241.jpg" alt="10 dakikada anime klibi"></a><br>
 <b>10 dakikada anime klibi</b><br>
 <sub><a href="https://x.com/zero_band2022/status/2131935521912013241">@zero_band2022</a> · 3:52</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Bkjuy4SlLP86047-464360.mp4"><img width="100%" src="previews/Bkjuy4SlLP86047-464360.jpg" alt="Boom Boom Bang klibinin yeni yorumu"></a><br>
 <b>Boom Boom Bang klibinin yeni yorumu</b><br>
@@ -1241,4 +1426,4 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 
 Her kategori beğeni sayısına göre sıralıdır. Haklar içerik sahiplerine aittir. Düzeltme veya kaldırma için kaynak bağlantısıyla bir issue açın.
 
-X · 2026-12-14 (UTC+8)
+X · 2026-12-15 (UTC+8)
