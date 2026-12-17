@@ -1,7 +1,7 @@
 <div align="center">
 <h1>GPT-6.3 Astra 影片精選</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-255-18181b">
-<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-34-00796b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-650-18181b">
+<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-45-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-29-b45309">
 <p><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
@@ -9,11 +9,11 @@
 
 探索創作者用 GPT-6.3 Astra 製作的影片。點選封面播放 MP4，點選作者名稱查看 X 原始貼文。轉述並非提示詞原文。
 
-<a href="#motion">動態設計 54</a> · <a href="#3d">3D 場景 97</a> · <a href="#games">遊戲 46</a> · <a href="#editing">影片剪輯 22</a> · <a href="#physics">物理模擬 8</a> · <a href="#audio">音樂與音訊 21</a> · <a href="#ui">介面動效 7</a>
+<a href="#motion">動態設計 171</a> · <a href="#3d">3D 場景 189</a> · <a href="#games">遊戲 164</a> · <a href="#editing">影片剪輯 50</a> · <a href="#physics">物理模擬 19</a> · <a href="#audio">音樂與音訊 40</a> · <a href="#ui">介面動效 17</a>
 
 <a id="motion"></a>
 
-## 動態設計 (54)
+## 動態設計 (171)
 
 <table>
 <tr>
@@ -57,17 +57,22 @@
 <sub><a href="https://x.com/BratDotAI/status/2132075566635372608">@BratDotAI</a> · 0:14</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/heypitterpatter-133505.mp4"><img width="100%" src="previews/heypitterpatter-133505.jpg" alt="埼玉對戰傑諾斯：懸停的一拳"></a><br>
+<b>埼玉對戰傑諾斯：懸停的一拳</b><br>
+<sub><a href="https://x.com/HeyPitterPatter/status/2133326432743133505">@HeyPitterPatter</a> · 2:12</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/miyayu_jp-576700.mp4"><img width="100%" src="previews/miyayu_jp-576700.jpg" alt="火柴人重現舞蹈"></a><br>
 <b>火柴人重現舞蹈</b><br>
 <sub><a href="https://x.com/miyayu_jp/status/2131530719952576700">@miyayu_jp</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-255747.mp4"><img width="100%" src="previews/higgsfield_ai-255747.jpg" alt="用程式碼製作電影鏡頭"></a><br>
 <b>用程式碼製作電影鏡頭</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131507598625255747">@higgsfield_ai</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notjazii-515461.mp4"><img width="100%" src="previews/notjazii-515461.jpg" alt="純程式碼動態設計"></a><br>
 <b>純程式碼動態設計</b><br>
@@ -78,18 +83,25 @@
 <b>Astra 一鏡到底向世界問好</b><br>
 <sub><a href="https://x.com/gabrielchua/status/2131510090822029437">@gabrielchua</a> · 1:04 · <a href="prompts/gabrielchua-029437.md">提示詞原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/universeice-662109.mp4"><img width="100%" src="previews/universeice-662109.jpg" alt="免疫細胞吞噬細菌"></a><br>
 <b>免疫細胞吞噬細菌</b><br>
 <sub><a href="https://x.com/UniverseIce/status/2131562578136662109">@UniverseIce</a> · 0:15 · <a href="prompts/universeice-662109.md">作者轉述</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/makeryinc-074517.mp4"><img width="100%" src="previews/makeryinc-074517.jpg" alt="單張插畫製作無縫循環動畫"></a><br>
 <b>單張插畫製作無縫循環動畫</b><br>
 <sub><a href="https://x.com/makeryinc/status/2131618364045074517">@makeryinc</a> · 0:24 · <a href="prompts/makeryinc-074517.md">提示詞原文</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/10f9j-953577.mp4"><img width="100%" src="previews/10f9j-953577.jpg" alt="編輯提供的音頻和視頻"></a><br>
+<b>編輯提供的音頻和視頻</b><br>
+<sub><a href="https://x.com/10F9J/status/2133206942608953577">@10F9J</a> · 0:40</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studiomasakaki-977959.mp4"><img width="100%" src="previews/studiomasakaki-977959.jpg" alt="原創漫畫片頭"></a><br>
 <b>原創漫畫片頭</b><br>
@@ -100,17 +112,22 @@
 <b>鍵盤與語音輸入應用程式宣傳片</b><br>
 <sub><a href="https://x.com/viticci/status/2131481874816278683">@viticci</a> · 0:30 · <a href="prompts/viticci-278683.md">提示詞圖片</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nnanchi_uma-871500.mp4"><img width="100%" src="previews/nnanchi_uma-871500.jpg" alt="賽馬娘三人組搞笑短篇"></a><br>
 <b>賽馬娘三人組搞笑短篇</b><br>
 <sub><a href="https://x.com/nnanchi_uma/status/2131725749719871500">@nnanchi_uma</a> · 0:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-610236.mp4"><img width="100%" src="previews/higgsfield_ai-610236.jpg" alt="3D 角色動畫"></a><br>
 <b>3D 角色動畫</b><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131546833864610236">@higgsfield_ai</a> · 0:21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hardscopeclips-761932.mp4"><img width="100%" src="previews/hardscopeclips-761932.jpg" alt="xQc 直播中的《主播大亂鬥》"></a><br>
+<b>xQc 直播中的《主播大亂鬥》</b><br>
+<sub><a href="https://x.com/HardscopeClips/status/2133387506653761932">@HardscopeClips</a> · 0:29</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/universeice-729475.mp4"><img width="100%" src="previews/universeice-729475.jpg" alt="用程式碼製作 10 秒驚喜"></a><br>
@@ -142,6 +159,23 @@
 <sub><a href="https://x.com/nayuengin/status/2131480155390656823">@nayuengin</a> · 2:00 · <a href="prompts/nayuengin-656823.md">提示詞原文</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vib3coded-964159.mp4"><img width="100%" src="previews/vib3coded-964159.jpg" alt="Astra 6.2 vs 6.3：果凍錦鯉"></a><br>
+<b>Astra 6.2 vs 6.3：果凍錦鯉</b><br>
+<sub><a href="https://x.com/vib3coded/status/2133288173530964159">@vib3coded</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/miyayu_jp-559446.mp4"><img width="100%" src="previews/miyayu_jp-559446.jpg" alt="艾爾迪亞：世界樹下的小鎮"></a><br>
+<b>艾爾迪亞：世界樹下的小鎮</b><br>
+<sub><a href="https://x.com/miyayu_jp/status/2133494566460559446">@miyayu_jp</a> · 0:57</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tsukuyomi2021-035179.mp4"><img width="100%" src="previews/tsukuyomi2021-035179.jpg" alt="夢之夜"></a><br>
+<b>夢之夜</b><br>
+<sub><a href="https://x.com/tsukuyomi2021/status/2133215582418035179">@tsukuyomi2021</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/athrix_codes-346459.mp4"><img width="100%" src="previews/athrix_codes-346459.jpg" alt="重現 Appara 發表影片"></a><br>
 <b>重現 Appara 發表影片</b><br>
 <sub><a href="https://x.com/athrix_codes/status/2132174044355346459">@athrix_codes</a> · 0:30</sub>
@@ -154,10 +188,22 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/martianprompts-401429.mp4"><img width="100%" src="previews/martianprompts-401429.jpg" alt="使用固定相機製作星雲動畫"></a><br>
+<b>使用固定相機製作星雲動畫</b><br>
+<sub><a href="https://x.com/martianprompts/status/2133383025266401429">@martianprompts</a> · 0:15 · <a href="prompts/martianprompts-401429.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kloss_xyz-634217.mp4"><img width="100%" src="previews/kloss_xyz-634217.jpg" alt="暫停就消失的奔馬錯覺"></a><br>
 <b>暫停就消失的奔馬錯覺</b><br>
 <sub><a href="https://x.com/kloss_xyz/status/2131917480549634217">@kloss_xyz</a> · 0:16 · <a href="prompts/kloss_xyz-634217.md">提示詞原文</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alexcooldev-938092.mp4"><img width="100%" src="previews/alexcooldev-938092.jpg" alt="舒適的餐廳管理模擬器"></a><br>
+<b>舒適的餐廳管理模擬器</b><br>
+<sub><a href="https://x.com/alexcooldev/status/2133432057472938092">@alexcooldev</a> · 1:42</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ryanvogel-597388.mp4"><img width="100%" src="previews/ryanvogel-597388.jpg" alt="動態短片《Blood Motion》"></a><br>
 <b>動態短片《Blood Motion》</b><br>
@@ -168,17 +214,22 @@
 <b>Remotion 解說《忒修斯之船》</b><br>
 <sub><a href="https://x.com/GhentoMusic/status/2132085607950397635">@GhentoMusic</a> · 2:11</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/thenowhereway-049913.mp4"><img width="100%" src="previews/thenowhereway-049913.jpg" alt="復原代理程式「修正」的玻璃質感動畫"></a><br>
 <b>復原代理程式「修正」的玻璃質感動畫</b><br>
 <sub><a href="https://x.com/thenowhereway/status/2133186698893049913">@thenowhereway</a> · 0:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-166902.mp4"><img width="100%" src="previews/nayuengin-166902.jpg" alt="單一 HTML 裡的暴風雨帆船"></a><br>
 <b>單一 HTML 裡的暴風雨帆船</b><br>
 <sub><a href="https://x.com/nayuengin/status/2131482349670166902">@nayuengin</a> · 0:58 · <a href="prompts/nayuengin-166902.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_oneroom-727666.mp4"><img width="100%" src="previews/studio_oneroom-727666.jpg" alt="輸錯提示詞後的意外效果"></a><br>
+<b>輸錯提示詞後的意外效果</b><br>
+<sub><a href="https://x.com/studio_oneroom/status/2133219945525727666">@studio_oneroom</a> · 0:45 · <a href="prompts/studio_oneroom-727666.md">提示詞原文</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_screening-789149.mp4"><img width="100%" src="previews/ai_screening-789149.jpg" alt="Three.js 自行車騎士動畫"></a><br>
@@ -188,14 +239,48 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/isekaibardguild-078028.mp4"><img width="100%" src="previews/isekaibardguild-078028.jpg" alt="Live2D 臉部動畫：第二次測試"></a><br>
+<b>Live2D 臉部動畫：第二次測試</b><br>
+<sub><a href="https://x.com/IsekaiBardGuild/status/2133463976747078028">@IsekaiBardGuild</a> · 0:17</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/utomomongso-224220.mp4"><img width="100%" src="previews/utomomongso-224220.jpg" alt="黎明前的八刀"></a><br>
+<b>黎明前的八刀</b><br>
+<sub><a href="https://x.com/UtomoMongso/status/2133449611608224220">@UtomoMongso</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shadelurk-868041.mp4"><img width="100%" src="previews/shadelurk-868041.jpg" alt="Kling 4.5 的閃光"></a><br>
+<b>Kling 4.5 的閃光</b><br>
+<sub><a href="https://x.com/ShadeLurk/status/2133215487802868041">@ShadeLurk</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/blindstrikee-883196.mp4"><img width="100%" src="previews/blindstrikee-883196.jpg" alt="《電鋸人》蕾塞篇結尾"></a><br>
+<b>《電鋸人》蕾塞篇結尾</b><br>
+<sub><a href="https://x.com/BlindStrikee/status/2133419416842883196">@BlindStrikee</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/he_lennn-738521.mp4"><img width="100%" src="previews/he_lennn-738521.jpg" alt="一道指令做出 3D 跑車展示"></a><br>
 <b>一道指令做出 3D 跑車展示</b><br>
 <sub><a href="https://x.com/He_Lennn/status/2132782495095738521">@He_Lennn</a> · 0:30</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/miyabigoshima-492416.mp4"><img width="100%" src="previews/miyabigoshima-492416.jpg" alt="Kling 的 20 秒開場鏡頭"></a><br>
+<b>Kling 的 20 秒開場鏡頭</b><br>
+<sub><a href="https://x.com/miyabigoshima/status/2133349064020492416">@miyabigoshima</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aanggaamc-795000.mp4"><img width="100%" src="previews/aanggaamc-795000.jpg" alt="60 秒人類文明動畫紀錄片"></a><br>
 <b>60 秒人類文明動畫紀錄片</b><br>
 <sub><a href="https://x.com/aanggaamc/status/2132440748238795000">@aanggaamc</a> · 1:33</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/patata1216-042847.mp4"><img width="100%" src="previews/patata1216-042847.jpg" alt="從單一起始畫面算起 45 秒"></a><br>
+<b>從單一起始畫面算起 45 秒</b><br>
+<sub><a href="https://x.com/patata1216/status/2133225438248042847">@patata1216</a> · 0:45</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/grmchn4ai-044124.mp4"><img width="100%" src="previews/grmchn4ai-044124.jpg" alt="單圖角色動畫"></a><br>
@@ -210,9 +295,26 @@
 <sub><a href="https://x.com/Designabe1/status/2132080848388436080">@Designabe1</a> · 0:22</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ttaiart-202752.mp4"><img width="100%" src="previews/ttaiart-202752.jpg" alt="低保真動畫中循環的水坑漣漪"></a><br>
+<b>低保真動畫中循環的水坑漣漪</b><br>
+<sub><a href="https://x.com/ttAIart/status/2133484384758202752">@ttAIart</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_yebisu-309423.mp4"><img width="100%" src="previews/studio_yebisu-309423.jpg" alt="純程式碼製作的 Astra 教學"></a><br>
 <b>純程式碼製作的 Astra 教學</b><br>
 <sub><a href="https://x.com/studio_yebisu/status/2131948631620309423">@studio_yebisu</a> · 0:49</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_cyberdreams-130364.mp4"><img width="100%" src="previews/ai_cyberdreams-130364.jpg" alt="防波堤呼叫母艦"></a><br>
+<b>防波堤呼叫母艦</b><br>
+<sub><a href="https://x.com/AI_CyberDreams/status/2133208027998130364">@AI_CyberDreams</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mvkaran-375684.mp4"><img width="100%" src="previews/mvkaran-375684.jpg" alt="用程式碼動畫表達粉絲致敬"></a><br>
+<b>用程式碼動畫表達粉絲致敬</b><br>
+<sub><a href="https://x.com/mvkaran/status/2133507735199375684">@mvkaran</a> · 1:20</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mr__zeey-446192.mp4"><img width="100%" src="previews/mr__zeey-446192.jpg" alt="純程式碼製作的 30 秒筆電廣告"></a><br>
@@ -222,10 +324,56 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-178288.mp4"><img width="100%" src="previews/ai_animer-178288.jpg" alt="太空戰中彎曲的飛彈軌跡"></a><br>
+<b>太空戰中彎曲的飛彈軌跡</b><br>
+<sub><a href="https://x.com/ai_animer/status/2133202806404178288">@ai_animer</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-169795.mp4"><img width="100%" src="previews/ai_animer-169795.jpg" alt="天鯨和飛艇飛行員"></a><br>
+<b>天鯨和飛艇飛行員</b><br>
+<sub><a href="https://x.com/ai_animer/status/2133211588740169795">@ai_animer</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nehulbuilds-028721.mp4"><img width="100%" src="previews/nehulbuilds-028721.jpg" alt="兩個模型解決相同的視錯覺"></a><br>
+<b>兩個模型解決相同的視錯覺</b><br>
+<sub><a href="https://x.com/nehulbuilds/status/2133410258077028721">@nehulbuilds</a> · 0:11</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/only_knower-651027.mp4"><img width="100%" src="previews/only_knower-651027.jpg" alt="一隻停下來就消失的狗"></a><br>
+<b>一隻停下來就消失的狗</b><br>
+<sub><a href="https://x.com/Only_Knower/status/2133418263304651027">@Only_Knower</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kaggii_-306616.mp4"><img width="100%" src="previews/kaggii_-306616.jpg" alt="Opus 與 Astra：拉麵挑戰"></a><br>
+<b>Opus 與 Astra：拉麵挑戰</b><br>
+<sub><a href="https://x.com/Kaggii_/status/2133292438714306616">@Kaggii_</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sushinftart-990885.mp4"><img width="100%" src="previews/sushinftart-990885.jpg" alt="Live2D 風格的 NOA 週年紀念日"></a><br>
+<b>Live2D 風格的 NOA 週年紀念日</b><br>
+<sub><a href="https://x.com/SushiNFTart/status/2133502234511990885">@SushiNFTart</a> · 0:14</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/emmanuel_2m-456038.mp4"><img width="100%" src="previews/emmanuel_2m-456038.jpg" alt="Astra《Scorpion》製作幕後"></a><br>
 <b>Astra《Scorpion》製作幕後</b><br>
 <sub><a href="https://x.com/emmanuel_2m/status/2132806814924456038">@emmanuel_2m</a> · 2:45</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iancu_ai-403078.mp4"><img width="100%" src="previews/iancu_ai-403078.jpg" alt="又輪到貓頭鷹出場了"></a><br>
+<b>又輪到貓頭鷹出場了</b><br>
+<sub><a href="https://x.com/Iancu_ai/status/2133221792630403078">@Iancu_ai</a> · 0:43</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-907351.mp4"><img width="100%" src="previews/ai_animer-907351.jpg" alt="燈塔看守人救了一艘船"></a><br>
+<b>燈塔看守人救了一艘船</b><br>
+<sub><a href="https://x.com/ai_animer/status/2133218601561907351">@ai_animer</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/taa0802-096843.mp4"><img width="100%" src="previews/taa0802-096843.jpg" alt="穿越雪林飛向燈火之城"></a><br>
 <b>穿越雪林飛向燈火之城</b><br>
@@ -236,6 +384,11 @@
 <b>HyperFrames 兩分鐘動畫</b><br>
 <sub><a href="https://x.com/Miguel07Code/status/2131968111557689786">@Miguel07Code</a> · 2:00</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/JustFly110/status/2133311202067636715"><img width="100%" src="previews/justfly110-636715.jpg" alt="綠巨人VS埼玉 (X)"></a><br>
+<b>綠巨人VS埼玉 (X)</b><br>
+<sub><a href="https://x.com/JustFly110/status/2133311202067636715">@JustFly110</a> · 1:05</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -244,51 +397,277 @@
 <sub><a href="https://x.com/nalltama/status/2131716515460505614">@nalltama</a> · 0:19 · <a href="prompts/nalltama-505614.md">提示詞原文</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/isekaibardguild-499715.mp4"><img width="100%" src="previews/isekaibardguild-499715.jpg" alt="Live2D風格的臉部動畫測試"></a><br>
+<b>Live2D風格的臉部動畫測試</b><br>
+<sub><a href="https://x.com/IsekaiBardGuild/status/2133392990991499715">@IsekaiBardGuild</a> · 0:09</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/danwahlin-710344.mp4"><img width="100%" src="previews/danwahlin-710344.jpg" alt="Astra 和 GitHub Copilot 實驗"></a><br>
+<b>Astra 和 GitHub Copilot 實驗</b><br>
+<sub><a href="https://x.com/DanWahlin/status/2133406782525710344">@DanWahlin</a> · 2:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/theordinarysasa-171743.mp4"><img width="100%" src="previews/theordinarysasa-171743.jpg" alt="送星星的女孩"></a><br>
+<b>送星星的女孩</b><br>
+<sub><a href="https://x.com/theordinarysasa/status/2133484434838171743">@theordinarysasa</a> · 0:46</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yun_hdy-817912.mp4"><img width="100%" src="previews/yun_hdy-817912.jpg" alt="Cozyclay 和 Kling 拍攝的 72 個動作鏡頭"></a><br>
+<b>Cozyclay 和 Kling 拍攝的 72 個動作鏡頭</b><br>
+<sub><a href="https://x.com/Yun_HDY/status/2133541561375817912">@Yun_HDY</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/FerdyFennec-880226.mp4"><img width="100%" src="previews/FerdyFennec-880226.jpg" alt="盔甲熊對戰巨蟹的 SVG 動畫"></a><br>
 <b>盔甲熊對戰巨蟹的 SVG 動畫</b><br>
 <sub><a href="https://x.com/FerdyFennec/status/2131726006792880226">@FerdyFennec</a> · 1:10 · <a href="prompts/FerdyFennec-880226.md">提示詞原文</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-692590.mp4"><img width="100%" src="previews/ai_animer-692590.jpg" alt="風格化動畫中的網球衝擊幀"></a><br>
+<b>風格化動畫中的網球衝擊幀</b><br>
+<sub><a href="https://x.com/ai_animer/status/2133202057607692590">@ai_animer</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/musitsune-740500.mp4"><img width="100%" src="previews/musitsune-740500.jpg" alt="火車窗外的忍者"></a><br>
+<b>火車窗外的忍者</b><br>
+<sub><a href="https://x.com/musitsune/status/2133200488585740500">@musitsune</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wholeye22302-442629.mp4"><img width="100%" src="previews/wholeye22302-442629.jpg" alt="完成 OCR 挑戰"></a><br>
+<b>完成 OCR 挑戰</b><br>
+<sub><a href="https://x.com/WholeYe22302/status/2133502472526442629">@WholeYe22302</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikasumi_works-461050.mp4"><img width="100%" src="previews/ikasumi_works-461050.jpg" alt="旅行照變成閾限空間"></a><br>
 <b>旅行照變成閾限空間</b><br>
 <sub><a href="https://x.com/ikasumi_works/status/2131913706485461050">@ikasumi_works</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noclipepe-188082.mp4"><img width="100%" src="previews/noclipepe-188082.jpg" alt="Astra 與 Fable 自製預告片"></a><br>
 <b>Astra 與 Fable 自製預告片</b><br>
 <sub><a href="https://x.com/noclipepe/status/2131729088335188082">@noclipepe</a> · 0:30 · <a href="prompts/noclipepe-188082.md">作者轉述</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_oneroom-903448.mp4"><img width="100%" src="previews/studio_oneroom-903448.jpg" alt="Kling 4.5 軍事短片"></a><br>
+<b>Kling 4.5 軍事短片</b><br>
+<sub><a href="https://x.com/studio_oneroom/status/2133236136046903448">@studio_oneroom</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_oneroom-094894.mp4"><img width="100%" src="previews/studio_oneroom-094894.jpg" alt="使用 Kling 4.5 進行視覺風格實驗"></a><br>
+<b>使用 Kling 4.5 進行視覺風格實驗</b><br>
+<sub><a href="https://x.com/studio_oneroom/status/2133241319288094894">@studio_oneroom</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shields_pikes-170508.mp4"><img width="100%" src="previews/shields_pikes-170508.jpg" alt="一部 20 世紀 80 年代校園愛情動畫"></a><br>
+<b>一部 20 世紀 80 年代校園愛情動畫</b><br>
+<sub><a href="https://x.com/shields_pikes/status/2133524632259170508">@shields_pikes</a> · 1:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wholeye22302-409855.mp4"><img width="100%" src="previews/wholeye22302-409855.jpg" alt="馬斯克與奧特曼的 Kling 對決"></a><br>
+<b>馬斯克與奧特曼的 Kling 對決</b><br>
+<sub><a href="https://x.com/WholeYe22302/status/2133532680654409855">@WholeYe22302</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/musitsune-341149.mp4"><img width="100%" src="previews/musitsune-341149.jpg" alt="留在白線上或掉入熔岩中"></a><br>
+<b>留在白線上或掉入熔岩中</b><br>
+<sub><a href="https://x.com/musitsune/status/2133208024781341149">@musitsune</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tonychang430-395638.mp4"><img width="100%" src="previews/tonychang430-395638.jpg" alt="穿越太空的輕鬆音樂之旅"></a><br>
+<b>穿越太空的輕鬆音樂之旅</b><br>
+<sub><a href="https://x.com/tonychang430/status/2133309273589395638">@tonychang430</a> · 0:35</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/idachi_desu-869258.mp4"><img width="100%" src="previews/idachi_desu-869258.jpg" alt="鼬粉絲視頻"></a><br>
+<b>鼬粉絲視頻</b><br>
+<sub><a href="https://x.com/idachi_desu/status/2133421940081869258">@idachi_desu</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dilemma017-015946.mp4"><img width="100%" src="previews/dilemma017-015946.jpg" alt="由沙粒組裝而成的建築"></a><br>
+<b>由沙粒組裝而成的建築</b><br>
+<sub><a href="https://x.com/dilemma017/status/2133513679304015946">@dilemma017</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whisperbk-066289.mp4"><img width="100%" src="previews/whisperbk-066289.jpg" alt="六個 Astra 智能體模擬 SpaceX 火箭發射"></a><br>
+<b>六個 Astra 智能體模擬 SpaceX 火箭發射</b><br>
+<sub><a href="https://x.com/WhisperBK/status/2133377985030066289">@WhisperBK</a> · 0:39</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/heyabhishek-474415.mp4"><img width="100%" src="previews/heyabhishek-474415.jpg" alt="Kling 的五分鐘工作流程"></a><br>
+<b>Kling 的五分鐘工作流程</b><br>
+<sub><a href="https://x.com/HeyAbhishek/status/2133536970647474415">@HeyAbhishek</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wholeye22302-973291.mp4"><img width="100%" src="previews/wholeye22302-973291.jpg" alt="一根火柴對戰持刀人群"></a><br>
+<b>一根火柴對戰持刀人群</b><br>
+<sub><a href="https://x.com/WholeYe22302/status/2133540211409973291">@WholeYe22302</a> · 0:44</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kureakurea01-532740.mp4"><img width="100%" src="previews/kureakurea01-532740.jpg" alt="猛禽飛行動畫"></a><br>
+<b>猛禽飛行動畫</b><br>
+<sub><a href="https://x.com/kureakurea01/status/2133548890041532740">@kureakurea01</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hinoki_kai_-572360.mp4"><img width="100%" src="previews/hinoki_kai_-572360.jpg" alt="建築師考試教學動畫"></a><br>
 <b>建築師考試教學動畫</b><br>
 <sub><a href="https://x.com/hinoki_kai_/status/2131657021833572360">@hinoki_kai_</a> · 1:06</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Layton_Gott-626372.mp4"><img width="100%" src="previews/Layton_Gott-626372.jpg" alt="開放權重 AI 的 30 秒短片"></a><br>
 <b>開放權重 AI 的 30 秒短片</b><br>
 <sub><a href="https://x.com/Layton_Gott/status/2131954650966626372">@Layton_Gott</a> · 0:30 · <a href="prompts/Layton_Gott-626372.md">作者轉述</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/oden_ai_ai-511516.mp4"><img width="100%" src="previews/oden_ai_ai-511516.jpg" alt="迪斯可舞廳的復古火柴盒動物"></a><br>
+<b>迪斯可舞廳的復古火柴盒動物</b><br>
+<sub><a href="https://x.com/oden_ai_ai/status/2133196698071511516">@oden_ai_ai</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yarakashiyama_-970579.mp4"><img width="100%" src="previews/yarakashiyama_-970579.jpg" alt="快速的手部動作和緩慢的懸浮"></a><br>
+<b>快速的手部動作和緩慢的懸浮</b><br>
+<sub><a href="https://x.com/yarakashiyama_/status/2133203763485970579">@yarakashiyama_</a> · 0:45</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/endrewbiz-650056.mp4"><img width="100%" src="previews/endrewbiz-650056.jpg" alt="20 分鐘動畫解說實驗"></a><br>
+<b>20 分鐘動畫解說實驗</b><br>
+<sub><a href="https://x.com/EndrewBiz/status/2133291071526650056">@EndrewBiz</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/soehaghighi-212487.mp4"><img width="100%" src="previews/soehaghighi-212487.jpg" alt="七小時重建木葉村"></a><br>
+<b>七小時重建木葉村</b><br>
+<sub><a href="https://x.com/SoeHaghighi/status/2133555473018212487">@SoeHaghighi</a> · 1:00</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/DrNassiriAfshar-063031.mp4"><img width="100%" src="previews/DrNassiriAfshar-063031.jpg" alt="心肌梗塞醫學動畫"></a><br>
 <b>心肌梗塞醫學動畫</b><br>
 <sub><a href="https://x.com/DrNassiriAfshar/status/2131913666778063031">@DrNassiriAfshar</a> · 0:31</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_japan_muse-004449.mp4"><img width="100%" src="previews/ai_japan_muse-004449.jpg" alt="一隻白貓來到女僕咖啡廳"></a><br>
+<b>一隻白貓來到女僕咖啡廳</b><br>
+<sub><a href="https://x.com/ai_japan_muse/status/2133225029618004449">@ai_japan_muse</a> · 0:44</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_japan_muse-476832.mp4"><img width="100%" src="previews/ai_japan_muse-476832.jpg" alt="日本三位偶像演唱會"></a><br>
+<b>日本三位偶像演唱會</b><br>
+<sub><a href="https://x.com/ai_japan_muse/status/2133239710554476832">@ai_japan_muse</a> · 0:44</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/maoku-443029.mp4"><img width="100%" src="previews/maoku-443029.jpg" alt="動畫表情：Astra vs QuadLoom"></a><br>
+<b>動畫表情：Astra vs QuadLoom</b><br>
+<sub><a href="https://x.com/Maoku/status/2133332469596443029">@Maoku</a> · 0:29</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/abyssalld-164530.mp4"><img width="100%" src="previews/abyssalld-164530.jpg" alt="受《異塵餘生》啟發的餐廳和加油站"></a><br>
+<b>受《異塵餘生》啟發的餐廳和加油站</b><br>
+<sub><a href="https://x.com/abyssallD/status/2133365287907164530">@abyssallD</a> · 0:35</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shreyanshsing23-233567.mp4"><img width="100%" src="previews/shreyanshsing23-233567.jpg" alt="一句提示詞生成短片"></a><br>
+<b>一句提示詞生成短片</b><br>
+<sub><a href="https://x.com/ShreyanshSing23/status/2133419420068233567">@ShreyanshSing23</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/error403k-425715.mp4"><img width="100%" src="previews/error403k-425715.jpg" alt="Framer 範本展示"></a><br>
+<b>Framer 範本展示</b><br>
+<sub><a href="https://x.com/Error403k/status/2133459705473425715">@Error403k</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yarakashiyama_-582851.mp4"><img width="100%" src="previews/yarakashiyama_-582851.jpg" alt="煙火製造者的女兒和夜食者"></a><br>
+<b>煙火製造者的女兒和夜食者</b><br>
+<sub><a href="https://x.com/yarakashiyama_/status/2133213054263582851">@yarakashiyama_</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/artoid_xyz-684820.mp4"><img width="100%" src="previews/artoid_xyz-684820.jpg" alt="永恆綻放"></a><br>
+<b>永恆綻放</b><br>
+<sub><a href="https://x.com/Artoid_XYZ/status/2133215217450684820">@Artoid_XYZ</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hiroumi-078304.mp4"><img width="100%" src="previews/hiroumi-078304.jpg" alt="與 Astra 一起探索里斯本"></a><br>
+<b>與 Astra 一起探索里斯本</b><br>
+<sub><a href="https://x.com/hiroumi/status/2133234289429078304">@hiroumi</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shooogooo-638133.mp4"><img width="100%" src="previews/shooogooo-638133.jpg" alt="來自公共解剖數據的動畫"></a><br>
+<b>來自公共解剖數據的動畫</b><br>
+<sub><a href="https://x.com/shooogooo/status/2133318165115638133">@shooogooo</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/abhay8769-068381.mp4"><img width="100%" src="previews/abhay8769-068381.jpg" alt="魯夫VS埼玉動漫大戰"></a><br>
+<b>魯夫VS埼玉動漫大戰</b><br>
+<sub><a href="https://x.com/abhay8769/status/2133413277158068381">@abhay8769</a> · 0:44</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ayo_marv2-969859.mp4"><img width="100%" src="previews/ayo_marv2-969859.jpg" alt="用程式碼和 Picsart 製作的短片"></a><br>
+<b>用程式碼和 Picsart 製作的短片</b><br>
+<sub><a href="https://x.com/Ayo_marv2/status/2133437625922969859">@Ayo_marv2</a> · 1:17</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goaimode-344736.mp4"><img width="100%" src="previews/goaimode-344736.jpg" alt="一分鐘 Astra 宣傳片"></a><br>
 <b>一分鐘 Astra 宣傳片</b><br>
 <sub><a href="https://x.com/goaimode/status/2131492420529344736">@goaimode</a> · 1:00 · <a href="prompts/goaimode-344736.md">提示詞原文</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_oneroom-384613.mp4"><img width="100%" src="previews/studio_oneroom-384613.jpg" alt="使用 Kling 4.5 探索視覺風格"></a><br>
+<b>使用 Kling 4.5 探索視覺風格</b><br>
+<sub><a href="https://x.com/studio_oneroom/status/2133195170099384613">@studio_oneroom</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/artoid_xyz-994945.mp4"><img width="100%" src="previews/artoid_xyz-994945.jpg" alt="夏天的使者：綠色的風"></a><br>
+<b>夏天的使者：綠色的風</b><br>
+<sub><a href="https://x.com/Artoid_XYZ/status/2133206609295994945">@Artoid_XYZ</a> · 0:48</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yarakashiyama_-794008.mp4"><img width="100%" src="previews/yarakashiyama_-794008.jpg" alt="三個鼓手爭奪一套鼓"></a><br>
+<b>三個鼓手爭奪一套鼓</b><br>
+<sub><a href="https://x.com/yarakashiyama_/status/2133209272414794008">@yarakashiyama_</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dilemma017-522514.mp4"><img width="100%" src="previews/dilemma017-522514.jpg" alt="玻璃鳥的集合"></a><br>
+<b>玻璃鳥的集合</b><br>
+<sub><a href="https://x.com/dilemma017/status/2133385038951522514">@dilemma017</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kemityoung-108365.mp4"><img width="100%" src="previews/kemityoung-108365.jpg" alt="虛擬工作室拍攝的一級方程式電影"></a><br>
+<b>虛擬工作室拍攝的一級方程式電影</b><br>
+<sub><a href="https://x.com/kemityoung/status/2133516043759108365">@kemityoung</a> · 0:17</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/seirahisada-241863.mp4"><img width="100%" src="previews/seirahisada-241863.jpg" alt="用程式碼讓靜態圖片動起來"></a><br>
 <b>用程式碼讓靜態圖片動起來</b><br>
 <sub><a href="https://x.com/SeiraHisada/status/2131556421909241863">@SeiraHisada</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dansanburu-812087.mp4"><img width="100%" src="previews/dansanburu-812087.jpg" alt="自製 Python 引擎的角色動畫"></a><br>
 <b>自製 Python 引擎的角色動畫</b><br>
@@ -299,13 +678,98 @@
 <b>Nock 即時 3D 噴射引擎解說</b><br>
 <sub><a href="https://x.com/v3code_editor/status/2131492649001500847">@v3code_editor</a> · 1:07 · <a href="prompts/v3code_editor-500847.md">作者轉述</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yarakashiyama_-093810.mp4"><img width="100%" src="previews/yarakashiyama_-093810.jpg" alt="銀色指南：數千條魚組成的魚群"></a><br>
+<b>銀色指南：數千條魚組成的魚群</b><br>
+<sub><a href="https://x.com/yarakashiyama_/status/2133192671418093810">@yarakashiyama_</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/koban_note-549237.mp4"><img width="100%" src="previews/koban_note-549237.jpg" alt="與 Kling 4.5 的角色對戰"></a><br>
+<b>與 Kling 4.5 的角色對戰</b><br>
+<sub><a href="https://x.com/koban_note/status/2133382498432549237">@koban_note</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aiwuyi2-240654.mp4"><img width="100%" src="previews/aiwuyi2-240654.jpg" alt="用弧線講述一個地方的故事"></a><br>
+<b>用弧線講述一個地方的故事</b><br>
+<sub><a href="https://x.com/aiwuyi2/status/2133399357563240654">@aiwuyi2</a> · 0:25</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/bilalgreyrat-966228.mp4"><img width="100%" src="previews/bilalgreyrat-966228.jpg" alt="重建唐代大殿"></a><br>
+<b>重建唐代大殿</b><br>
+<sub><a href="https://x.com/BilalGreyrat/status/2133460340645966228">@BilalGreyrat</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/cesiqoochloe-867746.mp4"><img width="100%" src="previews/cesiqoochloe-867746.jpg" alt="程式碼中的彈跳球動畫"></a><br>
+<b>程式碼中的彈跳球動畫</b><br>
+<sub><a href="https://x.com/cesiqoochloe/status/2133514331962867746">@cesiqoochloe</a> · 0:51</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/isekaibardguild-096548.mp4"><img width="100%" src="previews/isekaibardguild-096548.jpg" alt="Live2D 測試 3：重複使用角色工作流程"></a><br>
+<b>Live2D 測試 3：重複使用角色工作流程</b><br>
+<sub><a href="https://x.com/IsekaiBardGuild/status/2133555989031096548">@IsekaiBardGuild</a> · 0:14</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kem_type_sigma-017265.mp4"><img width="100%" src="previews/kem_type_sigma-017265.jpg" alt="Python 繪製三十秒動畫"></a><br>
 <b>Python 繪製三十秒動畫</b><br>
 <sub><a href="https://x.com/kem_type_sigma/status/2131597630577017265">@kem_type_sigma</a> · 0:30</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aicuteneko-835200.mp4"><img width="100%" src="previews/aicuteneko-835200.jpg" alt="珍珠奶茶大戰：五集動畫"></a><br>
+<b>珍珠奶茶大戰：五集動畫</b><br>
+<sub><a href="https://x.com/AIcuteneko/status/2133196972844835200">@AIcuteneko</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/magannova222-486797.mp4"><img width="100%" src="previews/magannova222-486797.jpg" alt="Moonwatch II：避免目光接觸"></a><br>
+<b>Moonwatch II：避免目光接觸</b><br>
+<sub><a href="https://x.com/MaganNOVA222/status/2133213647497486797">@MaganNOVA222</a> · 0:14</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/missi_cha16-093134.mp4"><img width="100%" src="previews/missi_cha16-093134.jpg" alt="兩周手工作品與 Astra 的對比"></a><br>
+<b>兩周手工作品與 Astra 的對比</b><br>
+<sub><a href="https://x.com/missi_cha16/status/2133285380418093134">@missi_cha16</a> · 0:11</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ufzdinvestments-135625.mp4"><img width="100%" src="previews/ufzdinvestments-135625.jpg" alt="探索 250 多個環境"></a><br>
+<b>探索 250 多個環境</b><br>
+<sub><a href="https://x.com/UFZDinvestments/status/2133305954993135625">@UFZDinvestments</a> · 1:57</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sattan_2024-010549.mp4"><img width="100%" src="previews/sattan_2024-010549.jpg" alt="視錯覺中的兩隻蝴蝶"></a><br>
+<b>視錯覺中的兩隻蝴蝶</b><br>
+<sub><a href="https://x.com/sattan_2024/status/2133361511079010549">@sattan_2024</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gaogao_1192-055329.mp4"><img width="100%" src="previews/gaogao_1192-055329.jpg" alt="Etoile：滿月下的芭蕾舞者"></a><br>
+<b>Etoile：滿月下的芭蕾舞者</b><br>
+<sub><a href="https://x.com/gaogao_1192/status/2133393044754055329">@gaogao_1192</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/03dresito-527837.mp4"><img width="100%" src="previews/03dresito-527837.jpg" alt="比較動畫品質和效能"></a><br>
+<b>比較動畫品質和效能</b><br>
+<sub><a href="https://x.com/03dresito/status/2133456229804527837">@03dresito</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/03dresito-344668.mp4"><img width="100%" src="previews/03dresito-344668.jpg" alt="變形金剛高速公路追逐實驗"></a><br>
+<b>變形金剛高速公路追逐實驗</b><br>
+<sub><a href="https://x.com/03dresito/status/2133498699548344668">@03dresito</a> · 0:25</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/offxaii-947599.mp4"><img width="100%" src="previews/offxaii-947599.jpg" alt="重現披頭士的《Help》"></a><br>
+<b>重現披頭士的《Help》</b><br>
+<sub><a href="https://x.com/offxaii/status/2133549196250947599">@offxaii</a> · 1:20</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vel_vega_os-442470.mp4"><img width="100%" src="previews/vel_vega_os-442470.jpg" alt="F1 尾流效應 3D 解說"></a><br>
 <b>F1 尾流效應 3D 解說</b><br>
@@ -316,17 +780,216 @@
 <b>七萬個光粒子與原創配樂</b><br>
 <sub><a href="https://x.com/kamatani19557/status/2131540613778813267">@kamatani19557</a> · 0:12 · <a href="prompts/kamatani19557-813267.md">提示詞原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/is_r05-295902.mp4"><img width="100%" src="previews/is_r05-295902.jpg" alt="人類會喜歡的東西"></a><br>
 <b>人類會喜歡的東西</b><br>
 <sub><a href="https://x.com/is_r05/status/2131518645780295902">@is_r05</a> · 0:26 · <a href="prompts/is_r05-295902.md">作者轉述</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/guskyve-217549.mp4"><img width="100%" src="previews/guskyve-217549.jpg" alt="不用外部服務製作樂隊介紹短片"></a><br>
+<b>不用外部服務製作樂隊介紹短片</b><br>
+<sub><a href="https://x.com/guskyve/status/2133188128106217549">@guskyve</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aicuteneko-488790.mp4"><img width="100%" src="previews/aicuteneko-488790.jpg" alt="最後三秒的影子表演"></a><br>
+<b>最後三秒的影子表演</b><br>
+<sub><a href="https://x.com/AIcuteneko/status/2133196716002488790">@AIcuteneko</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aicuteneko-227576.mp4"><img width="100%" src="previews/aicuteneko-227576.jpg" alt="第 18 秒的眼神變化"></a><br>
+<b>第 18 秒的眼神變化</b><br>
+<sub><a href="https://x.com/AIcuteneko/status/2133197119079227576">@AIcuteneko</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aicuteneko-275828.mp4"><img width="100%" src="previews/aicuteneko-275828.jpg" alt="第三拍：第三集"></a><br>
+<b>第三拍：第三集</b><br>
+<sub><a href="https://x.com/AIcuteneko/status/2133197298700275828">@AIcuteneko</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aicuteneko-334595.mp4"><img width="100%" src="previews/aicuteneko-334595.jpg" alt="第三拍：第4集"></a><br>
+<b>第三拍：第4集</b><br>
+<sub><a href="https://x.com/AIcuteneko/status/2133197409610334595">@AIcuteneko</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aicuteneko-057275.mp4"><img width="100%" src="previews/aicuteneko-057275.jpg" alt="五集動畫的最後一秒"></a><br>
+<b>五集動畫的最後一秒</b><br>
+<sub><a href="https://x.com/AIcuteneko/status/2133197509896057275">@AIcuteneko</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pinkick-023028.mp4"><img width="100%" src="previews/pinkick-023028.jpg" alt="天津四浪漫史：第一集"></a><br>
+<b>天津四浪漫史：第一集</b><br>
+<sub><a href="https://x.com/pinkick/status/2133214357891023028">@pinkick</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kujo_toru-139645.mp4"><img width="100%" src="previews/kujo_toru-139645.jpg" alt="商店場景中的環境聲音與深度"></a><br>
+<b>商店場景中的環境聲音與深度</b><br>
+<sub><a href="https://x.com/Kujo_Toru/status/2133230088519139645">@Kujo_Toru</a> · 2:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/walkspaul999-076520.mp4"><img width="100%" src="previews/walkspaul999-076520.jpg" alt="三條提示詞製作 Revolut 動效"></a><br>
+<b>三條提示詞製作 Revolut 動效</b><br>
+<sub><a href="https://x.com/walkspaul999/status/2133287242307076520">@walkspaul999</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rocky80748190-955537.mp4"><img width="100%" src="previews/rocky80748190-955537.jpg" alt="Astra 遇上 GTA 6"></a><br>
+<b>Astra 遇上 GTA 6</b><br>
+<sub><a href="https://x.com/Rocky80748190/status/2133304248112955537">@Rocky80748190</a> · 0:29</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/farisbrni-917034.mp4"><img width="100%" src="previews/farisbrni-917034.jpg" alt="1500年飛越墨西哥城"></a><br>
+<b>1500年飛越墨西哥城</b><br>
+<sub><a href="https://x.com/FarisBrni/status/2133306118067917034">@FarisBrni</a> · 0:34</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lexcoull-730446.mp4"><img width="100%" src="previews/lexcoull-730446.jpg" alt="倫敦 Jubilee 線的全部 27 個車站"></a><br>
+<b>倫敦 Jubilee 線的全部 27 個車站</b><br>
+<sub><a href="https://x.com/LexCoull/status/2133318235084730446">@LexCoull</a> · 0:42</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/weirdmachinelab-218011.mp4"><img width="100%" src="previews/weirdmachinelab-218011.jpg" alt="《我的世界》中的解魔術方塊機器人"></a><br>
+<b>《我的世界》中的解魔術方塊機器人</b><br>
+<sub><a href="https://x.com/WeirdMachineLab/status/2133323456561218011">@WeirdMachineLab</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/okachinjr-307505.mp4"><img width="100%" src="previews/okachinjr-307505.jpg" alt="具有相同流動的水運動錯覺"></a><br>
+<b>具有相同流動的水運動錯覺</b><br>
+<sub><a href="https://x.com/okachinJr/status/2133328596039307505">@okachinJr</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/amart_tech-070726.mp4"><img width="100%" src="previews/amart_tech-070726.jpg" alt="手機上錄製的音樂"></a><br>
+<b>手機上錄製的音樂</b><br>
+<sub><a href="https://x.com/amart_tech/status/2133346845204070726">@amart_tech</a> · 2:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/xichoyng1-252508.mp4"><img width="100%" src="previews/xichoyng1-252508.jpg" alt="Don Toliver 黑膠唱片可視化"></a><br>
+<b>Don Toliver 黑膠唱片可視化</b><br>
+<sub><a href="https://x.com/xichoyng1/status/2133348751683252508">@xichoyng1</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/chrisjdimarco-465028.mp4"><img width="100%" src="previews/chrisjdimarco-465028.jpg" alt="巴斯特基頓的房子倒塌特技"></a><br>
+<b>巴斯特基頓的房子倒塌特技</b><br>
+<sub><a href="https://x.com/chrisjdimarco/status/2133392070190465028">@chrisjdimarco</a> · 0:05</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/minijoe-388457.mp4"><img width="100%" src="previews/minijoe-388457.jpg" alt="一隻能記住人的虛擬貓"></a><br>
+<b>一隻能記住人的虛擬貓</b><br>
+<sub><a href="https://x.com/minijoe/status/2133398147934388457">@minijoe</a> · 0:50</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mezon_ittetsu-121510.mp4"><img width="100%" src="previews/mezon_ittetsu-121510.jpg" alt="機器人格鬥遊戲原型"></a><br>
+<b>機器人格鬥遊戲原型</b><br>
+<sub><a href="https://x.com/mezon_ittetsu/status/2133405041923121510">@mezon_ittetsu</a> · 0:43</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/blisskgh1om-358720.mp4"><img width="100%" src="previews/blisskgh1om-358720.jpg" alt="珠穆朗瑪峰的地質歷史"></a><br>
+<b>珠穆朗瑪峰的地質歷史</b><br>
+<sub><a href="https://x.com/Blisskgh1om/status/2133414257291358720">@Blisskgh1om</a> · 1:12</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wentaopeng1-422810.mp4"><img width="100%" src="previews/wentaopeng1-422810.jpg" alt="為雨天街道增添色彩"></a><br>
+<b>為雨天街道增添色彩</b><br>
+<sub><a href="https://x.com/WenTaoPeng1/status/2133427202125422810">@WenTaoPeng1</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/reapi_api-152842.mp4"><img width="100%" src="previews/reapi_api-152842.jpg" alt="一場黏土動畫戰鬥一次完成"></a><br>
+<b>一場黏土動畫戰鬥一次完成</b><br>
+<sub><a href="https://x.com/reapi_api/status/2133431351714152842">@reapi_api</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/liukun488669876-656912.mp4"><img width="100%" src="previews/liukun488669876-656912.jpg" alt="一隻鵜鶘騎車去大海"></a><br>
+<b>一隻鵜鶘騎車去大海</b><br>
+<sub><a href="https://x.com/liukun488669876/status/2133431500691656912">@liukun488669876</a> · 0:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tim_nlfr-395753.mp4"><img width="100%" src="previews/tim_nlfr-395753.jpg" alt="Claude Opus 5.6 發佈片頭"></a><br>
+<b>Claude Opus 5.6 發佈片頭</b><br>
+<sub><a href="https://x.com/Tim_nlfr/status/2133448505276395753">@Tim_nlfr</a> · 0:21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/parinyar_tae-016096.mp4"><img width="100%" src="previews/parinyar_tae-016096.jpg" alt="一顆跳動的心臟有 13,000 個活躍的血細胞"></a><br>
+<b>一顆跳動的心臟有 13,000 個活躍的血細胞</b><br>
+<sub><a href="https://x.com/parinyar_tae/status/2133456155855016096">@parinyar_tae</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hyperboleon-068765.mp4"><img width="100%" src="previews/hyperboleon-068765.jpg" alt="受《尼爾機械紀元》啟發的微型博物館"></a><br>
+<b>受《尼爾機械紀元》啟發的微型博物館</b><br>
+<sub><a href="https://x.com/hyperboleon/status/2133468872087068765">@hyperboleon</a> · 1:04</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/x2abhishek-670724.mp4"><img width="100%" src="previews/x2abhishek-670724.jpg" alt="棱鏡衝刺：餘輝"></a><br>
+<b>棱鏡衝刺：餘輝</b><br>
+<sub><a href="https://x.com/x2abhishek/status/2133494023071670724">@x2abhishek</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/everyhalfapp-100023.mp4"><img width="100%" src="previews/everyhalfapp-100023.jpg" alt="探索一個古老的星球"></a><br>
+<b>探索一個古老的星球</b><br>
+<sub><a href="https://x.com/EveryHalfApp/status/2133494851283100023">@EveryHalfApp</a> · 1:23</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yfordaily-766859.mp4"><img width="100%" src="previews/yfordaily-766859.jpg" alt="一部關於成都的電影"></a><br>
+<b>一部關於成都的電影</b><br>
+<sub><a href="https://x.com/YforDaily/status/2133496623942766859">@YforDaily</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xdasa-045885.mp4"><img width="100%" src="previews/0xdasa-045885.jpg" alt="Supercell：互動式龍捲風沙盒"></a><br>
+<b>Supercell：互動式龍捲風沙盒</b><br>
+<sub><a href="https://x.com/0xDasa/status/2133514150257045885">@0xDasa</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aitechtrend-810601.mp4"><img width="100%" src="previews/aitechtrend-810601.jpg" alt="一部關於人性的短片"></a><br>
+<b>一部關於人性的短片</b><br>
+<sub><a href="https://x.com/aitechtrend/status/2133525117619810601">@aitechtrend</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mustafaergisi-628659.mp4"><img width="100%" src="previews/mustafaergisi-628659.jpg" alt="識別健身動作的 AI 私教"></a><br>
+<b>識別健身動作的 AI 私教</b><br>
+<sub><a href="https://x.com/mustafaergisi/status/2133555866351628659">@mustafaergisi</a> · 1:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/abu_saalim1-272919.mp4"><img width="100%" src="previews/abu_saalim1-272919.jpg" alt="Gemini 發佈短片"></a><br>
+<b>Gemini 發佈短片</b><br>
+<sub><a href="https://x.com/abu_saalim1/status/2133556113333272919">@abu_saalim1</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aihousescom-336253.mp4"><img width="100%" src="previews/aihousescom-336253.jpg" alt="從平面圖到虛擬遊覽"></a><br>
+<b>從平面圖到虛擬遊覽</b><br>
+<sub><a href="https://x.com/aihousescom/status/2133557531356336253">@aihousescom</a> · 3:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/saanu_ai-702710.mp4"><img width="100%" src="previews/saanu_ai-702710.jpg" alt="暫停時消失的運動錯覺"></a><br>
+<b>暫停時消失的運動錯覺</b><br>
+<sub><a href="https://x.com/Saanu_ai/status/2133557697433702710">@Saanu_ai</a> · 0:14</sub>
 </td>
 </tr>
 </table>
 
 <a id="3d"></a>
 
-## 3D 場景 (97)
+## 3D 場景 (189)
 
 <table>
 <tr>
@@ -336,22 +999,34 @@
 <sub><a href="https://x.com/sharifshameem/status/2131470229683548483">@sharifshameem</a> · 1:00 · <a href="prompts/sharifshameem-548483.md">作者轉述</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/benjedwards-486587.mp4"><img width="100%" src="previews/benjedwards-486587.jpg" alt="Codex 中的創意編碼實驗"></a><br>
+<b>Codex 中的創意編碼實驗</b><br>
+<sub><a href="https://x.com/benjedwards/status/2133306912720486587">@benjedwards</a> · 1:44</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dimillian-121921.mp4"><img width="100%" src="previews/dimillian-121921.jpg" alt="用 Blender 重建倫敦水晶宮"></a><br>
 <b>用 Blender 重建倫敦水晶宮</b><br>
 <sub><a href="https://x.com/Dimillian/status/2131468152685121921">@Dimillian</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jaydendavisnc-618921.mp4"><img width="100%" src="previews/jaydendavisnc-618921.jpg" alt="從零建立 PS5 的 3D 模型"></a><br>
 <b>從零建立 PS5 的 3D 模型</b><br>
 <sub><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">@JaydenDavisNC</a> · 1:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-844483.mp4"><img width="100%" src="previews/hajimetwi3-844483.jpg" alt="從插畫製作 VRM 虛擬角色"></a><br>
 <b>從插畫製作 VRM 虛擬角色</b><br>
 <sub><a href="https://x.com/hajimetwi3/status/2131531270819844483">@hajimetwi3</a> · 0:25 · <a href="prompts/hajimetwi3-844483.md">僅後續指令</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/eliott__mogenet-043980.mp4"><img width="100%" src="previews/eliott__mogenet-043980.jpg" alt="導演電影跟蹤鏡頭"></a><br>
+<b>導演電影跟蹤鏡頭</b><br>
+<sub><a href="https://x.com/eliott__mogenet/status/2133290569510043980">@eliott__mogenet</a> · 0:36</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dkundel-684464.mp4"><img width="100%" src="previews/dkundel-684464.jpg" alt="自製算圖引擎呈現夕陽下的森林行車"></a><br>
 <b>自製算圖引擎呈現夕陽下的森林行車</b><br>
@@ -361,6 +1036,11 @@
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0chob-712981.mp4"><img width="100%" src="previews/0chob-712981.jpg" alt="聖誕夜紅色超跑與 Opus 5.6 比較"></a><br>
 <b>聖誕夜紅色超跑與 Opus 5.6 比較</b><br>
 <sub><a href="https://x.com/0chob/status/2130723847787712981">@0chob</a> · 0:20 · <a href="prompts/0chob-712981.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/miso_bits-016056.mp4"><img width="100%" src="previews/miso_bits-016056.jpg" alt="澀谷對決：五條悟 vs 成振宇"></a><br>
+<b>澀谷對決：五條悟 vs 成振宇</b><br>
+<sub><a href="https://x.com/miso_bits/status/2133479018213016056">@miso_bits</a> · 0:45 · <a href="prompts/miso_bits-016056.md">部分提示詞</a></sub>
 </td>
 </tr>
 <tr>
@@ -433,6 +1113,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dimillian-516190.mp4"><img width="100%" src="previews/dimillian-516190.jpg" alt="Afterlight：WebGPU 中的購物中心"></a><br>
+<b>Afterlight：WebGPU 中的購物中心</b><br>
+<sub><a href="https://x.com/Dimillian/status/2133449711801516190">@Dimillian</a> · 0:59</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sankakuten91256-455063.mp4"><img width="100%" src="previews/sankakuten91256-455063.jpg" alt="Blender 以 2,294 個物件打造日式小巷"></a><br>
 <b>Blender 以 2,294 個物件打造日式小巷</b><br>
 <sub><a href="https://x.com/sankakuten91256/status/2131972715242455063">@sankakuten91256</a> · 0:20</sub>
@@ -442,13 +1127,13 @@
 <b>用一張參考圖在 Blender 重建紅龍場景</b><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2132044261692698654">@Stefan_3D_AI</a> · 0:31</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-437277.mp4"><img width="100%" src="previews/envoldev-437277.jpg" alt="三款模型的 Wheel 雪景比較"></a><br>
 <b>三款模型的 Wheel 雪景比較</b><br>
 <sub><a href="https://x.com/EnvolDev/status/2132513253599437277">@EnvolDev</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-076718.mp4"><img width="100%" src="previews/higgsfield_ai-076718.jpg" alt="純程式碼模擬 3D 光照與反射"></a><br>
 <b>純程式碼模擬 3D 光照與反射</b><br>
@@ -459,13 +1144,13 @@
 <b>改寫提示詞打造誇張的 Three.js 場景</b><br>
 <sub><a href="https://x.com/norio/status/2132530014067609654">@norio</a> · 0:41</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-877584.mp4"><img width="100%" src="previews/rewind02-877584.jpg" alt="Blender 電影感算圖"></a><br>
 <b>Blender 電影感算圖</b><br>
 <sub><a href="https://x.com/rewind02/status/2131727221823877584">@rewind02</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nagi_aiwatch-060765.mp4"><img width="100%" src="previews/nagi_aiwatch-060765.jpg" alt="用 Blender Python 打造原創角色「菫」"></a><br>
 <b>用 Blender Python 打造原創角色「菫」</b><br>
@@ -476,13 +1161,13 @@
 <b>海邊小鎮與 Astra 6.2 的細節比較</b><br>
 <sub><a href="https://x.com/Intelligence_ai/status/2131484300965220860">@Intelligence_ai</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/IMAX_cinema-280497.mp4"><img width="100%" src="previews/IMAX_cinema-280497.jpg" alt="線上漫遊 IMAX 影廳"></a><br>
 <b>線上漫遊 IMAX 影廳</b><br>
 <sub><a href="https://x.com/IMAX_cinema/status/2131909783947280497">@IMAX_cinema</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_masaou-828499.mp4"><img width="100%" src="previews/ai_masaou-828499.jpg" alt="一次完成 Blender 3D 場景"></a><br>
 <b>一次完成 Blender 3D 場景</b><br>
@@ -493,13 +1178,13 @@
 <b>Three.js 與 WebGPU 繪製百萬根貓毛</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131971943192772865">@KanaWorks_AI</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/KanaWorks_AI-565228.mp4"><img width="100%" src="previews/KanaWorks_AI-565228.jpg" alt="Godot 水族館的鯨鯊與 1,455 條魚"></a><br>
 <b>Godot 水族館的鯨鯊與 1,455 條魚</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131960036964565228">@KanaWorks_AI</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SahilPanhotra-492583.mp4"><img width="100%" src="previews/SahilPanhotra-492583.jpg" alt="與 Gemini 比較第一人稱 3D 騎行"></a><br>
 <b>與 Gemini 比較第一人稱 3D 騎行</b><br>
@@ -510,13 +1195,13 @@
 <b>一道指令完成浦那古蹟導覽</b><br>
 <sub><a href="https://x.com/8ap/status/2132793093657407707">@8ap</a> · 1:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arata_fukoe-124089.mp4"><img width="100%" src="previews/arata_fukoe-124089.jpg" alt="在 Blender 編輯 18 台 GoPro 拍攝的 4DGS"></a><br>
 <b>在 Blender 編輯 18 台 GoPro 拍攝的 4DGS</b><br>
 <sub><a href="https://x.com/Arata_Fukoe/status/2132220663373124089">@Arata_Fukoe</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pichikyo-976205.mp4"><img width="100%" src="previews/pichikyo-976205.jpg" alt="VRChat 裡能餵鳥的山莊"></a><br>
 <b>VRChat 裡能餵鳥的山莊</b><br>
@@ -527,18 +1212,25 @@
 <b>武士田野對決與 Opus 5.5 比較</b><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2132317153068032435">@JamesMalsawm</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iryhacodex-824087.mp4"><img width="100%" src="previews/iryhacodex-824087.jpg" alt="海島與海底世界對比 Opus 5.6"></a><br>
 <b>海島與海底世界對比 Opus 5.6</b><br>
 <sub><a href="https://x.com/IryhaCodex/status/2132592582328824087">@IryhaCodex</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sarischerika-835980.mp4"><img width="100%" src="previews/sarischerika-835980.jpg" alt="動畫短片《天使們的蘋果恐慌》"></a><br>
 <b>動畫短片《天使們的蘋果恐慌》</b><br>
 <sub><a href="https://x.com/sarischerika/status/2132481893660835980">@sarischerika</a> · 0:40</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tsukuyomi2021-641258.mp4"><img width="100%" src="previews/tsukuyomi2021-641258.jpg" alt="星星歸來的那一夜：釋放一隻幼鯨"></a><br>
+<b>星星歸來的那一夜：釋放一隻幼鯨</b><br>
+<sub><a href="https://x.com/tsukuyomi2021/status/2133192924007641258">@tsukuyomi2021</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akakuma0219-828162.mp4"><img width="100%" src="previews/akakuma0219-828162.jpg" alt="插畫轉 Blender 3D 動畫"></a><br>
 <b>插畫轉 Blender 3D 動畫</b><br>
@@ -549,13 +1241,30 @@
 <b>三款模型製作火車過鐵橋</b><br>
 <sub><a href="https://x.com/EnvolDev/status/2132183269882105881">@EnvolDev</a> · 0:25</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/densemodel-379365.mp4"><img width="100%" src="previews/densemodel-379365.jpg" alt="建構逼真的 3D 環境"></a><br>
+<b>建構逼真的 3D 環境</b><br>
+<sub><a href="https://x.com/DenseModel/status/2133326226513379365">@DenseModel</a> · 0:08</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-716019.mp4"><img width="100%" src="previews/envoldev-716019.jpg" alt="Astra、Fable 與 Opus 對比：自由女神像"></a><br>
+<b>Astra、Fable 與 Opus 對比：自由女神像</b><br>
+<sub><a href="https://x.com/EnvolDev/status/2133298116027716019">@EnvolDev</a> · 0:25</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanaworks_ai-911120.mp4"><img width="100%" src="previews/kanaworks_ai-911120.jpg" alt="44 秒短片《新宿港、17 號車》"></a><br>
 <b>44 秒短片《新宿港、17 號車》</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2132651347631911120">@KanaWorks_AI</a> · 0:44</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sibucho_labo-355665.mp4"><img width="100%" src="previews/sibucho_labo-355665.jpg" alt="工具機變身機器人"></a><br>
+<b>工具機變身機器人</b><br>
+<sub><a href="https://x.com/sibucho_labo/status/2133326301897355665">@sibucho_labo</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mr_salio-588775.mp4"><img width="100%" src="previews/mr_salio-588775.jpg" alt="貓咪照片轉 3D 與 Opus 5.5 比較"></a><br>
 <b>貓咪照片轉 3D 與 Opus 5.5 比較</b><br>
@@ -566,30 +1275,47 @@
 <b>用 4D 高斯潑濺重建地鐵</b><br>
 <sub><a href="https://x.com/Arata_Fukoe/status/2133110698758807984">@Arata_Fukoe</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanaworks_ai-252534.mp4"><img width="100%" src="previews/kanaworks_ai-252534.jpg" alt="用 135 幀實拍重現貓咪踩奶"></a><br>
 <b>用 135 幀實拍重現貓咪踩奶</b><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2132079941500252534">@KanaWorks_AI</a> · 0:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yasuko_ragi-855250.mp4"><img width="100%" src="previews/yasuko_ragi-855250.jpg" alt="3D 說謊紙牌遊戲"></a><br>
+<b>3D 說謊紙牌遊戲</b><br>
+<sub><a href="https://x.com/Yasuko_Ragi/status/2133212265289855250">@Yasuko_Ragi</a> · 5:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/decentralpapi-521665.mp4"><img width="100%" src="previews/decentralpapi-521665.jpg" alt="Blender 中微妙的面部表情"></a><br>
+<b>Blender 中微妙的面部表情</b><br>
+<sub><a href="https://x.com/Decentralpapi/status/2133531645680521665">@Decentralpapi</a> · 0:12</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alina_aalx-406069.mp4"><img width="100%" src="previews/alina_aalx-406069.jpg" alt="參考圖變成 Three.js 互動世界"></a><br>
 <b>參考圖變成 Three.js 互動世界</b><br>
 <sub><a href="https://x.com/alina_aalx/status/2131513993315406069">@alina_aalx</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/VaibhavLab-975420.mp4"><img width="100%" src="previews/VaibhavLab-975420.jpg" alt="380 萬個三角面的 3D 短片"></a><br>
 <b>380 萬個三角面的 3D 短片</b><br>
 <sub><a href="https://x.com/VaibhavLab/status/2132090668444975420">@VaibhavLab</a> · 0:54</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pr0mptcat-505163.mp4"><img width="100%" src="previews/pr0mptcat-505163.jpg" alt="Astra 與 Opus 5.6 視覺效果比較"></a><br>
 <b>Astra 與 Opus 5.6 視覺效果比較</b><br>
 <sub><a href="https://x.com/pr0mptcat/status/2132058194914505163">@pr0mptcat</a> · 0:25</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/zasuko_michiksa-158332.mp4"><img width="100%" src="previews/zasuko_michiksa-158332.jpg" alt="僅使用 Astra 進行 3D 建模"></a><br>
+<b>僅使用 Astra 進行 3D 建模</b><br>
+<sub><a href="https://x.com/zasuko_michiksa/status/2133227824572158332">@zasuko_michiksa</a> · 0:49</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yumu19-361226.mp4"><img width="100%" src="previews/yumu19-361226.jpg" alt="北海道 ES CON FIELD 球場 3D 影片"></a><br>
 <b>北海道 ES CON FIELD 球場 3D 影片</b><br>
@@ -599,6 +1325,11 @@
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sushinftart-273989.mp4"><img width="100%" src="previews/sushinftart-273989.jpg" alt="Astra 將振袖角色製成 3D VRM 虛擬化身"></a><br>
 <b>Astra 將振袖角色製成 3D VRM 虛擬化身</b><br>
 <sub><a href="https://x.com/SushiNFTart/status/2133160269434273989">@SushiNFTart</a> · 1:04</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yasei_no_otoko-353830.mp4"><img width="100%" src="previews/yasei_no_otoko-353830.jpg" alt="巨蛇摧毀了松江城"></a><br>
+<b>巨蛇摧毀了松江城</b><br>
+<sub><a href="https://x.com/yasei_no_otoko/status/2133321277125353830">@yasei_no_otoko</a> · 0:37</sub>
 </td>
 </tr>
 <tr>
@@ -620,14 +1351,31 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iancr-506046.mp4"><img width="100%" src="previews/iancr-506046.jpg" alt="《I Got It Made》音視頻實驗"></a><br>
+<b>《I Got It Made》音視頻實驗</b><br>
+<sub><a href="https://x.com/iancr/status/2133305489035506046">@iancr</a> · 3:35</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/guojiax3_dev-086820.mp4"><img width="100%" src="previews/guojiax3_dev-086820.jpg" alt="適合步行的日本商店街"></a><br>
+<b>適合步行的日本商店街</b><br>
+<sub><a href="https://x.com/guojiax3_dev/status/2133501091946086820">@guojiax3_dev</a> · 1:02</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/thegreatest_sv-404408.mp4"><img width="100%" src="previews/thegreatest_sv-404408.jpg" alt="27 塊骨骼的手部解剖動畫"></a><br>
 <b>27 塊骨骼的手部解剖動畫</b><br>
 <sub><a href="https://x.com/thegreatest_sv/status/2132093428347404408">@thegreatest_sv</a> · 0:25 · <a href="prompts/thegreatest_sv-404408.md">作者轉述</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/derrickcchoi-821239.mp4"><img width="100%" src="previews/derrickcchoi-821239.jpg" alt="用空拍照重建金門大橋"></a><br>
 <b>用空拍照重建金門大橋</b><br>
 <sub><a href="https://x.com/derrickcchoi/status/2132461460676821239">@derrickcchoi</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hemi3ai-310635.mp4"><img width="100%" src="previews/hemi3ai-310635.jpg" alt="雨後的汐之宮站"></a><br>
+<b>雨後的汐之宮站</b><br>
+<sub><a href="https://x.com/Hemi3AI/status/2133311778348310635">@Hemi3AI</a> · 0:24</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yzr_koba-307863.mp4"><img width="100%" src="previews/yzr_koba-307863.jpg" alt="自動提升寫實度的 Three.js 3D 地圖"></a><br>
@@ -637,10 +1385,22 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/haruk9an-207583.mp4"><img width="100%" src="previews/haruk9an-207583.jpg" alt="用 Astra 和 Opus 建設文明"></a><br>
+<b>用 Astra 和 Opus 建設文明</b><br>
+<sub><a href="https://x.com/Haruk9an/status/2133294247839207583">@Haruk9an</a> · 0:27</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/egebese-555487.mp4"><img width="100%" src="previews/egebese-555487.jpg" alt="Unreal 和 Blender 以及 fal MCP"></a><br>
+<b>Unreal 和 Blender 以及 fal MCP</b><br>
+<sub><a href="https://x.com/egebese/status/2133535018563555487">@egebese</a> · 1:30</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/realEstateTrent-132587.mp4"><img width="100%" src="previews/realEstateTrent-132587.jpg" alt="查理・蒙格辦公室導覽"></a><br>
 <b>查理・蒙格辦公室導覽</b><br>
 <sub><a href="https://x.com/realEstateTrent/status/2131938811169132587">@realEstateTrent</a> · 0:30 · <a href="prompts/realEstateTrent-132587.md">作者轉述</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/flowith-106100.mp4"><img width="100%" src="previews/flowith-106100.jpg" alt="鐵達尼號：從殘骸回到最後一夜"></a><br>
 <b>鐵達尼號：從殘骸回到最後一夜</b><br>
@@ -651,12 +1411,17 @@
 <b>24 小時打造原生 4K 的 3D 世界</b><br>
 <sub><a href="https://x.com/b1rkh0ff/status/2132683631714058669">@b1rkh0ff</a> · 2:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alfincodes-913433.mp4"><img width="100%" src="previews/alfincodes-913433.jpg" alt="在瀏覽器漫遊大阪雨夜街頭"></a><br>
 <b>在瀏覽器漫遊大阪雨夜街頭</b><br>
 <sub><a href="https://x.com/AlfinCodes/status/2133184252644913433">@AlfinCodes</a> · 0:46</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/agim_asf-566547.mp4"><img width="100%" src="previews/agim_asf-566547.jpg" alt="虛幻引擎中的地球規模行星生成器"></a><br>
+<b>虛幻引擎中的地球規模行星生成器</b><br>
+<sub><a href="https://x.com/aGim_asf/status/2133518592830566547">@aGim_asf</a> · 2:30</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whizz_xd-643338.mp4"><img width="100%" src="previews/whizz_xd-643338.jpg" alt="三小時打造的 3D 世界"></a><br>
@@ -676,17 +1441,22 @@
 <sub><a href="https://x.com/shota7180/status/2132430416866943453">@shota7180</a> · 0:40</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/xbh_artist-735943.mp4"><img width="100%" src="previews/xbh_artist-735943.jpg" alt="高斯潑濺重建倫敦街景與海景"></a><br>
+<b>高斯潑濺重建倫敦街景與海景</b><br>
+<sub><a href="https://x.com/xbh_artist/status/2133450435352735943">@xbh_artist</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/superalesha-573447.mp4"><img width="100%" src="previews/superalesha-573447.jpg" alt="猛禽 3 引擎剖面廣告"></a><br>
 <b>猛禽 3 引擎剖面廣告</b><br>
 <sub><a href="https://x.com/superalesha/status/2131936067129573447">@superalesha</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/n1njacodex-603616.mp4"><img width="100%" src="previews/n1njacodex-603616.jpg" alt="果凍島日式庭園與 Opus 5.5 比較"></a><br>
 <b>果凍島日式庭園與 Opus 5.5 比較</b><br>
 <sub><a href="https://x.com/N1njaCodex/status/2132469601086603616">@N1njaCodex</a> · 0:20 · <a href="prompts/n1njacodex-603616.md">作者轉述</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yasei_no_otoko-304204.mp4"><img width="100%" src="previews/yasei_no_otoko-304204.jpg" alt="24 分鐘將 Three.js 移植到行動 WebXR"></a><br>
 <b>24 分鐘將 Three.js 移植到行動 WebXR</b><br>
@@ -697,13 +1467,13 @@
 <b>用 Cycles 渲染 bpy 製作的 3D 場景</b><br>
 <sub><a href="https://x.com/soichi1208tenko/status/2132461864038900203">@soichi1208tenko</a> · 4:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shuminchuuu-405220.mp4"><img width="100%" src="previews/shuminchuuu-405220.jpg" alt="下雪的秋葉原"></a><br>
 <b>下雪的秋葉原</b><br>
 <sub><a href="https://x.com/shuminchuuu/status/2132077473110405220">@shuminchuuu</a> · 1:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noclipepe-024738.mp4"><img width="100%" src="previews/noclipepe-024738.jpg" alt="鵜鶘騎車拉聖誕雪橇的模型比較"></a><br>
 <b>鵜鶘騎車拉聖誕雪橇的模型比較</b><br>
@@ -714,17 +1484,29 @@
 <b>用 Three.js 穿梭浮世繪世界</b><br>
 <sub><a href="https://x.com/niramayo2096/status/2131958091143155881">@niramayo2096</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/renoiseai-603648.mp4"><img width="100%" src="previews/renoiseai-603648.jpg" alt="電車軌道旁的廣播電台"></a><br>
 <b>電車軌道旁的廣播電台</b><br>
 <sub><a href="https://x.com/renoiseai/status/2131960681121603648">@renoiseai</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/javpixel_art-446269.mp4"><img width="100%" src="previews/javpixel_art-446269.jpg" alt="The Champ：Three.js 寫實拳擊場景"></a><br>
 <b>The Champ：Three.js 寫實拳擊場景</b><br>
 <sub><a href="https://x.com/javpixel_art/status/2132828053256446269">@javpixel_art</a> · 0:46</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-680058.mp4"><img width="100%" src="previews/ai_animer-680058.jpg" alt="最後的曙光：男孩為村莊帶來希望"></a><br>
+<b>最後的曙光：男孩為村莊帶來希望</b><br>
+<sub><a href="https://x.com/ai_animer/status/2133215706724680058">@ai_animer</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-340141.mp4"><img width="100%" src="previews/mizugame_22-340141.jpg" alt="漫步九龍寨城"></a><br>
+<b>漫步九龍寨城</b><br>
+<sub><a href="https://x.com/mizugame_22/status/2133332724786340141">@mizugame_22</a> · 1:19</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nociw333-965883.mp4"><img width="100%" src="previews/nociw333-965883.jpg" alt="Blender 小雞合奏《烤棉花糖號角曲》"></a><br>
@@ -773,10 +1555,39 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/imryven-962588.mp4"><img width="100%" src="previews/imryven-962588.jpg" alt="一座摩天大樓林立的城市"></a><br>
+<b>一座摩天大樓林立的城市</b><br>
+<sub><a href="https://x.com/imryven/status/2133332454500962588">@imryven</a> · 0:44</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shw1nm-716198.mp4"><img width="100%" src="previews/shw1nm-716198.jpg" alt="具有手勢追蹤功能的鋼鐵人賈維斯"></a><br>
+<b>具有手勢追蹤功能的鋼鐵人賈維斯</b><br>
+<sub><a href="https://x.com/shw1nm/status/2133342448428716198">@shw1nm</a> · 0:27</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ignattoo-416732.mp4"><img width="100%" src="previews/ignattoo-416732.jpg" alt="在 Blender 中測試臉部細節"></a><br>
+<b>在 Blender 中測試臉部細節</b><br>
+<sub><a href="https://x.com/ignattoo/status/2133351104792416732">@ignattoo</a> · 0:19</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/theelzenitho-536939.mp4"><img width="100%" src="previews/theelzenitho-536939.jpg" alt="在背景渲染的 Blender 環境"></a><br>
+<b>在背景渲染的 Blender 環境</b><br>
+<sub><a href="https://x.com/TheElzenitho/status/2133515637347536939">@TheElzenitho</a> · 0:27</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-763812.mp4"><img width="100%" src="previews/hajimetwi3-763812.jpg" alt="C++ 雨夜賽博龐克城市漫步"></a><br>
 <b>C++ 雨夜賽博龐克城市漫步</b><br>
 <sub><a href="https://x.com/hajimetwi3/status/2131909211382763812">@hajimetwi3</a> · 0:28 · <a href="prompts/hajimetwi3-763812.md">提示詞原文</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xclodex-585733.mp4"><img width="100%" src="previews/0xclodex-585733.jpg" alt="濕滑路面上的電影感賽車鏡頭"></a><br>
+<b>濕滑路面上的電影感賽車鏡頭</b><br>
+<sub><a href="https://x.com/0xClodex/status/2133319299997585733">@0xClodex</a> · 0:12</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/KanaWorks_AI-950264.mp4"><img width="100%" src="previews/KanaWorks_AI-950264.jpg" alt="鹽湖追車 24 秒"></a><br>
 <b>鹽湖追車 24 秒</b><br>
@@ -787,25 +1598,52 @@
 <b>空巴直升機 Max 與 High 比較</b><br>
 <sub><a href="https://x.com/srikanthvaluri/status/2131735191685369929">@srikanthvaluri</a> · 0:38 · <a href="prompts/srikanthvaluri-369929.md">作者轉述</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lepadphone-067623.mp4"><img width="100%" src="previews/lepadphone-067623.jpg" alt="純程式碼打造懸浮中式宮殿"></a><br>
 <b>純程式碼打造懸浮中式宮殿</b><br>
 <sub><a href="https://x.com/lepadphone/status/2131520908150067623">@lepadphone</a> · 1:15</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nexus_atelier-895363.mp4"><img width="100%" src="previews/nexus_atelier-895363.jpg" alt="從頭開始打造一條龍"></a><br>
+<b>從頭開始打造一條龍</b><br>
+<sub><a href="https://x.com/Nexus_Atelier/status/2133201591406895363">@Nexus_Atelier</a> · 1:23</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/geklopyx-145914.mp4"><img width="100%" src="previews/geklopyx-145914.jpg" alt="保時捷建模挑戰賽：Astra vs Fable"></a><br>
+<b>保時捷建模挑戰賽：Astra vs Fable</b><br>
+<sub><a href="https://x.com/geklopyx/status/2133340532206145914">@geklopyx</a> · 0:13</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sawablo-742411.mp4"><img width="100%" src="previews/sawablo-742411.jpg" alt="穿過西元 200 年左右的彌生村"></a><br>
+<b>穿過西元 200 年左右的彌生村</b><br>
+<sub><a href="https://x.com/sawablo/status/2133442167259742411">@sawablo</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-584444.mp4"><img width="100%" src="previews/mizugame_22-584444.jpg" alt="凌晨兩點的門鈴恐怖短片"></a><br>
 <b>凌晨兩點的門鈴恐怖短片</b><br>
 <sub><a href="https://x.com/mizugame_22/status/2131751578214584444">@mizugame_22</a> · 0:33</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xzeyni-221091.mp4"><img width="100%" src="previews/0xzeyni-221091.jpg" alt="相同 30 秒的兩個渲染"></a><br>
+<b>相同 30 秒的兩個渲染</b><br>
+<sub><a href="https://x.com/0xZeyni/status/2133369129864221091">@0xZeyni</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/muralistrnow-506552.mp4"><img width="100%" src="previews/muralistrnow-506552.jpg" alt="Three.js 無盡跑酷"></a><br>
+<b>Three.js 無盡跑酷</b><br>
+<sub><a href="https://x.com/MuralistRNow/status/2133446803345506552">@MuralistRNow</a> · 1:12</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/LeeLinAI123-747748.mp4"><img width="100%" src="previews/LeeLinAI123-747748.jpg" alt="3D 重現波士頓"></a><br>
 <b>3D 重現波士頓</b><br>
 <sub><a href="https://x.com/LeeLinAI123/status/2131941704743747748">@LeeLinAI123</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/majidmanzarpour-452278.mp4"><img width="100%" src="previews/majidmanzarpour-452278.jpg" alt="太陽龐克世界的蒸汽龐克養蜂人"></a><br>
 <b>太陽龐克世界的蒸汽龐克養蜂人</b><br>
@@ -816,13 +1654,30 @@
 <b>Blender 重建 1987 年九龍城寨</b><br>
 <sub><a href="https://x.com/mizugame_22/status/2131902869825888407">@mizugame_22</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/eter_inquirer-990179.mp4"><img width="100%" src="previews/eter_inquirer-990179.jpg" alt="重現《星際效應》場景"></a><br>
 <b>重現《星際效應》場景</b><br>
 <sub><a href="https://x.com/eter_inquirer/status/2131924794555990179">@eter_inquirer</a> · 0:21 · <a href="prompts/eter_inquirer-990179.md">作者轉述</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/w1379_-558759.mp4"><img width="100%" src="previews/w1379_-558759.jpg" alt="伊恩麥克萊恩 (Ian McKellen) 在 Blender 中飾演萬磁王"></a><br>
+<b>伊恩麥克萊恩 (Ian McKellen) 在 Blender 中飾演萬磁王</b><br>
+<sub><a href="https://x.com/w1379_/status/2133388597793558759">@w1379_</a> · 1:03</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akionionio-511663.mp4"><img width="100%" src="previews/akionionio-511663.jpg" alt="設計一個東京巨蛋大小的體育場"></a><br>
+<b>設計一個東京巨蛋大小的體育場</b><br>
+<sub><a href="https://x.com/akionionio/status/2133481548389511663">@akionionio</a> · 0:40</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/happycapyai-641951.mp4"><img width="100%" src="previews/happycapyai-641951.jpg" alt="威尼斯貢多拉之旅：Astra 6.3 vs 6.2"></a><br>
+<b>威尼斯貢多拉之旅：Astra 6.3 vs 6.2</b><br>
+<sub><a href="https://x.com/happycapyai/status/2133510767135641951">@happycapyai</a> · 0:39</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/icarusz01-362515.mp4"><img width="100%" src="previews/icarusz01-362515.jpg" alt="飛越十公里山脈的影片與遊戲"></a><br>
 <b>飛越十公里山脈的影片與遊戲</b><br>
@@ -833,10 +1688,39 @@
 <b>聖誕小鎮</b><br>
 <sub><a href="https://x.com/Nikoru2024/status/2131941934998630816">@Nikoru2024</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/BilalGreyrat-013282.mp4"><img width="100%" src="previews/BilalGreyrat-013282.jpg" alt="35 分鐘打造 3D 便利商店"></a><br>
 <b>35 分鐘打造 3D 便利商店</b><br>
 <sub><a href="https://x.com/BilalGreyrat/status/2131936997858013282">@BilalGreyrat</a> · 0:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/oden_ai_ai-697280.mp4"><img width="100%" src="previews/oden_ai_ai-697280.jpg" alt="紅與黑的恐怖：金魚回頭"></a><br>
+<b>紅與黑的恐怖：金魚回頭</b><br>
+<sub><a href="https://x.com/oden_ai_ai/status/2133192924984697280">@oden_ai_ai</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mercitype-814782.mp4"><img width="100%" src="previews/mercitype-814782.jpg" alt="用 Blender 重現邁爾斯·莫拉萊斯"></a><br>
+<b>用 Blender 重現邁爾斯·莫拉萊斯</b><br>
+<sub><a href="https://x.com/MerciType/status/2133318244282814782">@MerciType</a> · 0:29</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/masamunecode-230436.mp4"><img width="100%" src="previews/masamunecode-230436.jpg" alt="氣球蝎子54次扭轉"></a><br>
+<b>氣球蝎子54次扭轉</b><br>
+<sub><a href="https://x.com/masamunecode/status/2133361277972230436">@masamunecode</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alby13-034730.mp4"><img width="100%" src="previews/alby13-034730.jpg" alt="Shadow Walk：現代忍者聲音"></a><br>
+<b>Shadow Walk：現代忍者聲音</b><br>
+<sub><a href="https://x.com/alby13/status/2133431340918034730">@alby13</a> · 3:27</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dorianxxbt-378908.mp4"><img width="100%" src="previews/dorianxxbt-378908.jpg" alt="Kling 4.5 中的騎士與惡魔"></a><br>
+<b>Kling 4.5 中的騎士與惡魔</b><br>
+<sub><a href="https://x.com/Dorianxxbt/status/2133491446703378908">@Dorianxxbt</a> · 0:32</sub>
 </td>
 </tr>
 <tr>
@@ -858,9 +1742,145 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sessionhouse-979578.mp4"><img width="100%" src="previews/sessionhouse-979578.jpg" alt="從東京晴空塔飛越至神樂阪"></a><br>
+<b>從東京晴空塔飛越至神樂阪</b><br>
+<sub><a href="https://x.com/sessionhouse/status/2133201279551979578">@sessionhouse</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tareqistyping-828371.mp4"><img width="100%" src="previews/tareqistyping-828371.jpg" alt="2007 年 iPhone 主題演講的席位"></a><br>
+<b>2007 年 iPhone 主題演講的席位</b><br>
+<sub><a href="https://x.com/tareqistyping/status/2133289361357828371">@tareqistyping</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xkaiai-808130.mp4"><img width="100%" src="previews/0xkaiai-808130.jpg" alt="20 分鐘內製作 3D 豐田 Supra"></a><br>
+<b>20 分鐘內製作 3D 豐田 Supra</b><br>
+<sub><a href="https://x.com/0xkaiai/status/2133354571774808130">@0xkaiai</a> · 0:46</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sammmaing-943197.mp4"><img width="100%" src="previews/sammmaing-943197.jpg" alt="透過酒標走進葡萄園"></a><br>
+<b>透過酒標走進葡萄園</b><br>
+<sub><a href="https://x.com/SammmAing/status/2133449245545943197">@SammmAing</a> · 0:29</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hone_sns-733521.mp4"><img width="100%" src="previews/hone_sns-733521.jpg" alt="After Effects 中的 3D 粒子效果"></a><br>
+<b>After Effects 中的 3D 粒子效果</b><br>
+<sub><a href="https://x.com/hone_sns/status/2133505072839733521">@hone_sns</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/katenavi-113529.mp4"><img width="100%" src="previews/katenavi-113529.jpg" alt="用 Blender 呈現 3D 火影忍者世界"></a><br>
+<b>用 Blender 呈現 3D 火影忍者世界</b><br>
+<sub><a href="https://x.com/katenavi/status/2133436158118113529">@katenavi</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/learnwithcheer-083941.mp4"><img width="100%" src="previews/learnwithcheer-083941.jpg" alt="將臉部表情與 Blender 網格相匹配"></a><br>
+<b>將臉部表情與 Blender 網格相匹配</b><br>
+<sub><a href="https://x.com/learnwithcheer/status/2133463958489083941">@learnwithcheer</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/romangenai-693125.mp4"><img width="100%" src="previews/romangenai-693125.jpg" alt="受 MAPPA 啟發的動漫打架"></a><br>
+<b>受 MAPPA 啟發的動漫打架</b><br>
+<sub><a href="https://x.com/RomanGenAI/status/2133294934811693125">@RomanGenAI</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/upgradeamerican-658524.mp4"><img width="100%" src="previews/upgradeamerican-658524.jpg" alt="Cybertruck 的未來願景"></a><br>
+<b>Cybertruck 的未來願景</b><br>
+<sub><a href="https://x.com/UpgradeAmerican/status/2133366572475658524">@UpgradeAmerican</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/adambavosa-992827.mp4"><img width="100%" src="previews/adambavosa-992827.jpg" alt="Blender 中的夢想客廳"></a><br>
+<b>Blender 中的夢想客廳</b><br>
+<sub><a href="https://x.com/adambavosa/status/2133310942519992827">@adambavosa</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whisperbk-152555.mp4"><img width="100%" src="previews/whisperbk-152555.jpg" alt="43秒從北海道到沖繩"></a><br>
+<b>43秒從北海道到沖繩</b><br>
+<sub><a href="https://x.com/WhisperBK/status/2133386025670152555">@WhisperBK</a> · 0:43</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jbeers73824-739876.mp4"><img width="100%" src="previews/jbeers73824-739876.jpg" alt="從 3D 建模到原創聲音設計"></a><br>
+<b>從 3D 建模到原創聲音設計</b><br>
+<sub><a href="https://x.com/JBeers73824/status/2133465814552739876">@JBeers73824</a> · 3:08</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/suzacque-876487.mp4"><img width="100%" src="previews/suzacque-876487.jpg" alt="反重力的 3D 戰鬥"></a><br>
+<b>反重力的 3D 戰鬥</b><br>
+<sub><a href="https://x.com/Suzacque/status/2133536929081876487">@Suzacque</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_shacho_ceo-935063.mp4"><img width="100%" src="previews/ai_shacho_ceo-935063.jpg" alt="使用 Tripo 為虛擬助理製作動畫"></a><br>
+<b>使用 Tripo 為虛擬助理製作動畫</b><br>
+<sub><a href="https://x.com/ai_shacho_ceo/status/2133543658523935063">@ai_shacho_ceo</a> · 0:29</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mocchimocchi991-196116.mp4"><img width="100%" src="previews/mocchimocchi991-196116.jpg" alt="Blender 海岸公路行車動畫"></a><br>
 <b>Blender 海岸公路行車動畫</b><br>
 <sub><a href="https://x.com/mocchimocchi991/status/2131704432698196116">@mocchimocchi991</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kjjkjjzyayufqza-344016.mp4"><img width="100%" src="previews/kjjkjjzyayufqza-344016.jpg" alt="Blender 場景中隨風搖動的風鈴與衣物"></a><br>
+<b>Blender 場景中隨風搖動的風鈴與衣物</b><br>
+<sub><a href="https://x.com/kjjkjjzyayufqza/status/2133213409764344016">@kjjkjjzyayufqza</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/babyghostuk-537654.mp4"><img width="100%" src="previews/babyghostuk-537654.jpg" alt="飛行陀飛輪腕錶機制"></a><br>
+<b>飛行陀飛輪腕錶機制</b><br>
+<sub><a href="https://x.com/babyghostuk/status/2133322952980537654">@babyghostuk</a> · 0:39</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kaireceipts-622843.mp4"><img width="100%" src="previews/kaireceipts-622843.jpg" alt="積雪車站的最後一班火車"></a><br>
+<b>積雪車站的最後一班火車</b><br>
+<sub><a href="https://x.com/kaireceipts/status/2133363072903622843">@kaireceipts</a> · 0:12</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/heyorfeo-754711.mp4"><img width="100%" src="previews/heyorfeo-754711.jpg" alt="瀏覽器 3D 版《復仇者聯盟：世界末日》"></a><br>
+<b>瀏覽器 3D 版《復仇者聯盟：世界末日》</b><br>
+<sub><a href="https://x.com/heyorfeo/status/2133476617200754711">@heyorfeo</a> · 0:06</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alby13-610308.mp4"><img width="100%" src="previews/alby13-610308.jpg" alt="3D 穿著和服的忍者"></a><br>
+<b>3D 穿著和服的忍者</b><br>
+<sub><a href="https://x.com/alby13/status/2133502008015610308">@alby13</a> · 4:47</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hwatattama-180728.mp4"><img width="100%" src="previews/hwatattama-180728.jpg" alt="Yufu Sekka 的 OpenUTAU 演示"></a><br>
+<b>Yufu Sekka 的 OpenUTAU 演示</b><br>
+<sub><a href="https://x.com/hwatattama/status/2133511780295180728">@hwatattama</a> · 0:38</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/az9713-383983.mp4"><img width="100%" src="previews/az9713-383983.jpg" alt="5.2 公里的虛擬步行穿越香港"></a><br>
+<b>5.2 公里的虛擬步行穿越香港</b><br>
+<sub><a href="https://x.com/az9713/status/2133538891999383983">@az9713</a> · 1:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/leohuanfang-961225.mp4"><img width="100%" src="previews/leohuanfang-961225.jpg" alt="土星五號從組裝到級分離"></a><br>
+<b>土星五號從組裝到級分離</b><br>
+<sub><a href="https://x.com/leohuanfang/status/2133548573450961225">@leohuanfang</a> · 1:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ibrahim68824060-406342.mp4"><img width="100%" src="previews/ibrahim68824060-406342.jpg" alt="Remix 上的《Grow Race 3D》"></a><br>
+<b>Remix 上的《Grow Race 3D》</b><br>
+<sub><a href="https://x.com/Ibrahim68824060/status/2133555906260406342">@Ibrahim68824060</a> · 0:13</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noirconseil-857264.mp4"><img width="100%" src="previews/noirconseil-857264.jpg" alt="三個模型為直列六缸引擎提供動畫"></a><br>
+<b>三個模型為直列六缸引擎提供動畫</b><br>
+<sub><a href="https://x.com/NoirConseil/status/2133556459547857264">@NoirConseil</a> · 0:20</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yusuke_neologic-635682.mp4"><img width="100%" src="previews/yusuke_neologic-635682.jpg" alt="純程式碼寫實場景"></a><br>
@@ -879,12 +1899,175 @@
 <b>十四分鐘完成汽車模型</b><br>
 <sub><a href="https://x.com/DDGX28/status/2131519452709544121">@DDGX28</a> · 1:01</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/cx20-389359.mp4"><img width="100%" src="previews/cx20-389359.jpg" alt="Babylon.js 中的帝企鵝解剖結構"></a><br>
+<b>Babylon.js 中的帝企鵝解剖結構</b><br>
+<sub><a href="https://x.com/cx20/status/2133222249138389359">@cx20</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gregorynavis-221980.mp4"><img width="100%" src="previews/gregorynavis-221980.jpg" alt="漫步尼斯失落的賭場"></a><br>
+<b>漫步尼斯失落的賭場</b><br>
+<sub><a href="https://x.com/gregorynavis/status/2133323002381221980">@gregorynavis</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mcog94-417876.mp4"><img width="100%" src="previews/mcog94-417876.jpg" alt="用 14 億 Token 打造太空電梯"></a><br>
+<b>用 14 億 Token 打造太空電梯</b><br>
+<sub><a href="https://x.com/Mcog94/status/2133359542855417876">@Mcog94</a> · 0:48</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vkuoo-685163.mp4"><img width="100%" src="previews/vkuoo-685163.jpg" alt="從平面圖開始完整的居家之旅"></a><br>
+<b>從平面圖開始完整的居家之旅</b><br>
+<sub><a href="https://x.com/vkuoo/status/2133363947021685163">@vkuoo</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/method_shift-333656.mp4"><img width="100%" src="previews/method_shift-333656.jpg" alt="聖誕老人快車：微型聖誕世界"></a><br>
+<b>聖誕老人快車：微型聖誕世界</b><br>
+<sub><a href="https://x.com/Method_Shift/status/2133377264054333656">@Method_Shift</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/scottmatheina-973809.mp4"><img width="100%" src="previews/scottmatheina-973809.jpg" alt="Astra 的廣告實驗"></a><br>
+<b>Astra 的廣告實驗</b><br>
+<sub><a href="https://x.com/ScottMatheina/status/2133389102921973809">@ScottMatheina</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/du17-309867.mp4"><img width="100%" src="previews/du17-309867.jpg" alt="在 Blender 中模擬機械手"></a><br>
+<b>在 Blender 中模擬機械手</b><br>
+<sub><a href="https://x.com/du17/status/2133391860383309867">@du17</a> · 0:38</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/l34342lin-085336.mp4"><img width="100%" src="previews/l34342lin-085336.jpg" alt="1653 年的泰姬陵"></a><br>
+<b>1653 年的泰姬陵</b><br>
+<sub><a href="https://x.com/L34342Lin/status/2133396378974085336">@L34342Lin</a> · 0:55</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arch_typicalx-593124.mp4"><img width="100%" src="previews/arch_typicalx-593124.jpg" alt="主播對決：CaseOh vs Arch"></a><br>
+<b>主播對決：CaseOh vs Arch</b><br>
+<sub><a href="https://x.com/Arch_Typicalx/status/2133411324453593124">@Arch_Typicalx</a> · 0:56</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/koikisound-556680.mp4"><img width="100%" src="previews/koikisound-556680.jpg" alt="逼真的 3D 鋼琴演奏"></a><br>
+<b>逼真的 3D 鋼琴演奏</b><br>
+<sub><a href="https://x.com/KoikiSound/status/2133427750522556680">@KoikiSound</a> · 3:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/madhukoseke-762741.mp4"><img width="100%" src="previews/madhukoseke-762741.jpg" alt="舊金山海德街 3D"></a><br>
+<b>舊金山海德街 3D</b><br>
+<sub><a href="https://x.com/madhukoseke/status/2133435111110762741">@madhukoseke</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goemon_tokyo-448003.mp4"><img width="100%" src="previews/goemon_tokyo-448003.jpg" alt="WebGL 2 中的 1,100 個恐龍化石"></a><br>
+<b>WebGL 2 中的 1,100 個恐龍化石</b><br>
+<sub><a href="https://x.com/Goemon_Tokyo/status/2133449944602448003">@Goemon_Tokyo</a> · 1:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/bole_globe-366131.mp4"><img width="100%" src="previews/bole_globe-366131.jpg" alt="虛幻引擎 5.9 中的 MetaHuman 渲染"></a><br>
+<b>虛幻引擎 5.9 中的 MetaHuman 渲染</b><br>
+<sub><a href="https://x.com/bole_globe/status/2133456234892366131">@bole_globe</a> · 0:44</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kinobim_lab-901329.mp4"><img width="100%" src="previews/kinobim_lab-901329.jpg" alt="帶有原創配樂的建築電影"></a><br>
+<b>帶有原創配樂的建築電影</b><br>
+<sub><a href="https://x.com/kinobim_lab/status/2133472426482901329">@kinobim_lab</a> · 1:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gamsgo_global-369190.mp4"><img width="100%" src="previews/gamsgo_global-369190.jpg" alt="3D 渲染中的水和反射"></a><br>
+<b>3D 渲染中的水和反射</b><br>
+<sub><a href="https://x.com/GamsGo_Global/status/2133483061333369190">@GamsGo_Global</a> · 0:33</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/huanghuayu888-505472.mp4"><img width="100%" src="previews/huanghuayu888-505472.jpg" alt="Blender 重現《影之刃零》舞獅"></a><br>
+<b>Blender 重現《影之刃零》舞獅</b><br>
+<sub><a href="https://x.com/Huanghuayu888/status/2133488365651505472">@Huanghuayu888</a> · 0:34</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hokiirjanaxyz-764197.mp4"><img width="100%" src="previews/hokiirjanaxyz-764197.jpg" alt="雨中撐著樹葉傘的熊"></a><br>
+<b>雨中撐著樹葉傘的熊</b><br>
+<sub><a href="https://x.com/hokiirjanaxyz/status/2133489380811764197">@hokiirjanaxyz</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/stevehelweh-843789.mp4"><img width="100%" src="previews/stevehelweh-843789.jpg" alt="Blender 中的四種可收藏的鯊魚設計"></a><br>
+<b>Blender 中的四種可收藏的鯊魚設計</b><br>
+<sub><a href="https://x.com/SteveHelweh/status/2133506388466843789">@SteveHelweh</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/grapzox-021055.mp4"><img width="100%" src="previews/grapzox-021055.jpg" alt="五種照明條件下的一個地標"></a><br>
+<b>五種照明條件下的一個地標</b><br>
+<sub><a href="https://x.com/GrapzOx/status/2133509375260021055">@GrapzOx</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/follow8801-966213.mp4"><img width="100%" src="previews/follow8801-966213.jpg" alt="透過單一提示發射火箭"></a><br>
+<b>透過單一提示發射火箭</b><br>
+<sub><a href="https://x.com/follow8801/status/2133511353637966213">@follow8801</a> · 0:26 · <a href="prompts/follow8801-966213.md">提示詞原文</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rentetsu_sdy-464455.mp4"><img width="100%" src="previews/rentetsu_sdy-464455.jpg" alt="用 C++ 建模的角色"></a><br>
+<b>用 C++ 建模的角色</b><br>
+<sub><a href="https://x.com/rentetsu_sdy/status/2133519488012464455">@rentetsu_sdy</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yescooocooper-093502.mp4"><img width="100%" src="previews/yescooocooper-093502.jpg" alt="用 Blender 製作四部醫學科普動畫"></a><br>
+<b>用 Blender 製作四部醫學科普動畫</b><br>
+<sub><a href="https://x.com/yescooocooper/status/2133520461548093502">@yescooocooper</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mayafishing-590788.mp4"><img width="100%" src="previews/mayafishing-590788.jpg" alt="Unity 中貓的數位孿生"></a><br>
+<b>Unity 中貓的數位孿生</b><br>
+<sub><a href="https://x.com/mayafishing/status/2133533329819590788">@mayafishing</a> · 0:23</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/snnn_011-860153.mp4"><img width="100%" src="previews/snnn_011-860153.jpg" alt="使用 GSAP 和 Remotion 重新建立 Wise 動畫"></a><br>
+<b>使用 GSAP 和 Remotion 重新建立 Wise 動畫</b><br>
+<sub><a href="https://x.com/snnn_011/status/2133533423033860153">@snnn_011</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aidoga_lab-265782.mp4"><img width="100%" src="previews/aidoga_lab-265782.jpg" alt="分支科幻逃生序列"></a><br>
+<b>分支科幻逃生序列</b><br>
+<sub><a href="https://x.com/aidoga_lab/status/2133537534693265782">@aidoga_lab</a> · 0:34</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ash700461187134-692088.mp4"><img width="100%" src="previews/ash700461187134-692088.jpg" alt="Three.js 中的澀谷十字路口和地鐵"></a><br>
+<b>Three.js 中的澀谷十字路口和地鐵</b><br>
+<sub><a href="https://x.com/Ash700461187134/status/2133539521224692088">@Ash700461187134</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tealyak-018873.mp4"><img width="100%" src="previews/tealyak-018873.jpg" alt="24 秒內建造艾菲爾鐵塔"></a><br>
+<b>24 秒內建造艾菲爾鐵塔</b><br>
+<sub><a href="https://x.com/tealyak/status/2133549577127018873">@tealyak</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/danborad12138-364922.mp4"><img width="100%" src="previews/danborad12138-364922.jpg" alt="Cinema 4D 和 Redshift 中的滑鼠廣告"></a><br>
+<b>Cinema 4D 和 Redshift 中的滑鼠廣告</b><br>
+<sub><a href="https://x.com/danborad12138/status/2133551117938364922">@danborad12138</a> · 0:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/smtx-523704.mp4"><img width="100%" src="previews/smtx-523704.jpg" alt="Blender 短片：雨滴著色器與 NumPy 配樂"></a><br>
+<b>Blender 短片：雨滴著色器與 NumPy 配樂</b><br>
+<sub><a href="https://x.com/smtx/status/2133558304521523704">@smtx</a> · 1:58</sub>
+</td>
 </tr>
 </table>
 
 <a id="games"></a>
 
-## 遊戲 (46)
+## 遊戲 (164)
 
 <table>
 <tr>
@@ -940,6 +2123,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tokengremlin-633568.mp4"><img width="100%" src="previews/tokengremlin-633568.jpg" alt="三條提示詞打造中世紀開放世界 RPG"></a><br>
+<b>三條提示詞打造中世紀開放世界 RPG</b><br>
+<sub><a href="https://x.com/TokenGremlin/status/2133285790893633568">@TokenGremlin</a> · 0:51</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kodavid-653397.mp4"><img width="100%" src="previews/kodavid-653397.jpg" alt="瘋狂麥斯風格沙漠車隊"></a><br>
 <b>瘋狂麥斯風格沙漠車隊</b><br>
 <sub><a href="https://x.com/kodavid/status/2131500124484653397">@kodavid</a> · 0:30</sub>
@@ -949,13 +2137,13 @@
 <b>俯視角 3D 撤離射擊遊戲</b><br>
 <sub><a href="https://x.com/AlexFinn/status/2131489665664664023">@AlexFinn</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dimillian-297508.mp4"><img width="100%" src="previews/dimillian-297508.jpg" alt="像素風動作角色扮演遊戲"></a><br>
 <b>像素風動作角色扮演遊戲</b><br>
 <sub><a href="https://x.com/Dimillian/status/2131495034520297508">@Dimillian</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kimmonismus-182490.mp4"><img width="100%" src="previews/kimmonismus-182490.jpg" alt="Spyro 風格平台遊戲"></a><br>
 <b>Spyro 風格平台遊戲</b><br>
@@ -966,10 +2154,22 @@
 <b>Devin 與 Astra 製作的暗黑破壞神風格動作 RPG</b><br>
 <sub><a href="https://x.com/jaredpalmer/status/2131972126441959773">@jaredpalmer</a> · 3:11</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-154092.mp4"><img width="100%" src="previews/jl19831113-154092.jpg" alt="冰球概念中的滑冰物理學"></a><br>
+<b>冰球概念中的滑冰物理學</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133311334595154092">@jl19831113</a> · 0:15</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/uncledoomer-534890.mp4"><img width="100%" src="previews/uncledoomer-534890.jpg" alt="影片變成可玩的寫實世界"></a><br>
 <b>影片變成可玩的寫實世界</b><br>
 <sub><a href="https://x.com/uncledoomer/status/2131909712530534890">@uncledoomer</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/howlinggeek0-051056.mp4"><img width="100%" src="previews/howlinggeek0-051056.jpg" alt="電影形式的想像遊戲"></a><br>
+<b>電影形式的想像遊戲</b><br>
+<sub><a href="https://x.com/HowlingGeek0/status/2133320755631051056">@HowlingGeek0</a> · 1:00</sub>
 </td>
 </tr>
 <tr>
@@ -1001,26 +2201,60 @@
 <sub><a href="https://x.com/AieAiillust/status/2132801303000862941">@AieAiillust</a> · 1:30</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mindblown_ai-772387.mp4"><img width="100%" src="previews/mindblown_ai-772387.jpg" alt="F1 不同速度下的碰撞物理"></a><br>
+<b>F1 不同速度下的碰撞物理</b><br>
+<sub><a href="https://x.com/mindblown_ai/status/2133343565849772387">@mindblown_ai</a> · 0:41</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Stefan_3D_AI-712415.mp4"><img width="100%" src="previews/Stefan_3D_AI-712415.jpg" alt="Unity 外掛將照片轉成遊戲植被"></a><br>
 <b>Unity 外掛將照片轉成遊戲植被</b><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2132073866931712415">@Stefan_3D_AI</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/bijanbowen-763219.mp4"><img width="100%" src="previews/bijanbowen-763219.jpg" alt="26 分鐘打造 3D FPS"></a><br>
 <b>26 分鐘打造 3D FPS</b><br>
 <sub><a href="https://x.com/bijanbowen/status/2131933827689763219">@bijanbowen</a> · 4:58</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/cebpg5aauu73059-962557.mp4"><img width="100%" src="previews/cebpg5aauu73059-962557.jpg" alt="手持式控制台上的像素動畫"></a><br>
+<b>手持式控制台上的像素動畫</b><br>
+<sub><a href="https://x.com/CeBpG5AAUu73059/status/2133404580964962557">@CeBpG5AAUu73059</a> · 0:11</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/chirovisuals-718731.mp4"><img width="100%" src="previews/chirovisuals-718731.jpg" alt="使用 Tripo 建構的瀏覽器遊戲"></a><br>
+<b>使用 Tripo 建構的瀏覽器遊戲</b><br>
+<sub><a href="https://x.com/chirovisuals/status/2133286175762718731">@chirovisuals</a> · 0:41</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aieaiillust-083125.mp4"><img width="100%" src="previews/aieaiillust-083125.jpg" alt="讓機器人助推器感覺更快"></a><br>
+<b>讓機器人助推器感覺更快</b><br>
+<sub><a href="https://x.com/AieAiillust/status/2133510928973083125">@AieAiillust</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/masahirochaen-042049.mp4"><img width="100%" src="previews/masahirochaen-042049.jpg" alt="1.3 MB 單一 HTML 的 3D 遊戲"></a><br>
 <b>1.3 MB 單一 HTML 的 3D 遊戲</b><br>
 <sub><a href="https://x.com/masahirochaen/status/2132057335657042049">@masahirochaen</a> · 0:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/JamesMalsawm-619006.mp4"><img width="100%" src="previews/JamesMalsawm-619006.jpg" alt="Three.js 黑暗奇幻 RPG"></a><br>
 <b>Three.js 黑暗奇幻 RPG</b><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2131864167623619006">@JamesMalsawm</a> · 0:56 · <a href="prompts/JamesMalsawm-619006.md">作者轉述</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/talkaboutdesign-385775.mp4"><img width="100%" src="previews/talkaboutdesign-385775.jpg" alt="瀏覽器中的整個可玩星球"></a><br>
+<b>瀏覽器中的整個可玩星球</b><br>
+<sub><a href="https://x.com/talkaboutdesign/status/2133362132188385775">@talkaboutdesign</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/reputeless-973497.mp4"><img width="100%" src="previews/reputeless-973497.jpg" alt="用 1,000 行 C++ 寫的 Siv3D 遊戲"></a><br>
+<b>用 1,000 行 C++ 寫的 Siv3D 遊戲</b><br>
+<sub><a href="https://x.com/Reputeless/status/2133217494680973497">@Reputeless</a> · 0:20</sub>
 </td>
 </tr>
 <tr>
@@ -1030,21 +2264,38 @@
 <sub><a href="https://x.com/kikanbou_dob/status/2131962519086616699">@kikanbou_dob</a> · 0:54</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/seftsaint-073458.mp4"><img width="100%" src="previews/seftsaint-073458.jpg" alt="在 Three.js 和 WebGPU 中駕駛賽博朋克"></a><br>
+<b>在 Three.js 和 WebGPU 中駕駛賽博朋克</b><br>
+<sub><a href="https://x.com/seftsaint/status/2133460542237073458">@seftsaint</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kiyoshi_shin-440665.mp4"><img width="100%" src="previews/kiyoshi_shin-440665.jpg" alt="C++ 引擎中的空降機甲部隊"></a><br>
 <b>C++ 引擎中的空降機甲部隊</b><br>
 <sub><a href="https://x.com/kiyoshi_shin/status/2133107685088440665">@kiyoshi_shin</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vib3coded-145944.mp4"><img width="100%" src="previews/vib3coded-145944.jpg" alt="日本廢棄醫院的恐怖事件"></a><br>
+<b>日本廢棄醫院的恐怖事件</b><br>
+<sub><a href="https://x.com/vib3coded/status/2133508647783145944">@vib3coded</a> · 0:20</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/RezAIT00-104007.mp4"><img width="100%" src="previews/RezAIT00-104007.jpg" alt="單一 HTML 的西元一萬年開放世界城市"></a><br>
 <b>單一 HTML 的西元一萬年開放世界城市</b><br>
 <sub><a href="https://x.com/RezAIT00/status/2132096974149104007">@RezAIT00</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yohakujpn-411889.mp4"><img width="100%" src="previews/yohakujpn-411889.jpg" alt="沙地帆車競速與 Sonnet 5.6 比較"></a><br>
 <b>沙地帆車競速與 Sonnet 5.6 比較</b><br>
 <sub><a href="https://x.com/yohakujpn/status/2132057175883411889">@yohakujpn</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/16_shazeb-148951.mp4"><img width="100%" src="previews/16_shazeb-148951.jpg" alt="自製蜘蛛人遊戲"></a><br>
+<b>自製蜘蛛人遊戲</b><br>
+<sub><a href="https://x.com/16_shazeb/status/2133292838419148951">@16_shazeb</a> · 0:25</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/chongdashu-283598.mp4"><img width="100%" src="previews/chongdashu-283598.jpg" alt="Unreal 5.9 太空任務與頭目戰"></a><br>
@@ -1059,9 +2310,26 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nolimitzor_x-918138.mp4"><img width="100%" src="previews/nolimitzor_x-918138.jpg" alt="xQc 的《人生切割術》遊戲"></a><br>
+<b>xQc 的《人生切割術》遊戲</b><br>
+<sub><a href="https://x.com/Nolimitzor_X/status/2133497068735918138">@Nolimitzor_X</a> · 2:40</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wilhelmsenchris-868109.mp4"><img width="100%" src="previews/wilhelmsenchris-868109.jpg" alt="Hearthback：寶可夢 × 薩爾達風開放世界 RPG"></a><br>
 <b>Hearthback：寶可夢 × 薩爾達風開放世界 RPG</b><br>
 <sub><a href="https://x.com/wilhelmsenchris/status/2133188028822868109">@wilhelmsenchris</a> · 0:33 · <a href="prompts/wilhelmsenchris-868109.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xailabs-145603.mp4"><img width="100%" src="previews/0xailabs-145603.jpg" alt="從汽車草圖到可玩的賽車遊戲"></a><br>
+<b>從汽車草圖到可玩的賽車遊戲</b><br>
+<sub><a href="https://x.com/0xAIlabs/status/2133539775634145603">@0xAIlabs</a> · 0:16 · <a href="prompts/0xailabs-145603.md">提示詞原文</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yeetesportshq-200289.mp4"><img width="100%" src="previews/yeetesportshq-200289.jpg" alt="瑞克和莫蒂傳送門冒險"></a><br>
+<b>瑞克和莫蒂傳送門冒險</b><br>
+<sub><a href="https://x.com/yeetesportshq/status/2133385441118200289">@yeetesportshq</a> · 0:26</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mocochan_ouj-872956.mp4"><img width="100%" src="previews/mocochan_ouj-872956.jpg" alt="用 Unreal、fal 與 Blender 製作互動小鎮"></a><br>
@@ -1076,6 +2344,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sadalbert10-303716.mp4"><img width="100%" src="previews/sadalbert10-303716.jpg" alt="駕駛遊戲畫面"></a><br>
+<b>駕駛遊戲畫面</b><br>
+<sub><a href="https://x.com/SadAlbert10/status/2133508947982303716">@SadAlbert10</a> · 1:44</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/insomnia_vip-453078.mp4"><img width="100%" src="previews/insomnia_vip-453078.jpg" alt="Astra 6.3 與 6.2 的機車競速預告片"></a><br>
 <b>Astra 6.3 與 6.2 的機車競速預告片</b><br>
 <sub><a href="https://x.com/insomnia_vip/status/2132057734325453078">@insomnia_vip</a> · 0:36</sub>
@@ -1085,10 +2358,22 @@
 <b>單一 41 MB HTML 檔案的寫實駕駛遊戲</b><br>
 <sub><a href="https://x.com/Morax_Hub/status/2133184325386441114">@Morax_Hub</a> · 3:52</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/thesoragirls-639269.mp4"><img width="100%" src="previews/thesoragirls-639269.jpg" alt="@earthtojake 的瀏覽器 3D 遊戲"></a><br>
 <b>@earthtojake 的瀏覽器 3D 遊戲</b><br>
 <sub><a href="https://x.com/thesoragirls/status/2131970109547639269">@thesoragirls</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tylermerdan-347083.mp4"><img width="100%" src="previews/tylermerdan-347083.jpg" alt="生成的 Boss 戰概念"></a><br>
+<b>生成的 Boss 戰概念</b><br>
+<sub><a href="https://x.com/tylermerdan/status/2133298523202347083">@tylermerdan</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gizakdag-505230.mp4"><img width="100%" src="previews/gizakdag-505230.jpg" alt="將藝術作品變成可玩的 3D 世界"></a><br>
+<b>將藝術作品變成可玩的 3D 世界</b><br>
+<sub><a href="https://x.com/gizakdag/status/2133292709758505230">@gizakdag</a> · 0:06</sub>
 </td>
 </tr>
 <tr>
@@ -1098,26 +2383,77 @@
 <sub><a href="https://x.com/luccacerf/status/2131918502650921451">@luccacerf</a> · 1:00 · <a href="prompts/luccacerf-921451.md">作者轉述</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ashizawakamome-505625.mp4"><img width="100%" src="previews/ashizawakamome-505625.jpg" alt="虛幻引擎開發的一天"></a><br>
+<b>虛幻引擎開發的一天</b><br>
+<sub><a href="https://x.com/AshizawaKamome/status/2133196806234505625">@AshizawaKamome</a> · 10:09</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yugiriworks-179332.mp4"><img width="100%" src="previews/yugiriworks-179332.jpg" alt="Astra 製作街景的射擊遊戲"></a><br>
 <b>Astra 製作街景的射擊遊戲</b><br>
 <sub><a href="https://x.com/yugiriworks/status/2131917329609179332">@yugiriworks</a> · 2:54</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tetumemo-523218.mp4"><img width="100%" src="previews/tetumemo-523218.jpg" alt="使用 Astra Ultra 改進遊戲"></a><br>
+<b>使用 Astra Ultra 改進遊戲</b><br>
+<sub><a href="https://x.com/tetumemo/status/2133194936472523218">@tetumemo</a> · 1:12</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/talkaboutdesign-421743.mp4"><img width="100%" src="previews/talkaboutdesign-421743.jpg" alt="真實地圖上的全球漫遊"></a><br>
 <b>真實地圖上的全球漫遊</b><br>
 <sub><a href="https://x.com/talkaboutdesign/status/2131915898340421743">@talkaboutdesign</a> · 1:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lastergd2-066672.mp4"><img width="100%" src="previews/lastergd2-066672.jpg" alt="Geometry Dash 關卡"></a><br>
 <b>Geometry Dash 關卡</b><br>
 <sub><a href="https://x.com/lastergd2/status/2132075846064066672">@lastergd2</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/abdushbag-705748.mp4"><img width="100%" src="previews/abdushbag-705748.jpg" alt="一款從 Apple Watch 轉移到 iPhone 的遊戲"></a><br>
+<b>一款從 Apple Watch 轉移到 iPhone 的遊戲</b><br>
+<sub><a href="https://x.com/abdushbag/status/2133346921108705748">@abdushbag</a> · 0:18</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wholeye22302-733427.mp4"><img width="100%" src="previews/wholeye22302-733427.jpg" alt="Three.js 中的瀏覽器戰場"></a><br>
+<b>Three.js 中的瀏覽器戰場</b><br>
+<sub><a href="https://x.com/WholeYe22302/status/2133351469973733427">@WholeYe22302</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dj_botjamin-768441.mp4"><img width="100%" src="previews/dj_botjamin-768441.jpg" alt="五天打造的節奏遊戲"></a><br>
+<b>五天打造的節奏遊戲</b><br>
+<sub><a href="https://x.com/dj_botjamin/status/2133310503925768441">@dj_botjamin</a> · 1:03</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/haruk9an-578184.mp4"><img width="100%" src="previews/haruk9an-578184.jpg" alt="紙世界：駕車穿越日本的秋天"></a><br>
+<b>紙世界：駕車穿越日本的秋天</b><br>
+<sub><a href="https://x.com/Haruk9an/status/2133540805461578184">@Haruk9an</a> · 0:38</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/danikkk_wqs-543903.mp4"><img width="100%" src="previews/danikkk_wqs-543903.jpg" alt="Godot 拉力賽遊戲預覽"></a><br>
+<b>Godot 拉力賽遊戲預覽</b><br>
+<sub><a href="https://x.com/danikkk_wqs/status/2133528527995543903">@danikkk_wqs</a> · 0:44</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SuguruKun_ai-204072.mp4"><img width="100%" src="previews/SuguruKun_ai-204072.jpg" alt="Persistent 模式打造澀谷版 GTA"></a><br>
 <b>Persistent 模式打造澀谷版 GTA</b><br>
 <sub><a href="https://x.com/SuguruKun_ai/status/2131953259095204072">@SuguruKun_ai</a> · 0:43 · <a href="prompts/SuguruKun_ai-204072.md">作者轉述</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-336692.mp4"><img width="100%" src="previews/jl19831113-336692.jpg" alt="暴風雪中的冰球密歇根式進球"></a><br>
+<b>暴風雪中的冰球密歇根式進球</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133477279615336692">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hakimieiqbal-184996.mp4"><img width="100%" src="previews/hakimieiqbal-184996.jpg" alt="從蜘蛛的角度探索 3D 世界"></a><br>
+<b>從蜘蛛的角度探索 3D 世界</b><br>
+<sub><a href="https://x.com/hakimieiqbal/status/2133534695644184996">@hakimieiqbal</a> · 2:29</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/koharu_ai_diary-007096.mp4"><img width="100%" src="previews/koharu_ai_diary-007096.jpg" alt="Codex 製作的 3D 小遊戲"></a><br>
@@ -1127,9 +2463,179 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yochiiinx-917580.mp4"><img width="100%" src="previews/yochiiinx-917580.jpg" alt="獨立遊戲的一夜重製"></a><br>
+<b>獨立遊戲的一夜重製</b><br>
+<sub><a href="https://x.com/yochiiinx/status/2133426363222917580">@yochiiinx</a> · 0:26</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aivideogaming-032786.mp4"><img width="100%" src="previews/aivideogaming-032786.jpg" alt="日本廢棄水族箱裡的恐怖"></a><br>
+<b>日本廢棄水族箱裡的恐怖</b><br>
+<sub><a href="https://x.com/AIVideoGaming/status/2133336924438032786">@AIVideoGaming</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vibecreai-194189.mp4"><img width="100%" src="previews/vibecreai-194189.jpg" alt="Three.js GTA 6 粉絲專案的更新"></a><br>
+<b>Three.js GTA 6 粉絲專案的更新</b><br>
+<sub><a href="https://x.com/VibeCreAI/status/2133340122024194189">@VibeCreAI</a> · 0:50</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-004859.mp4"><img width="100%" src="previews/jl19831113-004859.jpg" alt="高爾夫球擊球後滾"></a><br>
+<b>高爾夫球擊球後滾</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133449197190004859">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-817509.mp4"><img width="100%" src="previews/jl19831113-817509.jpg" alt="雷暴雨中的街頭賽車"></a><br>
+<b>雷暴雨中的街頭賽車</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133510304302817509">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sho4771k-914102.mp4"><img width="100%" src="previews/sho4771k-914102.jpg" alt="日本鄉村火車站的四個季節"></a><br>
+<b>日本鄉村火車站的四個季節</b><br>
+<sub><a href="https://x.com/sho4771k/status/2133521669624914102">@sho4771k</a> · 1:09 · <a href="prompts/sho4771k-914102.md">提示詞原文</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jigyodebug-975433.mp4"><img width="100%" src="previews/jigyodebug-975433.jpg" alt="重製六款平成小遊戲"></a><br>
 <b>重製六款平成小遊戲</b><br>
 <sub><a href="https://x.com/jigyodebug/status/2131909098488975433">@jigyodebug</a> · 0:35</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andrewmayne-996720.mp4"><img width="100%" src="previews/andrewmayne-996720.jpg" alt="1,500 位元組的完整遊戲"></a><br>
+<b>1,500 位元組的完整遊戲</b><br>
+<sub><a href="https://x.com/AndrewMayne/status/2133298361335996720">@AndrewMayne</a> · 1:26</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kenzo2000zazaza-435271.mp4"><img width="100%" src="previews/kenzo2000zazaza-435271.jpg" alt="布偶忍者的日式循環配樂"></a><br>
+<b>布偶忍者的日式循環配樂</b><br>
+<sub><a href="https://x.com/kenzo2000zazaza/status/2133397435284435271">@kenzo2000zazaza</a> · 2:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vibecreai-911070.mp4"><img width="100%" src="previews/vibecreai-911070.jpg" alt="Astra 的創意實驗"></a><br>
+<b>Astra 的創意實驗</b><br>
+<sub><a href="https://x.com/VibeCreAI/status/2133417333011911070">@VibeCreAI</a> · 1:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/muralistrnow-339214.mp4"><img width="100%" src="previews/muralistrnow-339214.jpg" alt="一次生成 Three.js 賽車遊戲"></a><br>
+<b>一次生成 Three.js 賽車遊戲</b><br>
+<sub><a href="https://x.com/MuralistRNow/status/2133425769737339214">@MuralistRNow</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wiredwisely-973972.mp4"><img width="100%" src="previews/wiredwisely-973972.jpg" alt="一款受《死亡空間》啟發的恐怖遊戲"></a><br>
+<b>一款受《死亡空間》啟發的恐怖遊戲</b><br>
+<sub><a href="https://x.com/wiredwisely/status/2133468680855973972">@wiredwisely</a> · 2:32</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ryuki_yumeno-371633.mp4"><img width="100%" src="previews/ryuki_yumeno-371633.jpg" alt="從獨立遊戲資產中剪下的預告片"></a><br>
+<b>從獨立遊戲資產中剪下的預告片</b><br>
+<sub><a href="https://x.com/Ryuki_Yumeno/status/2133202828831371633">@Ryuki_Yumeno</a> · 1:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/reallyrawn-937381.mp4"><img width="100%" src="previews/reallyrawn-937381.jpg" alt="無需閱讀程式碼即可建立的遊戲"></a><br>
+<b>無需閱讀程式碼即可建立的遊戲</b><br>
+<sub><a href="https://x.com/reallyrawn/status/2133385782601937381">@reallyrawn</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-242385.mp4"><img width="100%" src="previews/jl19831113-242385.jpg" alt="1990年代哥倫比亞的快艇追逐"></a><br>
+<b>1990年代哥倫比亞的快艇追逐</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133438211754242385">@jl19831113</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/beginnersblog1-551018.mp4"><img width="100%" src="previews/beginnersblog1-551018.jpg" alt="一個 HTML 文件中的兩軍戰略遊戲"></a><br>
+<b>一個 HTML 文件中的兩軍戰略遊戲</b><br>
+<sub><a href="https://x.com/beginnersblog1/status/2133469959506551018">@beginnersblog1</a> · 0:43</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/protonxkt8-054473.mp4"><img width="100%" src="previews/protonxkt8-054473.jpg" alt="《權力的遊戲》片頭風格的比哈爾邦"></a><br>
+<b>《權力的遊戲》片頭風格的比哈爾邦</b><br>
+<sub><a href="https://x.com/PROTONxkt8/status/2133541995390054473">@PROTONxkt8</a> · 2:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/musitsune-891122.mp4"><img width="100%" src="previews/musitsune-891122.jpg" alt="讓辱罵隊友的玩家當面說的遊戲功能"></a><br>
+<b>讓辱罵隊友的玩家當面說的遊戲功能</b><br>
+<sub><a href="https://x.com/musitsune/status/2133190406212891122">@musitsune</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mrkaczorrro-473778.mp4"><img width="100%" src="previews/mrkaczorrro-473778.jpg" alt="代碼衝浪體驗"></a><br>
+<b>代碼衝浪體驗</b><br>
+<sub><a href="https://x.com/mrKaczorrro/status/2133389905510473778">@mrKaczorrro</a> · 0:13</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/fogegor-384510.mp4"><img width="100%" src="previews/fogegor-384510.jpg" alt="55 分鐘打造 3D 汽車足球遊戲"></a><br>
+<b>55 分鐘打造 3D 汽車足球遊戲</b><br>
+<sub><a href="https://x.com/fogegor/status/2133291108780384510">@fogegor</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ren_gamebits-556664.mp4"><img width="100%" src="previews/ren_gamebits-556664.jpg" alt="Meshy 打造的可步行科幻太空港"></a><br>
+<b>Meshy 打造的可步行科幻太空港</b><br>
+<sub><a href="https://x.com/ren_gamebits/status/2133299064997556664">@ren_gamebits</a> · 0:54</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/uttarexplains-866357.mp4"><img width="100%" src="previews/uttarexplains-866357.jpg" alt="xQc 直播中的動畫製作"></a><br>
+<b>xQc 直播中的動畫製作</b><br>
+<sub><a href="https://x.com/UttarExplains/status/2133361994543866357">@UttarExplains</a> · 2:34</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-585937.mp4"><img width="100%" src="previews/jl19831113-585937.jpg" alt="1989 年哥倫比亞的開放世界犯罪"></a><br>
+<b>1989 年哥倫比亞的開放世界犯罪</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133434715214585937">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-472083.mp4"><img width="100%" src="previews/jl19831113-472083.jpg" alt="雪地裡的街頭籃球"></a><br>
+<b>雪地裡的街頭籃球</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133480448546472083">@jl19831113</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/soldier12e21-211072.mp4"><img width="100%" src="previews/soldier12e21-211072.jpg" alt="夜間博物館的科學遊戲"></a><br>
+<b>夜間博物館的科學遊戲</b><br>
+<sub><a href="https://x.com/soldier12e21/status/2133524277316211072">@soldier12e21</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/trenchixbt-724382.mp4"><img width="100%" src="previews/trenchixbt-724382.jpg" alt="完全用程式碼建模的手"></a><br>
+<b>完全用程式碼建模的手</b><br>
+<sub><a href="https://x.com/trenchixbt/status/2133291877847724382">@trenchixbt</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/oanarinaldi-381977.mp4"><img width="100%" src="previews/oanarinaldi-381977.jpg" alt="被淹沒的歌劇院和破碎的婚禮歌曲"></a><br>
+<b>被淹沒的歌劇院和破碎的婚禮歌曲</b><br>
+<sub><a href="https://x.com/OanaRinaldi/status/2133311436336381977">@OanaRinaldi</a> · 2:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/adhirajranjann-259198.mp4"><img width="100%" src="previews/adhirajranjann-259198.jpg" alt="48 小時打造的瀏覽器遊戲"></a><br>
+<b>48 小時打造的瀏覽器遊戲</b><br>
+<sub><a href="https://x.com/adhirajranjann/status/2133403793677259198">@adhirajranjann</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ceddc-910510.mp4"><img width="100%" src="previews/ceddc-910510.jpg" alt="在真實城市地圖上進行多人卡丁車比賽"></a><br>
+<b>在真實城市地圖上進行多人卡丁車比賽</b><br>
+<sub><a href="https://x.com/ceddc/status/2133442009968910510">@ceddc</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vadooai-329054.mp4"><img width="100%" src="previews/vadooai-329054.jpg" alt="騎著摩托車穿過雨天霓虹燈的街道"></a><br>
+<b>騎著摩托車穿過雨天霓虹燈的街道</b><br>
+<sub><a href="https://x.com/vadooai/status/2133450771874329054">@vadooai</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sirjonacethe3rd-810716.mp4"><img width="100%" src="previews/sirjonacethe3rd-810716.jpg" alt="瀏覽器賽車遊戲 Tarmac Racing"></a><br>
+<b>瀏覽器賽車遊戲 Tarmac Racing</b><br>
+<sub><a href="https://x.com/SirJonaceThe3rd/status/2133480837085810716">@SirJonaceThe3rd</a> · 1:42</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andromedaalien3-844419.mp4"><img width="100%" src="previews/andromedaalien3-844419.jpg" alt="865 KB 賽車遊戲"></a><br>
@@ -1137,9 +2643,145 @@
 <sub><a href="https://x.com/AndromedaAlien3/status/2131556517937844419">@AndromedaAlien3</a> · 1:30</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/amagirinova-814784.mp4"><img width="100%" src="previews/amagirinova-814784.jpg" alt="71分鐘打造的遊戲"></a><br>
+<b>71分鐘打造的遊戲</b><br>
+<sub><a href="https://x.com/AmagiriNova/status/2133297012275814784">@AmagiriNova</a> · 2:09</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-952930.mp4"><img width="100%" src="previews/jl19831113-952930.jpg" alt="虛幻引擎概念中的戰鬥動畫"></a><br>
+<b>虛幻引擎概念中的戰鬥動畫</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133315597173952930">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/oliviermichon-996893.mp4"><img width="100%" src="previews/oliviermichon-996893.jpg" alt="逼真的科幻恐怖遊戲"></a><br>
+<b>逼真的科幻恐怖遊戲</b><br>
+<sub><a href="https://x.com/oliviermichon/status/2133416328773996893">@oliviermichon</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-616379.mp4"><img width="100%" src="previews/jl19831113-616379.jpg" alt="在外野牆邊接殺滿貫全壘打"></a><br>
+<b>在外野牆邊接殺滿貫全壘打</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133417954834616379">@jl19831113</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-547160.mp4"><img width="100%" src="previews/jl19831113-547160.jpg" alt="晃倒對手後的絕殺球"></a><br>
+<b>晃倒對手後的絕殺球</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133422694041547160">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-065686.mp4"><img width="100%" src="previews/jl19831113-065686.jpg" alt="加時賽中兩腿之間射門"></a><br>
+<b>加時賽中兩腿之間射門</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133427805753065686">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-223830.mp4"><img width="100%" src="previews/jl19831113-223830.jpg" alt="擂台之上的摔角錦標賽"></a><br>
+<b>擂台之上的摔角錦標賽</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133445933258223830">@jl19831113</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-745611.mp4"><img width="100%" src="previews/jl19831113-745611.jpg" alt="四分衛接住致勝傳球"></a><br>
+<b>四分衛接住致勝傳球</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133464782187745611">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanpi_dev-148791.mp4"><img width="100%" src="previews/kanpi_dev-148791.jpg" alt="十分鐘完成 FPS 角色"></a><br>
 <b>十分鐘完成 FPS 角色</b><br>
 <sub><a href="https://x.com/kanpi_dev/status/2131724087991148791">@kanpi_dev</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pondorasti-268065.mp4"><img width="100%" src="previews/pondorasti-268065.jpg" alt="低多邊形 3D 個人物品"></a><br>
+<b>低多邊形 3D 個人物品</b><br>
+<sub><a href="https://x.com/pondorasti/status/2133302036129268065">@pondorasti</a> · 0:16</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-957850.mp4"><img width="100%" src="previews/jl19831113-957850.jpg" alt="賽道上的漂移物理學"></a><br>
+<b>賽道上的漂移物理學</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133313314163957850">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/willbetweets-080903.mp4"><img width="100%" src="previews/willbetweets-080903.jpg" alt="編輯正在開發的遊戲的片段"></a><br>
+<b>編輯正在開發的遊戲的片段</b><br>
+<sub><a href="https://x.com/WillBeTweets/status/2133317759476080903">@WillBeTweets</a> · 0:26</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/l34342lin-056421.mp4"><img width="100%" src="previews/l34342lin-056421.jpg" alt="Three.js 中的可玩水下世界"></a><br>
+<b>Three.js 中的可玩水下世界</b><br>
+<sub><a href="https://x.com/L34342Lin/status/2133366549776056421">@L34342Lin</a> · 0:56</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-953985.mp4"><img width="100%" src="previews/jl19831113-953985.jpg" alt="一隻柴犬坐在一輛小賽車裡"></a><br>
+<b>一隻柴犬坐在一輛小賽車裡</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133431685135953985">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/d3vdevon-771261.mp4"><img width="100%" src="previews/d3vdevon-771261.jpg" alt="虛幻引擎中的開放世界野生動物"></a><br>
+<b>虛幻引擎中的開放世界野生動物</b><br>
+<sub><a href="https://x.com/d3vdevon/status/2133458633677771261">@d3vdevon</a> · 0:37</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-380834.mp4"><img width="100%" src="previews/jl19831113-380834.jpg" alt="暴風雪中的蝎子踢"></a><br>
+<b>暴風雪中的蝎子踢</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133473372189380834">@jl19831113</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/izu_main-856666.mp4"><img width="100%" src="previews/izu_main-856666.jpg" alt="15 分鐘解謎遊戲預告片"></a><br>
+<b>15 分鐘解謎遊戲預告片</b><br>
+<sub><a href="https://x.com/izu_main/status/2133487560483856666">@izu_main</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-529912.mp4"><img width="100%" src="previews/jl19831113-529912.jpg" alt="暴雨中的網球繞柱回擊"></a><br>
+<b>暴雨中的網球繞柱回擊</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133503265392529912">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jarods_journey-850348.mp4"><img width="100%" src="previews/jarods_journey-850348.jpg" alt="Three.js 瀏覽器遊戲，附本地音頻"></a><br>
+<b>Three.js 瀏覽器遊戲，附本地音頻</b><br>
+<sub><a href="https://x.com/Jarods_Journey/status/2133512171388850348">@Jarods_Journey</a> · 1:23</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-549476.mp4"><img width="100%" src="previews/jl19831113-549476.jpg" alt="帶有反射的開放世界槍戰"></a><br>
+<b>帶有反射的開放世界槍戰</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133521341269549476">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-479597.mp4"><img width="100%" src="previews/jl19831113-479597.jpg" alt="僵屍生存遊戲中的鏡面驚嚇"></a><br>
+<b>僵屍生存遊戲中的鏡面驚嚇</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133525868387479597">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-408320.mp4"><img width="100%" src="previews/jl19831113-408320.jpg" alt="追身封蓋接半場絕殺"></a><br>
+<b>追身封蓋接半場絕殺</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133534264415408320">@jl19831113</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-707484.mp4"><img width="100%" src="previews/jl19831113-707484.jpg" alt="109碼冠軍達陣"></a><br>
+<b>109碼冠軍達陣</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133538479426707484">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/itsmr_ky-896508.mp4"><img width="100%" src="previews/itsmr_ky-896508.jpg" alt="使用 Astra 6.2 與 6.3 進行遊戲開發"></a><br>
+<b>使用 Astra 6.2 與 6.3 進行遊戲開發</b><br>
+<sub><a href="https://x.com/ItsMr_KY/status/2133556495895896508">@ItsMr_KY</a> · 1:55</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/8bydefault-352784.mp4"><img width="100%" src="previews/8bydefault-352784.jpg" alt="Roblox 對手穿著溜冰鞋和步行追逐"></a><br>
+<b>Roblox 對手穿著溜冰鞋和步行追逐</b><br>
+<sub><a href="https://x.com/8bydefault/status/2133559689258352784">@8bydefault</a> · 0:42</sub>
 </td>
 </tr>
 <tr>
@@ -1148,12 +2790,221 @@
 <b>從浣熊圖片到遊戲角色</b><br>
 <sub><a href="https://x.com/ImioKamil/status/2131530214383702146">@ImioKamil</a> · 0:16 · <a href="prompts/imiokamil-702146.md">作者轉述</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mofurel-934068.mp4"><img width="100%" src="previews/mofurel-934068.jpg" alt="Three.js 球體與位移特效 VJ 動畫"></a><br>
+<b>Three.js 球體與位移特效 VJ 動畫</b><br>
+<sub><a href="https://x.com/mofurel/status/2133192002816934068">@mofurel</a> · 1:35 · <a href="prompts/mofurel-934068.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notinyourfeed-682453.mp4"><img width="100%" src="previews/notinyourfeed-682453.jpg" alt="瓶裝世界：日本最後的燈塔"></a><br>
+<b>瓶裝世界：日本最後的燈塔</b><br>
+<sub><a href="https://x.com/NotInYourFeed/status/2133286654005682453">@NotInYourFeed</a> · 1:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/xsaudiai-425448.mp4"><img width="100%" src="previews/xsaudiai-425448.jpg" alt="3D 倫敦地鐵超級英雄"></a><br>
+<b>3D 倫敦地鐵超級英雄</b><br>
+<sub><a href="https://x.com/XSaudiAI/status/2133287543852425448">@XSaudiAI</a> · 0:27</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/floridadatanerd-294521.mp4"><img width="100%" src="previews/floridadatanerd-294521.jpg" alt="使用 Astra 自訂圖形"></a><br>
+<b>使用 Astra 自訂圖形</b><br>
+<sub><a href="https://x.com/FloridaDataNerd/status/2133302612531294521">@FloridaDataNerd</a> · 1:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hikaqc-753400.mp4"><img width="100%" src="previews/hikaqc-753400.jpg" alt="用 Blender 重制《雙城之戰》片頭"></a><br>
+<b>用 Blender 重制《雙城之戰》片頭</b><br>
+<sub><a href="https://x.com/HikaQc/status/2133306578803753400">@HikaQc</a> · 1:06</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/itsvariance-311723.mp4"><img width="100%" src="previews/itsvariance-311723.jpg" alt="Krampusnacht：合作求生恐怖"></a><br>
+<b>Krampusnacht：合作求生恐怖</b><br>
+<sub><a href="https://x.com/itsvariance/status/2133315500302311723">@itsvariance</a> · 0:46</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ryanartist10427-393826.mp4"><img width="100%" src="previews/ryanartist10427-393826.jpg" alt="Ridgeline Studios 專案展示"></a><br>
+<b>Ridgeline Studios 專案展示</b><br>
+<sub><a href="https://x.com/RyanArtist10427/status/2133321063509393826">@RyanArtist10427</a> · 3:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mansosai-176726.mp4"><img width="100%" src="previews/mansosai-176726.jpg" alt="四小時打造的龍捲風遊戲"></a><br>
+<b>四小時打造的龍捲風遊戲</b><br>
+<sub><a href="https://x.com/mansosai/status/2133337342442176726">@mansosai</a> · 0:14</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/guaji2366-655339.mp4"><img width="100%" src="previews/guaji2366-655339.jpg" alt="在玫瑰間踩著星星衝浪"></a><br>
+<b>在玫瑰間踩著星星衝浪</b><br>
+<sub><a href="https://x.com/guaji2366/status/2133389402084655339">@guaji2366</a> · 0:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rey2000x-296935.mp4"><img width="100%" src="previews/rey2000x-296935.jpg" alt="從騎乘示範到可玩遊戲"></a><br>
+<b>從騎乘示範到可玩遊戲</b><br>
+<sub><a href="https://x.com/rey2000x/status/2133412139033296935">@rey2000x</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/thatsavant-142429.mp4"><img width="100%" src="previews/thatsavant-142429.jpg" alt="特斯拉 Roadster 坡道挑戰"></a><br>
+<b>特斯拉 Roadster 坡道挑戰</b><br>
+<sub><a href="https://x.com/thatsavant/status/2133413497325142429">@thatsavant</a> · 0:35</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tang43007-312660.mp4"><img width="100%" src="previews/tang43007-312660.jpg" alt="HTML5 實體挑戰：塔拆除"></a><br>
+<b>HTML5 實體挑戰：塔拆除</b><br>
+<sub><a href="https://x.com/tang43007/status/2133419110889312660">@tang43007</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/earthonlinehq-897513.mp4"><img width="100%" src="previews/earthonlinehq-897513.jpg" alt="升級遊戲的視覺效果"></a><br>
+<b>升級遊戲的視覺效果</b><br>
+<sub><a href="https://x.com/EarthOnlineHQ/status/2133424446186897513">@EarthOnlineHQ</a> · 0:13</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/basavaraja_dev-679783.mp4"><img width="100%" src="previews/basavaraja_dev-679783.jpg" alt="可視化 5G 速度"></a><br>
+<b>可視化 5G 速度</b><br>
+<sub><a href="https://x.com/basavaraja_dev/status/2133435888235679783">@basavaraja_dev</a> · 0:14</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alexiscollado-866870.mp4"><img width="100%" src="previews/alexiscollado-866870.jpg" alt="3D 包裝的秘密聖誕老人禮物"></a><br>
+<b>3D 包裝的秘密聖誕老人禮物</b><br>
+<sub><a href="https://x.com/alexiscollado/status/2133437051395866870">@alexiscollado</a> · 1:47</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/cryptocjj-646998.mp4"><img width="100%" src="previews/cryptocjj-646998.jpg" alt="透過雙筒望遠鏡看到的恐怖遊戲"></a><br>
+<b>透過雙筒望遠鏡看到的恐怖遊戲</b><br>
+<sub><a href="https://x.com/cryptocjj/status/2133461163329646998">@cryptocjj</a> · 0:18</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aymenmouelhi-847037.mp4"><img width="100%" src="previews/aymenmouelhi-847037.jpg" alt="在虛幻引擎中探索 Arrakis"></a><br>
+<b>在虛幻引擎中探索 Arrakis</b><br>
+<sub><a href="https://x.com/aymenmouelhi/status/2133481094615847037">@aymenmouelhi</a> · 0:17</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-116097.mp4"><img width="100%" src="previews/jl19831113-116097.jpg" alt="暴風雪中最後一秒達陣"></a><br>
+<b>暴風雪中最後一秒達陣</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133487162956116097">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-950027.mp4"><img width="100%" src="previews/jl19831113-950027.jpg" alt="暴風雪中的大滿貫"></a><br>
+<b>暴風雪中的大滿貫</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133492653341950027">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-046684.mp4"><img width="100%" src="previews/jl19831113-046684.jpg" alt="暴風雪中的冠軍點"></a><br>
+<b>暴風雪中的冠軍點</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133496216986046684">@jl19831113</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-376313.mp4"><img width="100%" src="previews/jl19831113-376313.jpg" alt="橄欖球連撞立柱與橫梁後得分"></a><br>
+<b>橄欖球連撞立柱與橫梁後得分</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133506704734376313">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/realfedeuru-032291.mp4"><img width="100%" src="previews/realfedeuru-032291.jpg" alt="Astra 編寫的一級方程式遊戲"></a><br>
+<b>Astra 編寫的一級方程式遊戲</b><br>
+<sub><a href="https://x.com/RealFedeURU/status/2133508073260032291">@RealFedeURU</a> · 1:29</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/realfedeuru-399250.mp4"><img width="100%" src="previews/realfedeuru-399250.jpg" alt="戰鬥機遊戲玩法"></a><br>
+<b>戰鬥機遊戲玩法</b><br>
+<sub><a href="https://x.com/RealFedeURU/status/2133509284491399250">@RealFedeURU</a> · 0:23</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kkgoodapp-763279.mp4"><img width="100%" src="previews/kkgoodapp-763279.jpg" alt="金魚攤上的打字遊戲"></a><br>
+<b>金魚攤上的打字遊戲</b><br>
+<sub><a href="https://x.com/KKgoodApp/status/2133513247550763279">@KKgoodApp</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whoamixxxxxxx-330458.mp4"><img width="100%" src="previews/whoamixxxxxxx-330458.jpg" alt="比賽錄影中的速降自行車遊戲"></a><br>
+<b>比賽錄影中的速降自行車遊戲</b><br>
+<sub><a href="https://x.com/whoamixxxxxxx/status/2133518652540330458">@whoamixxxxxxx</a> · 0:34</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arcwrightengine-443885.mp4"><img width="100%" src="previews/arcwrightengine-443885.jpg" alt="Arcwright：戴著手套的手舉起手電筒"></a><br>
+<b>Arcwright：戴著手套的手舉起手電筒</b><br>
+<sub><a href="https://x.com/arcwrightengine/status/2133521777783443885">@arcwrightengine</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/raamayababy-202822.mp4"><img width="100%" src="previews/raamayababy-202822.jpg" alt="重慶汽車、無人機和渡輪"></a><br>
+<b>重慶汽車、無人機和渡輪</b><br>
+<sub><a href="https://x.com/raamayababy/status/2133528886923202822">@raamayababy</a> · 0:52</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/playblackcode-935927.mp4"><img width="100%" src="previews/playblackcode-935927.jpg" alt="Blackcode：Unity 中的三消戰鬥"></a><br>
+<b>Blackcode：Unity 中的三消戰鬥</b><br>
+<sub><a href="https://x.com/PlayBlackcode/status/2133532608281935927">@PlayBlackcode</a> · 0:11</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/feifeiuo-785188.mp4"><img width="100%" src="previews/feifeiuo-785188.jpg" alt="瀏覽器叢林拉力賽"></a><br>
+<b>瀏覽器叢林拉力賽</b><br>
+<sub><a href="https://x.com/Feifeiuo/status/2133535076973785188">@Feifeiuo</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-926826.mp4"><img width="100%" src="previews/jl19831113-926826.jpg" alt="第九局滑壘躲過觸殺"></a><br>
+<b>第九局滑壘躲過觸殺</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133543510598926826">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shareefico-175147.mp4"><img width="100%" src="previews/shareefico-175147.jpg" alt="街頭足球遊戲和預告片"></a><br>
+<b>街頭足球遊戲和預告片</b><br>
+<sub><a href="https://x.com/shareefico/status/2133545474548175147">@shareefico</a> · 0:40</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/fmfamaral-940720.mp4"><img width="100%" src="previews/fmfamaral-940720.jpg" alt="煞車燈透過噴霧"></a><br>
+<b>煞車燈透過噴霧</b><br>
+<sub><a href="https://x.com/fmfamaral/status/2133548742275940720">@fmfamaral</a> · 0:22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-702834.mp4"><img width="100%" src="previews/jl19831113-702834.jpg" alt="一場沒有受到傷害的武士決鬥"></a><br>
+<b>一場沒有受到傷害的武士決鬥</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133549663676702834">@jl19831113</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/l34342lin-727183.mp4"><img width="100%" src="previews/l34342lin-727183.jpg" alt="Outpost 17：探索外星生態系統"></a><br>
+<b>Outpost 17：探索外星生態系統</b><br>
+<sub><a href="https://x.com/L34342Lin/status/2133550659538727183">@L34342Lin</a> · 1:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-413754.mp4"><img width="100%" src="previews/jl19831113-413754.jpg" alt="用燈籠捕捉神奇生物"></a><br>
+<b>用燈籠捕捉神奇生物</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133555002937413754">@jl19831113</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goemon_tokyo-226047.mp4"><img width="100%" src="previews/goemon_tokyo-226047.jpg" alt="首款 YouTube 可玩遊戲"></a><br>
+<b>首款 YouTube 可玩遊戲</b><br>
+<sub><a href="https://x.com/Goemon_Tokyo/status/2133557038236226047">@Goemon_Tokyo</a> · 3:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jl19831113-472452.mp4"><img width="100%" src="previews/jl19831113-472452.jpg" alt="以 1 HP 贏得一場生物戰鬥"></a><br>
+<b>以 1 HP 贏得一場生物戰鬥</b><br>
+<sub><a href="https://x.com/jl19831113/status/2133559110633472452">@jl19831113</a> · 0:15</sub>
+</td>
 </tr>
 </table>
 
 <a id="editing"></a>
 
-## 影片剪輯 (22)
+## 影片剪輯 (50)
 
 <table>
 <tr>
@@ -1202,12 +3053,17 @@
 <sub><a href="https://x.com/toyotamasan/status/2131512331918258258">@toyotamasan</a> · 0:39</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/adilinthewild-689913.mp4"><img width="100%" src="previews/adilinthewild-689913.jpg" alt="Muse Video 2 的電影實驗"></a><br>
+<b>Muse Video 2 的電影實驗</b><br>
+<sub><a href="https://x.com/adilinthewild/status/2133388223208689913">@adilinthewild</a> · 0:38 · <a href="prompts/adilinthewild-689913.md">提示詞原文</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/visualsbyayra-728699.mp4"><img width="100%" src="previews/visualsbyayra-728699.jpg" alt="電影風格能量飲料廣告"></a><br>
 <b>電影風格能量飲料廣告</b><br>
 <sub><a href="https://x.com/visualsbyAyra/status/2132482313388728699">@visualsbyAyra</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ya8328-928920.mp4"><img width="100%" src="previews/ya8328-928920.jpg" alt="音樂遊戲手部特寫快剪"></a><br>
 <b>音樂遊戲手部特寫快剪</b><br>
@@ -1218,27 +3074,56 @@
 <b>音樂短片《Lights On Me》</b><br>
 <sub><a href="https://x.com/MonetizationDon/status/2132750389850079613">@MonetizationDon</a> · 1:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nakazakifam-579462.mp4"><img width="100%" src="previews/nakazakifam-579462.jpg" alt="海浪隨聲音起伏的 AI 主播影片"></a><br>
 <b>海浪隨聲音起伏的 AI 主播影片</b><br>
 <sub><a href="https://x.com/nakazakifam/status/2131548712438579462">@nakazakifam</a> · 0:39</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/masahirochaen-311182.mp4"><img width="100%" src="previews/masahirochaen-311182.jpg" alt="梅西進球戰術解析"></a><br>
 <b>梅西進球戰術解析</b><br>
 <sub><a href="https://x.com/masahirochaen/status/2131928242781311182">@masahirochaen</a> · 1:30 · <a href="prompts/masahirochaen-311182.md">作者轉述</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-833243.mp4"><img width="100%" src="previews/rewind02-833243.jpg" alt="從豪華遊艇上看邁阿密"></a><br>
+<b>從豪華遊艇上看邁阿密</b><br>
+<sub><a href="https://x.com/rewind02/status/2133539670042833243">@rewind02</a> · 0:13</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/saiko_aich-919566.mp4"><img width="100%" src="previews/saiko_aich-919566.jpg" alt="日食夏子與 M-1 宣傳片"></a><br>
+<b>日食夏子與 M-1 宣傳片</b><br>
+<sub><a href="https://x.com/Saiko_AIch/status/2133254200452919566">@Saiko_AIch</a> · 1:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alfincodes-611720.mp4"><img width="100%" src="previews/alfincodes-611720.jpg" alt="光照耀日本"></a><br>
+<b>光照耀日本</b><br>
+<sub><a href="https://x.com/AlfinCodes/status/2133541570473611720">@AlfinCodes</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-962078.mp4"><img width="100%" src="previews/envoldev-962078.jpg" alt="Sunbow 瀑布的金鵰：Astra 三輪改版與 Fable 5.2 對比"></a><br>
 <b>Sunbow 瀑布的金鵰：Astra 三輪改版與 Fable 5.2 對比</b><br>
 <sub><a href="https://x.com/EnvolDev/status/2132946414472962078">@EnvolDev</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/PixVerse-555994.mp4"><img width="100%" src="previews/PixVerse-555994.jpg" alt="PixVerse 將礁石灰模轉成寫實海底"></a><br>
 <b>PixVerse 將礁石灰模轉成寫實海底</b><br>
 <sub><a href="https://x.com/PixVerse/status/2132083404447555994">@PixVerse</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/flowith-649275.mp4"><img width="100%" src="previews/flowith-649275.jpg" alt="用代碼製作的聖誕市場"></a><br>
+<b>用代碼製作的聖誕市場</b><br>
+<sub><a href="https://x.com/flowith/status/2133472119023649275">@flowith</a> · 0:49</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/flowith-420621.mp4"><img width="100%" src="previews/flowith-420621.jpg" alt="梵谷星夜的兩次旅程"></a><br>
+<b>梵谷星夜的兩次旅程</b><br>
+<sub><a href="https://x.com/flowith/status/2133484708319420621">@flowith</a> · 0:23</sub>
 </td>
 </tr>
 <tr>
@@ -1260,6 +3145,40 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ojisan_factory-426123.mp4"><img width="100%" src="previews/ojisan_factory-426123.jpg" alt="繞道一點：晚上搭乘計程車"></a><br>
+<b>繞道一點：晚上搭乘計程車</b><br>
+<sub><a href="https://x.com/ojisan_factory/status/2133260007588426123">@ojisan_factory</a> · 1:47</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/devteamdrew-057205.mp4"><img width="100%" src="previews/devteamdrew-057205.jpg" alt="漫畫分鏡剪輯：《毀滅之日》"></a><br>
+<b>漫畫分鏡剪輯：《毀滅之日》</b><br>
+<sub><a href="https://x.com/devteamdrew/status/2133322106696057205">@devteamdrew</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hone_sns-403313.mp4"><img width="100%" src="previews/hone_sns-403313.jpg" alt="用 Tripo 製作骷髏少女攻擊動畫"></a><br>
+<b>用 Tripo 製作骷髏少女攻擊動畫</b><br>
+<sub><a href="https://x.com/hone_sns/status/2133323696794403313">@hone_sns</a> · 0:32</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/itsmarinasid-280402.mp4"><img width="100%" src="previews/itsmarinasid-280402.jpg" alt="動畫解說工作流程"></a><br>
+<b>動畫解說工作流程</b><br>
+<sub><a href="https://x.com/itsmarinasid/status/2133555457306280402">@itsmarinasid</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/maplewashere_-064633.mp4"><img width="100%" src="previews/maplewashere_-064633.jpg" alt="機動戰士鋼彈預告片"></a><br>
+<b>機動戰士鋼彈預告片</b><br>
+<sub><a href="https://x.com/maplewashere_/status/2133402794896064633">@maplewashere_</a> · 1:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/semrebayrak-905918.mp4"><img width="100%" src="previews/semrebayrak-905918.jpg" alt="JavaScript 中的 Darude 沙塵暴"></a><br>
+<b>JavaScript 中的 Darude 沙塵暴</b><br>
+<sub><a href="https://x.com/semrebayrak/status/2133369254598905918">@semrebayrak</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tsyn18-052158.mp4"><img width="100%" src="previews/tsyn18-052158.jpg" alt="Remotion 製作 ChatGPT 操作教學"></a><br>
 <b>Remotion 製作 ChatGPT 操作教學</b><br>
 <sub><a href="https://x.com/tsyn18/status/2131505879640052158">@tsyn18</a> · 0:28</sub>
@@ -1268,6 +3187,40 @@
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/devafter5-717702.mp4"><img width="100%" src="previews/devafter5-717702.jpg" alt="五秒 TikTok 風格短片"></a><br>
 <b>五秒 TikTok 風格短片</b><br>
 <sub><a href="https://x.com/DevAfter5/status/2131503409727717702">@DevAfter5</a> · 0:05 · <a href="prompts/devafter5-717702.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/genneelcool-133997.mp4"><img width="100%" src="previews/genneelcool-133997.jpg" alt="工作室風格的廣告"></a><br>
+<b>工作室風格的廣告</b><br>
+<sub><a href="https://x.com/genneelcool/status/2133317282122133997">@genneelcool</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanotoshi2027-903415.mp4"><img width="100%" src="previews/kanotoshi2027-903415.jpg" alt="冰箱從書中跳出來"></a><br>
+<b>冰箱從書中跳出來</b><br>
+<sub><a href="https://x.com/kanotoshi2027/status/2133213775641903415">@kanotoshi2027</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xcortexl-604087.mp4"><img width="100%" src="previews/0xcortexl-604087.jpg" alt="3D 人類肺呼吸"></a><br>
+<b>3D 人類肺呼吸</b><br>
+<sub><a href="https://x.com/0xCortexl/status/2133370341921604087">@0xCortexl</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/trafficmaestrox-095969.mp4"><img width="100%" src="previews/trafficmaestrox-095969.jpg" alt="歷史影片的衛星地圖動畫"></a><br>
+<b>歷史影片的衛星地圖動畫</b><br>
+<sub><a href="https://x.com/trafficmaestrox/status/2133401339418095969">@trafficmaestrox</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/t_yjm-670618.mp4"><img width="100%" src="previews/t_yjm-670618.jpg" alt="內容管理系統 30 年歷史"></a><br>
+<b>內容管理系統 30 年歷史</b><br>
+<sub><a href="https://x.com/t_yjm/status/2133455268717670618">@t_yjm</a> · 3:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/honglei9204-474994.mp4"><img width="100%" src="previews/honglei9204-474994.jpg" alt="客廳照片變成 SketchUp 模型"></a><br>
+<b>客廳照片變成 SketchUp 模型</b><br>
+<sub><a href="https://x.com/HongLei9204/status/2133488521302474994">@HongLei9204</a> · 0:36</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/eriko_adachi-400348.mp4"><img width="100%" src="previews/eriko_adachi-400348.jpg" alt="Astra 自製功能介紹"></a><br>
@@ -1281,12 +3234,68 @@
 <b>Astra 與 Sonnet 5.6 的 AMV 比較</b><br>
 <sub><a href="https://x.com/DanielMr81192/status/2131519728338534803">@DanielMr81192</a> · 3:42</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/meengineer7-695005.mp4"><img width="100%" src="previews/meengineer7-695005.jpg" alt="一輛玩具車變成了30秒的廣告"></a><br>
+<b>一輛玩具車變成了30秒的廣告</b><br>
+<sub><a href="https://x.com/meengineer7/status/2133212653258695005">@meengineer7</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andrefrelicot-332009.mp4"><img width="100%" src="previews/andrefrelicot-332009.jpg" alt="用圓弧畫出麋鹿和北極熊"></a><br>
+<b>用圓弧畫出麋鹿和北極熊</b><br>
+<sub><a href="https://x.com/AndreFrelicot/status/2133327607047332009">@AndreFrelicot</a> · 1:12</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mansosai-909933.mp4"><img width="100%" src="previews/mansosai-909933.jpg" alt="實時行走在路上"></a><br>
+<b>實時行走在路上</b><br>
+<sub><a href="https://x.com/mansosai/status/2133338599537909933">@mansosai</a> · 0:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/creatormagicai-960104.mp4"><img width="100%" src="previews/creatormagicai-960104.jpg" alt="ColdFusion 風格的預告片"></a><br>
+<b>ColdFusion 風格的預告片</b><br>
+<sub><a href="https://x.com/CreatorMagicAI/status/2133466464417960104">@CreatorMagicAI</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hoardkinapp-772237.mp4"><img width="100%" src="previews/hoardkinapp-772237.jpg" alt="Hoardkin 產品短片"></a><br>
+<b>Hoardkin 產品短片</b><br>
+<sub><a href="https://x.com/hoardkinApp/status/2133494964797772237">@hoardkinApp</a> · 0:55</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/creatormagicai-914266.mp4"><img width="100%" src="previews/creatormagicai-914266.jpg" alt="史蒂文·巴特利特式預告片"></a><br>
+<b>史蒂文·巴特利特式預告片</b><br>
+<sub><a href="https://x.com/CreatorMagicAI/status/2133499664703914266">@CreatorMagicAI</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/creatormagicai-769779.mp4"><img width="100%" src="previews/creatormagicai-769779.jpg" alt="蘋果風格的預告片"></a><br>
+<b>蘋果風格的預告片</b><br>
+<sub><a href="https://x.com/CreatorMagicAI/status/2133522074689769779">@CreatorMagicAI</a> · 0:59</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pranaygrov89355-579444.mp4"><img width="100%" src="previews/pranaygrov89355-579444.jpg" alt="一口氣，紅線：一級方程式短片"></a><br>
+<b>一口氣，紅線：一級方程式短片</b><br>
+<sub><a href="https://x.com/PranayGrov89355/status/2133559490209579444">@PranayGrov89355</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kritisharma275-530862.mp4"><img width="100%" src="previews/kritisharma275-530862.jpg" alt="《權力的遊戲》世界中的齋浦爾"></a><br>
+<b>《權力的遊戲》世界中的齋浦爾</b><br>
+<sub><a href="https://x.com/kritisharma275/status/2133560169162530862">@kritisharma275</a> · 0:43</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/creatormagicai-023516.mp4"><img width="100%" src="previews/creatormagicai-023516.jpg" alt="Netflix 風格的預告片"></a><br>
+<b>Netflix 風格的預告片</b><br>
+<sub><a href="https://x.com/CreatorMagicAI/status/2133561081545023516">@CreatorMagicAI</a> · 0:58</sub>
+</td>
 </tr>
 </table>
 
 <a id="physics"></a>
 
-## 物理模擬 (8)
+## 物理模擬 (19)
 
 <table>
 <tr>
@@ -1296,22 +3305,34 @@
 <sub><a href="https://x.com/pter/status/2131511624758669562">@pter</a> · 0:50</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vexkern-192779.mp4"><img width="100%" src="previews/vexkern-192779.jpg" alt="MetaHuman 的開源替代方案"></a><br>
+<b>MetaHuman 的開源替代方案</b><br>
+<sub><a href="https://x.com/vexkern/status/2133298147036192779">@vexkern</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dimillian-957867.mp4"><img width="100%" src="previews/dimillian-957867.jpg" alt="巴黎地鐵即時資料等比例模擬"></a><br>
 <b>巴黎地鐵即時資料等比例模擬</b><br>
 <sub><a href="https://x.com/Dimillian/status/2131480908460957867">@Dimillian</a> · 0:53 · <a href="prompts/dimillian-957867.md">提示詞原文</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/deryatr_-504682.mp4"><img width="100%" src="previews/deryatr_-504682.jpg" alt="免疫細胞訊號傳遞"></a><br>
 <b>免疫細胞訊號傳遞</b><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131507984966504682">@DeryaTR_</a> · 2:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xrhinox-553909.mp4"><img width="100%" src="previews/0xrhinox-553909.jpg" alt="200 隻軟糖熊融成一隻與 Fable 5.2 比較"></a><br>
 <b>200 隻軟糖熊融成一隻與 Fable 5.2 比較</b><br>
 <sub><a href="https://x.com/0xRhinoX/status/2131500967778553909">@0xRhinoX</a> · 0:21 · <a href="prompts/0xrhinox-553909.md">提示詞原文</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/blendibyl-595867.mp4"><img width="100%" src="previews/blendibyl-595867.jpg" alt="瀏覽器中的即時樹模擬器"></a><br>
+<b>瀏覽器中的即時樹模擬器</b><br>
+<sub><a href="https://x.com/BlendiByl/status/2133296032381595867">@BlendiByl</a> · 0:33</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dobokuya77-964046.mp4"><img width="100%" src="previews/dobokuya77-964046.jpg" alt="改良版寫實土石流模擬"></a><br>
 <b>改良版寫實土石流模擬</b><br>
@@ -1322,24 +3343,75 @@
 <b>熔岩入海與 Fable 5.2 比較</b><br>
 <sub><a href="https://x.com/EnvolDev/status/2132149296094937596">@EnvolDev</a> · 0:25</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/haribote0073-586022.mp4"><img width="100%" src="previews/haribote0073-586022.jpg" alt="Unity 中的 PuppetMaster 物理"></a><br>
+<b>Unity 中的 PuppetMaster 物理</b><br>
+<sub><a href="https://x.com/haribote0073/status/2133448982827586022">@haribote0073</a> · 0:26</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/usecrayon-450426.mp4"><img width="100%" src="previews/usecrayon-450426.jpg" alt="北線卡車模擬器"></a><br>
+<b>北線卡車模擬器</b><br>
+<sub><a href="https://x.com/usecrayon/status/2133297962625450426">@usecrayon</a> · 0:42</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ItsmeAjayKV-044994.mp4"><img width="100%" src="previews/ItsmeAjayKV-044994.jpg" alt="Three.js 水面效果：MiniMax M4 與 Astra"></a><br>
 <b>Three.js 水面效果：MiniMax M4 與 Astra</b><br>
 <sub><a href="https://x.com/ItsmeAjayKV/status/2132085624505044994">@ItsmeAjayKV</a> · 0:38</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wolfofdarknesss-355496.mp4"><img width="100%" src="previews/wolfofdarknesss-355496.jpg" alt="與 Kling 一起編排動漫打鬥動作"></a><br>
+<b>與 Kling 一起編排動漫打鬥動作</b><br>
+<sub><a href="https://x.com/WolfOfDarknesss/status/2133501065723355496">@WolfOfDarknesss</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikura_no_oyaji-996038.mp4"><img width="100%" src="previews/ikura_no_oyaji-996038.jpg" alt="連鎖反應機關"></a><br>
 <b>連鎖反應機關</b><br>
 <sub><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">@ikura_no_oyaji</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/srikanthvaluri-255757.mp4"><img width="100%" src="previews/srikanthvaluri-255757.jpg" alt="模擬 Earth-616 和 Earth-828"></a><br>
+<b>模擬 Earth-616 和 Earth-828</b><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2133458318895255757">@srikanthvaluri</a> · 0:17</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/haritr2012-897193.mp4"><img width="100%" src="previews/haritr2012-897193.jpg" alt="最後的曙光：黑洞模擬"></a><br>
+<b>最後的曙光：黑洞模擬</b><br>
+<sub><a href="https://x.com/haritr2012/status/2133469853675897193">@haritr2012</a> · 0:27</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sbihprod-164085.mp4"><img width="100%" src="previews/sbihprod-164085.jpg" alt="Blender 第一人稱換彈動畫"></a><br>
+<b>Blender 第一人稱換彈動畫</b><br>
+<sub><a href="https://x.com/SBIHProd/status/2133538739876164085">@SBIHProd</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jakitreehorne-496054.mp4"><img width="100%" src="previews/jakitreehorne-496054.jpg" alt="三個場景和幕後 Blender 視圖"></a><br>
+<b>三個場景和幕後 Blender 視圖</b><br>
+<sub><a href="https://x.com/JakiTreehorne/status/2133295051434496054">@JakiTreehorne</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pittari_ai-470870.mp4"><img width="100%" src="previews/pittari_ai-470870.jpg" alt="在 Three.js 模擬 NPC"></a><br>
+<b>在 Three.js 模擬 NPC</b><br>
+<sub><a href="https://x.com/pittari_ai/status/2133335848456470870">@pittari_ai</a> · 0:46</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/realfedeuru-611870.mp4"><img width="100%" src="previews/realfedeuru-611870.jpg" alt="華沙上空的 F-35 飛行模擬器"></a><br>
+<b>華沙上空的 F-35 飛行模擬器</b><br>
+<sub><a href="https://x.com/RealFedeURU/status/2133506643304611870">@RealFedeURU</a> · 0:45</sub>
 </td>
 </tr>
 </table>
 
 <a id="audio"></a>
 
-## 音樂與音訊 (21)
+## 音樂與音訊 (40)
 
 <table>
 <tr>
@@ -1412,6 +3484,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nmdev_v-910327.mp4"><img width="100%" src="previews/nmdev_v-910327.jpg" alt="一首基於聊天記錄的歌曲"></a><br>
+<b>一首基於聊天記錄的歌曲</b><br>
+<sub><a href="https://x.com/nmdev_v/status/2133227360589910327">@nmdev_v</a> · 2:37</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rundscape-832902.mp4"><img width="100%" src="previews/rundscape-832902.jpg" alt="聽寫重編《Blessing》並製作影片"></a><br>
 <b>聽寫重編《Blessing》並製作影片</b><br>
 <sub><a href="https://x.com/rundscape/status/2132672584986832902">@rundscape</a> · 0:51</sub>
@@ -1421,18 +3498,42 @@
 <b>JIZURA 與 Shadertoy 歌詞影片</b><br>
 <sub><a href="https://x.com/kabumaru555/status/2131914929280332130">@kabumaru555</a> · 4:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mgeorgi-242365.mp4"><img width="100%" src="previews/mgeorgi-242365.jpg" alt="Astra 作曲與 Blender MV"></a><br>
 <b>Astra 作曲與 Blender MV</b><br>
 <sub><a href="https://x.com/mgeorgi/status/2131537823153242365">@mgeorgi</a> · 1:03</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/intlab0000-307694.mp4"><img width="100%" src="previews/intlab0000-307694.jpg" alt="兩個剪輯合併成一個連續的音樂視頻"></a><br>
+<b>兩個剪輯合併成一個連續的音樂視頻</b><br>
+<sub><a href="https://x.com/IntLab0000/status/2133289229539307694">@IntLab0000</a> · 1:25</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rezait00-952483.mp4"><img width="100%" src="previews/rezait00-952483.jpg" alt="Anima：程式合成弓弦音的 Three.js 小鎮"></a><br>
 <b>Anima：程式合成弓弦音的 Three.js 小鎮</b><br>
 <sub><a href="https://x.com/RezAIT00/status/2132828176459952483">@RezAIT00</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/baku_lab-222209.mp4"><img width="100%" src="previews/baku_lab-222209.jpg" alt="Suno 曲目的編舞與攝影工作"></a><br>
+<b>Suno 曲目的編舞與攝影工作</b><br>
+<sub><a href="https://x.com/baku_lab/status/2133339798484222209">@baku_lab</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ao08250410-136968.mp4"><img width="100%" src="previews/ao08250410-136968.jpg" alt="Drain：Suno 音樂視頻"></a><br>
+<b>Drain：Suno 音樂視頻</b><br>
+<sub><a href="https://x.com/ao08250410/status/2133497389487136968">@ao08250410</a> · 3:35</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ub2_chilla-896176.mp4"><img width="100%" src="previews/ub2_chilla-896176.jpg" alt="以創作者自己的風格進行音訊混音"></a><br>
+<b>以創作者自己的風格進行音訊混音</b><br>
+<sub><a href="https://x.com/Ub2_chilla/status/2133418521438896176">@Ub2_chilla</a> · 1:55</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ritsuto_NFT_Vt-605567.mp4"><img width="100%" src="previews/ritsuto_NFT_Vt-605567.jpg" alt="和風卡拉 OK MV 與練唱播放器"></a><br>
 <b>和風卡拉 OK MV 與練唱播放器</b><br>
@@ -1443,13 +3544,13 @@
 <b>單張圖片配樂製作動畫 MV</b><br>
 <sub><a href="https://x.com/nanami_leo4/status/2131728040862560520">@nanami_leo4</a> · 3:55 · <a href="prompts/nanami_leo4-560520.md">作者轉述</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/zero_band2022-013241.mp4"><img width="100%" src="previews/zero_band2022-013241.jpg" alt="十分鐘完成動畫 MV"></a><br>
 <b>十分鐘完成動畫 MV</b><br>
 <sub><a href="https://x.com/zero_band2022/status/2131935521912013241">@zero_band2022</a> · 3:52</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Bkjuy4SlLP86047-464360.mp4"><img width="100%" src="previews/Bkjuy4SlLP86047-464360.jpg" alt="MINASE《Boom Boom Bang》MV 重製"></a><br>
 <b>MINASE《Boom Boom Bang》MV 重製</b><br>
@@ -1460,12 +3561,92 @@
 <b>44 個文字鏡頭的情歌 MV</b><br>
 <sub><a href="https://x.com/guriham_lab/status/2131935621845577833">@guriham_lab</a> · 1:00</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/imastudio_ai-903697.mp4"><img width="100%" src="previews/imastudio_ai-903697.jpg" alt="城市中的怪物戰鬥"></a><br>
+<b>城市中的怪物戰鬥</b><br>
+<sub><a href="https://x.com/ImaStudio_ai/status/2133508619559903697">@ImaStudio_ai</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/y_jehoash-327669.mp4"><img width="100%" src="previews/y_jehoash-327669.jpg" alt="一首歌激發了自訂 C++ 渲染器的靈感"></a><br>
+<b>一首歌激發了自訂 C++ 渲染器的靈感</b><br>
+<sub><a href="https://x.com/Y_Jehoash/status/2133550277647327669">@Y_Jehoash</a> · 0:13</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/keppekicamp-509307.mp4"><img width="100%" src="previews/keppekicamp-509307.jpg" alt="用代碼為 Suno 歌曲製作 MV"></a><br>
+<b>用代碼為 Suno 歌曲製作 MV</b><br>
+<sub><a href="https://x.com/keppekicamp/status/2133484503251509307">@keppekicamp</a> · 2:46 · <a href="prompts/keppekicamp-509307.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/cherryfawn-981256.mp4"><img width="100%" src="previews/cherryfawn-981256.jpg" alt="寵物狗的音樂首秀"></a><br>
+<b>寵物狗的音樂首秀</b><br>
+<sub><a href="https://x.com/cherryfawn/status/2133486541095981256">@cherryfawn</a> · 0:37</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lopez_gillopez-291473.mp4"><img width="100%" src="previews/lopez_gillopez-291473.jpg" alt="莉莉絲的歌：我就夠了嗎？"></a><br>
+<b>莉莉絲的歌：我就夠了嗎？</b><br>
+<sub><a href="https://x.com/lopez_gillopez/status/2133476437894291473">@lopez_gillopez</a> · 3:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/not_fukuda-069313.mp4"><img width="100%" src="previews/not_fukuda-069313.jpg" alt="用一首 Suno 歌曲和五張 Midjourney 靜幀製作 MV"></a><br>
+<b>用一首 Suno 歌曲和五張 Midjourney 靜幀製作 MV</b><br>
+<sub><a href="https://x.com/not_fukuda/status/2133200193181069313">@not_fukuda</a> · 5:13 · <a href="prompts/not_fukuda-069313.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/charliechpn-087121.mp4"><img width="100%" src="previews/charliechpn-087121.jpg" alt="Suno 歌曲的音樂視頻"></a><br>
+<b>Suno 歌曲的音樂視頻</b><br>
+<sub><a href="https://x.com/Charliechpn/status/2133225109360087121">@Charliechpn</a> · 4:36</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kiwijazztutor-341034.mp4"><img width="100%" src="previews/kiwijazztutor-341034.jpg" alt="薩爾茲堡華爾滋：17年後重溫的曲子"></a><br>
+<b>薩爾茲堡華爾滋：17年後重溫的曲子</b><br>
+<sub><a href="https://x.com/KiwiJazzTutor/status/2133316307177341034">@KiwiJazzTutor</a> · 2:40</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kaisuta_dayo-857870.mp4"><img width="100%" src="previews/kaisuta_dayo-857870.jpg" alt="用本地素材製作 Red Zone 混音"></a><br>
+<b>用本地素材製作 Red Zone 混音</b><br>
+<sub><a href="https://x.com/kaisuta_dayo/status/2133352096275857870">@kaisuta_dayo</a> · 1:51 · <a href="prompts/kaisuta_dayo-857870.md">提示詞原文</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/donkyi9uoz-760458.mp4"><img width="100%" src="previews/donkyi9uoz-760458.jpg" alt="經過83次修改的粉絲音樂視頻"></a><br>
+<b>經過83次修改的粉絲音樂視頻</b><br>
+<sub><a href="https://x.com/donkyi9uoz/status/2133353984060760458">@donkyi9uoz</a> · 5:21</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alfaladoradora-635276.mp4"><img width="100%" src="previews/alfaladoradora-635276.jpg" alt="愛麗絲夢遊仙境動漫音樂視頻"></a><br>
+<b>愛麗絲夢遊仙境動漫音樂視頻</b><br>
+<sub><a href="https://x.com/alfaladoradora/status/2133392714410635276">@alfaladoradora</a> · 2:13</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shibaben-252999.mp4"><img width="100%" src="previews/shibaben-252999.jpg" alt="Heart.exe：愛情故障"></a><br>
+<b>Heart.exe：愛情故障</b><br>
+<sub><a href="https://x.com/shibaben/status/2133489839035252999">@shibaben</a> · 4:02</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kawaii_chikyugi-916216.mp4"><img width="100%" src="previews/kawaii_chikyugi-916216.jpg" alt="Hana Hirake 的音樂錄影帶"></a><br>
+<b>Hana Hirake 的音樂錄影帶</b><br>
+<sub><a href="https://x.com/kawaii_chikyugi/status/2133536831014916216">@kawaii_chikyugi</a> · 3:05</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/taya_mama_ai-679972.mp4"><img width="100%" src="previews/taya_mama_ai-679972.jpg" alt="帶有 Codex 歌詞和 Suno 的音樂視頻"></a><br>
+<b>帶有 Codex 歌詞和 Suno 的音樂視頻</b><br>
+<sub><a href="https://x.com/taya_mama_AI/status/2133560186262679972">@taya_mama_AI</a> · 2:06</sub>
+</td>
 </tr>
 </table>
 
 <a id="ui"></a>
 
-## 介面動效 (7)
+## 介面動效 (17)
 
 <table>
 <tr>
@@ -1504,13 +3685,69 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hamidoai1-549997.mp4"><img width="100%" src="previews/hamidoai1-549997.jpg" alt="互動式機器人化學實驗室"></a><br>
+<b>互動式機器人化學實驗室</b><br>
+<sub><a href="https://x.com/HamidoAI1/status/2133459983878549997">@HamidoAI1</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/monegato16-469247.mp4"><img width="100%" src="previews/monegato16-469247.jpg" alt="Three.js 中的 Alpine Drive"></a><br>
+<b>Three.js 中的 Alpine Drive</b><br>
+<sub><a href="https://x.com/Monegato16/status/2133482208174469247">@Monegato16</a> · 0:42</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/titepommee-841567.mp4"><img width="100%" src="previews/titepommee-841567.jpg" alt="首屏之後的滾動動效"></a><br>
+<b>首屏之後的滾動動效</b><br>
+<sub><a href="https://x.com/titepommee/status/2133291595759841567">@titepommee</a> · 0:42</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/engrmejbaahmed-121985.mp4"><img width="100%" src="previews/engrmejbaahmed-121985.jpg" alt="互動式 3D 管道網站"></a><br>
+<b>互動式 3D 管道網站</b><br>
+<sub><a href="https://x.com/engrmejbaahmed/status/2133367290121121985">@engrmejbaahmed</a> · 1:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/techwithemma-126297.mp4"><img width="100%" src="previews/techwithemma-126297.jpg" alt="兩個應用程式、兩個網站和一個發布影片"></a><br>
+<b>兩個應用程式、兩個網站和一個發布影片</b><br>
+<sub><a href="https://x.com/techwithemma/status/2133519873779126297">@techwithemma</a> · 0:58</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akira_papa_it-903588.mp4"><img width="100%" src="previews/akira_papa_it-903588.jpg" alt="五款 3D 登陸頁設計"></a><br>
 <b>五款 3D 登陸頁設計</b><br>
 <sub><a href="https://x.com/akira_papa_IT/status/2131513243801903588">@akira_papa_IT</a> · 0:12 · <a href="prompts/akira_papa_it-903588.md">提示詞原文</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yuki_ueno_-786115.mp4"><img width="100%" src="previews/yuki_ueno_-786115.jpg" alt="電飯煲廣告與電商網站"></a><br>
+<b>電飯煲廣告與電商網站</b><br>
+<sub><a href="https://x.com/Yuki_ueno_/status/2133231712989786115">@Yuki_ueno_</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/guaji2366-020257.mp4"><img width="100%" src="previews/guaji2366-020257.jpg" alt="具有六個主題的金錢雨按鈕"></a><br>
+<b>具有六個主題的金錢雨按鈕</b><br>
+<sub><a href="https://x.com/guaji2366/status/2133299017501020257">@guaji2366</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/stichtechnology-501614.mp4"><img width="100%" src="previews/stichtechnology-501614.jpg" alt="3D 豐田 Supra 網站"></a><br>
+<b>3D 豐田 Supra 網站</b><br>
+<sub><a href="https://x.com/stichtechnology/status/2133421696602501614">@stichtechnology</a> · 0:46</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ymikasa1-375264.mp4"><img width="100%" src="previews/ymikasa1-375264.jpg" alt="虛擬新車試駕"></a><br>
+<b>虛擬新車試駕</b><br>
+<sub><a href="https://x.com/ymikasa1/status/2133451226293375264">@ymikasa1</a> · 2:01</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ascreativeco-382882.mp4"><img width="100%" src="previews/ascreativeco-382882.jpg" alt="AS Creative Agency 2026 展示片"></a><br>
+<b>AS Creative Agency 2026 展示片</b><br>
+<sub><a href="https://x.com/ASCreativeCo/status/2133529034529382882">@ASCreativeCo</a> · 0:38</sub>
 </td>
 </tr>
 </table>
 
 各分類依收錄時的按讚數排序。權利歸原作者所有，如需更正或移除，請在 Issues 附上原始貼文連結。
 
-X · 2026-12-16 (UTC+8)
+X · 2026-12-17 (UTC+8)

@@ -5,6 +5,8 @@ const input = process.argv[2] ?? 'data/videos.json';
 assert(existsSync(input), 'Provide the local dataset: node scripts/build.mjs <path-to-json>');
 const data = JSON.parse(readFileSync(input, 'utf8'));
 const videos = data.cases;
+// The supplied MP4 returns HTTP 403. Keep the source accessible from its cover.
+const sourceOnly = new Set(['justfly110-636715']);
 const clipUrl = v => `https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/${v.id}.mp4`;
 const groups = [
   ['motion graphics', 'motion'],
@@ -29,8 +31,10 @@ const locales = languages.map(code => {
   const t = JSON.parse(readFileSync(`data/locales/${code}.json`, 'utf8'));
   assert.equal(t.groups.length, groups.length);
   assert.equal(t.labels.length, 4);
-  if (code === 'en') t.titles = Object.fromEntries(videos.map(v => [v.id, v.title]));
-  if (code === 'zh-CN') t.titles = Object.fromEntries(videos.map(v => [v.id, v.note_zh]));
+  if (code === 'en' || code === 'zh-CN') {
+    t.titles ??= {};
+    for (const v of videos) t.titles[v.id] ??= code === 'en' ? v.title : v.note_zh;
+  }
   for (const v of videos) assert(t.titles[v.id]?.trim(), `${code}: ${v.id}`);
   return { ...t, file: code === 'en' ? 'README.md' : `README.${code}.md` };
 });
@@ -39,8 +43,11 @@ function switcher(prefix = '') {
   return locales.map(t => link(prefix + t.file, t.name)).join(' · ');
 }
 
+const truncated = v => v.prompt_partial && v.prompt_note === 'The post text cuts off before the prompt ends.';
+
 function label(v, t) {
   if (v.prompt_image_url) return t.labels[3];
+  if (truncated(v)) return t.partialLabel;
   if (v.prompt_partial) return t.labels[2];
   return t.labels[v.prompt_source === 'paraphrased' ? 1 : 0];
 }
@@ -48,7 +55,7 @@ function label(v, t) {
 for (const v of videos) {
   assert(groups.some(([key]) => key === v.category));
   assert(existsSync(`previews/${v.id}.jpg`), v.id);
-  assert(existsSync(`clips/${v.id}.mp4`), v.id);
+  if (!sourceOnly.has(v.id)) assert(existsSync(`clips/${v.id}.mp4`), v.id);
   assert(v.post_url.endsWith('/' + v.post_id) && v.description && v.note_zh, v.id);
   assert.equal(v.prompt_source === 'none', !v.prompt.trim(), v.id);
   if (!v.prompt && !v.prompt_image_url) continue;
@@ -56,11 +63,12 @@ for (const v of videos) {
     || v.prompt_note?.match(/https:\/\/x\.com\/\w+\/status\/\d+/)?.[0]
     || (v.prompt && v.post_text?.includes(v.prompt) && v.post_url);
   assert(source, v.id);
-  const lines = [`# ${v.title}`, v.note_zh,
+  const lines = [`# ${locales[0].titles[v.id]}`, locales[languages.indexOf('zh-CN')].titles[v.id],
     `[![Video preview](../previews/${v.id}.jpg)](${clipUrl(v)})`,
     `[@${v.author_handle} on X](${v.post_url}) · [MP4](${clipUrl(v)}) · [Prompt source / 来源](${source})`,
     `## ${label(v, locales[0])} / ${label(v, locales[languages.indexOf('zh-CN')])}`];
-  if (v.prompt_partial) lines.push(v.prompt_note + ' 未公开初始提示词。');
+  if (v.prompt_partial) lines.push(v.prompt_note + (truncated(v)
+    ? ' 原帖中的提示词被截断。' : ' 未公开初始提示词。'));
   if (v.prompt_image_url) {
     lines.push('Shared in a reply, not transcribed. 作者回复中的图片，未转写。', `![Prompt image](${v.prompt_image_url})`);
   } else if (v.prompt_source === 'paraphrased') {
@@ -75,10 +83,10 @@ for (const v of videos) {
 function card(v, t) {
   const seconds = Math.round(v.media.duration_ms / 1000);
   const time = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
-  const title = t.titles[v.id];
+  const title = t.titles[v.id] + (sourceOnly.has(v.id) ? ' (X)' : '');
   const prompt = v.prompt || v.prompt_image_url ? ' · ' + link(`prompts/${v.id}.md`, label(v, t)) : '';
   return `<td width="33%" valign="top">
-<a href="${esc(clipUrl(v))}"><img width="100%" src="previews/${v.id}.jpg" alt="${esc(title)}"></a><br>
+<a href="${esc(sourceOnly.has(v.id) ? v.post_url : clipUrl(v))}"><img width="100%" src="previews/${v.id}.jpg" alt="${esc(title)}"></a><br>
 <b>${esc(title)}</b><br>
 <sub>${link(v.post_url, '@' + v.author_handle)} · ${time}${prompt}</sub>
 </td>`;
