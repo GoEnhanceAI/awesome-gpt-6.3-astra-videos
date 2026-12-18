@@ -5,8 +5,8 @@ const input = process.argv[2] ?? 'data/videos.json';
 assert(existsSync(input), 'Provide the local dataset: node scripts/build.mjs <path-to-json>');
 const data = JSON.parse(readFileSync(input, 'utf8'));
 const videos = data.cases;
-// The supplied MP4 returns HTTP 403. Keep the source accessible from its cover.
-const sourceOnly = new Set(['justfly110-636715']);
+// These MP4 URLs return 403 or 404. Keep the sources accessible from their covers.
+const sourceOnly = new Set(['justfly110-636715', 'donguri_matsu-587048']);
 const clipUrl = v => `https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/${v.id}.mp4`;
 const groups = [
   ['motion graphics', 'motion'],
@@ -80,9 +80,12 @@ for (const v of videos) {
   writeFileSync(`prompts/${v.id}.md`, lines.join('\n\n') + '\n');
 }
 
+// Animated GIFs have no source duration; use the measured clip lengths.
+const clipDurations = new Map([['yongongx-975783', 32000], ['tonagai-426000', 7542]]);
 function card(v, t) {
-  const seconds = Math.round(v.media.duration_ms / 1000);
-  const time = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
+  const duration = v.media.duration_ms ?? clipDurations.get(v.id);
+  const seconds = Math.round(duration / 1000);
+  const time = duration ? Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0') : 'GIF';
   const title = t.titles[v.id] + (sourceOnly.has(v.id) ? ' (X)' : '');
   const prompt = v.prompt || v.prompt_image_url ? ' · ' + link(`prompts/${v.id}.md`, label(v, t)) : '';
   return `<td width="33%" valign="top">
