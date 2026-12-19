@@ -7,7 +7,10 @@ const data = JSON.parse(readFileSync(input, 'utf8'));
 const videos = data.cases;
 // These MP4 URLs return 403 or 404. Keep the sources accessible from their covers.
 const sourceOnly = new Set(['justfly110-636715', 'donguri_matsu-587048']);
-const clipUrl = v => `https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/${v.id}.mp4`;
+const remoteClips = new Set(JSON.parse(readFileSync('data/remote-clips.json', 'utf8')));
+const clipUrl = v => remoteClips.has(v.id)
+  ? v.media.video_url
+  : `https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/${v.id}.mp4`;
 const groups = [
   ['motion graphics', 'motion'],
   ['3D scene', '3d'],
@@ -55,7 +58,12 @@ function label(v, t) {
 for (const v of videos) {
   assert(groups.some(([key]) => key === v.category));
   assert(existsSync(`previews/${v.id}.jpg`), v.id);
-  if (!sourceOnly.has(v.id)) assert(existsSync(`clips/${v.id}.mp4`), v.id);
+  if (remoteClips.has(v.id)) {
+    const url = new URL(v.media.video_url);
+    assert(url.origin === 'https://video.twimg.com' && url.pathname.endsWith('.mp4'), v.id);
+  } else if (!sourceOnly.has(v.id)) {
+    assert(existsSync(`clips/${v.id}.mp4`), v.id);
+  }
   assert(v.post_url.endsWith('/' + v.post_id) && v.description && v.note_zh, v.id);
   assert.equal(v.prompt_source === 'none', !v.prompt.trim(), v.id);
   if (!v.prompt && !v.prompt_image_url) continue;
