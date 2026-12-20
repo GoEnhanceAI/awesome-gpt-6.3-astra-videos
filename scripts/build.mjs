@@ -97,8 +97,8 @@ function card(v, t) {
   const title = t.titles[v.id] + (sourceOnly.has(v.id) ? ' (X)' : '');
   const prompt = v.prompt || v.prompt_image_url ? ' · ' + link(`prompts/${v.id}.md`, label(v, t)) : '';
   return `<td width="33%" valign="top">
-<a href="${esc(sourceOnly.has(v.id) ? v.post_url : clipUrl(v))}"><img width="100%" src="previews/${v.id}.jpg" alt="${esc(title)}"></a><br>
-<b>${esc(title)}</b><br>
+<a href="${esc(sourceOnly.has(v.id) ? v.post_url : clipUrl(v))}"><img width="100%" src="previews/${v.id}.jpg" alt=""><br>
+<b>${esc(title)}</b></a><br>
 <sub>${link(v.post_url, '@' + v.author_handle)} · ${time}${prompt}</sub>
 </td>`;
 }
