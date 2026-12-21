@@ -42,8 +42,12 @@ const locales = languages.map(code => {
   return { ...t, file: code === 'en' ? 'README.md' : `README.${code}.md` };
 });
 
-function switcher(prefix = '') {
-  return locales.map(t => link(prefix + t.file, t.name)).join(' · ');
+function switcher(prefix = '', page = 0) {
+  return locales.map(t => link(prefix + pageFile(t, page), t.name)).join(' · ');
+}
+
+function pageFile(t, page) {
+  return page === 0 ? t.file : t.file.replace('README', 'MORE');
 }
 
 const truncated = v => v.prompt_partial && v.prompt_note === 'The post text cuts off before the prompt ends.';
@@ -103,19 +107,25 @@ function card(v, t) {
 </td>`;
 }
 
-for (const t of locales) {
+// Split at a category boundary to keep each localized gallery below GitHub's 1 MiB limit.
+const pageFor = index => index < 2 ? 0 : 1;
+function writeGallery(t, page) {
   const { original, paraphrased } = data.prompt_source_counts;
-  const nav = groups.map(([key, id], index) => link('#' + id, t.groups[index] + ' ' + data.categories[key])).join(' · ');
+  const nav = groups.map(([key, id], index) => {
+    const file = pageFor(index) === page ? '' : pageFile(t, pageFor(index));
+    return link(file + '#' + id, t.groups[index] + ' ' + data.categories[key]);
+  }).join(' · ');
   const out = [`<div align="center">
 <h1>${esc(t.heading)}</h1>
 <img alt="Videos" src="https://img.shields.io/badge/Videos-${data.count}-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-${original}-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-${paraphrased}-b45309">
-<p>${switcher()}</p>
+<p>${switcher('', page)}</p>
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
 </div>`,
     t.intro, nav];
   for (const [index, [key, id]] of groups.entries()) {
+    if (pageFor(index) !== page) continue;
     const items = videos.filter(v => v.category === key).sort((a,b) => b.metrics.likes - a.metrics.likes);
     const rows = [];
     for (let i = 0; i < items.length; i += 3) {
@@ -123,6 +133,14 @@ for (const t of locales) {
     }
     out.push(`<a id="${id}"></a>\n\n## ${t.groups[index]} (${items.length})\n\n<table>\n${rows.join('\n')}\n</table>`);
   }
-  out.push(t.footer, 'X · ' + data.collected_at_taipei);
-  writeFileSync(t.file, out.join('\n\n') + '\n');
+  out.push(nav, t.footer, 'X · ' + data.collected_at_taipei);
+  const content = out.join('\n\n') + '\n';
+  const file = pageFile(t, page);
+  assert(Buffer.byteLength(content) < 1024 * 1024, file);
+  writeFileSync(file, content);
+}
+
+for (const t of locales) {
+  writeGallery(t, 0);
+  writeGallery(t, 1);
 }
