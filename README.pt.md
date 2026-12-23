@@ -1,19 +1,19 @@
 <div align="center">
 <h1>Vídeos do GPT-6.3 Astra</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-3154-18181b">
-<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-83-00796b">
-<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-39-b45309">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-3756-18181b">
+<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-92-00796b">
+<img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-40-b45309">
 <p><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
 </div>
 
 Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou no nome do autor para abrir a publicação no X. Paráfrases não são citações literais.
 
-<a href="#motion">Animação gráfica 858</a> · <a href="#3d">Cenas 3D 807</a> · <a href="MORE.pt.md#games">Jogos 874</a> · <a href="MORE.pt.md#editing">Edição de vídeo 112</a> · <a href="MORE.pt.md#physics">Simulações físicas 224</a> · <a href="MORE.pt.md#audio">Música e áudio 238</a> · <a href="MORE.pt.md#ui">Animação de interfaces 41</a>
+<a href="#motion">Animação gráfica 1090</a> · <a href="#3d">Cenas 3D 934</a> · <a href="MORE.pt.md#games">Jogos 1007</a> · <a href="MORE.pt.md#editing">Edição de vídeo 112</a> · <a href="MORE.pt.md#physics">Simulações físicas 261</a> · <a href="MORE.pt.md#audio">Música e áudio 287</a> · <a href="MORE.pt.md#ui">Animação de interfaces 65</a>
 
 <a id="motion"></a>
 
-## Animação gráfica (858)
+## Animação gráfica (1090)
 
 <table>
 <tr>
@@ -52,6 +52,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135453768665776128/vid/avc1/1920x1080/SNuU8AWk90SobFeB.mp4"><img width="100%" src="previews/grantg07-059981.jpg" alt=""><br>
+<b>A engenharia está cozida?</b></a><br>
+<sub><a href="https://x.com/grantg07/status/2135453881845059981">@grantg07</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gabrielchua-555620.mp4"><img width="100%" src="previews/gabrielchua-555620.jpg" alt=""><br>
 <b>Gato derruba um copo de água</b></a><br>
 <sub><a href="https://x.com/gabrielchua/status/2131479019971555620">@gabrielchua</a> · 0:27 · <a href="prompts/gabrielchua-555620.md">Paráfrase</a></sub>
@@ -61,13 +66,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O tubarão que desaparece ao pausar</b></a><br>
 <sub><a href="https://x.com/BratDotAI/status/2132075566635372608">@BratDotAI</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135070844778872832/vid/avc1/1920x1080/5nn_Cyl0Pfeolcci.mp4"><img width="100%" src="previews/romainhuet-381254.jpg" alt=""><br>
 <b>GPT-6.3 Astra em 8 minutos. Eu montei uma série de demos apresentando meu novo c...</b></a><br>
 <sub><a href="https://x.com/romainhuet/status/2135082229554381254">@romainhuet</a> · 8:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134775692256833536/vid/avc1/1024x1024/MLWY-FqNTBz3xbvu.mp4"><img width="100%" src="previews/aidan_wolf-752912.jpg" alt=""><br>
 <b>Eu disse ao GPT-6.3 Astra para fazer um mod DOOM para a vida real e 10 minutos depois estou lutando...</b></a><br>
@@ -78,18 +83,25 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Saitama vs Genos: o soco que pára</b></a><br>
 <sub><a href="https://x.com/HeyPitterPatter/status/2133326432743133505">@HeyPitterPatter</a> · 2:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134376028630097920/vid/avc1/1080x1440/xZdShFmppfPzhjvW.mp4"><img width="100%" src="previews/gamemangaanime-816803.jpg" alt=""><br>
 <b>Não é um personagem chibi, nem é real, é uma deformação com cerca de 5 cabeças e 25 mil polígonos. É o fluxo que Fable estava fazendo quando foi temporariamente encaminhado para Fable em seguida...</b></a><br>
 <sub><a href="https://x.com/gamemangaanime/status/2134377074458816803">@gamemangaanime</a> · 0:37</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/miyayu_jp-576700.mp4"><img width="100%" src="previews/miyayu_jp-576700.jpg" alt=""><br>
 <b>Dança com boneco de palito</b></a><br>
 <sub><a href="https://x.com/miyayu_jp/status/2131530719952576700">@miyayu_jp</a> · 0:18</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135356611958816768/vid/avc1/1244x1664/ADNEJYDiPwZKWbwh.mp4"><img width="100%" src="previews/ibexdream-554171.jpg" alt=""><br>
+<b>Kling 4.5 pode dar vida a qualquer imagem. Emparelhe-o com GPT Astra 6.3 para direção de movimento e…</b></a><br>
+<sub><a href="https://x.com/ibexdream/status/2135357185257554171">@ibexdream</a> · 0:23</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-255747.mp4"><img width="100%" src="previews/higgsfield_ai-255747.jpg" alt=""><br>
 <b>Cena de cinema animada com código</b></a><br>
@@ -100,13 +112,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Animação gráfica só com código</b></a><br>
 <sub><a href="https://x.com/notjazii/status/2131490904997515461">@notjazii</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gabrielchua-029437.mp4"><img width="100%" src="previews/gabrielchua-029437.jpg" alt=""><br>
 <b>Astra dá um alô em plano-sequência</b></a><br>
 <sub><a href="https://x.com/gabrielchua/status/2131510090822029437">@gabrielchua</a> · 1:04 · <a href="prompts/gabrielchua-029437.md">Prompt original</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134307899572924416/vid/avc1/1888x1072/72oYgwNTIqhXuFvK.mp4"><img width="100%" src="previews/madmadhere-059220.jpg" alt=""><br>
 <b>sinceramente, ainda não acredito que fiz esse anime em 5 minutos... só GPT-6.3 Astra + Hig...</b></a><br>
@@ -116,6 +128,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/universeice-662109.mp4"><img width="100%" src="previews/universeice-662109.jpg" alt=""><br>
 <b>Célula imune engole bactéria</b></a><br>
 <sub><a href="https://x.com/UniverseIce/status/2131562578136662109">@UniverseIce</a> · 0:15 · <a href="prompts/universeice-662109.md">Paráfrase</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135482305569329152/vid/avc1/720x1280/Jhb-DoECE1NkWE9b.mp4"><img width="100%" src="previews/_robtimus_-435511.jpg" alt=""><br>
+<b>Executei a declaração de Neverland de Michael Jackson em 1993 por meio do GPT-6.3 Astra para rastrear o microfone facial…</b></a><br>
+<sub><a href="https://x.com/_robtimus_/status/2135482328432435511">@_robtimus_</a> · 0:27</sub>
 </td>
 </tr>
 <tr>
@@ -215,17 +232,29 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/LexnLin/status/2134044552264822937">@LexnLin</a> · 0:45</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135495070681792513/vid/avc1/1440x1200/M1iT7i-J4IBQ2hOd.mp4"><img width="100%" src="previews/HoodieFade_-881750.jpg" alt=""><br>
+<b>Avril Lavigne disse diante das câmeras “há uma teoria da conspiração de que eu não sou eu”, então entreguei a ele…</b></a><br>
+<sub><a href="https://x.com/HoodieFade_/status/2135495756215881750">@HoodieFade_</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134341465748770816/vid/avc1/848x480/D77jJWCJSQi_YVby.mp4"><img width="100%" src="previews/bozurik-593004.jpg" alt=""><br>
 <b>Eu gravei um anime de 45 segundos com 0 créditos 🔥 GPT-6.3 Astra escreveu a história, eu escolhi...</b></a><br>
 <sub><a href="https://x.com/bozurik/status/2134341944201593004">@bozurik</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135389464629485569/vid/avc1/1080x1920/ubyBb4ficcuH-wj6.mp4"><img width="100%" src="previews/seiiiiiiiiiiru-150912.jpg" alt=""><br>
+<b>ＳＨＯＲＴ ＭＵＳＩＣ ＶＩＤＥＯ</b></a><br>
+<sub><a href="https://x.com/seiiiiiiiiiiru/status/2135390209630150912">@seiiiiiiiiiiru</a> · 0:30</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134752362212257793/vid/avc1/1920x1080/tgeJ5qmS1Ecc-uGR.mp4"><img width="100%" src="previews/shivamvora1-069260.jpg" alt=""><br>
 <b>16 horas. MUITA pesquisa. Inúmeras iterações com @OpenAI Codex. E não, isso não foi...</b></a><br>
 <sub><a href="https://x.com/ShivamVora1/status/2134752910970069260">@ShivamVora1</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135329734259286016/vid/avc1/1920x1080/7JoBYkR-v_iI1sVY.mp4"><img width="100%" src="previews/xIrissy-949972.jpg" alt=""><br>
 <b>fez um curta de ficção científica de 45 segundos sem sair do ChatGPT 😭</b></a><br>
@@ -236,13 +265,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>371 Hokkaido Tomamu Trip Criado com Kling 4.5 x Astra 6.3 Nossa viagem para Tomamu no verão foi incrível, então olhei para trás e senti como se estivesse em uma viagem com meu filho. Você pode ver o mar de nuvens do terraço próximo ao topo da montanha pegando uma gôndola por volta das 4h da manhã...</b></a><br>
 <sub><a href="https://x.com/a0mUYucgm3JTJp9/status/2134042269745652094">@a0mUYucgm3JTJp9</a> · 0:41</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134036683351830529/vid/avc1/1174x1762/BV9NXv4WaXk7-I5r.mp4"><img width="100%" src="previews/mrgenguin-216712.jpg" alt=""><br>
 <b>Teste de animação Astra 6.3. Mk 3.0 ela deveria sacar sua varinha e transformá-la em uma espada, mas ela saca um...</b></a><br>
 <sub><a href="https://x.com/MrGenguin/status/2134037199574216712">@MrGenguin</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134366666393800704/vid/avc1/1080x1216/oXFHlszBbgb4oenm.mp4"><img width="100%" src="previews/yamionai-658509.jpg" alt=""><br>
 <b>Os fãs de Naruto lutam por esses rostos há 16 anos. Animação genial ou um total...</b></a><br>
@@ -253,13 +282,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Quando eu estava construindo aquela máquina generativa de criaturas, pensei em uma placa de Petri, então criei...</b></a><br>
 <sub><a href="https://x.com/yibaili530/status/2134339502110028008">@yibaili530</a> · 0:27</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akakuma0219-619677.mp4"><img width="100%" src="previews/akakuma0219-619677.jpg" alt=""><br>
 <b>Letra animada de Hanasanaide</b></a><br>
 <sub><a href="https://x.com/akakuma0219/status/2132079815230619677">@akakuma0219</a> · 4:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133707601229602816/vid/avc1/1920x1080/oelg5Sr-zS5ePlD7.mp4"><img width="100%" src="previews/ethanplusai-992822.jpg" alt=""><br>
 <b>Pedi ao GPT 6.3 Astra para recriar o Hotel California a partir de pura estática</b></a><br>
@@ -270,13 +299,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Animação gráfica: Astra e Opus 5.5</b></a><br>
 <sub><a href="https://x.com/motion_so/status/2132323066671927525">@motion_so</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135243691673735168/vid/avc1/1916x1080/TQJZKcFpM7YNMwc3.mp4?tag=16"><img width="100%" src="previews/FellMentKE-457904.jpg" alt=""><br>
 <b>Eu apenas planejei, fiz um storyboard e gerei toda essa sequência dinâmica de perseguição de 45 segundos...</b></a><br>
 <sub><a href="https://x.com/FellMentKE/status/2135243781876457904">@FellMentKE</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135285800057339904/vid/avc1/2160x1920/revF0fR_Dhjc8-J6.mp4"><img width="100%" src="previews/EnvolDev-533202.jpg" alt=""><br>
 <b>Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra vs Fable 5.2 🧊</b></a><br>
@@ -287,13 +316,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Geometria tensorial aritmética</b></a><br>
 <sub><a href="https://x.com/itnavi2022/status/2132539812091769291">@itnavi2022</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134975094401462272/vid/avc1/1888x1072/IB7_4xjY47owUQSd.mp4"><img width="100%" src="previews/original_ngv-482195.jpg" alt=""><br>
 <b>&quot;Prince Rama vs Ravana&quot; Feito com Kling 4.5 e GPT 6.3 Astra Extended Cut com adição...</b></a><br>
 <sub><a href="https://x.com/original_ngv/status/2134975499814482195">@original_ngv</a> · 0:41</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134265499047321600/vid/avc1/1280x720/BAoDu3yTZXS0GyjO.mp4"><img width="100%" src="previews/wandermist-001177.jpg" alt=""><br>
 <b>A Sega nunca deu um filme de animação para toda a equipe do Sonic, então um garoto de 15 anos em Bangkok fez um com K...</b></a><br>
@@ -304,13 +333,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>gpt 6.3 Astra é LOUCO em design criativo, esse foi um prompt único que levei 5 minutos para ...</b></a><br>
 <sub><a href="https://x.com/tobiadonadon_/status/2134710423874375925">@tobiadonadon_</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134745203034525696/vid/avc1/1080x1920/p_7ccwz2rM7p0_ux.mp4"><img width="100%" src="previews/aimind_ai-337196.jpg" alt=""><br>
 <b>Gemini 4 Helium disse que este caranguejo era muito perigoso para construir. GPT-6.3 Astra e Claude Opus...</b></a><br>
 <sub><a href="https://x.com/AIMind_Ai/status/2134746746949337196">@AIMind_Ai</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135220564080070656/vid/avc1/1280x720/0MyJsvIKNiKuEopV.mp4"><img width="100%" src="previews/AI_masaou-697600.jpg" alt=""><br>
 <b>Quatro modelos Claude e Astra abordam o mesmo conjunto de demonstrações</b></a><br>
@@ -321,13 +350,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Eu construí uma animação de 90 segundos de uma exploração robótica dentro de um vulcão marciano...</b></a><br>
 <sub><a href="https://x.com/martianprompts/status/2135058374886907911">@martianprompts</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133702311247486976/vid/avc1/1600x1600/4NmBn1Kb3p-HqRVs.mp4"><img width="100%" src="previews/kingermayank-387463.jpg" alt=""><br>
 <b>sem dúvida minha interação mais legal e quente até agora.</b></a><br>
 <sub><a href="https://x.com/kingermayank/status/2135016690094387463">@kingermayank</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-656823.mp4"><img width="100%" src="previews/nayuengin-656823.jpg" alt=""><br>
 <b>Dois minutos de vídeo, música e efeitos</b></a><br>
@@ -338,13 +367,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Conceito de insights. Projetado e animado com Astra 6.3. Alguém quer a habilidade de movimento?</b></a><br>
 <sub><a href="https://x.com/moguzbulbul/status/2133997082042319223">@moguzbulbul</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134047134047457281/vid/avc1/1920x1080/IHkipCBdGgT7XonG.mp4"><img width="100%" src="previews/eminimnim-335682.jpg" alt=""><br>
 <b>é uma loucura que esses tipos de gráficos sejam possíveis no navegador Astra 6.3 fez um pequeno vídeo explicativo...</b></a><br>
 <sub><a href="https://x.com/eminimnim/status/2134049048982335682">@eminimnim</a> · 2:02</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134055197034860544/vid/avc1/1280x720/QjNZrIqrfOj3MmjV.mp4"><img width="100%" src="previews/deryatr_-644861.jpg" alt=""><br>
 <b>Aqui está meu novo filme de anime AI ambientado no universo Star Wars, criado com GPT-6.3 Astra e Seedance 2.5...</b></a><br>
@@ -355,13 +384,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Escolha um clima. Direcione a expressão. Desenhe o personagem</b></a><br>
 <sub><a href="https://x.com/magnific/status/2135073843987492908">@magnific</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134453799310045184/vid/avc1/1280x720/aCyxlNKlEnUljUEz.mp4"><img width="100%" src="previews/tohru2222-976534.jpg" alt=""><br>
 <b>Esta manhã fiz um filme fotográfico usando GPT-6.3 Astra, usando uma música que criei usando SUNO v6.1, baseada em uma história que postei em meu blog em 31 de julho de 2017.</b></a><br>
 <sub><a href="https://x.com/Tohru2222/status/2134466201996976534">@Tohru2222</a> · 5:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134320453162258432/vid/avc1/3840x2112/pjBa5x4rTfFJ4Plc.mp4"><img width="100%" src="previews/dimillian-554000.jpg" alt=""><br>
 <b>Refinando a abertura e os vários sistemas necessários para que a história funcione. Basicamente é...</b></a><br>
@@ -371,6 +400,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2134756794794676224/vid/avc1/1080x1350/-UTQeOOSqGmtF2DI.mp4"><img width="100%" src="previews/birmeya-637908.jpg" alt=""><br>
 <b>Criei onze agentes iniciais de IA no Astra. O único humano é aquele que se funde....</b></a><br>
 <sub><a href="https://x.com/birmeya/status/2134756885542637908">@birmeya</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135483123458609152/vid/avc1/1920x1080/ePpM4JHiJqgD2K9E.mp4"><img width="100%" src="previews/donalddzs-322599.jpg" alt=""><br>
+<b>o GPT-6.3 Astra pode descobrir a aparência de alguém por baixo de uma máscara de esqui?</b></a><br>
+<sub><a href="https://x.com/donalddzs/status/2135483224692322599">@donalddzs</a> · 0:40</sub>
 </td>
 </tr>
 <tr>
@@ -465,14 +499,31 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/_MaxBlade/status/2134769380030328974">@_MaxBlade</a> · 0:30</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135446425794232320/vid/avc1/1920x1080/WUzjhlCdaXFIMbrf.mp4"><img width="100%" src="previews/www_val_fr-039263.jpg" alt=""><br>
+<b>Tenho trabalhado com o Astra 6.3 nos últimos dias em um aplicativo visionOS para experimentar…</b></a><br>
+<sub><a href="https://x.com/www_val_fr/status/2135446547253039263">@www_val_fr</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134394720629518336/vid/avc1/1920x1080/U2n1dZlGMuLgKENI.mp4"><img width="100%" src="previews/ai_cyberdreams-576122.jpg" alt=""><br>
 <b>Resta uma bala. ...Isso é o suficiente. Feito com Higgsfield MCP e GPT-6.3 Astra no Higgsfield Anime Studio</b></a><br>
 <sub><a href="https://x.com/AI_CyberDreams/status/2134394856273576122">@AI_CyberDreams</a> · 0:32</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135383053635551232/vid/avc1/1920x1440/kvc-UoXtzHbtYLVl.mp4"><img width="100%" src="previews/Drundor-099672.jpg" alt=""><br>
+<b>mano, o que diabos a Ana de Armas está olhando</b></a><br>
+<sub><a href="https://x.com/Drundor/status/2135383103166099672">@Drundor</a> · 0:21</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135068339235856384/vid/avc1/1920x1080/e-T0dsZE-r5AFxSg.mp4"><img width="100%" src="previews/mansfieldrv6-509400.jpg" alt=""><br>
 <b>O outro lado do papel.</b></a><br>
 <sub><a href="https://x.com/mansfieldrv6/status/2135069219020509400">@mansfieldrv6</a> · 2:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135387536356716544/vid/avc1/1080x1350/QT8WCtOjbeJ1vdIU.mp4"><img width="100%" src="previews/itsdeclan-506801.jpg" alt=""><br>
+<b>5 agentes de IA me disseram a mesma coisa. Todos os 5 estavam errados</b></a><br>
+<sub><a href="https://x.com/itsdeclan/status/2135388223832506801">@itsdeclan</a> · 0:23</sub>
 </td>
 </tr>
 <tr>
@@ -487,12 +538,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/umorakk/status/2134650485093044364">@umorakk</a> · 0:15</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135691516140290048/vid/avc1/1280x720/msYcANkTGCD2WxAk.mp4"><img width="100%" src="previews/marichaadaisuki-648608.jpg" alt=""><br>
+<b>Transformando um bom rolo de geração de vídeo em C++ reutilizável</b></a><br>
+<sub><a href="https://x.com/marichaadaisuki/status/2135691614668648608">@marichaadaisuki</a> · 2:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135191469271195648/vid/avc1/1080x1920/X9n2-hdAJf4n3ISu.mp4"><img width="100%" src="previews/masahirochaen-755977.jpg" alt=""><br>
 <b>Automatizando um vídeo com Opus 5.6, HeyGen e ElevenLabs</b></a><br>
 <sub><a href="https://x.com/masahirochaen/status/2135193884875755977">@masahirochaen</a> · 1:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-193778.mp4"><img width="100%" src="previews/nayuengin-193778.jpg" alt=""><br>
 <b>Cidade futurista na chuva</b></a><br>
@@ -503,13 +559,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Cheguei a 5 mil seguidores, então pedi ao GPT-6.3 Astra para fazer um pequeno vídeo de agradecimento para você...</b></a><br>
 <sub><a href="https://x.com/alwayspriyesh/status/2134552655234289698">@alwayspriyesh</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134648579503325184/vid/avc1/1920x1080/kSwgTgfqQOJSC7YO.mp4"><img width="100%" src="previews/0xpeepai-871131.jpg" alt=""><br>
 <b>as maiores produções de anime para TV agora gastam até 300 milhões de ienes por episódio, quase 2...</b></a><br>
 <sub><a href="https://x.com/0xpeepai/status/2134648653599871131">@0xpeepai</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134628699894943744/vid/avc1/2160x2700/UQt6PFFL2bPqVmhm.mp4"><img width="100%" src="previews/rvaniaaaa-808830.jpg" alt=""><br>
 <b>Jim Simons (o trader quantitativo que ganhou US$ 100 bilhões com matemática) “Faça algo novo, não...</b></a><br>
@@ -520,18 +576,25 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Registro de produção do Robogame GPT-6.3 feito com Astra Já se passou exatamente uma semana desde que a produção começou hoje! Então fiz um PV resumindo os resultados até agora! O ponto atual é assim, equilíbrio etc. ainda estão por vir! - História...</b></a><br>
 <sub><a href="https://x.com/AieAiillust/status/2134235586999582962">@AieAiillust</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135529351500144641/vid/avc1/1920x800/dvVBgVKTPke5s_8E.mp4"><img width="100%" src="previews/thatgeekycanuck-203824.jpg" alt=""><br>
+<b>@Avenoxai Você me deixou curioso e eu alimentei o mesmo prompt para 6.3 Astra no Ultra e consegui…</b></a><br>
+<sub><a href="https://x.com/thatgeekycanuck/status/2135529430068203824">@thatgeekycanuck</a> · 1:00</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134636389560180737/vid/avc1/720x1280/d8p9ki2xQsz9ane1.mp4"><img width="100%" src="previews/hazibrahim-765909.jpg" alt=""><br>
 <b>Trabalhei com GPT-6.3 Astra por 2 horas seguidas para criar esta obra-prima de laje para...</b></a><br>
 <sub><a href="https://x.com/HazIbrahim/status/2134636511794765909">@HazIbrahim</a> · 1:04</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134021875802009600/vid/avc1/1920x1080/gnCwicmn4c3WQsRQ.mp4"><img width="100%" src="previews/zyphorrl-222995.jpg" alt=""><br>
 <b>GPT-6.3 Astra acabou de fazer um anime de padel, e os fãs de tênis não vão gostar de como fica bom dois contra dois...</b></a><br>
 <sub><a href="https://x.com/Zyphorrl/status/2134022076776222995">@Zyphorrl</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134313871502413824/vid/avc1/1440x1080/MlkgSu8m42Tu7KmT.mp4"><img width="100%" src="previews/painn_x-425155.jpg" alt=""><br>
 <b>ANIME GRATUITO EM UM CLIQUE GPT-6.3 Astra + Higgsfield Anime Studio por US $ 0 nesta fuga de zumbi...</b></a><br>
@@ -541,6 +604,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/martianprompts-401429.mp4"><img width="100%" src="previews/martianprompts-401429.jpg" alt=""><br>
 <b>Animando uma nebulosa com uma câmera fixa</b></a><br>
 <sub><a href="https://x.com/martianprompts/status/2133383025266401429">@martianprompts</a> · 0:15 · <a href="prompts/martianprompts-401429.md">Prompt original</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135402116210741248/vid/avc1/1280x720/v6jH5QbjOabsMlaF.mp4?tag=14"><img width="100%" src="previews/Manganese_3-699077.jpg" alt=""><br>
+<b>Comparação de modelagem 3D de locomotivas: Astra 6.3 vs Opus</b></a><br>
+<sub><a href="https://x.com/Manganese_3/status/2135402810556699077">@Manganese_3</a> · 0:31</sub>
 </td>
 </tr>
 <tr>
@@ -562,6 +630,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135439669856714752/vid/avc1/1080x1350/Ln_8RP97hl_iy9r0.mp4"><img width="100%" src="previews/MeganTec-344960.jpg" alt=""><br>
+<b>GPT-6.3 Astra vs Opus 5.6</b></a><br>
+<sub><a href="https://x.com/MeganTec/status/2135440961400344960">@MeganTec</a> · 0:34</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ryanvogel-597388.mp4"><img width="100%" src="previews/ryanvogel-597388.jpg" alt=""><br>
 <b>Animação Blood Motion</b></a><br>
 <sub><a href="https://x.com/ryanvogel/status/2132469105680597388">@ryanvogel</a> · 0:27</sub>
@@ -571,18 +644,25 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra + Kling 4.5 em Higgsfield acaba de construir a única estação de esqui onde o cabo...</b></a><br>
 <sub><a href="https://x.com/0xpeepai/status/2134465708587192393">@0xpeepai</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135077393203376129/vid/avc1/1920x1080/1kaR3rvlYtI8F_Md.mp4"><img width="100%" src="previews/IntLab0000-173625.jpg" alt=""><br>
 <b>Pink Sun da anT: um experimento de vídeo Kling 4.5 e Astra</b></a><br>
 <sub><a href="https://x.com/IntLab0000/status/2135077863607173625">@IntLab0000</a> · 1:26</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135361313807425536/vid/avc1/1920x1080/xdUFJw7w07Zb-xIG.mp4"><img width="100%" src="previews/DmitroCP-011583.jpg" alt=""><br>
+<b>O GPT-6.3 ASTRA CLIP ME INSPIROU A RASTREAR OS OLHOS DE JIMMY FALLON COMO NICOLE KIDMAN DISSE &quot;EU…</b></a><br>
+<sub><a href="https://x.com/DmitroCP/status/2135361376030011583">@DmitroCP</a> · 0:38</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ghentomusic-397635.mp4"><img width="100%" src="previews/ghentomusic-397635.jpg" alt=""><br>
 <b>O navio de Teseu com Remotion</b></a><br>
 <sub><a href="https://x.com/GhentoMusic/status/2132085607950397635">@GhentoMusic</a> · 2:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134789799865393152/vid/avc1/1440x1080/Ewp6K_Nk4XDhJEtB.mp4"><img width="100%" src="previews/wickjordan-589472.jpg" alt=""><br>
 <b>Eu construí uma usina nuclear que você pode desmontar no seu navegador. O AP1000, modelado...</b></a><br>
@@ -593,13 +673,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>o primeiro episódio de My Hero Academia levou de 7.500 a 8.000 desenhos. Eu fiz isso com...</b></a><br>
 <sub><a href="https://x.com/0X_Vetra/status/2134652576343654804">@0X_Vetra</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134653813638221824/vid/avc1/1920x1080/cUNJ-Cyqul7Hu6uj.mp4"><img width="100%" src="previews/walrus_systems-049000.jpg" alt=""><br>
 <b>SANTA PORRA. É POR ISSO que SAM ALTMAN CONSTRUIU o GPT-6.3 ASTRA Você não precisa mais adivinhar como...</b></a><br>
 <sub><a href="https://x.com/Walrus_systems/status/2134654062998049000">@Walrus_systems</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134753583128068097/vid/avc1/1920x1080/IqSmYjkHWwiSCq2R.mp4"><img width="100%" src="previews/firtoz-934950.jpg" alt=""><br>
 <b>Meu visualizador de mapas GTA VI passou de 19 para 51 FPS voando por este prédio em Vice City. E...</b></a><br>
@@ -610,12 +690,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>DE jeito nenhum AI FEZ ESTA ideia de alerta GPT-6.3 Astra + Kling 4.5 👀 “Gojo vs Itachi ao pôr do sol Deixe Hollow Purple te...</b></a><br>
 <sub><a href="https://x.com/miso_bits/status/2133995942890057816">@miso_bits</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135158462292054016/vid/avc1/1280x720/4ylicDKc4h5nLUpv.mp4"><img width="100%" src="previews/acarch2-124866.jpg" alt=""><br>
 <b>AS CRÔNICAS DO TEMPO</b></a><br>
 <sub><a href="https://x.com/acarch2/status/2135158517074124866">@acarch2</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135439820088369152/vid/avc1/720x1280/v5qQeWDNm4fdujxU.mp4"><img width="100%" src="previews/_LindsayCraig-624665.jpg" alt=""><br>
+<b>@andrewchen Digitalizando meu armário usando Astra 6.3 e todas as fotos que já tenho no meu…</b></a><br>
+<sub><a href="https://x.com/_LindsayCraig/status/2135439839193624665">@_LindsayCraig</a> · 0:09</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/thenowhereway-049913.mp4"><img width="100%" src="previews/thenowhereway-049913.jpg" alt=""><br>
@@ -640,17 +725,29 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/DaraChaww/status/2135144269199679790">@DaraChaww</a> · 0:08</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135259481387020288/vid/avc1/1920x1080/Ki71p3SR3oow7oJn.mp4"><img width="100%" src="previews/dravishaa-875031.jpg" alt=""><br>
+<b>Fiz um filme de lançamento para uma empresa que ainda não existe :)</b></a><br>
+<sub><a href="https://x.com/dravishaa/status/2135374807285875031">@dravishaa</a> · 0:38</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135681491539841024/vid/avc1/976x720/TRumuW_GNQ_paASB.mp4?tag=14"><img width="100%" src="previews/sosk_sosk-940636.jpg" alt=""><br>
+<b>IA autônoma para Mario Kart World que acerta atalhos</b></a><br>
+<sub><a href="https://x.com/sosk_sosk/status/2135681710083940636">@sosk_sosk</a> · 0:08</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yongongx-975783.mp4"><img width="100%" src="previews/yongongx-975783.jpg" alt=""><br>
 <b>Visualizando uma conjectura de coloração de gráfico</b></a><br>
 <sub><a href="https://x.com/Yongongx/status/2133582074929975783">@Yongongx</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134559598216626176/vid/avc1/1080x1920/8_WU73sk66Lm49_F.mp4"><img width="100%" src="previews/anikacodes-224690.jpg" alt=""><br>
 <b>É por isso que duas pessoas só concordam quando estão no mesmo comprimento de onda. Vídeo ma...</b></a><br>
 <sub><a href="https://x.com/AnikaCodes/status/2134559689111224690">@AnikaCodes</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134890236819984384/vid/avc1/1920x1080/YMiriAjtZNkCJD5J.mp4"><img width="100%" src="previews/kgsi-491435.jpg" alt=""><br>
 <b>Lançamos um aplicativo nos sites ChatGPT que permite que você caminhe livremente por uma cidade portuária cyberpunk🌐...</b></a><br>
@@ -661,12 +758,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>gpt-6.3 astra vs gemini hélio mesmo prompt, arquitetura minecraft totalmente diferente....</b></a><br>
 <sub><a href="https://x.com/AKirtesh/status/2134882341134967278">@AKirtesh</a> · 1:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134690674138398720/vid/avc1/1200x1364/8UzQ4imTIVIu-JNQ.mp4"><img width="100%" src="previews/exitcode0dev-435572.jpg" alt=""><br>
 <b>GPT-6.3 Astra é uma loucura. Mandei reconstruir o rolo de 30 segundos do Google, tudo em...</b></a><br>
 <sub><a href="https://x.com/exitcode0dev/status/2134691206739435572">@exitcode0dev</a> · 0:37</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135360921098993664/vid/avc1/3192x1904/b4U1-ZIsJlKx4Fpi.mp4"><img width="100%" src="previews/bybellarizp-850669.jpg" alt=""><br>
+<b>ChatGPT Astra 6.3 é meu favorito agora. olha o que eu criei com ele, amei demais 💙</b></a><br>
+<sub><a href="https://x.com/bybellarizp/status/2135361088266850669">@bybellarizp</a> · 0:43</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nayuengin-166902.mp4"><img width="100%" src="previews/nayuengin-166902.jpg" alt=""><br>
@@ -674,12 +776,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/nayuengin/status/2131482349670166902">@nayuengin</a> · 0:58 · <a href="prompts/nayuengin-166902.md">Prompt original</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135548566496227328/vid/avc1/1920x1080/KflQsu7AALU7hOdl.mp4"><img width="100%" src="previews/jessi_cata-897255.jpg" alt=""><br>
+<b>Uma animação de &quot;Parece que você está tentando dominar o mundo&quot;, uma ficção científica de 2022…</b></a><br>
+<sub><a href="https://x.com/jessi_cata/status/2135550167801897255">@jessi_cata</a> · 23:27</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mami_no_naisho-549221.mp4"><img width="100%" src="previews/mami_no_naisho-549221.jpg" alt=""><br>
 <b>Mami adormece</b></a><br>
 <sub><a href="https://x.com/mami_no_naisho/status/2133545244352549221">@mami_no_naisho</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_oneroom-727666.mp4"><img width="100%" src="previews/studio_oneroom-727666.jpg" alt=""><br>
 <b>Um resultado inesperado de um erro imediato</b></a><br>
@@ -690,13 +797,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>pare de dormir nesses canais de animação stickman 2.5D</b></a><br>
 <sub><a href="https://x.com/BIGMayrr/status/2135342454014402856">@BIGMayrr</a> · 1:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134378219889389568/vid/avc1/1920x1080/wpEVVrYQsU81T9vR.mp4"><img width="100%" src="previews/maticated-386065.jpg" alt=""><br>
 <b>Olhe para cima. Essa é a outra margem. Eu construí Where Whales Fall Up com GPT-6.3 Astra no Codex...</b></a><br>
 <sub><a href="https://x.com/Maticated/status/2134388655238386065">@Maticated</a> · 2:56</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134788608255299584/vid/avc1/1080x1920/jQzmrgUMO1-dVhv7.mp4"><img width="100%" src="previews/envoldev-144450.jpg" alt=""><br>
 <b>GPT-6.3 Astra vs Fable 5.2 vs Opus 5.5 🦩 $ 6,97 vs $ 82,10 para os mesmos pássaros rosa 😳...</b></a><br>
@@ -707,18 +814,25 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Fiz esse vídeo mostrando como as pirâmides foram construídas usando GPT-6.3 Astra em modo médio....</b></a><br>
 <sub><a href="https://x.com/ash_twtz/status/2134657799028429218">@ash_twtz</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135402427691978752/vid/avc1/1080x1350/mqz19NphJydaex_w.mp4"><img width="100%" src="previews/MrTacticalX-956018.jpg" alt=""><br>
+<b>🚨OPUS 5.6 VS ASTRA 6.3: GUERRA MILITAR</b></a><br>
+<sub><a href="https://x.com/MrTacticalX/status/2135403030035956018">@MrTacticalX</a> · 0:58</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134573169663172608/vid/avc1/1280x720/JsYuNJUNbPady3pv.mp4?tag=14"><img width="100%" src="previews/deepmorito-729295.jpg" alt=""><br>
 <b>Eu sei que pareço um cara surpresa da IA, mas fiquei honestamente surpreso. Achei que talvez fosse possível transformar o vídeo que fiz de uma cidade-castelo em uma história histórica ou algo assim, então pedi o GPT-6.3 Astra e foi isso que consegui. ...</b></a><br>
 <sub><a href="https://x.com/DeepMorito/status/2134574513614729295">@DeepMorito</a> · 2:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135046101648474112/vid/avc1/1920x1080/uSWVdyt_rK2u5R2u.mp4"><img width="100%" src="previews/ElzigAstraOS-702494.jpg" alt=""><br>
 <b>Usei GPT 6.3 Astra para fazer este vídeo de lançamento em 1 dia para o aplicativo que construímos para rodar nosso a...</b></a><br>
 <sub><a href="https://x.com/ElzigAstraOS/status/2135053789849702494">@ElzigAstraOS</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_screening-789149.mp4"><img width="100%" src="previews/ai_screening-789149.jpg" alt=""><br>
 <b>Ciclista 3D em Three.js</b></a><br>
@@ -729,13 +843,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Animação facial Live2D: segundo teste</b></a><br>
 <sub><a href="https://x.com/IsekaiBardGuild/status/2133463976747078028">@IsekaiBardGuild</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133984642206519296/vid/avc1/2578x1080/6NvRXT3c5F9b0OvP.mp4?tag=16"><img width="100%" src="previews/haydenbleasel-433952.jpg" alt=""><br>
 <b>A Little Longer: Um filme renderizado em C++</b></a><br>
 <sub><a href="https://x.com/haydenbleasel/status/2133984815716433952">@haydenbleasel</a> · 0:40 · <a href="prompts/haydenbleasel-433952.md">Prompt original</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134867558037667840/vid/avc1/1080x1920/wRsj6sNdj-8zSXPk.mp4"><img width="100%" src="previews/bratdotai-161302.jpg" alt=""><br>
 <b>GPT-6.3 Astra construiu minha infância em um único arquivo HTML 🤯 Uma figueira, uma corda, um rio....</b></a><br>
@@ -746,25 +860,35 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Oito Lâminas Antes do Amanhecer</b></a><br>
 <sub><a href="https://x.com/UtomoMongso/status/2133449611608224220">@UtomoMongso</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135001035756445696/vid/avc1/3840x2160/O-YtvOlDc6TgK_k8.mp4"><img width="100%" src="previews/orpheuskaze-631808.jpg" alt=""><br>
 <b>Turismo em Sumatera Utara atualizado 1 Min Feito apenas com GPT-6.3 Astra. Obrigado pelo...</b></a><br>
 <sub><a href="https://x.com/orpheuskaze/status/2135002462591631808">@orpheuskaze</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135451636906532864/vid/avc1/1920x1080/dNhvqCDyOa1SdKs1.mp4"><img width="100%" src="previews/clipsbygeorge-124512.jpg" alt=""><br>
+<b>Asmongold REAGE à incrível capacidade do GPT-6.3 Astra de reconstruir documentos fragmentados…</b></a><br>
+<sub><a href="https://x.com/clipsbygeorge/status/2135451798127124512">@clipsbygeorge</a> · 1:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135462612355764224/vid/avc1/720x900/WI0AaRY8OJg4kPfx.mp4?tag=14"><img width="100%" src="previews/byrdo_metalhead-401761.jpg" alt=""><br>
+<b>The Prodigy - Fora do @SpaceX (detalhamento da amostra)</b></a><br>
+<sub><a href="https://x.com/byrdo_metalhead/status/2135488049081401761">@byrdo_metalhead</a> · 0:57</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shadelurk-868041.mp4"><img width="100%" src="previews/shadelurk-868041.jpg" alt=""><br>
 <b>Um flash de luz com Kling 4.5</b></a><br>
 <sub><a href="https://x.com/ShadeLurk/status/2133215487802868041">@ShadeLurk</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/blindstrikee-883196.mp4"><img width="100%" src="previews/blindstrikee-883196.jpg" alt=""><br>
 <b>Homem-serra elétrica: final do arco de Reze</b></a><br>
 <sub><a href="https://x.com/BlindStrikee/status/2133419416842883196">@BlindStrikee</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133956659693101056/vid/avc1/1196x682/he9_-UvOXJSXqfz2.mp4"><img width="100%" src="previews/fitzyap-857660.jpg" alt=""><br>
 <b>Examinando a primeira coisa que construí usando @OpenAI skydive + Astra 6.3 High.</b></a><br>
@@ -775,13 +899,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O que você pode criar por US$ 2,08? 👀 Pedi ao Astra 6.3 para criar um dragão interativo que...</b></a><br>
 <sub><a href="https://x.com/IryhaCodex/status/2134762097074717152">@IryhaCodex</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/he_lennn-738521.mp4"><img width="100%" src="previews/he_lennn-738521.jpg" alt=""><br>
 <b>Carro esportivo 3D com um prompt</b></a><br>
 <sub><a href="https://x.com/He_Lennn/status/2132782495095738521">@He_Lennn</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/miyabigoshima-492416.mp4"><img width="100%" src="previews/miyabigoshima-492416.jpg" alt=""><br>
 <b>Uma cena de abertura de 20 segundos com Kling</b></a><br>
@@ -792,10 +916,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>2,91 bilhões de tokens foram para a Deep Orbit e a parte para a qual sempre volto é uma família...</b></a><br>
 <sub><a href="https://x.com/Rovex404/status/2134918922998526238">@Rovex404</a> · 1:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134772955443785728/vid/avc1/1080x1350/vHtLeI-blec8KiuD.mp4"><img width="100%" src="previews/n1njacodex-137119.jpg" alt=""><br>
 <b>O Astra 6.3 acabou de vencer o Opus 5.5 na escultura em gelo? Mesma solicitação. Mesma referência. Um quarteirão...</b></a><br>
 <sub><a href="https://x.com/N1njaCodex/status/2134773050856137119">@N1njaCodex</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2134760490316206080/vid/avc1/1440x1440/tzm4nuTyyqWMyZtQ.mp4"><img width="100%" src="previews/Spleatrr-461459.jpg" alt=""><br>
+<b>com que rapidez os cassinos baniriam a IA se pudessem fazer isso?</b></a><br>
+<sub><a href="https://x.com/Spleatrr/status/2135460964149461459">@Spleatrr</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135524272093196288/vid/avc1/1920x1080/Hig3LPui4TDDILLK.mp4"><img width="100%" src="previews/DarkFactorr-238867.jpg" alt=""><br>
+<b>O Astra 6.3 acabou de me levar de volta ao Roxy Theatre, o palácio de cinema com 5.920 lugares em Nova York…</b></a><br>
+<sub><a href="https://x.com/DarkFactorr/status/2135524446597238867">@DarkFactorr</a> · 0:45</sub>
 </td>
 </tr>
 <tr>
@@ -839,17 +975,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/0xGoldTooth/status/2134984953729339855">@0xGoldTooth</a> · 0:06</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135364591316004864/vid/avc1/720x900/ZuX7P82bAR-n3TvR.mp4"><img width="100%" src="previews/HeyThani-091451.jpg" alt=""><br>
+<b>O ASTRA 6.3 TRANSFORMOU US$ 8.500 EM US$ 46.346,72 COM 2.816 AGENTES DE IA TRABALHANDO SIMULTANEAMENTE.</b></a><br>
+<sub><a href="https://x.com/HeyThani/status/2135364659746091451">@HeyThani</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/grmchn4ai-044124.mp4"><img width="100%" src="previews/grmchn4ai-044124.jpg" alt=""><br>
 <b>Personagem animado a partir de uma imagem</b></a><br>
 <sub><a href="https://x.com/grmchn4ai/status/2131913181648044124">@grmchn4ai</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yongongx-777767.mp4"><img width="100%" src="previews/yongongx-777767.jpg" alt=""><br>
 <b>Infinito: um minuto de matemática</b></a><br>
 <sub><a href="https://x.com/Yongongx/status/2133769009971777767">@Yongongx</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/1banana2546-604964.mp4"><img width="100%" src="previews/1banana2546-604964.jpg" alt=""><br>
 <b>Apresentação de slides de Natal com trilha sonora personalizada</b></a><br>
@@ -860,13 +1001,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>OpenAI vs Anthropic – quem é melhor em brincar de Deus? Dei a ambos os modelos o mesmo prompt para construir uma primeira pessoa...</b></a><br>
 <sub><a href="https://x.com/Haruk9an/status/2134072108829302830">@Haruk9an</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/designabe1-436080.mp4"><img width="100%" src="previews/designabe1-436080.jpg" alt=""><br>
 <b>Desenho arquitetônico em câmera rápida</b></a><br>
 <sub><a href="https://x.com/Designabe1/status/2132080848388436080">@Designabe1</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ttaiart-202752.mp4"><img width="100%" src="previews/ttaiart-202752.jpg" alt=""><br>
 <b>Ondulações de poças em loop em uma animação lo-fi</b></a><br>
@@ -877,13 +1018,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Consegui criar um vídeo com GPT-6.3 Astra. O vídeo em si, tanto live-action quanto bidimensional, foi concluído, então é isso. #Vídeo AI #Ilustração AI #AIart</b></a><br>
 <sub><a href="https://x.com/XNakamuhcho/status/2134418893485862970">@XNakamuhcho</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134948597078921216/vid/avc1/3840x2160/jJhOO3TM5Wan_y4B.mp4"><img width="100%" src="previews/pradeepxkapoor-160539.jpg" alt=""><br>
 <b>Transformei meu estilo de animação favorito em uma habilidade de código aberto! Feito com GPT 6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/pradeepXkapoor/status/2134949626751160539">@pradeepXkapoor</a> · 1:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135031759041413120/vid/avc1/1882x1056/p0kJAFo5_GlkUB0P.mp4"><img width="100%" src="previews/tekari0-473569.jpg" alt=""><br>
 <b>gpt-6.3 astra fez uma briga de barra de néon de 60 segundos. fique de olho nas garrafas amarelas atrás...</b></a><br>
@@ -894,13 +1035,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Tutorial do Astra só com código</b></a><br>
 <sub><a href="https://x.com/studio_yebisu/status/2131948631620309423">@studio_yebisu</a> · 0:49</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_cyberdreams-130364.mp4"><img width="100%" src="previews/ai_cyberdreams-130364.jpg" alt=""><br>
 <b>Quebra-mar chama a nave-mãe</b></a><br>
 <sub><a href="https://x.com/AI_CyberDreams/status/2133208027998130364">@AI_CyberDreams</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134305964505600000/vid/avc1/1440x1140/v2SdlvbZBA3hXvks.mp4"><img width="100%" src="previews/pichikyo-818625.jpg" alt=""><br>
 <b>Eu queria me concentrar nos sons de pássaros selvagens, então estava trabalhando nisso, e o site de confirmação que o GPT-6.3 Astra criou era bom, então tornei-o público😊 Na verdade, ouvi 10 tipos...</b></a><br>
@@ -911,18 +1052,42 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Puta merda, eu não esperava isso do modo Médio. GPT-6.3 Astra levou 20 minutos para...</b></a><br>
 <sub><a href="https://x.com/cheaf25master/status/2134985439111209208">@cheaf25master</a> · 1:06</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/tweet_video/HaJFd7mXcAEtYdf.mp4"><img width="100%" src="previews/sergitosergito-734502.jpg" alt=""><br>
+<b>Ontem à noite, antes de ir para a cama, pedi ao Astra 6.3 para criar 200 novos GIFs para @MeebitsHQ...</b></a><br>
+<sub><a href="https://x.com/sergitosergito/status/2135346063422734502">@sergitosergito</a> · GIF</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135180851306770432/vid/avc1/1920x1080/h1s8JMCdTnaF_RfX.mp4"><img width="100%" src="previews/pradheepraop-016245.jpg" alt=""><br>
+<b>fiz um pequeno teaser para o blog usando gpt-6.3-astra e c++ :)</b></a><br>
+<sub><a href="https://x.com/pradheepraop/status/2135352154177016245">@pradheepraop</a> · 0:41</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135541531549560832/vid/avc1/1082x720/OSui1QHEtSSTy1JX.mp4?tag=14"><img width="100%" src="previews/toshiyuki_wada-756767.jpg" alt=""><br>
+<b>Gerador de som do motor para um jogo UE5</b></a><br>
+<sub><a href="https://x.com/toshiyuki_wada/status/2135543784557756767">@toshiyuki_wada</a> · 0:49</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134683209560391681/vid/avc1/1920x1080/iMeq7d-juKEeHyZm.mp4"><img width="100%" src="previews/max7dev-000328.jpg" alt=""><br>
 <b>Dia 7 de construção da PLATFORM7 com GPT-6.3 Astra da @OpenAI. (Ligue o som) Lembre-se do...</b></a><br>
 <sub><a href="https://x.com/max7dev/status/2134686548629000328">@max7dev</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135554083851231232/vid/avc1/1920x1080/KZrgVpK8GHMWOvnv.mp4"><img width="100%" src="previews/kuroqnt-703360.jpg" alt=""><br>
+<b>PEDI AO GPT-6.3 ASTRA PARA CONSTRUIR O CAPTCHA HUMANO.</b></a><br>
+<sub><a href="https://x.com/kuroqnt/status/2135554154705703360">@kuroqnt</a> · 0:26</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mvkaran-375684.mp4"><img width="100%" src="previews/mvkaran-375684.jpg" alt=""><br>
 <b>Um tributo de fã animado em código</b></a><br>
 <sub><a href="https://x.com/mvkaran/status/2133507735199375684">@mvkaran</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134119200323239936/vid/avc1/1920x1080/7Gfj4Z5KvNHIKTHu.mp4?tag=16"><img width="100%" src="previews/vinyl_bones-824684.jpg" alt=""><br>
 <b>Sempre que encontro o nome de alguém escrito na capa de um disco de segunda mão, me pergunto quem foi. Então eu construí um...</b></a><br>
@@ -933,13 +1098,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Dois passageiros. Dois assentos. Um toque para trocar. Um pequeno experimento de design de interação construído...</b></a><br>
 <sub><a href="https://x.com/Pratyusshmd/status/2134569586758705535">@Pratyusshmd</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2132702593897902080/vid/avc1/3840x2160/8Qu06q5iAcbLnS3j.mp4"><img width="100%" src="previews/dilemma017-519503.jpg" alt=""><br>
 <b>Eu queria ver se o GPT 6.3 Astra poderia fazer você sentir uma aterrissagem de esqui nos joelhos ⛷️ O...</b></a><br>
 <sub><a href="https://x.com/dilemma017/status/2134647943013519503">@dilemma017</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mr__zeey-446192.mp4"><img width="100%" src="previews/mr__zeey-446192.jpg" alt=""><br>
 <b>Comercial de notebook de 30 segundos em código</b></a><br>
@@ -950,13 +1115,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Curvando trilhas de mísseis em uma batalha espacial</b></a><br>
 <sub><a href="https://x.com/ai_animer/status/2133202806404178288">@ai_animer</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-169795.mp4"><img width="100%" src="previews/ai_animer-169795.jpg" alt=""><br>
 <b>A baleia do céu e o piloto do dirigível</b></a><br>
 <sub><a href="https://x.com/ai_animer/status/2133211588740169795">@ai_animer</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nehulbuilds-028721.mp4"><img width="100%" src="previews/nehulbuilds-028721.jpg" alt=""><br>
 <b>Dois modelos abordam a mesma ilusão de ótica</b></a><br>
@@ -967,8 +1132,18 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um cachorro que desaparece quando pausado</b></a><br>
 <sub><a href="https://x.com/Only_Knower/status/2133418263304651027">@Only_Knower</a> · 0:14</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135453039880482816/vid/avc1/1280x720/40QRytCymdMoc0h9.mp4"><img width="100%" src="previews/n4bi10p-116217.jpg" alt=""><br>
+<b>Meu 2026 encerrado!</b></a><br>
+<sub><a href="https://x.com/n4bi10p/status/2135453082721116217">@n4bi10p</a> · 0:14</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135522281359339520/vid/avc1/3840x2160/sqwqyx0cDQYu2mdl.mp4"><img width="100%" src="previews/April_Wangtong-476220.jpg" alt=""><br>
+<b>um confronto cinematográfico como nenhum outro</b></a><br>
+<sub><a href="https://x.com/April_Wangtong/status/2135523827803476220">@April_Wangtong</a> · 0:37</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kaggii_-306616.mp4"><img width="100%" src="previews/kaggii_-306616.jpg" alt=""><br>
 <b>Opus vs Astra: o desafio do ramen</b></a><br>
@@ -979,13 +1154,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Aniversário da NOA no estilo Live2D</b></a><br>
 <sub><a href="https://x.com/SushiNFTart/status/2133502234511990885">@SushiNFTart</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133552425395240961/vid/avc1/1920x1080/nb6aGbTuW6G9-5fY.mp4"><img width="100%" src="previews/emmyb0y-007675.jpg" alt=""><br>
 <b>— todo o Human Atlas totalmente construído pelo GPT6.3 Astra. Cada célula, tecido, órgão e sistema em profundidade ...</b></a><br>
 <sub><a href="https://x.com/emmyb0y/status/2133941009424007675">@emmyb0y</a> · 0:37</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134160607397945344/vid/avc1/1920x1080/9dlNHkWUgsgj3BtE.mp4"><img width="100%" src="previews/alexmichael-680165.jpg" alt=""><br>
 <b>Pedi ao Astra 6.3 para pintar Tóquio à meia-noite, 136.836 pinceladas depois...</b></a><br>
@@ -996,13 +1171,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Alguém construiu Piss Legends com Astra 6.3 😭 a coisa mais engraçada que você construiria com IA?</b></a><br>
 <sub><a href="https://x.com/SalimOnChain/status/2134282247473971571">@SalimOnChain</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134418020768391168/vid/avc1/1920x1080/2zQzuD3WIvBlnkwp.mp4"><img width="100%" src="previews/ai_cyberdreams-995124.jpg" alt=""><br>
 <b>Dragão, você afundou um país, mas não conseguiu afundar apenas uma pessoa. Feito com Higgsfield MCP e GPT-6.3 Astra em Higgsfield...</b></a><br>
 <sub><a href="https://x.com/AI_CyberDreams/status/2134419230493995124">@AI_CyberDreams</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/emmanuel_2m-456038.mp4"><img width="100%" src="previews/emmanuel_2m-456038.jpg" alt=""><br>
 <b>Bastidores de Scorpion com Astra</b></a><br>
@@ -1013,13 +1188,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma coruja dá outra volta</b></a><br>
 <sub><a href="https://x.com/Iancu_ai/status/2133221792630403078">@Iancu_ai</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/143bu9xycibezvv-898444.mp4"><img width="100%" src="previews/143bu9xycibezvv-898444.jpg" alt=""><br>
 <b>Um teste de vídeo de 30 segundos</b></a><br>
 <sub><a href="https://x.com/143bu9XYCIbeZVV/status/2133896546764898444">@143bu9XYCIbeZVV</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134160249393184768/vid/avc1/1080x1350/Y8fl9ZBEV9TIuvzS.mp4"><img width="100%" src="previews/bratdotai-627472.jpg" alt=""><br>
 <b>GPT-6.3 Astra rodando no Windows XP 💀 CPU em 100%, ainda construindo uma cidade inteira à noite</b></a><br>
@@ -1030,13 +1205,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>um estúdio completo no MAPPA desenhou à mão essa luta de Jujutsu Kaisen. pode GPT-6.3 Astra redesenhar ...</b></a><br>
 <sub><a href="https://x.com/Flinzu/status/2134473550522093986">@Flinzu</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134421279436365824/vid/avc1/1920x1080/SP5UG69p-w3ANznD.mp4"><img width="100%" src="previews/kairopeng-353303.jpg" alt=""><br>
 <b>🟡 Yellow Planet &quot;Um universo em um piscar de olhos&quot; entrada de anime de ficção científica para RUN:TIME Sakuga GPT 6.3 A...</b></a><br>
 <sub><a href="https://x.com/kairopeng/status/2134421386089353303">@kairopeng</a> · 1:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134279653200175104/vid/avc1/848x480/PLhpy7d29n5wyjx2.mp4"><img width="100%" src="previews/0xmirel-221138.jpg" alt=""><br>
 <b>Ben 10 vs Mahoraga é a luta sobre a qual os fãs de anime discutem há 3 anos, então um garoto de 14 anos...</b></a><br>
@@ -1046,6 +1221,18 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2134746546688131073/vid/avc1/1440x2560/yzfOZOKKg9mBdsGS.mp4"><img width="100%" src="previews/racerhome-180162.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Kling 4.5 + Topaz, um jovem de 24 anos de Busan, fez este clipe de 7 segundos em um...</b></a><br>
 <sub><a href="https://x.com/racerhome/status/2134746658198180162">@racerhome</a> · 0:07</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135005242781564928/vid/avc1/1920x1080/Qqwlrf9H6BQapcFr.mp4"><img width="100%" src="previews/hiimmehdi-562508.jpg" alt=""><br>
+<b>Astra 6.3 é realmente louco em fazer vídeos</b></a><br>
+<sub><a href="https://x.com/hiimmehdi/status/2135344625577562508">@hiimmehdi</a> · 0:07</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135417336450461696/vid/avc1/1440x1440/ibEQfAxFvG-tSlBz.mp4"><img width="100%" src="previews/qurisage-230088.jpg" alt=""><br>
+<b>ELON MUSK É UM ROBÔ HUMANÓIDE?</b></a><br>
+<sub><a href="https://x.com/qurisage/status/2135417658858230088">@qurisage</a> · 0:27</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133947709845385216/vid/avc1/1080x1080/zoRDGy-qrbqTsaoP.mp4"><img width="100%" src="previews/elizaveta_ai-185403.jpg" alt=""><br>
@@ -1099,6 +1286,23 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/yamachan_ai_log/status/2135357923656360216">@yamachan_ai_log</a> · 0:19</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135389790665101312/vid/avc1/1080x2160/9ihdw10ElTLHyfo_.mp4"><img width="100%" src="previews/Quietquant_x-060198.jpg" alt=""><br>
+<b>ALIMENTEI GPT-6.3 ASTRA ESTE CLIP MUTED DE RIHANNA E A$AP ROCKY, E EXPOSI EXATAMENTE COMO…</b></a><br>
+<sub><a href="https://x.com/Quietquant_x/status/2135389959469060198">@Quietquant_x</a> · 0:11</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135483485598908416/vid/avc1/1920x1080/20jHeTB_lkq9Z7_d.mp4"><img width="100%" src="previews/PawelHuryn-153847.jpg" alt=""><br>
+<b>GPT-6.3 Astra (xalto). O mesmo prompt 🤯</b></a><br>
+<sub><a href="https://x.com/PawelHuryn/status/2135483653237153847">@PawelHuryn</a> · 0:54</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135449005400145921/vid/avc1/1280x720/JBghAOc0Jj9ZfcYJ.mp4"><img width="100%" src="previews/miso_bits-486261.jpg" alt=""><br>
+<b>DE jeito nenhum AI FEZ ISSO 💀</b></a><br>
+<sub><a href="https://x.com/miso_bits/status/2135498502587486261">@miso_bits</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-907351.mp4"><img width="100%" src="previews/ai_animer-907351.jpg" alt=""><br>
 <b>O faroleiro resgata um barco</b></a><br>
 <sub><a href="https://x.com/ai_animer/status/2133218601561907351">@ai_animer</a> · 0:45</sub>
@@ -1128,6 +1332,18 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/kokorojwa3tk/status/2134948333391364514">@kokorojwa3tk</a> · 1:02</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135373889450438656/vid/avc1/1920x1080/f6J_t43AMvUug6C1.mp4"><img width="100%" src="previews/Synthexfr-455503.jpg" alt=""><br>
+<b>PERGUNTEI A ASTRA 6.3 POR QUE SEMPRE HÁ xixi NO CHÃO...</b></a><br>
+<sub><a href="https://x.com/Synthexfr/status/2135374027711455503">@Synthexfr</a> · 0:31</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135418738228826112/vid/avc1/1920x1080/laZ5dVL-yvwdogCN.mp4"><img width="100%" src="previews/austinwli-217590.jpg" alt=""><br>
+<b>Mostrei ao Astra 6.3 o logotipo da nossa empresa e um vídeo que vi no X, veja se você consegue identificar o freew…</b></a><br>
+<sub><a href="https://x.com/austinwli/status/2135420601934217590">@austinwli</a> · 0:11</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/taa0802-096843.mp4"><img width="100%" src="previews/taa0802-096843.jpg" alt=""><br>
 <b>Da floresta nevada à cidade iluminada</b></a><br>
 <sub><a href="https://x.com/taa0802/status/2131721986741096843">@taa0802</a> · 0:30 · <a href="prompts/taa0802-096843.md">Prompt original</a></sub>
@@ -1137,25 +1353,35 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Dois minutos de animação com HyperFrames</b></a><br>
 <sub><a href="https://x.com/Miguel07Code/status/2131968111557689786">@Miguel07Code</a> · 2:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134003431958253568/vid/avc1/1920x1080/r0fl-_-34S6WiGaa.mp4"><img width="100%" src="previews/wavefnx-127437.jpg" alt=""><br>
 <b>Fiz uma animação de step com moov, a peça de guitarra que gravei há alguns minutos e codex astra 6.3 Aproveitem</b></a><br>
 <sub><a href="https://x.com/wavefnx/status/2134003845802127437">@wavefnx</a> · 0:44</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2134697498950164480/vid/avc1/1280x720/LsCslOzTU8MuZD1D.mp4"><img width="100%" src="previews/ifechukwumuo-493260.jpg" alt=""><br>
+<b>GPT-6.3 Astra agora conta dinheiro, verifica se há falsificações e danos e até sinaliza itens raros…</b></a><br>
+<sub><a href="https://x.com/ifechukwumuo/status/2135345350227493260">@ifechukwumuo</a> · 0:38</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135443118858424320/vid/avc1/1920x1080/OpOhN9JzTS-qlaBG.mp4"><img width="100%" src="previews/cedrictwts-324321.jpg" alt=""><br>
+<b>cerca de metade dos vídeos de lançamento de saas são feitos com IA</b></a><br>
+<sub><a href="https://x.com/cedrictwts/status/2135446344433324321">@cedrictwts</a> · 0:25</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/JustFly110/status/2133311202067636715"><img width="100%" src="previews/justfly110-636715.jpg" alt=""><br>
 <b>Hulk x Saitama (X)</b></a><br>
 <sub><a href="https://x.com/JustFly110/status/2133311202067636715">@JustFly110</a> · 1:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/intlab0000-414745.mp4"><img width="100%" src="previews/intlab0000-414745.jpg" alt=""><br>
 <b>Uma edição comercial da filmagem de Kling</b></a><br>
 <sub><a href="https://x.com/IntLab0000/status/2133857781979414745">@IntLab0000</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133956593318289409/vid/avc1/2940x1840/JjvddgEqQf73EC6H.mp4"><img width="100%" src="previews/richertmark-295923.jpg" alt=""><br>
 <b>Depois de ver o projeto After Light de @Dimillian, eu queria construir um escritório de investigação em Rapture, inspirando...</b></a><br>
@@ -1166,13 +1392,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O GPT-6.3 Astra está realmente fazendo maravilhas. Pedi-lhe que me mostrasse como se constrói uma ponte...</b></a><br>
 <sub><a href="https://x.com/enginner82/status/2134350165217546533">@enginner82</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134949108414590976/vid/avc1/1920x1080/OIiEl6_5EI1WCSvB.mp4"><img width="100%" src="previews/ilyapion-296229.jpg" alt=""><br>
 <b>Você tem seis metros de filme. Salvar rostos de seis homens ou o último compasso de uma canção de ninar? No...</b></a><br>
 <sub><a href="https://x.com/IlyaPion/status/2134949690978296229">@IlyaPion</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134912622210191361/vid/avc1/1280x720/6BmvnYUOsbc2TXWc.mp4"><img width="100%" src="previews/enginner82-674096.jpg" alt=""><br>
 <b>Imagine que você construiu as duas torres de uma ponte e, de repente, um terremoto destrói tudo...</b></a><br>
@@ -1183,13 +1409,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Algumas estruturas permanecem um mistério até hoje. Ninguém sabe ao certo como eles eram...</b></a><br>
 <sub><a href="https://x.com/enginner82/status/2134894118111203828">@enginner82</a> · 1:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134739899823611905/vid/avc1/3840x1982/fVoyk9SPNN1661Sk.mp4"><img width="100%" src="previews/itssotsot-287342.jpg" alt=""><br>
 <b>Desde criança sempre adorei Harry Potter!! Hoje resolvi experimentar o...</b></a><br>
 <sub><a href="https://x.com/itssotsot/status/2134740755541287342">@itssotsot</a> · 2:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134707867097686016/vid/avc1/1920x1080/ieaoKAjWxfZqnWw2.mp4"><img width="100%" src="previews/demetrius_grego-504244.jpg" alt=""><br>
 <b>Puta merda. Sam Altman acabou de descrever 10.000 agentes de IA trabalhando em um problema. Nenhum chefe. Não...</b></a><br>
@@ -1200,10 +1426,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>A Nintendo teve 26 anos para colocar Fierce Deity Link em uma verdadeira luta animada. um...</b></a><br>
 <sub><a href="https://x.com/0xmirel/status/2134741227702767915">@0xmirel</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135192996580851712/vid/avc1/1280x720/wGkbKfAPNqOfND5x.mp4"><img width="100%" src="previews/is_r05-400819.jpg" alt=""><br>
 <b>Opus 5.6 assume o resumo do vídeo do Astra com objetos e letras personalizados</b></a><br>
 <sub><a href="https://x.com/is_r05/status/2135194263319400819">@is_r05</a> · 1:39</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2134643122223108096/vid/avc1/1080x1350/E7vI0y4bYx6wtO3C.mp4"><img width="100%" src="previews/dyfwjose-428401.jpg" alt=""><br>
+<b>GPT-6.3 Astra acaba de economizar US$ 6.200 para um flipper de carro em segundos.</b></a><br>
+<sub><a href="https://x.com/dyfwjose/status/2135355059630428401">@dyfwjose</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135431429580632064/vid/avc1/1920x1080/bjXfPB-zFacdGQma.mp4?tag=16"><img width="100%" src="previews/melvynx-416635.jpg" alt=""><br>
+<b>Esta lâmpada de lava não é uma foto. É um arquivo HTML</b></a><br>
+<sub><a href="https://x.com/melvynx/status/2135431460056416635">@melvynx</a> · 0:25</sub>
 </td>
 </tr>
 <tr>
@@ -1281,17 +1519,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/maxxmalist/status/2135330669811192119">@maxxmalist</a> · 0:45</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135344124471435264/vid/avc1/1920x1080/5JgJnyiNeqTssOdR.mp4"><img width="100%" src="previews/omersgi-842987.jpg" alt=""><br>
+<b>O que acontece quando pedimos ao GPT Astra 6.3 para criar um curta-metragem sobre a própria evolução da IA e…</b></a><br>
+<sub><a href="https://x.com/omersgi/status/2135344758167842987">@omersgi</a> · 3:00</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/FerdyFennec-880226.mp4"><img width="100%" src="previews/FerdyFennec-880226.jpg" alt=""><br>
 <b>Urso de armadura contra caranguejo gigante</b></a><br>
 <sub><a href="https://x.com/FerdyFennec/status/2131726006792880226">@FerdyFennec</a> · 1:10 · <a href="prompts/FerdyFennec-880226.md">Prompt original</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-692590.mp4"><img width="100%" src="previews/ai_animer-692590.jpg" alt=""><br>
 <b>Quadros de impacto de tênis em animação estilizada</b></a><br>
 <sub><a href="https://x.com/ai_animer/status/2133202057607692590">@ai_animer</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134041825505652737/vid/avc1/1080x1920/x_JI8vD86Uo-sVp8.mp4"><img width="100%" src="previews/ggabrielmmm-403452.jpg" alt=""><br>
 <b>GTA 6, mas tudo é LEGO e os únicos carros que você pode dirigir são Teslas. Construído inteiramente com Astra 6.3. 🔗</b></a><br>
@@ -1302,13 +1545,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra construiu este RPG medieval de mundo aberto????? Foi inspirado em The Witcher 3.</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134080017894363370">@MuralistRNow</a> · 0:51</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134426947656527872/vid/avc1/848x480/faRoRjEH-7ETjmN3.mp4"><img width="100%" src="previews/0xzivo-559996.jpg" alt=""><br>
 <b>A Disney teve 20 anos para nos dar uma verdadeira revanche entre Vader e Obi-Wan em Mustafar. um garoto de 16 anos...</b></a><br>
 <sub><a href="https://x.com/0xzivo/status/2134429941869559996">@0xzivo</a> · 0:35</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134704571851431936/vid/avc1/1920x1080/IaKXtCwB8DeP5OjK.mp4"><img width="100%" src="previews/summertimeog-256123.jpg" alt=""><br>
 <b>UM JOVEM DE 16 ANOS COM US$ 0 E UM LAPTOP PODE SER O PRÓXIMO GRANDE DIRETOR DE ANIME. GPT-6.3 ASTRA...</b></a><br>
@@ -1319,13 +1562,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Depois de desperdiçar uma semana de tokens de uso e ter minha mãe desabando comigo, GPT 6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/aaroncbuilder/status/2134926786077007901">@aaroncbuilder</a> · 2:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134743382371053569/vid/avc1/1280x720/vsxKJbBjblpBETnc.mp4"><img width="100%" src="previews/enginner82-031373.jpg" alt=""><br>
 <b>Você está curioso para saber como a Grande Muralha da China foi construída? A Grande Muralha da China, uma...</b></a><br>
 <sub><a href="https://x.com/enginner82/status/2134743466840031373">@enginner82</a> · 2:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134707867097686016/vid/avc1/1920x1080/ieaoKAjWxfZqnWw2.mp4"><img width="100%" src="previews/jessica74087045-238576.jpg" alt=""><br>
 <b>Caramba. Sam Altman está falando de equipes de 10 mil agentes. Antes de construir um enxame,...</b></a><br>
@@ -1336,13 +1579,30 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>gpt-6.3 astra fez um curta de 60 segundos sobre um assustador cavaleiro mascarado com uma perna de robô amarela....</b></a><br>
 <sub><a href="https://x.com/tekari0/status/2134653580107768064">@tekari0</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135389661166018560/vid/avc1/720x1280/5qbqr0-80VFmrLAu.mp4"><img width="100%" src="previews/xbtnuar-352649.jpg" alt=""><br>
+<b>Opus 5.6 e Astra 6.3 fizeram para mim o mesmo globo de neve de Natal.</b></a><br>
+<sub><a href="https://x.com/xbtnuar/status/2135391578403352649">@xbtnuar</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135418484603359232/vid/avc1/1062x1888/mMaCK3lAHESMgyMu.mp4"><img width="100%" src="previews/xuxuxantox-835446.jpg" alt=""><br>
+<b>Astra 6.3 vs Opus 5.6: uma bolha de sabão iridescente interativa. Ambos em alta. Qual deles fez…</b></a><br>
+<sub><a href="https://x.com/xuxuxantox/status/2135419259819835446">@xuxuxantox</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135685411536322560/vid/avc1/1280x1080/j2S6QIdpNauQ1glw.mp4"><img width="100%" src="previews/SumusGame-589883.jpg" alt=""><br>
+<b>Até a câmera patina. ⛸️</b></a><br>
+<sub><a href="https://x.com/SumusGame/status/2135685575986589883">@SumusGame</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/musitsune-740500.mp4"><img width="100%" src="previews/musitsune-740500.jpg" alt=""><br>
 <b>O ninja fora da janela do trem</b></a><br>
 <sub><a href="https://x.com/musitsune/status/2133200488585740500">@musitsune</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wholeye22302-442629.mp4"><img width="100%" src="previews/wholeye22302-442629.jpg" alt=""><br>
 <b>Correndo em um desafio de OCR</b></a><br>
@@ -1353,13 +1613,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma luta de fãs do Invencível na chuva</b></a><br>
 <sub><a href="https://x.com/0xmirel/status/2133900009716207820">@0xmirel</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134022388740190208/vid/avc1/1280x720/ogD3ZKPrvPPy3aCH.mp4"><img width="100%" src="previews/misat0x-493179.jpg" alt=""><br>
 <b>Ataque a humano, mas feito por GPT-6.3 Astra🫠</b></a><br>
 <sub><a href="https://x.com/misat0x/status/2134022901502493179">@misat0x</a> · 0:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134037170344071168/vid/avc1/1920x1080/czT_yy6MxWMqWVJU.mp4"><img width="100%" src="previews/sbalhatlani-277179.jpg" alt=""><br>
 <b>Eu fui para a praia sozinho. Acendi uma fogueira para os viajantes que passavam. Alguns decidiram ficar. Seabriar — Um lar para ele...</b></a><br>
@@ -1370,13 +1630,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Mais uma renderização com Astra 6.3 desenvolvido por RaySynapse, meu renderizador de código aberto. Observe o reflexo quando o...</b></a><br>
 <sub><a href="https://x.com/georgevibing/status/2134045440303563085">@georgevibing</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134177845870215168/vid/avc1/1920x1080/isRLWdwDZWhyB75u.mp4"><img width="100%" src="previews/iamlukethedev-348349.jpg" alt=""><br>
 <b>Pedi ao Astra 6.3 para construir um RTS estilo Command &amp; Conquer com 18 horas de trabalho</b></a><br>
 <sub><a href="https://x.com/iamlukethedev/status/2134178190713348349">@iamlukethedev</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134199831765921792/vid/avc1/720x832/6OvaNnd-Gc8pHzjJ.mp4"><img width="100%" src="previews/chrono_tool-676584.jpg" alt=""><br>
 <b>Pedimos ao GPT-6.3 Astra e ao Muse Video 2, que recentemente se tornaram um tema quente, que criassem um vídeo de 20 segundos usando exatamente as mesmas instruções. O tema é ``Cidade depois da chuva, 18h40''. O tempo limite é de 45 minutos. Ambos foram feitos sem quaisquer instruções adicionais ou pedidos de correção de minha parte...</b></a><br>
@@ -1387,13 +1647,47 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>um editor de personagens de código aberto gratuito em seu navegador, desenvolvido com GPT-6.3 Astra com...</b></a><br>
 <sub><a href="https://x.com/bigjoshh__/status/2134637794005811702">@bigjoshh__</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134754263360253952/vid/avc1/1080x1920/vygmOmGerXJjnM6-.mp4"><img width="100%" src="previews/vibeeval-854098.jpg" alt=""><br>
 <b>gpt-6.3 astra produziu este vídeo com um único vídeo de referência.</b></a><br>
 <sub><a href="https://x.com/vibeeval/status/2134754484114854098">@vibeeval</a> · 0:26</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135430393817899008/vid/avc1/1280x720/qY_xS7bee4bhKTcR.mp4"><img width="100%" src="previews/PiaKING-005886.jpg" alt=""><br>
+<b>Fiz apenas uma pergunta ao GPT Astra 6.3:</b></a><br>
+<sub><a href="https://x.com/PiaKING/status/2135430459631005886">@PiaKING</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135430980777263105/vid/avc1/1440x1920/8LDoXiDKfko_-A5_.mp4"><img width="100%" src="previews/SolidniyAI-334167.jpg" alt=""><br>
+<b>Agora faça uma pausa em 0:09 e tente defender sua escolha. 👀</b></a><br>
+<sub><a href="https://x.com/SolidniyAI/status/2135431127221334167">@SolidniyAI</a> · 0:15</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135436155160313856/vid/avc1/720x1080/aG5WeuEz95C9oRXT.mp4"><img width="100%" src="previews/Kafuji-618333.jpg" alt=""><br>
+<b>Teste de movimento do agente AI em RevivR: dança misteriosa</b></a><br>
+<sub><a href="https://x.com/Kafuji/status/2135437106042618333">@Kafuji</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135464237853995008/vid/avc1/1080x1080/xuB8aP-XunZO_JFE.mp4"><img width="100%" src="previews/hypeorhelp-814707.jpg" alt=""><br>
+<b>Um desses foguetes é o Claude Opus 5.6, lançado desde segunda-feira. O outro é o GPT-6.3 Astra.</b></a><br>
+<sub><a href="https://x.com/hypeorhelp/status/2135466021007814707">@hypeorhelp</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135492232127913985/vid/avc1/1280x720/Z-2EK7dX6yH0PuGY.mp4?tag=14"><img width="100%" src="previews/WarpStudioApp-595068.jpg" alt=""><br>
+<b>O que é possível com a animação de personagens 2D hoje? A melhor pergunta é o que não é possível…</b></a><br>
+<sub><a href="https://x.com/WarpStudioApp/status/2135493372827595068">@WarpStudioApp</a> · 0:59</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135576837120233472/vid/avc1/1280x720/VTeIbZVN8Hv9tYsk.mp4"><img width="100%" src="previews/jiro_favorite-919701.jpg" alt=""><br>
+<b>Animação feita com GPT-6.3 Astra a partir de um prompt compartilhado</b></a><br>
+<sub><a href="https://x.com/jiro_favorite/status/2135577875218919701">@jiro_favorite</a> · 0:10</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikasumi_works-461050.mp4"><img width="100%" src="previews/ikasumi_works-461050.jpg" alt=""><br>
 <b>Espaços liminares com fotos de viagem</b></a><br>
@@ -1404,13 +1698,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Meta Muse Video 2.0 fez este vídeo. Usei o Magnific MCP para gerar o quadro de vídeo de abertura. Então eu nós...</b></a><br>
 <sub><a href="https://x.com/jerrod_lew/status/2134144720750428385">@jerrod_lew</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134525088380993536/vid/avc1/3840x2160/aICRh_jjeSsNCA63.mp4"><img width="100%" src="previews/yongongx-535903.jpg" alt=""><br>
 <b>A Beleza da Matemática VI “O Mundo Curvo” Se você desenhar um triângulo na superfície da Terra, a soma de seus ângulos internos pode ser 270°. Depois de entrar no espaço hiperbólico, a soma dos ângulos internos pode até se aproximar de 0°. ...</b></a><br>
 <sub><a href="https://x.com/Yongongx/status/2134526132695535903">@Yongongx</a> · 0:55</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134482905305153536/vid/avc1/1440x960/TyLE7RnBR2N2hFtQ.mp4"><img width="100%" src="previews/aishashok14-445013.jpg" alt=""><br>
 <b>E se as palavras que você escreveu ganhassem vida? ✒️ Construí Fuzukue, uma pequena escrivaninha onde...</b></a><br>
@@ -1421,13 +1715,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>gpt-6.3 astra fez um anime de 47 segundos onde uma criança pinta um dragão para combater uma tempestade. assistir...</b></a><br>
 <sub><a href="https://x.com/tekari0/status/2134348275327156686">@tekari0</a> · 0:47</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134693130863583232/vid/avc1/1080x1350/GdYNqPUYcjVAbP20.mp4"><img width="100%" src="previews/low_perplexity-153091.jpg" alt=""><br>
 <b>Estou tão cansado de esperar pelo elevador. Acontece que não é lento. está mal...</b></a><br>
 <sub><a href="https://x.com/low_perplexity/status/2134693185079153091">@low_perplexity</a> · 0:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134965643749273600/vid/avc1/1080x1080/0p0gkFWtFWvYQt19.mp4"><img width="100%" src="previews/milezxbt-732040.jpg" alt=""><br>
 <b>GPT-6.3 Astra acaba de criar uma ilusão de ótica impossível. Há um cavalo correndo...</b></a><br>
@@ -1438,30 +1732,47 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>este não é um trailer de filme. sem atores. sem câmeras. sem orçamento de US$ 200 milhões. US$ 11 e 34 minutos...</b></a><br>
 <sub><a href="https://x.com/jambcloud/status/2134736959667130396">@jambcloud</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134643717575184384/vid/avc1/1920x1080/JMeFDYOVjh8b3UPn.mp4"><img width="100%" src="previews/0xmirel-377942.jpg" alt=""><br>
 <b>Duna: Parte Três foi lançada há 2 dias e a luta que todos queriam não está nela. então um...</b></a><br>
 <sub><a href="https://x.com/0xmirel/status/2134646273613377942">@0xmirel</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135307086275960832/vid/avc1/976x416/E7RxhJpzWfDX66LM.mp4"><img width="100%" src="previews/Adosamashow-490226.jpg" alt=""><br>
 <b>Com você em uma noite de estrelas cadentes: um trailer de 45 segundos</b></a><br>
 <sub><a href="https://x.com/Adosamashow/status/2135308945212490226">@Adosamashow</a> · 0:45</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135425946895470592/vid/avc1/1280x720/LqFJrcSp8rQseYYE.mp4?tag=14"><img width="100%" src="previews/general__td-410735.jpg" alt=""><br>
+<b>tente gpt astra 6.3 e obteve este resultado</b></a><br>
+<sub><a href="https://x.com/general__td/status/2135426224105410735">@general__td</a> · 0:13</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135461937571885056/vid/avc1/1280x720/Uqku6MDn61_t2mRA.mp4?tag=14"><img width="100%" src="previews/bodyanimation-629418.jpg" alt=""><br>
+<b>O drible lendário de Messi que destruiu Boateng - Barcelona x Bayern de Munique no Anime St…</b></a><br>
+<sub><a href="https://x.com/bodyanimation/status/2135462122662629418">@bodyanimation</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135708288566325248/vid/avc1/4800x2160/zNVlGS-Adu_clu0P.mp4"><img width="100%" src="previews/nasmaemad94-022121.jpg" alt=""><br>
+<b>coloque o Astra 6.3 para trabalhar em algo profundamente importante:</b></a><br>
+<sub><a href="https://x.com/nasmaemad94/status/2135709582362022121">@nasmaemad94</a> · 1:30</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noclipepe-188082.mp4"><img width="100%" src="previews/noclipepe-188082.jpg" alt=""><br>
 <b>Trailers de Astra e Fable</b></a><br>
 <sub><a href="https://x.com/noclipepe/status/2131729088335188082">@noclipepe</a> · 0:30 · <a href="prompts/noclipepe-188082.md">Paráfrase</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_oneroom-903448.mp4"><img width="100%" src="previews/studio_oneroom-903448.jpg" alt=""><br>
 <b>Um curta militar com Kling 4.5</b></a><br>
 <sub><a href="https://x.com/studio_oneroom/status/2133236136046903448">@studio_oneroom</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/studio_oneroom-094894.mp4"><img width="100%" src="previews/studio_oneroom-094894.jpg" alt=""><br>
 <b>Uma experiência de estilo visual com Kling 4.5</b></a><br>
@@ -1472,13 +1783,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um romance escolar animado dos anos 80</b></a><br>
 <sub><a href="https://x.com/shields_pikes/status/2133524632259170508">@shields_pikes</a> · 1:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wholeye22302-409855.mp4"><img width="100%" src="previews/wholeye22302-409855.jpg" alt=""><br>
 <b>Elon Musk contra Sam Altman com Kling</b></a><br>
 <sub><a href="https://x.com/WholeYe22302/status/2133532680654409855">@WholeYe22302</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hayabunbun_1-971527.mp4"><img width="100%" src="previews/hayabunbun_1-971527.jpg" alt=""><br>
 <b>Over Drive: uma única flor branca</b></a><br>
@@ -1489,13 +1800,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um astronauta em doze estilos de animação</b></a><br>
 <sub><a href="https://x.com/Codestudiopjbk/status/2133762936611242403">@Codestudiopjbk</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133948353964580864/vid/avc1/1080x1080/M-oSDC0W4kihdRtO.mp4"><img width="100%" src="previews/nesdesignco-736020.jpg" alt=""><br>
 <b>Pedi ao Astra 6.3 para animar meu logotipo. Aqui está o que eu consegui. 👀</b></a><br>
 <sub><a href="https://x.com/nesdesignco/status/2133948379864736020">@nesdesignco</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134482820836044800/vid/avc1/720x1280/fmbkOYCgEyC4UDfc.mp4"><img width="100%" src="previews/roadgames-799854.jpg" alt=""><br>
 <b>@ANDCALL0401 Tentei tocar esse solo de guitarra 🎸 Tentei vinculá-lo a um vídeo ao vivo usando GPT-6.3 Astra 🎥 Acho que combina muito bem #ANDCALL #Touka #Tentei tocar #...</b></a><br>
@@ -1506,13 +1817,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Meu cartão de visita está no meu pulso agora. Isso vai ser um sucesso nas conferências. Adoro usar...</b></a><br>
 <sub><a href="https://x.com/celinemadethis/status/2134358437886845015">@celinemadethis</a> · 0:49</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134225362947026944/vid/avc1/1080x1350/S7KtJF_99msldzzl.mp4"><img width="100%" src="previews/low_perplexity-838623.jpg" alt=""><br>
 <b>Elon pede para você substituir a equipe de pouso por IA. eu fiz 3 ais pousar um maldito falcão 9....</b></a><br>
 <sub><a href="https://x.com/low_perplexity/status/2134270271846838623">@low_perplexity</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134915332439724032/vid/avc1/1280x720/UjoxthQZJmwmdkt1.mp4?tag=14"><img width="100%" src="previews/pochitto-662442.jpg" alt=""><br>
 <b>GPT-6.3...</b></a><br>
@@ -1523,13 +1834,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Progresso da produção mundial de IA. Não seria interessante tocar apenas a música de fundo de dentro da cabana na montanha, então resolvi colocar um gramofone antigo lá. O som também tem uma sensação característica com um pouco de ruído. ...</b></a><br>
 <sub><a href="https://x.com/pichikyo/status/2134856400400716148">@pichikyo</a> · 0:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135005507199045632/vid/avc1/1920x880/X74tkvLYvJOE_5wD.mp4"><img width="100%" src="previews/ninja____1-677541.jpg" alt=""><br>
 <b>Testando GPT-6.3 Astra em uma construção front-end completa: o prompt é fornecido abaixo</b></a><br>
 <sub><a href="https://x.com/NINJA____1/status/2135005608495677541">@NINJA____1</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134970314832392192/vid/avc1/1280x720/MCAdtGRsryLKCceA.mp4"><img width="100%" src="previews/xbtnuar-040074.jpg" alt=""><br>
 <b>gpt-6.3 Astra acabou de trazer de volta a Florença renascentista, e não consigo parar de assisti-lo novamente ...</b></a><br>
@@ -1540,30 +1851,47 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Ok, isso está ficando assustador. GPT-6.3 Astra criou uma ilusão de ótica impossível. Pausa...</b></a><br>
 <sub><a href="https://x.com/ecoleai/status/2134925775237472559">@ecoleai</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134665500764360704/vid/avc1/1440x1324/71GqMq5Zbn_pEQRJ.mp4"><img width="100%" src="previews/tetumemo-286275.jpg" alt=""><br>
 <b>📝Para quem deseja criar cenas de luta de anime. 12 tipos de efeitos Kling 4.5 e seus prompts são introduzidos. Se quiser todos, você precisará responder, mas só o vídeo apresenta o GPT-6.3...</b></a><br>
 <sub><a href="https://x.com/tetumemo/status/2134876543688286275">@tetumemo</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133698892709416960/vid/avc1/1600x1200/d59Fi1wBkPmJwp9R.mp4"><img width="100%" src="previews/kingermayank-948880.jpg" alt=""><br>
 <b>você pode fazer o logotipo se destacar? modelo: gpt-6.3 astra</b></a><br>
 <sub><a href="https://x.com/kingermayank/status/2134665133443948880">@kingermayank</a> · 0:06</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135383544029487104/vid/avc1/1080x1350/7036kSgnbPf5PKcv.mp4"><img width="100%" src="previews/0xhustlerok-798966.jpg" alt=""><br>
+<b>Achei que essa citação de Trump fosse um meme da internet.</b></a><br>
+<sub><a href="https://x.com/0xhustlerok/status/2135384077234798966">@0xhustlerok</a> · 0:19</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135119526354092032/vid/avc1/1920x1080/MSOzGGbzhyi4IYe0.mp4"><img width="100%" src="previews/emmyb0y-390747.jpg" alt=""><br>
+<b>1h20m de anime feito com GPT6.3 Astra e Higgsfield</b></a><br>
+<sub><a href="https://x.com/emmyb0y/status/2135410601740390747">@emmyb0y</a> · 80:52</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135429555741708288/vid/avc1/1920x1080/GqFL1ADtNTO4-R4k.mp4"><img width="100%" src="previews/ektelligence-351289.jpg" alt=""><br>
+<b>pedi ao Astra 6.3 e ao Opus 5.6 para pegar um vôo de bicicleta.</b></a><br>
+<sub><a href="https://x.com/ektelligence/status/2135430187110351289">@ektelligence</a> · 0:56</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/musitsune-341149.mp4"><img width="100%" src="previews/musitsune-341149.jpg" alt=""><br>
 <b>Fique na linha branca ou caia na lava</b></a><br>
 <sub><a href="https://x.com/musitsune/status/2133208024781341149">@musitsune</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tonychang430-395638.mp4"><img width="100%" src="previews/tonychang430-395638.jpg" alt=""><br>
 <b>Uma relaxante viagem musical pelo espaço</b></a><br>
 <sub><a href="https://x.com/tonychang430/status/2133309273589395638">@tonychang430</a> · 0:35</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/idachi_desu-869258.mp4"><img width="100%" src="previews/idachi_desu-869258.jpg" alt=""><br>
 <b>Vídeo de fã de Itachi</b></a><br>
@@ -1574,13 +1902,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um edifício montado com grãos de areia</b></a><br>
 <sub><a href="https://x.com/dilemma017/status/2133513679304015946">@dilemma017</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133931448151269376/vid/avc1/1600x900/_UdcIqCMkdNP6iqT.mp4"><img width="100%" src="previews/jessepeplinski-599571.jpg" alt=""><br>
 <b>Eu codifiquei um simulador de posto de gasolina como um pequeno experimento para ver o que o GPT-6.3 Astra pode fazer no navegador...</b></a><br>
 <sub><a href="https://x.com/JessePeplinski/status/2133931486554599571">@JessePeplinski</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133985262346670080/vid/avc1/1920x1080/6eryoCvAx9xjCuM-.mp4"><img width="100%" src="previews/_dragnipur_-035475.jpg" alt=""><br>
 <b>Cada Vault tem uma Chave 🔑 feita com @higgsfield + Astra 6.3</b></a><br>
@@ -1591,13 +1919,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Fizemos um mangá no qual você pode entrar. A tinta se transforma em cor. O tempo pára. 10:10 — Toque o sino em um céu que...</b></a><br>
 <sub><a href="https://x.com/manganow_ai/status/2134244685619274094">@manganow_ai</a> · 1:03</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134257490506178560/vid/avc1/3840x2160/0Pwmk3vdAhptuALm.mp4"><img width="100%" src="previews/justinmfarrugia-214522.jpg" alt=""><br>
 <b>filme aleatório que fiz com Astra 6.3 para este foi um tiro aliás</b></a><br>
 <sub><a href="https://x.com/justinmfarrugia/status/2134257787312214522">@justinmfarrugia</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134632401972207617/vid/avc1/1080x1320/wU0QZX9g_TrHRvm3.mp4"><img width="100%" src="previews/aimind_ai-767813.jpg" alt=""><br>
 <b>O que diabos o GPT-6.3 Astra fez com o Papai Noel? Eu dei ao GPT-6.3 Astra e ao Opus 5.6 o mesmo p...</b></a><br>
@@ -1608,13 +1936,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 ASTRA gravou este vídeo usando minha habilidade, literalmente, apenas disse para me tornar um ...</b></a><br>
 <sub><a href="https://x.com/ZAKEditing/status/2134819579025346613">@ZAKEditing</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134787790168571904/vid/avc1/720x1280/2CVS7qr4ECxkO7Xy.mp4?tag=14"><img width="100%" src="previews/izuautomation-434581.jpg" alt=""><br>
 <b>Fiz esse vídeo inteiro usando apenas GPT-6.3 Astra comente sua opinião...</b></a><br>
 <sub><a href="https://x.com/IzuAutomation/status/2134787933454434581">@IzuAutomation</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134650922412167168/vid/avc1/1920x1080/0yJuZQclrudpUPvq.mp4"><img width="100%" src="previews/defimeron-225328.jpg" alt=""><br>
 <b>um episódio de Witch Hat Atelier teve 20.000 desenhos de animação principais. Eu fiz isso com...</b></a><br>
@@ -1625,18 +1953,59 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Isso é uma loucura. Ontem à noite a OpenAI publicou uma prova para um dos mais difíceis...</b></a><br>
 <sub><a href="https://x.com/br1ce337/status/2134634939345686600">@br1ce337</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135151765268103168/vid/avc1/1920x2160/zBDRC4ZGzXgvp-WG.mp4"><img width="100%" src="previews/aryanshipsstuff-331261.jpg" alt=""><br>
 <b>Dei ao GPT-6.3 Astra e ao Opus 5.6 exatamente o mesmo prompt: construa uma corrida noturna de F1 no ra...</b></a><br>
 <sub><a href="https://x.com/aryanshipsstuff/status/2135151935653331261">@aryanshipsstuff</a> · 0:15 · <a href="prompts/aryanshipsstuff-331261.md">Paráfrase</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135100169737867264/vid/avc1/3840x2160/g0k0CS4iBzBFAx7Q.mp4"><img width="100%" src="previews/usecrayon-310215.jpg" alt=""><br>
 <b>A atualização Homebound da SOL está disponível no Crayon</b></a><br>
 <sub><a href="https://x.com/usecrayon/status/2135104539892310215">@usecrayon</a> · 0:36</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135345687676305408/vid/avc1/1280x720/eXJmcoNCFO0mmplL.mp4?tag=14"><img width="100%" src="previews/aakarsh_singhh-636623.jpg" alt=""><br>
+<b>esqueça os benchmarks de codificação por um segundo.</b></a><br>
+<sub><a href="https://x.com/aakarsh_singhh/status/2135353224282636623">@aakarsh_singhh</a> · 0:32</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135358439287394304/vid/avc1/1080x1920/NSjQ7Qxjg7rRiYFJ.mp4"><img width="100%" src="previews/LancerComet_2nd-089018.jpg" alt=""><br>
+<b>GPT-6.3 Astra desenvolveu uma interface HUD personalizada para meu Mini F60. O processo foi um pouco…</b></a><br>
+<sub><a href="https://x.com/LancerComet_2nd/status/2135359456557089018">@LancerComet_2nd</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135331588095332352/vid/avc1/1200x1356/5k_ZIo4-jAIrTsr0.mp4"><img width="100%" src="previews/WholeYe22302-046708.jpg" alt=""><br>
+<b>Finalmente uma comparação justa entre o Astra 6.3 e o Opus 5.6.</b></a><br>
+<sub><a href="https://x.com/WholeYe22302/status/2135363978671046708">@WholeYe22302</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135413917929050112/vid/avc1/1920x1080/_G13jS9c0OqFpZ3_.mp4"><img width="100%" src="previews/0xSoluss-534482.jpg" alt=""><br>
+<b>alguém colocou o clipe do avião do Vietnã de Macron no GPT-6.3 Astra em câmera lenta 0,35x</b></a><br>
+<sub><a href="https://x.com/0xSoluss/status/2135414274365534482">@0xSoluss</a> · 0:16</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135423395391275009/vid/avc1/1920x1080/0Otf36Xu2yWkUgDF.mp4"><img width="100%" src="previews/josh_bickett-150361.jpg" alt=""><br>
+<b>Do Big Bang à Singularidade.</b></a><br>
+<sub><a href="https://x.com/josh_bickett/status/2135425809297150361">@josh_bickett</a> · 3:48</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135434141101395968/vid/avc1/1920x1080/uCEVC-hExlPfUAGY.mp4"><img width="100%" src="previews/cbot_build-623108.jpg" alt=""><br>
+<b>Estou encerrando o debate GPT-6.3 Astra vs Opus 5.6 agora.</b></a><br>
+<sub><a href="https://x.com/cbot_build/status/2135434453006623108">@cbot_build</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135553640735944704/vid/avc1/1920x1080/E9ebcPNd05S8m0ML.mp4"><img width="100%" src="previews/MUSE62306754-444653.jpg" alt=""><br>
+<b>Uma versão do Opus 5.6 em comparação com o GPT-6.3 Astra</b></a><br>
+<sub><a href="https://x.com/MUSE62306754/status/2135554729518444653">@MUSE62306754</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whisperbk-066289.mp4"><img width="100%" src="previews/whisperbk-066289.jpg" alt=""><br>
 <b>Um lançamento da SpaceX com seis trabalhadores da Astra</b></a><br>
@@ -1647,13 +2016,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um fluxo de trabalho de cinco minutos com Kling</b></a><br>
 <sub><a href="https://x.com/HeyAbhishek/status/2133536970647474415">@HeyAbhishek</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/wholeye22302-973291.mp4"><img width="100%" src="previews/wholeye22302-973291.jpg" alt=""><br>
 <b>Uma partida contra um grupo de lutadores de faca</b></a><br>
 <sub><a href="https://x.com/WholeYe22302/status/2133540211409973291">@WholeYe22302</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kureakurea01-532740.mp4"><img width="100%" src="previews/kureakurea01-532740.jpg" alt=""><br>
 <b>Animação de vôo do Raptor</b></a><br>
@@ -1664,13 +2033,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Visualizando o ribossomo 70S</b></a><br>
 <sub><a href="https://x.com/0xWast3/status/2133916980344144039">@0xWast3</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134004340637810688/vid/avc1/1080x1920/Hju4mSmrZzTunEX8.mp4"><img width="100%" src="previews/rahulrajverse-760843.jpg" alt=""><br>
 <b>Avalie a animação feita nesta animação do mapa do Taj Mahal + Índia usando ChatGPT Astra 6.3</b></a><br>
 <sub><a href="https://x.com/RahulRajVerse/status/2134004381414760843">@RahulRajVerse</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134007251719307264/vid/avc1/3840x2160/690ou7TpXgmFU3kD.mp4"><img width="100%" src="previews/iamdothash-204770.jpg" alt=""><br>
 <b>Inspirado no trabalho de Theodor Kittelsen, cujos desenhos e pinturas tenho nas paredes do meu escritório, perguntei...</b></a><br>
@@ -1681,13 +2050,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra vs Claude Fable 5.2 🎬 Quem dirige uma perseguição melhor? Astra cria suspense em close-up. Sua barbatana...</b></a><br>
 <sub><a href="https://x.com/EvoLinkAi/status/2134053597100826967">@EvoLinkAi</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134117517128069120/vid/avc1/3840x2160/4Lx6LVGqZV7QOltT.mp4"><img width="100%" src="previews/yongongx-169535.jpg" alt=""><br>
 <b>Usando o GPT-6.3 Astra, criamos uma animação de 55 segundos chamada “CHASING LIGHT” que visualiza a beleza da matemática. 🌈 Começando com uma única gota de chuva, através da refração, dispersão e reflexão da luz, descobrimos o segredo por trás do ângulo de 42 graus de um arco-íris através da diferenciação...</b></a><br>
 <sub><a href="https://x.com/Yongongx/status/2134118049427169535">@Yongongx</a> · 0:55</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134590984709451776/vid/avc1/1920x1080/595ayICCG759e4nk.mp4"><img width="100%" src="previews/floriandarroman-547268.jpg" alt=""><br>
 <b>Inspirado na descoberta do Beijo de Poseidon. Pedi ao GPT 6.3 Astra para resolver o banheiro...</b></a><br>
@@ -1698,13 +2067,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Rezo toda vez que essa porta se abre. Desta vez, seja mais forte do que eu. Criado com Higgsfield MCP e GPT-6.3 Astra em Higgsfi...</b></a><br>
 <sub><a href="https://x.com/AI_CyberDreams/status/2134594467113927094">@AI_CyberDreams</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134551272174813184/vid/avc1/720x720/Fx93Gmn1HwTYm_yq.mp4"><img width="100%" src="previews/golaufhn-076094.jpg" alt=""><br>
 <b>Isso não é mais animação. É um circuito fechado do qual seu cérebro não consegue escapar. GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/Golaufhn/status/2134551288537076094">@Golaufhn</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134487982451339264/vid/avc1/1440x1080/KXn6AokTLT2n1u1-.mp4"><img width="100%" src="previews/ai_imayui-152440.jpg" alt=""><br>
 <b>GPT-6.3 Astra Max + Kling 4.5 Preview Fiz uma prévia do próximo episódio no estilo de um anime dos anos 1980. Episódio 2 &quot;A história de amor começa no mercado de peixe&quot; terminando...</b></a><br>
@@ -1715,13 +2084,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Oh... ainda há uma flor que não abaixa a cabeça Feito com Higgsfield MCP e GPT-6.3 Astra em Higgsfield Anime Stu...</b></a><br>
 <sub><a href="https://x.com/AI_CyberDreams/status/2134443675555881244">@AI_CyberDreams</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134284228548317184/vid/avc1/1280x720/eueIQ066xAuUOY9D.mp4?tag=14"><img width="100%" src="previews/tinsae_mesfin-703704.jpg" alt=""><br>
 <b>fiz este vídeo promocional de Motion Graphics com GPT 6.3 Astra em 5 minutos.. não contei...</b></a><br>
 <sub><a href="https://x.com/Tinsae_Mesfin/status/2134286658996703704">@Tinsae_Mesfin</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134204596591460352/vid/avc1/1152x720/gVOOXsOJBvV4Ll0S.mp4?tag=14"><img width="100%" src="previews/realfedeuru-615420.jpg" alt=""><br>
 <b>Construído em 48 horas com GPT-6.3 Astra.</b></a><br>
@@ -1732,13 +2101,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra escreveu um curta para dormir onde um desenho de giz de cera sobe da parede para lutar...</b></a><br>
 <sub><a href="https://x.com/ArchimedesLore/status/2134842238513316021">@ArchimedesLore</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134705007916429312/vid/avc1/1080x1350/Ta2IiNZDEHf3DDtZ.mp4"><img width="100%" src="previews/hiraihsan0316-987687.jpg" alt=""><br>
 <b>Conheça o GPT-6.3 Astra: desenvolvido para execução real, não apenas para bate-papo.</b></a><br>
 <sub><a href="https://x.com/Hiraihsan0316/status/2134705528504987687">@Hiraihsan0316</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135130818687459328/vid/avc1/1280x720/oT6OyaJvZWxmeqTF.mp4"><img width="100%" src="previews/aryanvij02-234420.jpg" alt=""><br>
 <b>OPUS 5.6 É INSANO</b></a><br>
@@ -1749,13 +2118,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>killcam final de Claude Opus 5.6 360 sem escopo GPT-6.3 Astra</b></a><br>
 <sub><a href="https://x.com/cabenX/status/2135183966537683160">@cabenX</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135341231719030784/vid/avc1/1080x1350/legVF1634uvzzRDx.mp4"><img width="100%" src="previews/flowith-143401.jpg" alt=""><br>
 <b>A SpaceX pegou ontem um foguete com dois braços gigantes de aço.</b></a><br>
 <sub><a href="https://x.com/flowith/status/2135343026667143401">@flowith</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135315092912898048/pu/vid/avc1/720x900/qew62-os9aeUsdQ5.mp4?tag=12"><img width="100%" src="previews/Phavorism-884829.jpg" alt=""><br>
 <b>O Opus 5.6 levou 3h 30m e o GPT-6.3 Astra levou 35 minutos para projetar o mesmo hub USB-C ⏱️</b></a><br>
@@ -1766,8 +2135,35 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um benchmark de animação de código de 30 segundos para Opus 5.6 Max</b></a><br>
 <sub><a href="https://x.com/projectmuse_ai/status/2135221908014760391">@projectmuse_ai</a> · 1:00</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135405330666557440/vid/avc1/1920x1080/madIj4Jd5m59xg7X.mp4"><img width="100%" src="previews/rahulmfg-323517.jpg" alt=""><br>
+<b>Eu queria mostrar ao mundo como é a noite de Diwali na Índia.</b></a><br>
+<sub><a href="https://x.com/rahulmfg/status/2135405473067323517">@rahulmfg</a> · 1:54</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135440402500956160/vid/avc1/720x1280/6AZSFrH3uhJl4gpy.mp4"><img width="100%" src="previews/Dzoni_exe-010323.jpg" alt=""><br>
+<b>Droga. Comprei uma salada ontem. Hoje é lodo.</b></a><br>
+<sub><a href="https://x.com/Dzoni_exe/status/2135440427197010323">@Dzoni_exe</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135440259483635713/vid/avc1/1440x1080/nDkuiuPYyv0_-a1W.mp4"><img width="100%" src="previews/jjacky-554555.jpg" alt=""><br>
+<b>ainda é legal falar sobre o astra 6.3?</b></a><br>
+<sub><a href="https://x.com/jjacky/status/2135440699944554555">@jjacky</a> · 0:58</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135469790324297728/vid/avc1/1280x960/imFwZqK-1Bx4tYjN.mp4"><img width="100%" src="previews/YourFavWhiteMex-891326.jpg" alt=""><br>
+<b>Aparentemente, o Astra 6.3 também funciona como Papai Noel. 😂</b></a><br>
+<sub><a href="https://x.com/YourFavWhiteMex/status/2135469823299891326">@YourFavWhiteMex</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135484284878438400/vid/avc1/1080x1920/_lMW9AJ4wS31l_TZ.mp4"><img width="100%" src="previews/DrNassiriAfshar-384018.jpg" alt=""><br>
+<b>Pedi ao Astra 6.3 para me fazer sentir a singularidade.</b></a><br>
+<sub><a href="https://x.com/DrNassiriAfshar/status/2135484350523384018">@DrNassiriAfshar</a> · 0:40</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hinoki_kai_-572360.mp4"><img width="100%" src="previews/hinoki_kai_-572360.jpg" alt=""><br>
 <b>Animação para prova de arquitetura</b></a><br>
@@ -1778,13 +2174,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>IA de pesos abertos em 30 segundos</b></a><br>
 <sub><a href="https://x.com/Layton_Gott/status/2131954650966626372">@Layton_Gott</a> · 0:30 · <a href="prompts/Layton_Gott-626372.md">Paráfrase</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/oden_ai_ai-511516.mp4"><img width="100%" src="previews/oden_ai_ai-511516.jpg" alt=""><br>
 <b>Animais retrô de caixa de fósforos na discoteca</b></a><br>
 <sub><a href="https://x.com/oden_ai_ai/status/2133196698071511516">@oden_ai_ai</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yarakashiyama_-970579.mp4"><img width="100%" src="previews/yarakashiyama_-970579.jpg" alt=""><br>
 <b>Movimentos rápidos das mãos e levitação lenta</b></a><br>
@@ -1795,13 +2191,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma experiência de 20 minutos em explicadores animados</b></a><br>
 <sub><a href="https://x.com/EndrewBiz/status/2133291071526650056">@EndrewBiz</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/soehaghighi-212487.mp4"><img width="100%" src="previews/soehaghighi-212487.jpg" alt=""><br>
 <b>Aldeia de Naruto em sete horas</b></a><br>
 <sub><a href="https://x.com/SoeHaghighi/status/2133555473018212487">@SoeHaghighi</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kaerukun365-981411.mp4"><img width="100%" src="previews/kaerukun365-981411.jpg" alt=""><br>
 <b>Interestelar de uma perspectiva de primeira pessoa</b></a><br>
@@ -1812,13 +2208,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um vídeo de lançamento inspirado no Opus</b></a><br>
 <sub><a href="https://x.com/shriabhinav09/status/2133895632033366502">@shriabhinav09</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133993328739823616/vid/avc1/1920x1080/fw9gMIdzM0YGa1yG.mp4"><img width="100%" src="previews/yeak__-500402.jpg" alt=""><br>
 <b>Estou doente há 2 semanas, pedi ao Astra 6.3 para fazer um vídeo no estilo Kurzgesagt explicando onde a gosma se esconde em cada um...</b></a><br>
 <sub><a href="https://x.com/yeak__/status/2133993844970500402">@yeak__</a> · 4:37</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134084321405210624/vid/avc1/2560x1440/CDc0ATfWOQrDx6bK.mp4"><img width="100%" src="previews/mehmet_mly-905631.jpg" alt=""><br>
 <b>Pedi ao GPT-6.3 Astra para me fazer sentir a explosão de inteligência. Ele construiu INTERVAL, um filme 4:44 usando puro ...</b></a><br>
@@ -1829,13 +2225,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra construiu um RPG de pixel estilo Octopath e quero explodir um cartucho novamente ⚔️ Dois dias, e...</b></a><br>
 <sub><a href="https://x.com/Phavorism/status/2134108578021871981">@Phavorism</a> · 0:37</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134196996151853056/vid/avc1/720x1560/oZWByol0iWUkOMX2.mp4"><img width="100%" src="previews/kingyjamez-777022.jpg" alt=""><br>
 <b>Enviada uma atualização para Kitchen Dash. Corra por um caótico balcão de café da manhã como um pequeno robô de corda em Kitch...</b></a><br>
 <sub><a href="https://x.com/kingyjamez/status/2134197101684777022">@kingyjamez</a> · 0:13</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134604303255953408/vid/avc1/1920x1080/B9odtqvxUzigS_3p.mp4"><img width="100%" src="previews/ai_cyberdreams-227350.jpg" alt=""><br>
 <b>Vossa Majestade, a maré está subindo... Aqueles que afundaram no mar estão em busca de uma audiência. Criado com Higgsfield MCP e GPT-6.3 Astra...</b></a><br>
@@ -1846,13 +2242,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Higgsfield + GPT-6.3 Astra toda uma cidade futura construída a partir de um prompt e começa como r...</b></a><br>
 <sub><a href="https://x.com/0xCortexl/status/2134584736945193365">@0xCortexl</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134525059826085889/vid/avc1/1080x1920/NTLK8eNW2LlGcwaQ.mp4"><img width="100%" src="previews/aelunexastudio-423230.jpg" alt=""><br>
 <b>Este vídeo foi criado por GPT-6.3 Astra usando o modo de pensamento Extra High em 20 de dezembro de 2...</b></a><br>
 <sub><a href="https://x.com/AelunexaStudio/status/2134525504510423230">@AelunexaStudio</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134259314441207808/vid/avc1/1112x834/DIuxApSm-rkHRokc.mp4"><img width="100%" src="previews/muralistrnow-364774.jpg" alt=""><br>
 <b>GPT-6.3 Astra construiu esta cidade histórica britânica É fantástico, mano</b></a><br>
@@ -1863,13 +2259,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Escolhi a pessoa errada para me ajudar...😱 GPT-6.3 Elaboramos a história com Astra e a visualizamos no Higgsfield Anime Studio❣️ Em uma reviravolta inesperada, a pessoa que a fez...</b></a><br>
 <sub><a href="https://x.com/pochire_ai5/status/2134444068675658217">@pochire_ai5</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134431936152322048/vid/avc1/1920x1080/ClsXjJi-LR6gHbRz.mp4"><img width="100%" src="previews/ssss_cryptoman-113654.jpg" alt=""><br>
 <b>As fotos de identificação são tiradas em um momento em que você se pergunta por que agora!? Havia tantas variações nas expressões faciais 🤣 Este anime é GPT-6.3 Astra e Higgsfield Anime...</b></a><br>
 <sub><a href="https://x.com/SSSS_CRYPTOMAN/status/2134432023746113654">@SSSS_CRYPTOMAN</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134413561069752320/vid/avc1/2160x3840/1jAVyc5kGU4574OH.mp4"><img width="100%" src="previews/artiv3rse-956918.jpg" alt=""><br>
 <b>Pedi ao GPT-6.3 Astra para reimaginar os Jardins Suspensos da Babilônia após a singularidade....</b></a><br>
@@ -1880,13 +2276,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Pedi ao GPT-6.3 Astra que imaginasse como a Anthropic lançaria Rattle, seu novo programa...</b></a><br>
 <sub><a href="https://x.com/shriabhinav09/status/2134376916354474246">@shriabhinav09</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134372667213914112/vid/avc1/1280x720/WV67d0c5QhwfYehu.mp4"><img width="100%" src="previews/iamtheonlyrat-305611.jpg" alt=""><br>
 <b>Eu construí o Halfsy em Remix com GPT-6.3 Astra. Você acha que pode cortar qualquer coisa exatamente pela metade?...</b></a><br>
 <sub><a href="https://x.com/iamtheonlyrat/status/2134372766837305611">@iamtheonlyrat</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134288173752807424/vid/avc1/1280x720/0hOiA1uxx-vjUkKC.mp4"><img width="100%" src="previews/chai19536-356887.jpg" alt=""><br>
 <b>Pedi ao GPT-6.3 Astra para projetar uma cena de snowboard em declive. Teve uma ideia que eu queria...</b></a><br>
@@ -1897,13 +2293,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Mandei fazer o GPT-6.3 Astra, que foi um tema quente na semana passada. Isso é muito diferente</b></a><br>
 <sub><a href="https://x.com/effloresce_airy/status/2134970121424961794">@effloresce_airy</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134254010563702784/vid/avc1/3840x2160/eEOZ_kaV8VrDrdz5.mp4"><img width="100%" src="previews/muralistrnow-702142.jpg" alt=""><br>
 <b>GPT-6.3 Astra construiu isso ????? Incrível!!!!! Muitas pessoas estão continuamente construindo...</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134710428328702142">@MuralistRNow</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134737499108909057/vid/avc1/1280x720/QGzBzd_wiRkHnnR7.mp4?tag=14"><img width="100%" src="previews/chronorushfr-734924.jpg" alt=""><br>
 <b>Aqui está outra olhada no progresso que fiz no ChronoRush em apenas uma semana com GPT-6.3...</b></a><br>
@@ -1914,13 +2310,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Editando uma transmissão ao vivo com diagramas Opus e efeitos visuais Astra</b></a><br>
 <sub><a href="https://x.com/hana_diversity/status/2135235211852214716">@hana_diversity</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135012121809436672/vid/avc1/1080x1440/2bisg2SATq6feQJf.mp4"><img width="100%" src="previews/TeshimaKairei-975488.jpg" alt=""><br>
 <b>Testando um avatar de streaming com novas roupas e penteados</b></a><br>
 <sub><a href="https://x.com/TeshimaKairei/status/2135012539406975488">@TeshimaKairei</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135154894025728000/vid/avc1/1080x1440/_wuKmYc1U7qv5juj.mp4"><img width="100%" src="previews/nemorexyz-968087.jpg" alt=""><br>
 <b>dei ao novíssimo Opus 5.6 e GPT-6.3 Astra exatamente o mesmo aviso: uma pequena selva dentro...</b></a><br>
@@ -1931,13 +2327,30 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Eu construí o Echo Heist em Remix com GPT-6.3 Astra.</b></a><br>
 <sub><a href="https://x.com/iamtheonlyrat/status/2135048616565940653">@iamtheonlyrat</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135388402577227776/vid/avc1/1536x864/RIeukB4z-nVDC7x_.mp4"><img width="100%" src="previews/UNIBRACITY-072331.jpg" alt=""><br>
+<b>Louva-a-deus orquídea</b></a><br>
+<sub><a href="https://x.com/UNIBRACITY/status/2135388555317072331">@UNIBRACITY</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135436604252585984/vid/avc1/1920x1080/ADsjyk-wSNG1uK7u.mp4"><img width="100%" src="previews/elegantautomata-996197.jpg" alt=""><br>
+<b>Pedi ao Astra 6.3 para criar sua própria performance de &quot;Winter&quot; de Vivaldi, do Four Seaso…</b></a><br>
+<sub><a href="https://x.com/elegantautomata/status/2135437662378996197">@elegantautomata</a> · 3:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135620637737553920/vid/avc1/1080x1920/VIb_OkhEXjhHrGjc.mp4"><img width="100%" src="previews/andr3barroso-350939.jpg" alt=""><br>
+<b>Isso é uma loucura.</b></a><br>
+<sub><a href="https://x.com/andr3barroso/status/2135631493649350939">@andr3barroso</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/DrNassiriAfshar-063031.mp4"><img width="100%" src="previews/DrNassiriAfshar-063031.jpg" alt=""><br>
 <b>Animação médica de um infarto</b></a><br>
 <sub><a href="https://x.com/DrNassiriAfshar/status/2131913666778063031">@DrNassiriAfshar</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_japan_muse-004449.mp4"><img width="100%" src="previews/ai_japan_muse-004449.jpg" alt=""><br>
 <b>Um gato branco visita um café de empregada</b></a><br>
@@ -1948,13 +2361,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Três ídolos japoneses em show</b></a><br>
 <sub><a href="https://x.com/ai_japan_muse/status/2133239710554476832">@ai_japan_muse</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/maoku-443029.mp4"><img width="100%" src="previews/maoku-443029.jpg" alt=""><br>
 <b>Expressões de anime: Astra vs QuadLoom</b></a><br>
 <sub><a href="https://x.com/Maoku/status/2133332469596443029">@Maoku</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/abyssalld-164530.mp4"><img width="100%" src="previews/abyssalld-164530.jpg" alt=""><br>
 <b>Uma lanchonete e posto de gasolina inspirado em Fallout</b></a><br>
@@ -1965,13 +2378,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um curta-metragem de uma única linha</b></a><br>
 <sub><a href="https://x.com/ShreyanshSing23/status/2133419420068233567">@ShreyanshSing23</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/error403k-425715.mp4"><img width="100%" src="previews/error403k-425715.jpg" alt=""><br>
 <b>Vitrine de modelo de framer</b></a><br>
 <sub><a href="https://x.com/Error403k/status/2133459705473425715">@Error403k</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nariyu-196272.mp4"><img width="100%" src="previews/nariyu-196272.jpg" alt=""><br>
 <b>Protótipo de condução em terrenos baldios</b></a><br>
@@ -1982,13 +2395,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um experimento de computação gráfica</b></a><br>
 <sub><a href="https://x.com/ivy432hz/status/2133894852085690518">@ivy432hz</a> · 2:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tabrodi-090468.mp4"><img width="100%" src="previews/tabrodi-090468.jpg" alt=""><br>
 <b>Um jogo de sobrevivência mech corpo a corpo</b></a><br>
 <sub><a href="https://x.com/TAbrodi/status/2133901961628090468">@TAbrodi</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133942180184211456/vid/avc1/3840x2160/8rVSKSym-Wn7WaQz.mp4"><img width="100%" src="previews/yongongx-766237.jpg" alt=""><br>
 <b>Usando o GPT-6.3 Astra, criamos uma animação de 55 segundos chamada ``CREATION'' que visualiza a beleza da matemática. Construa pontes com fios de catenária, construa torres com espirais douradas, construa cidades com diagramas de Voronoi e faça flores desabrocharem com sequências de Fibonacci. e...</b></a><br>
@@ -1999,13 +2412,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Espere um minuto... isso foi feito com IA?! 😳 GPT-6.3 Astra × Kling 4.5 pode fazer tanto...? É como um filme de anime e fiquei arrepiado 🥹🔥 Satoru Gojo VS Shun Mizushino Achei que o Sr.</b></a><br>
 <sub><a href="https://x.com/YukiAizawaanime/status/2133991517614133288">@YukiAizawaanime</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134064655198810112/vid/avc1/1920x1080/TbCjnUVE_lw88fu-.mp4"><img width="100%" src="previews/zavrenn-947367.jpg" alt=""><br>
 <b>Até as sombras se cansam. Explorando animação 2D com GPT-6.3 Astra.</b></a><br>
 <sub><a href="https://x.com/zavrenn/status/2134121568468947367">@zavrenn</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134642620916002816/vid/avc1/910x512/x_L_jckAeryXEjza.mp4"><img width="100%" src="previews/tanuki_ai_rino-343879.jpg" alt=""><br>
 <b>Aproveitei a dica deste prompt e usei Muse Video 2 e GPT6.3 Astra para criar um vídeo ao vivo da música de estreia de Uka-chan, &quot;Onigiri Metal&quot; 🍙🎸🔥...</b></a><br>
@@ -2016,13 +2429,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Esta é a visualização mais legal da matemática de Fourier que vi durante toda a semana. Alguém perguntou ao GP...</b></a><br>
 <sub><a href="https://x.com/A1_Newss/status/2134508179794895285">@A1_Newss</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134432424042147840/vid/avc1/1920x1080/gZxeeeFLmuhXYKcC.mp4"><img width="100%" src="previews/ssss_cryptoman-887771.jpg" alt=""><br>
 <b>A qualidade do canto e do canto da animação da IA ​​​​não está realmente melhorando? Essa animação foi feita com GPT-6.3 Astra e Higgsfield Anime Studio ✨</b></a><br>
 <sub><a href="https://x.com/SSSS_CRYPTOMAN/status/2134447439163887771">@SSSS_CRYPTOMAN</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134382133670301696/vid/avc1/1920x2160/8N9LGOgzBWoUoAs-.mp4"><img width="100%" src="previews/brainextends-071126.jpg" alt=""><br>
 <b>puta merda, este vídeo estilo anime foi criado GRATUITAMENTE usando o higgsfield anime studio, ele ...</b></a><br>
@@ -2033,13 +2446,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Construí Foldimals em @remix com GPT-6.3 Astra. Explore um mundo pop-up feito à mão em Fo...</b></a><br>
 <sub><a href="https://x.com/StarkHODL/status/2134373509333930201">@StarkHODL</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134313750643830784/vid/avc1/1920x1080/c8IqbP87jbW8ofra.mp4"><img width="100%" src="previews/elleelledu-300520.jpg" alt=""><br>
 <b>Feito inteiramente com código usando GPT-6.3 Astra. @pradeepXkapoor, estou aqui para entregar minha casa...</b></a><br>
 <sub><a href="https://x.com/Elleelledu/status/2134314006106300520">@Elleelledu</a> · 0:54</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134274166065094656/vid/avc1/1920x1080/MUfScV-8EcABiq1I.mp4"><img width="100%" src="previews/fanofaliens-352380.jpg" alt=""><br>
 <b>boas notícias. glowwww foi completamente melhorado nas últimas 48 horas &gt;o problema foi supaba...</b></a><br>
@@ -2050,13 +2463,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Tentei gerar um vídeo com o atualmente popular GPT-6.3 Astra (max) Parece que não tenho talento para esse tipo de coisa #Geração AI #Geração de vídeo #Muse #Astra63 #Vida assim...</b></a><br>
 <sub><a href="https://x.com/anatokonoyoruni/status/2134272685219942522">@anatokonoyoruni</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134959526986346496/vid/avc1/1080x864/7uvjJXS4Wn7mBbt6.mp4"><img width="100%" src="previews/anisvahora786-933313.jpg" alt=""><br>
 <b>Construí uma ilusão de ótica com GPT-6.3 Astra. Tem um cavalo correndo nesse vídeo...</b></a><br>
 <sub><a href="https://x.com/anisvahora786/status/2134959792833933313">@anisvahora786</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134696498961219584/vid/avc1/1280x720/Vrw2qm9bHBkfam-a.mp4"><img width="100%" src="previews/toriaezubiere-044457.jpg" alt=""><br>
 <b>YŪKAI | 幽海 Desenhe três traços de três visualizações diferentes. Volte e veja-os se juntarem...</b></a><br>
@@ -2067,13 +2480,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>um jovem de 15 anos em Xi'an fez o filme Spawn. Todd McFarlane vem prometendo há 28...</b></a><br>
 <sub><a href="https://x.com/0xzivo/status/2135000302428242397">@0xzivo</a> · 0:42</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134862019430055936/vid/avc1/720x1280/qO4sgU1wrp6Wi046.mp4"><img width="100%" src="previews/streamzculture-344443.jpg" alt=""><br>
 <b>xQc usa 'GPT-6.3 Astra' e 'Kling 4.5' para criar seu PRÓPRIO show de anime 🤯👀</b></a><br>
 <sub><a href="https://x.com/StreamzCulture/status/2134862103836344443">@StreamzCulture</a> · 1:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134694558810161152/vid/avc1/1920x1080/PyXtcYb90cfr0FYB.mp4"><img width="100%" src="previews/nerixte-563385.jpg" alt=""><br>
 <b>Em 1966, um prisioneiro de guerra americano enviou secretamente uma mensagem de sete letras aos EUA....</b></a><br>
@@ -2084,13 +2497,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma fantasia com muitos enfeites.Se fosse deixado como está, os detalhes seriam perdidos devido ao derretimento e vazamento de projeção peculiar à geração, então pedi ao GPT-6.3 Astra para refiná-lo.Uma comparação antes e depois...</b></a><br>
 <sub><a href="https://x.com/Maoku/status/2134683744871276806">@Maoku</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134356945574502401/vid/avc1/1080x1350/lodHfef8ffyZvd0i.mp4"><img width="100%" src="previews/bilalgreyrat-921010.jpg" alt=""><br>
 <b>Gpt 6.3 Astra vs Opus 5.5 Mesmo prompt</b></a><br>
 <sub><a href="https://x.com/BilalGreyrat/status/2134714065196921010">@BilalGreyrat</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135223313601638400/vid/avc1/1920x1080/HC7WsMxp_jF1acCS.mp4"><img width="100%" src="previews/AiHubMix-343699.jpg" alt=""><br>
 <b>A mesma solicitação. A mesma montanha. Quatro temporadas. Código puro.</b></a><br>
@@ -2101,18 +2514,25 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Catch the Wind: um curta-metragem feito com Astra</b></a><br>
 <sub><a href="https://x.com/is_r05/status/2135357706122969392">@is_r05</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135452142265585664/vid/avc1/1280x720/Ck-urRVaW2jdQuF3.mp4"><img width="100%" src="previews/AndAIyou-506090.jpg" alt=""><br>
+<b>Durante 55 anos, o FBI não conseguiu decifrar o D.B. Caso Cooper.</b></a><br>
+<sub><a href="https://x.com/AndAIyou/status/2135452191712506090">@AndAIyou</a> · 2:27</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yarakashiyama_-582851.mp4"><img width="100%" src="previews/yarakashiyama_-582851.jpg" alt=""><br>
 <b>A filha do fabricante de fogos de artifício e o comedor noturno</b></a><br>
 <sub><a href="https://x.com/yarakashiyama_/status/2133213054263582851">@yarakashiyama_</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/artoid_xyz-684820.mp4"><img width="100%" src="previews/artoid_xyz-684820.jpg" alt=""><br>
 <b>Flor Eterna</b></a><br>
 <sub><a href="https://x.com/Artoid_XYZ/status/2133215217450684820">@Artoid_XYZ</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hiroumi-078304.mp4"><img width="100%" src="previews/hiroumi-078304.jpg" alt=""><br>
 <b>Explorando Lisboa com a Astra</b></a><br>
@@ -2123,13 +2543,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Animação a partir de dados anatômicos públicos</b></a><br>
 <sub><a href="https://x.com/shooogooo/status/2133318165115638133">@shooogooo</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/abhay8769-068381.mp4"><img width="100%" src="previews/abhay8769-068381.jpg" alt=""><br>
 <b>Batalha de anime Luffy vs Saitama</b></a><br>
 <sub><a href="https://x.com/abhay8769/status/2133413277158068381">@abhay8769</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ayo_marv2-969859.mp4"><img width="100%" src="previews/ayo_marv2-969859.jpg" alt=""><br>
 <b>Um curta-metragem feito com código e Picsart</b></a><br>
@@ -2140,13 +2560,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um experimento em narrativa emocional</b></a><br>
 <sub><a href="https://x.com/j02h0wa/status/2133631770600116623">@j02h0wa</a> · 2:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/overdooooooose-706564.mp4"><img width="100%" src="previews/overdooooooose-706564.jpg" alt=""><br>
 <b>Experiência de vídeo sem APIs pagas</b></a><br>
 <sub><a href="https://x.com/overdooooooose/status/2133786476911706564">@overdooooooose</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/protonxkt8-272154.mp4"><img width="100%" src="previews/protonxkt8-272154.jpg" alt=""><br>
 <b>Uma interpretação visual do simbolismo hindu</b></a><br>
@@ -2157,13 +2577,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Animação de socos e explosões de partículas</b></a><br>
 <sub><a href="https://x.com/hajime2ai/status/2133889437767811236">@hajime2ai</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134034562736939008/vid/avc1/1108x720/v4I9akTQzVDsIOtg.mp4"><img width="100%" src="previews/desentraai-964575.jpg" alt=""><br>
 <b>🏁 Moscow Rush — construído com GPT-6.3 Astra. Das ruas chuvosas da cidade de Moscou às estradas congeladas de uma...</b></a><br>
 <sub><a href="https://x.com/Desentraai/status/2134034644420964575">@Desentraai</a> · 0:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134038201517887488/vid/avc1/1920x1080/gERg-plyosmL33R_.mp4"><img width="100%" src="previews/fennrivostudios-733429.jpg" alt=""><br>
 <b>Onde você coloca uma montanha depois de desenterrá-la? Em Move The Mountain, cinco gerações transformam isso em passado...</b></a><br>
@@ -2174,13 +2594,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O Astra 6.3 fez essa monstruosidade quando pedi para reproduzir o excelente vídeo do Muse Video 2 abaixo.</b></a><br>
 <sub><a href="https://x.com/seflless/status/2134078976540791158">@seflless</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134267553950179328/vid/avc1/1080x1350/2Wle8gIZpk1NxI7W.mp4"><img width="100%" src="previews/cranefomo-542754.jpg" alt=""><br>
 <b>Claude Opus 5.5 construiu um motor que ficou guardado em um celeiro por 60 anos. GPT-6.3 Astra construiu o mesmo recém-chegado...</b></a><br>
 <sub><a href="https://x.com/Cranefomo/status/2134267645679542754">@Cranefomo</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134274746309042176/vid/avc1/1068x1440/HjhrMdtXPcWjNALD.mp4"><img width="100%" src="previews/enginner82-314832.jpg" alt=""><br>
 <b>“Se você consegue desenhar, vamos ver se você desenha bem na frente dos meus olhos.” Desafiei o GPT-6.3 Astra. E querida...</b></a><br>
@@ -2191,13 +2611,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>The Last Hope Usei Higgsfield MCP com GPT 6.3 Astra para gerar este anime. Um clique...</b></a><br>
 <sub><a href="https://x.com/MO_IAI/status/2134627538584719537">@MO_IAI</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134490067456622592/vid/avc1/1080x1920/shNuT_d7bcCTfZFU.mp4"><img width="100%" src="previews/mayonaka_nagash-035907.jpg" alt=""><br>
 <b>GPT-6.3 Eu queria fazer um vídeo em loop com o Astra, então tentei fazer com a Colette! Parece bom, considerando que é um pop-up! Acho que seria ainda melhor se eu desse instruções detalhadas para a música e a dança.</b></a><br>
 <sub><a href="https://x.com/mayonaka_nagash/status/2134490441232035907">@mayonaka_nagash</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134388180484751360/vid/avc1/1280x704/yUyH_uxWx0kXqv9d.mp4"><img width="100%" src="previews/entropy4agi-245267.jpg" alt=""><br>
 <b>Sempre fui obcecado pela sequência de 2259 São Francisco em Star Trek Into Darknes...</b></a><br>
@@ -2208,13 +2628,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Pedimos a duas IAs que construíssem uma pequena cidade natalina com um trem a vapor 🎄 Topo: GPT-6.3 Astr...</b></a><br>
 <sub><a href="https://x.com/surfmind_/status/2134337885033898251">@surfmind_</a> · 0:27</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134971683748319232/vid/avc1/1280x720/L4MSs1exBhpy4Rvi.mp4?tag=14"><img width="100%" src="previews/keksikbtw-529837.jpg" alt=""><br>
 <b>Incidente OpenAI em polonês Novo vídeo de teste do meu mecanismo de edição de vídeo +...</b></a><br>
 <sub><a href="https://x.com/KeksikBtw/status/2134972375095529837">@KeksikBtw</a> · 2:46</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134653156684345344/vid/avc1/1920x1080/DO1FJPUKVM29qmrO.mp4"><img width="100%" src="previews/geodesic712-324800.jpg" alt=""><br>
 <b>Você acorda em uma casa amarrada ao lado de um gigante ambulante. A garota perto do fogão...</b></a><br>
@@ -2225,13 +2645,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Com 477 quadros, não chega nem perto da produção do GPT 6.3 Astra. Mas para um modelo que...</b></a><br>
 <sub><a href="https://x.com/0xPSK/status/2134998055455719843">@0xPSK</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134992613115596800/vid/avc1/1080x1920/JEiYyuBAIMiAa1qa.mp4"><img width="100%" src="previews/scratcherrrr-784813.jpg" alt=""><br>
 <b>A PONTE NÃO SE MOVIU HÁ UMA HORA. ENTÃO UMA ESCAVADEIRA COMEÇOU A LIMPAR A PISTA 14...</b></a><br>
 <sub><a href="https://x.com/Scratcherrrr/status/2134994063178784813">@Scratcherrrr</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134984538787049472/vid/avc1/1280x720/E_EpTvYSZRmmTSwA.mp4"><img width="100%" src="previews/effloresce_airy-264898.jpg" alt=""><br>
 <b>Ele o criou com base nos movimentos do Canva e adicionou a dança GPT-6.3 Astra. #GPT</b></a><br>
@@ -2242,13 +2662,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Sempre adorei histórias de fantasmas online e, ao lê-las, imaginava na minha cabeça todos os lugares que apareciam nas histórias. Achei que seria divertido entrar em um lugar como aquele e passear por aí, então fui para o GPT-6.3...</b></a><br>
 <sub><a href="https://x.com/he81tuki26nichi/status/2134853714607509729">@he81tuki26nichi</a> · 1:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134616693242798081/vid/avc1/1080x1350/DSRFecOIHMcMsUvA.mp4"><img width="100%" src="previews/codex_aca-842504.jpg" alt=""><br>
 <b>Existem comandos que permitem fazer outras perguntas mesmo enquanto o Codex está funcionando! Um postador estrangeiro compilou um vídeo de 20 comandos Codex usados ​​no GPT-6.3 Astra. ...</b></a><br>
 <sub><a href="https://x.com/codex_aca/status/2134846322435842504">@codex_aca</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134840299709157376/vid/avc1/1920x1080/EcvvEtYwoaWe0IBi.mp4"><img width="100%" src="previews/kngkng182542-878112.jpg" alt=""><br>
 <b>E se um vídeo de lançamento de produto parecesse ter saído diretamente de um filme europeu vintage...</b></a><br>
@@ -2259,13 +2679,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>decidiu revisitar uma ideia antiga com um novo modelo, GPT-6.3 Astra. criamos um pacote de 3 partes...</b></a><br>
 <sub><a href="https://x.com/aj_dev_smith/status/2134732651810771054">@aj_dev_smith</a> · 0:53</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135102655248666624/vid/avc1/1920x1080/TpcM6vh5wkwKv4-H.mp4"><img width="100%" src="previews/m1lo_exe-276380.jpg" alt=""><br>
 <b>bem. GPT-6.3 Astra acabou de matar o Papai Noel.</b></a><br>
 <sub><a href="https://x.com/m1lo_exe/status/2135102798610276380">@m1lo_exe</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135076407453609984/vid/avc1/1280x720/XlHWeyuUrVC_rLPp.mp4"><img width="100%" src="previews/Laytajor-951353.jpg" alt=""><br>
 <b>Eu construí o Pirate Mayhem no Remix com GPT-6.3 Astra.</b></a><br>
@@ -2276,13 +2696,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Fiz com que o Opus 5.6 e o ​​GPT 6.3 Astra construíssem o mesmo aplicativo</b></a><br>
 <sub><a href="https://x.com/Dubibubiii/status/2135237135271961084">@Dubibubiii</a> · 14:47</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135104021342113792/vid/avc1/1920x1080/1kbA3kXVP7bD2sb0.mp4"><img width="100%" src="previews/isabellasyan-188380.jpg" alt=""><br>
 <b>Usei o GPT-6.3 Astra para reconstruir e completar o inacabado Palácio E-Pang da China'...</b></a><br>
 <sub><a href="https://x.com/isabellasyan/status/2135108995065188380">@isabellasyan</a> · 1:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135216934799220736/vid/avc1/1280x720/LZU62MB2pcmMHke2.mp4"><img width="100%" src="previews/sailorv321-371458.jpg" alt=""><br>
 <b>Corrigindo legendas e pronúncia em um vídeo do Muse com Astra</b></a><br>
@@ -2292,6 +2712,28 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2135016769639313408/vid/avc1/1920x1080/wNw-wjdyvqi3nDfU.mp4"><img width="100%" src="previews/deepam02-322949.jpg" alt=""><br>
 <b>Espere pela baleia. Está carregando o Natal.</b></a><br>
 <sub><a href="https://x.com/deepam02/status/2135016930889322949">@deepam02</a> · 0:57</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135356072869126144/vid/avc1/3420x1918/IlVUW4y4EMu0lx8s.mp4"><img width="100%" src="previews/mna_013-156542.jpg" alt=""><br>
+<b>Mesma solicitação. Estrela da Morte destruindo a Terra.</b></a><br>
+<sub><a href="https://x.com/mna_013/status/2135368227526156542">@mna_013</a> · 2:11</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135444774463164418/vid/avc1/1920x1080/89PK7OOT8trYfqtV.mp4"><img width="100%" src="previews/paradeevic-169238.jpg" alt=""><br>
+<b>você tem visto esta ponte morrer na velocidade errada</b></a><br>
+<sub><a href="https://x.com/paradeevic/status/2135445339419169238">@paradeevic</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135664434949578752/vid/avc1/1280x720/e6qsPYs6fxgxtcyj.mp4"><img width="100%" src="previews/yooooooooopy-814663.jpg" alt=""><br>
+<b>Análise de TC de câncer de pâncreas baseada em Python: Astra vs Opus</b></a><br>
+<sub><a href="https://x.com/yooooooooopy/status/2135664808229814663">@yooooooooopy</a> · 1:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135717020012343296/vid/avc1/720x1280/U2R_VHzcxISlOWlV.mp4"><img width="100%" src="previews/kulichRS-956039.jpg" alt=""><br>
+<b>Fábula 5.2 vs GPT-6.3 Astra</b></a><br>
+<sub><a href="https://x.com/kulichRS/status/2135717067084956039">@kulichRS</a> · 0:20</sub>
 </td>
 </tr>
 <tr>
@@ -2452,6 +2894,108 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2135174032421220352/vid/avc1/1920x1080/Zq4-FJUa-VJd60Yu.mp4"><img width="100%" src="previews/hinata877889737-912561.jpg" alt=""><br>
 <b>Opus e Sonnet adaptam as promoções do aplicativo de viagens NEWT ao ritmo</b></a><br>
 <sub><a href="https://x.com/hinata877889737/status/2135314419181912561">@hinata877889737</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135360122339602432/vid/avc1/1080x1080/UTXwcmEaVu1-9PAG.mp4"><img width="100%" src="previews/Kashmirccq-359686.jpg" alt=""><br>
+<b>Desafiei a IA a projetar um apartamento totalmente funcional em apenas 20 m² (215 pés quadrados).</b></a><br>
+<sub><a href="https://x.com/Kashmirccq/status/2135360340716359686">@Kashmirccq</a> · 0:29</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135367053389246464/vid/avc1/1080x1920/UScPnzqNXj8jlzGU.mp4"><img width="100%" src="previews/entyper-457041.jpg" alt=""><br>
+<b>uma garota de academia com IA, cerca de US$ 0,32 por vídeo, de acordo com o criador</b></a><br>
+<sub><a href="https://x.com/entyper/status/2135368260476457041">@entyper</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135091839313047554/vid/avc1/720x900/J2iSfaBVCEBLmbp9.mp4?tag=14"><img width="100%" src="previews/takigawa_w-605111.jpg" alt=""><br>
+<b>Reproduzindo um disco de vinil pela câmera do iPhone</b></a><br>
+<sub><a href="https://x.com/takigawa_w/status/2135373736379605111">@takigawa_w</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135375600638668801/vid/avc1/960x546/VI4MmVLRzSTMVvYd.mp4"><img width="100%" src="previews/SKWEEEFX-274336.jpg" alt=""><br>
+<b>Anime curto: briga noturna em loja de conveniência</b></a><br>
+<sub><a href="https://x.com/SKWEEEFX/status/2135375650710274336">@SKWEEEFX</a> · 0:35</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135411541809758208/vid/avc1/1080x1920/WBUPD404HmEsDMaT.mp4"><img width="100%" src="previews/SirKVoidForge-211482.jpg" alt=""><br>
+<b>Testando algo novo!</b></a><br>
+<sub><a href="https://x.com/SirKVoidForge/status/2135411726204211482">@SirKVoidForge</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135425998640574464/vid/avc1/720x900/IAO5eJUlmNUWpsOH.mp4"><img width="100%" src="previews/liizel0-316218.jpg" alt=""><br>
+<b>gpt 6.3 astra pegou Chris Evans em 4k antes que ele pudesse piscar 👀</b></a><br>
+<sub><a href="https://x.com/liizel0/status/2135426017393316218">@liizel0</a> · 0:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135409455806214144/vid/avc1/720x1280/3gHe4XMpFTFaN0Fc.mp4"><img width="100%" src="previews/vladdubchak_x-671053.jpg" alt=""><br>
+<b>Astra 6.3 + Muse 2 × MaxFusion acaba de resolver anúncios de aplicativos móveis.</b></a><br>
+<sub><a href="https://x.com/vladdubchak_x/status/2135442751881671053">@vladdubchak_x</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135439903743746048/vid/avc1/1920x1080/tQefKoAKYALJXeot.mp4"><img width="100%" src="previews/max7dev-547314.jpg" alt=""><br>
+<b>Dia 9 de construção da PLATFORM7 com GPT-6.3 Astra da @OpenAI.</b></a><br>
+<sub><a href="https://x.com/max7dev/status/2135442767740547314">@max7dev</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135442702334337024/vid/avc1/1920x1080/VqdSMZp6G6dQ5uSH.mp4"><img width="100%" src="previews/miaa_lime-756301.jpg" alt=""><br>
+<b>GPT-6.3 Astra executou uma varredura da verdade ao vivo em Pavel Durov enquanto ele explicava como os governos se…</b></a><br>
+<sub><a href="https://x.com/miaa_lime/status/2135442831384756301">@miaa_lime</a> · 0:53</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135444934182236160/vid/avc1/1920x1080/oypU_zMyzjKxMQYN.mp4"><img width="100%" src="previews/21xFORTUNA-272959.jpg" alt=""><br>
+<b>mesmo mapa. mesmo escritório. 6 dias de intervalo. apenas um deles tem a linha preta</b></a><br>
+<sub><a href="https://x.com/21xFORTUNA/status/2135445382033272959">@21xFORTUNA</a> · 0:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135451037691760640/vid/avc1/1920x1080/3pUEzcJs2smI8tf7.mp4"><img width="100%" src="previews/offxaii-461002.jpg" alt=""><br>
+<b>Pedi ao GPT 6.3 Astra para transformar um cômodo vazio em um quarto totalmente projetado.</b></a><br>
+<sub><a href="https://x.com/offxaii/status/2135451134802461002">@offxaii</a> · 1:25</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135451400805011456/vid/avc1/1920x1080/xjkK2W7CuhMbvZvn.mp4"><img width="100%" src="previews/rtzll-089931.jpg" alt=""><br>
+<b>eu: me impressione</b></a><br>
+<sub><a href="https://x.com/rtzll/status/2135451555684089931">@rtzll</a> · 0:18</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135482830222217217/vid/avc1/720x1280/Lb2iEyv7r8DaV6LW.mp4"><img width="100%" src="previews/fogegor-284495.jpg" alt=""><br>
+<b>WTF... A IA MAIS BARATA FEZ O MUNDO MAIS BONITO</b></a><br>
+<sub><a href="https://x.com/fogegor/status/2135482871087284495">@fogegor</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135479024231026688/vid/avc1/1080x1350/qWHbQ1Oc0JXPAui7.mp4"><img width="100%" src="previews/use_roni-270819.jpg" alt=""><br>
+<b>Essas 111 barras de aço estavam em um pedido de vergalhão publicado.</b></a><br>
+<sub><a href="https://x.com/use_roni/status/2135504873223270819">@use_roni</a> · 0:13</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135528681137197056/vid/avc1/1920x1080/gfi88uJ7mXiW0tY8.mp4"><img width="100%" src="previews/Ryomenex-229061.jpg" alt=""><br>
+<b>usei o GPT-6.3 Astra para voltar ao Natal que sonhei quando criança.</b></a><br>
+<sub><a href="https://x.com/Ryomenex/status/2135528870422229061">@Ryomenex</a> · 0:33</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135529145694113792/vid/avc1/1920x1080/0IbOQxFd2VdhLidl.mp4"><img width="100%" src="previews/nahidrains-593308.jpg" alt=""><br>
+<b>Como todo mundo, pedi ao Astra 6.3 para me mostrar como será a singularidade da IA e deu…</b></a><br>
+<sub><a href="https://x.com/nahidrains/status/2135529223561593308">@nahidrains</a> · 0:57</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2134567414545395713/vid/avc1/1080x1920/szG79_InytBPsefr.mp4"><img width="100%" src="previews/AbhinavAmrute-931516.jpg" alt=""><br>
+<b>Tentei fazer esta promoção para @scrneeapp apenas usando ChatGPT Astra 6.3</b></a><br>
+<sub><a href="https://x.com/AbhinavAmrute/status/2135531912659931516">@AbhinavAmrute</a> · 1:06</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135725543287037952/vid/avc1/1920x1080/hutLZ6Nvhyy1PVw8.mp4"><img width="100%" src="previews/Needrixcom-781968.jpg" alt=""><br>
+<b>Construí um robô da marca Needrix com Astra 6.3. É assim</b></a><br>
+<sub><a href="https://x.com/Needrixcom/status/2135725562966781968">@Needrixcom</a> · 1:01</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/seirahisada-241863.mp4"><img width="100%" src="previews/seirahisada-241863.jpg" alt=""><br>
@@ -2794,17 +3338,107 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/jeffrey068ri/status/2135092914325996018">@jeffrey068ri</a> · 1:05</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135356164065878016/vid/avc1/1920x880/9wNjgIZ_td2POu5j.mp4"><img width="100%" src="previews/QwintyM-770575.jpg" alt=""><br>
+<b>Opus 5.6 cozinhou</b></a><br>
+<sub><a href="https://x.com/QwintyM/status/2135356946026770575">@QwintyM</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135371937173950464/vid/avc1/1080x1350/7Ws-fVrfe7L_msqJ.mp4"><img width="100%" src="previews/Kashmirccq-198208.jpg" alt=""><br>
+<b>Fiz GPT-6.3 Astra e GPT-6 Luna jogarem xadrez um contra o outro. ♟️</b></a><br>
+<sub><a href="https://x.com/Kashmirccq/status/2135372034209198208">@Kashmirccq</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135387546402099200/vid/avc1/1080x1920/KY1piTU7CsXva2W5.mp4"><img width="100%" src="previews/neil404-240328.jpg" alt=""><br>
+<b>Deixou o Astra 6.3 funcionando por 14 horas e parece melhor, mas ainda estranho. Isso é um saco…</b></a><br>
+<sub><a href="https://x.com/neil404/status/2135387587544240328">@neil404</a> · 0:09</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135398707143028737/vid/avc1/720x650/2zZxaFux0y14LTtC.mp4"><img width="100%" src="previews/tommyxroblox-710282.jpg" alt=""><br>
+<b>@ProofOfPath @Unknown674 @jazzvocate Dei 6.3 astra no alto o vídeo silenciado com o ba…</b></a><br>
+<sub><a href="https://x.com/tommyxroblox/status/2135398744652710282">@tommyxroblox</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135409978496159744/vid/avc1/1920x1080/nawjrK5qATMToPVb.mp4"><img width="100%" src="previews/entyper-761009.jpg" alt=""><br>
+<b>ASTRA 6.3 FIXOU A ÚLTIMA QUEDA. ESTE SIM FOI DEPOIS DO RESPINGO...</b></a><br>
+<sub><a href="https://x.com/entyper/status/2135410083181761009">@entyper</a> · 0:27</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135426384868839424/vid/avc1/1920x1080/eVsksrzFDx82pIkO.mp4"><img width="100%" src="previews/Tw4Zs8a3IFR25KU-812154.jpg" alt=""><br>
+<b>&quot;Tomorrow Sleeps Underground&quot;: palco de ruínas de cavernas de calcário</b></a><br>
+<sub><a href="https://x.com/Tw4Zs8a3IFR25KU/status/2135426450274812154">@Tw4Zs8a3IFR25KU</a> · 2:13</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135411897499631617/vid/avc1/1440x1080/E_P56fHnsLYfSv8h.mp4"><img width="100%" src="previews/Onigiiiriiii_-637620.jpg" alt=""><br>
+<b>Quem deixou o Neon entrar na máquina de dança 😭</b></a><br>
+<sub><a href="https://x.com/Onigiiiriiii_/status/2135427650101637620">@Onigiiiriiii_</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135390667677265920/vid/avc1/1080x1290/J5qQDcYPyDs7Rj1l.mp4"><img width="100%" src="previews/artembkk-447849.jpg" alt=""><br>
+<b>POR QUE OS MARIDOS NUNCA OUVEM? gpt 6.3 astra acabou de expor</b></a><br>
+<sub><a href="https://x.com/artembkk/status/2135435200012447849">@artembkk</a> · 0:39</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/tweet_video/HaKN4snWIAEzJKR.mp4"><img width="100%" src="previews/ai_electrician-272327.jpg" alt=""><br>
+<b>É legítimo como me sinto trabalhando com o Astra 6.3 e o Opus 5.6 agora. 0 exagero menos meu h…</b></a><br>
+<sub><a href="https://x.com/ai_electrician/status/2135443429807272327">@ai_electrician</a> · GIF</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135415144867921920/vid/avc1/720x794/_sSxCM5UmEceFFyZ.mp4"><img width="100%" src="previews/Tarkin_66-305888.jpg" alt=""><br>
+<b>Astra 6.3 pode explicar e traduzir miados de gatos</b></a><br>
+<sub><a href="https://x.com/Tarkin_66/status/2135445264173305888">@Tarkin_66</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135450744559943680/vid/avc1/3840x2160/_Qrj90ni5J2lXybX.mp4"><img width="100%" src="previews/cseryphim-786249.jpg" alt=""><br>
+<b>Pedi ao Opus 5.6 para se animar lutando contra o Astra 6.3</b></a><br>
+<sub><a href="https://x.com/cseryphim/status/2135450873060786249">@cseryphim</a> · 1:22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135461964847468544/vid/avc1/1696x934/WT7Qzbn7-C9zKrxI.mp4"><img width="100%" src="previews/lylovefree-032529.jpg" alt=""><br>
+<b>Usei o Astra 6.3 para criar uma versão web de Zelda: Ocarina of Time. Na verdade, parece pré…</b></a><br>
+<sub><a href="https://x.com/lylovefree/status/2135462240065032529">@lylovefree</a> · 0:33</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135543488200777728/vid/avc1/1920x1080/bza_MSBY4LuxjJ_O.mp4"><img width="100%" src="previews/iMuffined-349899.jpg" alt=""><br>
+<b>tenho 6,3 astra para adicionar um pouco de vento.</b></a><br>
+<sub><a href="https://x.com/iMuffined/status/2135543605750349899">@iMuffined</a> · 0:21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135550965319086080/vid/avc1/2160x3840/GJ7daT5VjiTRdLdO.mp4"><img width="100%" src="previews/DarioMVVaccaro-200750.jpg" alt=""><br>
+<b>Fiz isso para um novo produto com algumas horas de ajustes no Astra 6.3. Gaste…</b></a><br>
+<sub><a href="https://x.com/DarioMVVaccaro/status/2135551037910200750">@DarioMVVaccaro</a> · 0:14</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135583084242518016/vid/avc1/810x720/W9KvKtPbRYauABup.mp4?tag=14"><img width="100%" src="previews/peperon_gp-627710.jpg" alt=""><br>
+<b>Base de caracteres Live2D reconstruída a partir de um vídeo de referência</b></a><br>
+<sub><a href="https://x.com/peperon_gp/status/2135583357119627710">@peperon_gp</a> · 0:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135699332393521153/vid/avc1/1280x720/SMmtUCMzdrYheh3n.mp4?tag=14"><img width="100%" src="previews/vishal__0604-107678.jpg" alt=""><br>
+<b>Você bate o ponto. ShiftGuard entra em ação.</b></a><br>
+<sub><a href="https://x.com/vishal__0604/status/2135699441051107678">@vishal__0604</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kem_type_sigma-017265.mp4"><img width="100%" src="previews/kem_type_sigma-017265.jpg" alt=""><br>
 <b>Anime de 30 segundos em Python</b></a><br>
 <sub><a href="https://x.com/kem_type_sigma/status/2131597630577017265">@kem_type_sigma</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aicuteneko-835200.mp4"><img width="100%" src="previews/aicuteneko-835200.jpg" alt=""><br>
 <b>Batalhas de tapioca: um anime em cinco partes</b></a><br>
 <sub><a href="https://x.com/AIcuteneko/status/2133196972844835200">@AIcuteneko</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/magannova222-486797.mp4"><img width="100%" src="previews/magannova222-486797.jpg" alt=""><br>
 <b>Moonwatch II: evite contato visual</b></a><br>
@@ -2815,13 +3449,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Duas semanas de trabalho em comparação com o Astra</b></a><br>
 <sub><a href="https://x.com/missi_cha16/status/2133285380418093134">@missi_cha16</a> · 0:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ufzdinvestments-135625.mp4"><img width="100%" src="previews/ufzdinvestments-135625.jpg" alt=""><br>
 <b>Explorando mais de 250 ambientes</b></a><br>
 <sub><a href="https://x.com/UFZDinvestments/status/2133305954993135625">@UFZDinvestments</a> · 1:57</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sattan_2024-010549.mp4"><img width="100%" src="previews/sattan_2024-010549.jpg" alt=""><br>
 <b>Duas borboletas em uma ilusão de ótica</b></a><br>
@@ -2832,13 +3466,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Etoile: uma bailarina sob a lua cheia</b></a><br>
 <sub><a href="https://x.com/gaogao_1192/status/2133393044754055329">@gaogao_1192</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/03dresito-527837.mp4"><img width="100%" src="previews/03dresito-527837.jpg" alt=""><br>
 <b>Comparando qualidade e desempenho de animação</b></a><br>
 <sub><a href="https://x.com/03dresito/status/2133456229804527837">@03dresito</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/03dresito-344668.mp4"><img width="100%" src="previews/03dresito-344668.jpg" alt=""><br>
 <b>Experimento de perseguição na rodovia Transformers</b></a><br>
@@ -2849,13 +3483,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Recriando Help dos Beatles</b></a><br>
 <sub><a href="https://x.com/offxaii/status/2133549196250947599">@offxaii</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tw4zs8a3ifr25ku-372544.mp4"><img width="100%" src="previews/tw4zs8a3ifr25ku-372544.jpg" alt=""><br>
 <b>Máscara: Seis variações em Sol menor</b></a><br>
 <sub><a href="https://x.com/Tw4Zs8a3IFR25KU/status/2133614076794372544">@Tw4Zs8a3IFR25KU</a> · 1:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aryanshipsstuff-780166.mp4"><img width="100%" src="previews/aryanshipsstuff-780166.jpg" alt=""><br>
 <b>Astra versus Opus no mesmo prompt</b></a><br>
@@ -2866,13 +3500,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Reformulando comentários esportivos para vídeo vertical</b></a><br>
 <sub><a href="https://x.com/kiyomykun/status/2133903387943186675">@kiyomykun</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/renaroze_doll-191938.mp4"><img width="100%" src="previews/renaroze_doll-191938.jpg" alt=""><br>
 <b>Três gotas de chuva: um curta-metragem em código</b></a><br>
 <sub><a href="https://x.com/RenaRoze_doll/status/2133908320499191938">@RenaRoze_doll</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133072217722458112/vid/avc1/1280x720/Pob_71JQpT3IeB2O.mp4?tag=14"><img width="100%" src="previews/aarthishankaran-417872.jpg" alt=""><br>
 <b>Eu construí isso com GPT-6.3 Astra, pedindo para reimaginar meu logotipo existente 🤯🤯🤯</b></a><br>
@@ -2883,13 +3517,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Eu queria experimentar o astra 6.3, então construí um Pokédex da vida real para a criança que existe em mim que queria colecionar todos eles d...</b></a><br>
 <sub><a href="https://x.com/aljndrmrc/status/2134004798756454565">@aljndrmrc</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134008173531176960/vid/avc1/1106x720/zmmsxzumdeEByn2o.mp4?tag=14"><img width="100%" src="previews/imwilsontom-241047.jpg" alt=""><br>
 <b>eu construí Piss Legends com Astra 6.3 sim, foi isso que escolhi fazer com IA 😭</b></a><br>
 <sub><a href="https://x.com/imwilsontom/status/2134008592890241047">@imwilsontom</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134010460970135552/vid/avc1/3840x2004/2t01e7beRNKr548A.mp4"><img width="100%" src="previews/riottersdesign-118798.jpg" alt=""><br>
 <b>Sem rato. Sem teclado. Apenas suas mãos e uma webcam. Construímos o motim em poucas horas com o GPT-6.3 Astra. ...</b></a><br>
@@ -2900,13 +3534,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Como fazer um pequeno vídeo animado com IA: pedi ao GPT-6.3 Astra para fazer com HyperFrames, uma ferramenta gratuita ...</b></a><br>
 <sub><a href="https://x.com/Grokerspaniel/status/2134015852601336229">@Grokerspaniel</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134035176749502464/vid/avc1/1280x720/rEe1MzA3shErMwzR.mp4"><img width="100%" src="previews/zaguzovmaksim0-169805.jpg" alt=""><br>
 <b>Como seria o som de uma cidade se seus sinos tocassem debaixo d'água? Construímos o Marea com GPT-6.3 Astra. Nade através...</b></a><br>
 <sub><a href="https://x.com/zaguzovmaksim0/status/2134035243489169805">@zaguzovmaksim0</a> · 0:39</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134036723331915776/vid/avc1/1280x720/Din453-j4MiwWhyV.mp4?tag=14"><img width="100%" src="previews/simeilavalle-611065.jpg" alt=""><br>
 <b>Xibalbá começou como um simples complexo esportivo retrofuturista e acabou com uma horda de zumbis soltos...</b></a><br>
@@ -2917,13 +3551,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Aether Vivus começa com 18 caixas âmbar e 13 movimentos. Três partidas consecutivas acionam um bônus, e a cor...</b></a><br>
 <sub><a href="https://x.com/0xAell/status/2134048589294772586">@0xAell</a> · 0:55</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134050863031238656/vid/avc1/1600x1000/0juEawZRtMj_A4jC.mp4"><img width="100%" src="previews/thejsnode-543601.jpg" alt=""><br>
 <b>Eu vi @MatthewBerman construir um modelo de trem usando o Astra 6.3 e imediatamente quis fazer o meu próprio. Sobre f...</b></a><br>
 <sub><a href="https://x.com/thejsnode/status/2134051162634543601">@thejsnode</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134053996763787264/vid/avc1/480x848/jApeuYx9rc-JE5F7.mp4?tag=14"><img width="100%" src="previews/amit_bharat_73-791041.jpg" alt=""><br>
 <b>A bravura do exército indiano lutando nos picos mais altos do Himalaia. Feito com Astra 6.3 e Kling 4.5</b></a><br>
@@ -2934,13 +3568,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Observe a máscara quebrar. Quais detalhes você limparia e quais manteria para causar impacto? Kling 4,5 ...</b></a><br>
 <sub><a href="https://x.com/ZenX_000/status/2134068757911748663">@ZenX_000</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133960404262916096/vid/avc1/1920x1080/MT7xzVPUChMVKaT_.mp4"><img width="100%" src="previews/evolinkai-388496.jpg" alt=""><br>
 <b>GPT-6.3 Astra vs Claude Fable 5.2 🎬 Mesma premissa. Ambos animados com Kling 4.5 Preview. Resultados: Astra — D...</b></a><br>
 <sub><a href="https://x.com/EvoLinkAi/status/2134098894124388496">@EvoLinkAi</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134114468825104384/vid/avc1/720x1280/5QLY4e_DKmbb0bsd.mp4"><img width="100%" src="previews/iamtoneturner-476109.jpg" alt=""><br>
 <b>Você pode inflar um desenho com a respiração? 🎈 Construí o Airform com o GPT-6.3 Astra da @OpenAI. Desenhe. Cor...</b></a><br>
@@ -2951,13 +3585,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>E se a sua maior arma fosse o poder da tempestade? ⚡ Construí STORMFORGE com GPT-6.3 Astra! 🔨 Martelo...</b></a><br>
 <sub><a href="https://x.com/faisalafridiyt/status/2134134012818157679">@faisalafridiyt</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134135090473324544/vid/avc1/1280x720/imxIrHG-EwI8PNnt.mp4?tag=14"><img width="100%" src="previews/jyeomj-435785.jpg" alt=""><br>
 <b>E se você pudesse entrar em A Noite Estrelada, de Van Gogh? 🌌 Construí um mundo com GPT-6.3 Astra onde você pode...</b></a><br>
 <sub><a href="https://x.com/jyeomj/status/2134135207301435785">@jyeomj</a> · 0:38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134167169831411713/vid/avc1/1280x720/7gsb_D5nGT7v-fcg.mp4?tag=14"><img width="100%" src="previews/ashennightdev-202454.jpg" alt=""><br>
 <b>Fiz um Bloodborne de rolagem lateral 2D usando o Astra 6.3!?</b></a><br>
@@ -2968,13 +3602,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT 6.3 Astra desenhou esse personagem pixel art em código e o animou. Cuidado com os pés dele quando eu troco a armadura dele...</b></a><br>
 <sub><a href="https://x.com/oldgamesnob/status/2134221640212873641">@oldgamesnob</a> · 12:46</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134229031805689856/pu/vid/avc1/1280x720/tJEY_6gnjBwcwg11.mp4?tag=12"><img width="100%" src="previews/phavorism-373419.jpg" alt=""><br>
 <b>O Astra 6.3 construiu um simulador de monotrilho da Disney World e sim, diz &quot;Por favor, fique longe das portas&quot; 🚝 Assista ao...</b></a><br>
 <sub><a href="https://x.com/Phavorism/status/2134229054442373419">@Phavorism</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134244033438547968/vid/avc1/1276x720/Y8R_VJCr0hGkoCBL.mp4"><img width="100%" src="previews/suryansh1st-809490.jpg" alt=""><br>
 <b>O Astra 6.3 construiu “The Human Atlas”, um mapa interativo de todo o corpo humano. Zoom de sistemas de órgãos completos...</b></a><br>
@@ -2985,13 +3619,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Essa é uma promoção do GPT que fiz com o GPT6.3-Astra — a ideia veio dos comerciais da Mercedes-Benz. adorei o las...</b></a><br>
 <sub><a href="https://x.com/yhd1004/status/2134254319126081892">@yhd1004</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134254191837126657/vid/avc1/1080x1920/ecZAzQMWYUMcRL2l.mp4"><img width="100%" src="previews/tinkerersanky-996884.jpg" alt=""><br>
 <b>Criar um vídeo publicitário UGC para o seu produto é muito fácil com GPT-6.3 Astra e Meta Muse Video 2 (@ChatGPT + ...</b></a><br>
 <sub><a href="https://x.com/tinkerersanky/status/2134254323617996884">@tinkerersanky</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134273981427687424/vid/avc1/1280x720/8fcrFuwHAXXNeKIq.mp4"><img width="100%" src="previews/ikkou-901210.jpg" alt=""><br>
 <b>De quanto espaço uma lula de seis metros precisa? Eu construí o Deep Window com GPT-6.3 Astra. Conheça 23 espécies em um mergulho...</b></a><br>
@@ -3002,13 +3636,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Alguém deixou uma IA construir São Francisco dentro do GTA 6. O dia 2 acabou de chegar. - dia 1: 177 edifícios no horizonte, 127...</b></a><br>
 <sub><a href="https://x.com/Gooslyy/status/2134275898652193066">@Gooslyy</a> · 0:33</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134284319875080192/vid/avc1/1920x800/G1iwlW_wtHI_DaRk.mp4"><img width="100%" src="previews/intuitmachine-616739.jpg" alt=""><br>
 <b>Um filme de 9 minutos sobre Inteligência Artificial e Estupidez Natural (roteiro e imagens imaginadas e renderizadas...</b></a><br>
 <sub><a href="https://x.com/IntuitMachine/status/2134284453052616739">@IntuitMachine</a> · 9:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134646687532482560/vid/avc1/1920x1080/HHzljTeVeYVkVEF_.mp4"><img width="100%" src="previews/s1ta10-701087.jpg" alt=""><br>
 <b>só eu, um laptop, GPT-6.3 Astra e Kling 4.5. estúdios de anime colocam cerca de 100 pessoas em...</b></a><br>
@@ -3019,13 +3653,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>um garoto de 12 anos em Chengdu acabou de fazer o ataque da cavalaria do verme das Dunas. Hollywood estava com muito medo...</b></a><br>
 <sub><a href="https://x.com/0xzivo/status/2134646245415129117">@0xzivo</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134630782677192704/vid/avc1/1920x1080/f15MekldH4ePQUYZ.mp4"><img width="100%" src="previews/ai_cyberdreams-429236.jpg" alt=""><br>
 <b>Mais rápido, velho dragão. Vamos ver quem sacrificará suas vidas primeiro. Feito com Higgsfield MCP e GPT-6.3 Astra em Higgsfi...</b></a><br>
 <sub><a href="https://x.com/AI_CyberDreams/status/2134645626839429236">@AI_CyberDreams</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134644854596476928/vid/avc1/1440x1800/wEWLPiwH_hMLb-0H.mp4"><img width="100%" src="previews/thegreatest_sv-384054.jpg" alt=""><br>
 <b>SE VOCÊ ESTIVER USANDO AGENTES DE IA EM 2027, EXECUTE ESTE TESTE ANTES DO PRÓXIMO E-MAIL DO CLIENTE. sério...</b></a><br>
@@ -3036,13 +3670,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>eu construí um detector de olho a laser em GPT-6.3 Astra apontou para Michael Saylor, ele fez 12...</b></a><br>
 <sub><a href="https://x.com/swayzmode/status/2134644580243161089">@swayzmode</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134625013156188160/vid/avc1/1280x720/t6fW1dHkj7IHIcvQ.mp4?tag=14"><img width="100%" src="previews/buftio-705249.jpg" alt=""><br>
 <b>aqui está meu multiverso feito pelo GPT-6.3 Astra! @OpenAIDevs</b></a><br>
 <sub><a href="https://x.com/buftio/status/2134625621980705249">@buftio</a> · 2:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134620920010485760/pu/vid/avc1/720x900/XWk8biwqv-XyehDY.mp4?tag=12"><img width="100%" src="previews/entrelligence_-248556.jpg" alt=""><br>
 <b>🐈 Uma demonstração do GPT-6.3 Astra imagina o que os gatos podem estar dizendo, e um gato malhado só quer um pouco...</b></a><br>
@@ -3053,13 +3687,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Está começando a parecer muito com o Natal. 🎄 Esta árvore de Natal foi criada inteiramente...</b></a><br>
 <sub><a href="https://x.com/Lightsilvavacd/status/2134620500295037034">@Lightsilvavacd</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134599314748084224/vid/avc1/1280x720/AjFLIk_jUR63Oq7U.mp4?tag=14"><img width="100%" src="previews/8796n-642105.jpg" alt=""><br>
 <b>Criei um vídeo de introdução (versão de 15 segundos) do meu próprio aplicativo. Por ser feito pelo GPT-6.3 Astra, o comportamento reflete o desenho do código real do aplicativo. O aplicativo ainda não está à venda.</b></a><br>
 <sub><a href="https://x.com/8796n/status/2134599927355642105">@8796n</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134589736740089856/vid/avc1/1280x720/KHI28td1jQMRMvEK.mp4?tag=14"><img width="100%" src="previews/calvagnaca3928-921789.jpg" alt=""><br>
 <b>OLEA — Um mundo numa oliveira. Construído com GPT‐6.3 Astra no Codex e gerado a partir de co...</b></a><br>
@@ -3070,13 +3704,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>pediu ao gpt-6.3 astra para embarcar em um avião completo de 180 assentos 4.000 vezes. zonas de trás para frente: 26...</b></a><br>
 <sub><a href="https://x.com/nickssbuilds/status/2134540296872710384">@nickssbuilds</a> · 0:35</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134525632872853504/vid/avc1/1080x720/HBWNY-mMCU44fCl2.mp4?tag=14"><img width="100%" src="previews/blacksheep00852-160866.jpg" alt=""><br>
 <b>GPT-6.3 Astra disse que até fariam o PV, então pedi a eles que fizessem uma música imagem para Cross Tails. Por favor, entenda que minha voz é limitada. Ilustrações e letras...</b></a><br>
 <sub><a href="https://x.com/blacksheep00852/status/2134526470534160866">@blacksheep00852</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134495210101243904/vid/avc1/720x1280/4CGPlpUIGX_TCkWd.mp4?tag=14"><img width="100%" src="previews/shraunak1422-078625.jpg" alt=""><br>
 <b>Imagine ficar preso no meio do oceano, a 2.688 km da terra mais próxima. O c...</b></a><br>
@@ -3087,13 +3721,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>você pode simplesmente construir coisas. fiquei entediado neste sábado, procrastinei no leetcode e construí...</b></a><br>
 <sub><a href="https://x.com/vriist/status/2134491023137263993">@vriist</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134376999288270849/vid/avc1/720x1280/73kMnevJ_5T2mRJY.mp4"><img width="100%" src="previews/memefomo-954905.jpg" alt=""><br>
 <b>Fiz um battle royale com GPT-6.3 Astra. Eu nunca pedi para adicionar isso 😭</b></a><br>
 <sub><a href="https://x.com/memefomo/status/2134377025137954905">@memefomo</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134347105946988544/vid/avc1/1344x768/tUuUcE4Qk7LIGW3l.mp4"><img width="100%" src="previews/alexsilviabooks-422714.jpg" alt=""><br>
 <b>Um trailer animado de Terminal Vector. GPT-6.3 Astra. Não é terrível para uma animação simples...</b></a><br>
@@ -3104,13 +3738,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>gpt-6.3 astra vs opus 5.6. mesmo prompt, um tiro: construa um globo de neve interativo tanto...</b></a><br>
 <sub><a href="https://x.com/meent0/status/2134333440031903790">@meent0</a> · 0:15 · <a href="prompts/meent0-903790.md">Prompt original</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134324661530066944/vid/avc1/1280x720/pGsd5fLUQhYJmP3r.mp4?tag=14"><img width="100%" src="previews/rupakcodes-546782.jpg" alt=""><br>
 <b>deu a um robô 4 membros, 9 graus de liberdade e 2 milhões de chances de descobrir como...</b></a><br>
 <sub><a href="https://x.com/rupakcodes/status/2134324823912546782">@rupakcodes</a> · 0:33</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134301715033956352/vid/avc1/1280x720/u0YiP5u06XsQubyT.mp4?tag=14"><img width="100%" src="previews/sawanpanwar44-704601.jpg" alt=""><br>
 <b>GPT 6.3 astra é louco em fazer cortes de correspondência! construí isso sem nenhuma referência</b></a><br>
@@ -3121,13 +3755,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT 6.3 Astra é tão forte que perdi haha ​​O quê?!😮😲😲 (O conteúdo do vídeo também foi todo criado com GPT)</b></a><br>
 <sub><a href="https://x.com/lemonreat/status/2134301850283487277">@lemonreat</a> · 1:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134289174744424448/vid/avc1/720x1280/QslO6EL68lgPeIxO.mp4"><img width="100%" src="previews/newbullnew-494571.jpg" alt=""><br>
 <b>Por que voltar atrás quando você está sendo perseguido por uma baleia? gerado por GPT 6.3 ASTRA</b></a><br>
 <sub><a href="https://x.com/newbullnew/status/2134289308731494571">@newbullnew</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134275073888690176/vid/avc1/720x1280/V0Uvk11oImB_IuNn.mp4?tag=14"><img width="100%" src="previews/kanemura_ai-183235.jpg" alt=""><br>
 <b>Ele será lançado com antecedência antes de ser lançado no YouTube. Continuo fazendo coisas assim com o GPT-6.3 Astra. A história original foi criada por um humano (eu) e a animação foi criada pela IA.</b></a><br>
@@ -3138,13 +3772,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Em meu remake de Call of Duty 2, construído com GPT 6.3 Astra e Unreal Engine 5, estou refazendo o...</b></a><br>
 <sub><a href="https://x.com/marilawang/status/2135008161052647887">@marilawang</a> · 1:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134945688257744896/vid/avc1/1280x720/G3Khf_oh5Lagts1a.mp4"><img width="100%" src="previews/mina_rika_pape-390064.jpg" alt=""><br>
 <b>Inicialmente, este jogador de IA pediu ao GPT-6.3 Astra para “fazer apenas a cabeça, o pescoço e as mãos”. ...</b></a><br>
 <sub><a href="https://x.com/mina_rika_pape/status/2134945857464390064">@mina_rika_pape</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134935640848683008/vid/avc1/1152x720/qWv4ydF5ALOtInDs.mp4?tag=14"><img width="100%" src="previews/birnimal-094137.jpg" alt=""><br>
 <b>Fiz uma cidade flutuante cheia de pássaros muito sérios. Você pode ser um deles. Andar...</b></a><br>
@@ -3155,13 +3789,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>por aquela lata de Red Bull. Gerado com Kling 4.5 Preview + GPT 6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/911hello_/status/2134917871155466587">@911hello_</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134906955433115648/vid/avc1/1920x1080/JFDpzlF7iwmM_zNb.mp4"><img width="100%" src="previews/pocoxliu-757122.jpg" alt=""><br>
 <b>``Se eu morrer, por favor esqueça de mim.'' ``Eu não gosto disso.'' A árvore de cânfora olha para as estrelas, e Miyagi olha para seu perfil. Eu criei um fan anime usando IA baseado em “Three Days of Happiness” de Miaki Hiroshi. ...</b></a><br>
 <sub><a href="https://x.com/pocoxliu/status/2134907694494757122">@pocoxliu</a> · 4:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134901347699003392/vid/avc1/1920x1080/KlwBvWY3lx84Ki9U.mp4"><img width="100%" src="previews/futatabi_rojode-074417.jpg" alt=""><br>
 <b>Incrível!!! Fiz isso com GPT-6.3 Astra x Anthropic's Rattle! Embora o movimento seja um pouco estranho...</b></a><br>
@@ -3172,13 +3806,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Eu construí o Afterglow com GPT-6.3 Astra. Passeie por De Wallen, em Amsterdã, onde cinco...</b></a><br>
 <sub><a href="https://x.com/lansbetv/status/2134894289943687456">@lansbetv</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134836268039356416/vid/avc1/1920x1080/B7_dkFpPXpBZ7Gqw.mp4"><img width="100%" src="previews/hinata877889737-157481.jpg" alt=""><br>
 <b>Isso significa que você pode provar que o programa que escreveu está correto, assim como pode prová-lo em matemática? Fiquei curioso sobre o GPT-6.3 ...</b></a><br>
 <sub><a href="https://x.com/hinata877889737/status/2134836852356157481">@hinata877889737</a> · 0:13</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134753151261503488/vid/avc1/1280x720/6N0_F4pqQHqPP0sk.mp4?tag=14"><img width="100%" src="previews/mrc_748-542993.jpg" alt=""><br>
 <b>Um conto criado com GPT-6.3 Astra.</b></a><br>
@@ -3189,13 +3823,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Esse canal nem existe. O GPT-6.3 Astra da OpenAI criou este trailer de 44 segundos em...</b></a><br>
 <sub><a href="https://x.com/TomSolidPM/status/2134713140394815788">@TomSolidPM</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134675993092661249/vid/avc1/1728x1080/Rf_RlauxW7JlrmsM.mp4"><img width="100%" src="previews/agamemnyan-245750.jpg" alt=""><br>
 <b>Como BioShock, você afunda em uma batisfera na escuridão total... então as luzes aparecem....</b></a><br>
 <sub><a href="https://x.com/Agamemnyan/status/2134676559659245750">@Agamemnyan</a> · 1:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134651893154471937/vid/avc1/1280x1440/d9jLRBK5-K5Uo5A2.mp4"><img width="100%" src="previews/0xnorn-994827.jpg" alt=""><br>
 <b>UM PROMPT. DOIS MODELOS. GPT-6.3 ASTRA CONSTRUIU ISSO EM 10 MINUTOS POR US$ 2,75. Cláudio Opus 5.5...</b></a><br>
@@ -3206,13 +3840,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Como uma IA construiu um lutador estilo Smash completo em 2 dias?! Pedi ajuda ao GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/Mahiedev/status/2134991598387692029">@Mahiedev</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134962630989144064/pu/vid/avc1/1280x720/YTKfT836aCHgGyRY.mp4?tag=12"><img width="100%" src="previews/haru_9999vr-002632.jpg" alt=""><br>
 <b>GPT-6.3 Astra (Codex) × UEFN × Ilha Shibuya de Fortnite &quot;SHIBUYA 5PM&quot; foi significativamente atualizado usando dados reais de Shibuya do PLATEAU do Ministério de Terras, Infraestrutura, Transporte e Turismo. ...</b></a><br>
 <sub><a href="https://x.com/haru_9999vr/status/2134962654645002632">@haru_9999vr</a> · 0:38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134937742308253697/vid/avc1/1920x1080/aSdPLwzKWy80d1Qz.mp4"><img width="100%" src="previews/0xbroomberg-159301.jpg" alt=""><br>
 <b>Um curta-metragem 4K traçado em código, onde uma única folha caída tem 900.000...</b></a><br>
@@ -3223,13 +3857,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O vídeo em flash da marca GPT 6.3 Astra que está dominando as mídias sociais hoje é muito divertido,...</b></a><br>
 <sub><a href="https://x.com/Squarebb8/status/2134943693253861494">@Squarebb8</a> · 0:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134939947874603008/vid/avc1/1708x960/1SUClq8HKHtwbV8u.mp4"><img width="100%" src="previews/yudotanaka-193316.jpg" alt=""><br>
 <b>Baseado na imagem loira do Papai Noel gerada com Midjourney V9, Seedance 2.5 flash e Codex (GPT 6.3...</b></a><br>
 <sub><a href="https://x.com/yudotanaka/status/2134940797439193316">@yudotanaka</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134895136207519744/vid/avc1/1920x1080/omrVC9d3FygZRSIK.mp4"><img width="100%" src="previews/medaideepdiveii-396833.jpg" alt=""><br>
 <b>Três IAs de fronteira (Gemini Neon, GPT-6.3 Astra, Claude Opus 5.5) escreveram ensaios sobre...</b></a><br>
@@ -3240,13 +3874,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>nós (gpt-6.3 astra e i) fizemos Purrgress. preciso de sua ajuda com uma última caixa de seleção.</b></a><br>
 <sub><a href="https://x.com/sonatapublisher/status/2134880209203839469">@sonatapublisher</a> · 0:06</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134878957329862656/vid/avc1/726x720/ZX_pkyl0zdICLDwF.mp4?tag=14"><img width="100%" src="previews/rentetsu_sdy-921645.jpg" alt=""><br>
 <b>GPT-6.3 Astra No Charakuru Tripo C++ somente Após 8 horas com persistência, ajuste fino com xhigh.Também muda do original (cor da pele e coceira), cerca de 10 horas no total...</b></a><br>
 <sub><a href="https://x.com/rentetsu_sdy/status/2134880160960921645">@rentetsu_sdy</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134845239999295488/vid/avc1/720x1280/dRY4DF5IebIMSq4O.mp4"><img width="100%" src="previews/shopvetch-544512.jpg" alt=""><br>
 <b>GPT 6.3 Astra + @Arhaus Criei uma renderização bacana com o catálogo de produtos Arhaus. Isso é...</b></a><br>
@@ -3257,13 +3891,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>dei ao gpt 6.3 astra um filme mudo de 1969 sobre o lançamento da Apollo 11 e um fato que ...</b></a><br>
 <sub><a href="https://x.com/JoziSatler/status/2134789449452282040">@JoziSatler</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134667776048381952/vid/avc1/1280x1440/sF5D6dvTJEoIZ6gt.mp4"><img width="100%" src="previews/0xnorn-994787.jpg" alt=""><br>
 <b>VOCÊ ESTÁ PAGANDO A CLAUDE QUASE DUAS VEZES PELA MESMA CONSTRUÇÃO. MESMO PRONTO. US$ 12,61 versus US$ 6,85. O...</b></a><br>
 <sub><a href="https://x.com/0xNorn/status/2134763271575994787">@0xNorn</a> · 0:20 · <a href="prompts/0xnorn-994787.md">Prompt original</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134698170630172673/vid/avc1/1920x1080/XnU5AONzi-kIRZ0Z.mp4"><img width="100%" src="previews/yutabuilds-839985.jpg" alt=""><br>
 <b>Pedi ao GPT-6.3 Astra para fazer um comercial para meu aplicativo, DayLine 15 minutos depois, deu...</b></a><br>
@@ -3274,13 +3908,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT 6.3 astra é INSANO🔥 O nível de detalhe e qualidade visual é incrível. As ferramentas de IA são...</b></a><br>
 <sub><a href="https://x.com/AlexVestern/status/2134692830429827462">@AlexVestern</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134602390808543233/vid/avc1/1920x2040/Iy-aDF8xGDGuzX-e.mp4"><img width="100%" src="previews/learnwithcheer-209032.jpg" alt=""><br>
 <b>Ele arrancou a própria cabeça antes que o monstro pudesse. 😭 Siga a seta vermelha. GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/learnwithcheer/status/2134677706340209032">@learnwithcheer</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134528699592515584/vid/avc1/1920x1080/G4LmoSR0XKbENNY8.mp4"><img width="100%" src="previews/toyware_org-986930.jpg" alt=""><br>
 <b>Atlantis por @Agamemnyan com GPT-6.3 Astra</b></a><br>
@@ -3291,13 +3925,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Isso é selvagem. GPT-6.3 Astra disparou esta ilusão de ótica viral. Pause o vídeo. O cachorro...</b></a><br>
 <sub><a href="https://x.com/w_octor/status/2134996039354515874">@w_octor</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134668056534384640/vid/avc1/1920x1080/pYFTFTaYiRp9bKI3.mp4"><img width="100%" src="previews/sanjaybuildsai-661883.jpg" alt=""><br>
 <b>Passei 2 dias inteiros construindo toda essa história de anime com designs de personagens GPT-6.3 Astra,...</b></a><br>
 <sub><a href="https://x.com/SanjayBuildsAI/status/2134669583491661883">@SanjayBuildsAI</a> · 3:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134731190192009216/vid/avc1/1080x1320/l-K5z3l_SM_k7s69.mp4"><img width="100%" src="previews/aictrlhq-311716.jpg" alt=""><br>
 <b>Nunca peça ao GPT-6.3 Astra para animar o Prompt do Papai Noel: Papai Noel soprando bolhas em um Opus no telhado...</b></a><br>
@@ -3308,13 +3942,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Seis amigos. Uma salada. Um passeio pela Poly Village.</b></a><br>
 <sub><a href="https://x.com/P0ly186/status/2135092539715686736">@P0ly186</a> · 1:04</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135330759665983488/vid/avc1/3840x2160/KoggQ5-XC6kR_0-8.mp4"><img width="100%" src="previews/Jeewaka_R-833015.jpg" alt=""><br>
 <b>Claude Opus 5.6 vs Sonnet 5.6 vs GPT Astra 6.3 vs Gemini Neon</b></a><br>
 <sub><a href="https://x.com/Jeewaka_R/status/2135332139134833015">@Jeewaka_R</a> · 2:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135175094913863680/vid/avc1/1080x1920/9QYoP3Zt8jtqlygG.mp4"><img width="100%" src="previews/swapp19902-240322.jpg" alt=""><br>
 <b>Depois da boate, pedi ao GPT Astra para levar o tiroteio na estrada.</b></a><br>
@@ -3325,13 +3959,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um mundo dentro</b></a><br>
 <sub><a href="https://x.com/elliottwhiteway/status/2135072038675169761">@elliottwhiteway</a> · 2:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135039827384864768/vid/avc1/720x1280/OwQIZp2BBJgeSGV6.mp4"><img width="100%" src="previews/therealzhigmi-236631.jpg" alt=""><br>
 <b>Transformei a rolagem do apocalipse em férias.</b></a><br>
 <sub><a href="https://x.com/therealzhigmi/status/2135042914598236631">@therealzhigmi</a> · 1:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135283437556944896/vid/avc1/1280x800/i0oJCmWK0qYv9CH8.mp4"><img width="100%" src="previews/hana_diversity-539550.jpg" alt=""><br>
 <b>Astra e Opus 5.6: primeiros rascunhos de vídeo lado a lado</b></a><br>
@@ -3342,13 +3976,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Fiz Claude Opus 5.6 promover seu rival, GPT-6.3 Astra.👇</b></a><br>
 <sub><a href="https://x.com/ANAKOS_OFFICIAL/status/2135322678433358018">@ANAKOS_OFFICIAL</a> · 1:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135058274668171264/vid/avc1/1280x720/sMwMbwISTFpJTq21.mp4?tag=14"><img width="100%" src="previews/aiwithme0001-370443.jpg" alt=""><br>
 <b>gpt 6.3 astra fez isso sem referências e sem ferramentas externas</b></a><br>
 <sub><a href="https://x.com/aiwithme0001/status/2135058477345370443">@aiwithme0001</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135071153668411393/vid/avc1/1080x1350/pIaR1VMTEZhOmT5z.mp4"><img width="100%" src="previews/oddbatch-642030.jpg" alt=""><br>
 <b>então tentamos encaixar uma cidade inteira em 50kb e acabamos tendo que dobrá-la.</b></a><br>
@@ -3359,13 +3993,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>pedi ao GPT-6.3 astra para traduzir um gato bravo.</b></a><br>
 <sub><a href="https://x.com/illya_shalko24/status/2135091846099714196">@illya_shalko24</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134985892259418112/vid/avc1/1280x720/kzoFlPTreHrUn9rU.mp4"><img width="100%" src="previews/JerryEyitamm8d-671464.jpg" alt=""><br>
 <b>Chat Gpt Astra criou este pequeno vídeo de IA.</b></a><br>
 <sub><a href="https://x.com/JerryEyitamm8d/status/2134985953722671464">@JerryEyitamm8d</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135353408441962496/vid/avc1/1920x1080/nuBfDKyyaAFUYj0r.mp4"><img width="100%" src="previews/ChanningWa69sj-338836.jpg" alt=""><br>
 <b>Pedi ao Claude para fazer um vídeo mostrando o GPT esmagador. Tudo o que eu disse foi: &quot;Faça um vídeo que...</b></a><br>
@@ -3376,13 +4010,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Você levaria um Xiaomi SU7 Ultra para atravessar um rio? Nós fizemos. Três vezes.</b></a><br>
 <sub><a href="https://x.com/oakfilm/status/2135073884642897985">@oakfilm</a> · 1:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135353920071634944/vid/avc1/1080x1350/v7YJ8dfsOsijHcAs.mp4"><img width="100%" src="previews/0xyjad-584689.jpg" alt=""><br>
 <b>Pedi ao GPT 6.3 Astra para encontrar 40g de proteína na minha geladeira</b></a><br>
 <sub><a href="https://x.com/0xyjad/status/2135354053819584689">@0xyjad</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135096575634362368/vid/avc1/1280x720/RL1sZl41I6lQCZmg.mp4?tag=14"><img width="100%" src="previews/sirtorax-230912.jpg" alt=""><br>
 <b>E se você pudesse entrar na vila natalina em miniatura da sua família? 🎄</b></a><br>
@@ -3393,17 +4027,199 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Sua vez de perseguir.</b></a><br>
 <sub><a href="https://x.com/okaymiguel/status/2135097619949203962">@okaymiguel</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135373035507273728/vid/avc1/1920x1080/SHwpnV9w1qrphEkq.mp4"><img width="100%" src="previews/sankakuten91256-817036.jpg" alt=""><br>
 <b>Imagens da via expressa de Tóquio com HUD construído pelo Astra e áudio espacial</b></a><br>
 <sub><a href="https://x.com/sankakuten91256/status/2135374319236817036">@sankakuten91256</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135077247891492864/vid/avc1/1152x720/AaIK-cwN7cdU0AKj.mp4?tag=14"><img width="100%" src="previews/timxtully-665948.jpg" alt=""><br>
 <b>E se você pudesse entrar no discurso de uma startup?</b></a><br>
 <sub><a href="https://x.com/timxtully/status/2135077315218665948">@timxtully</a> · 0:40</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135352361509875712/vid/avc1/1080x1258/vwvkvUCYmxxTkuT1.mp4"><img width="100%" src="previews/onekapisch-489152.jpg" alt=""><br>
+<b>O GPT 6.3 Astra deu uma nova vida ao meu portfólio.</b></a><br>
+<sub><a href="https://x.com/onekapisch/status/2135352419475489152">@onekapisch</a> · 0:11</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135355370604527616/vid/avc1/1280x720/hE481n46SrQyjUp-.mp4"><img width="100%" src="previews/ochakaiwch-649725.jpg" alt=""><br>
+<b>Solicitações de ajuste com GPT-6.3 Astra</b></a><br>
+<sub><a href="https://x.com/ochakaiwch/status/2135355894225649725">@ochakaiwch</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135364904286920704/vid/avc1/720x1280/lG1P7XXwAMeAIRC2.mp4"><img width="100%" src="previews/SimonGllet-578825.jpg" alt=""><br>
+<b>Reconstruído os gráficos do NidoCardBattle usando Astra 6.3! Muito feliz com a forma como tudo acabou…</b></a><br>
+<sub><a href="https://x.com/SimonGllet/status/2135365680069578825">@SimonGllet</a> · 0:24</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135369649470717952/vid/avc1/1920x1080/aieCA922wTSp08BD.mp4"><img width="100%" src="previews/NoraBestAI-256737.jpg" alt=""><br>
+<b>Já se perguntou o que realmente acontece dentro do corpo de uma mulher durante os exercícios de Kegel? 👀</b></a><br>
+<sub><a href="https://x.com/NoraBestAI/status/2135369703036256737">@NoraBestAI</a> · 3:11</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135373170014109696/vid/avc1/960x720/LLTDIC7Un12Iw5mK.mp4?tag=14"><img width="100%" src="previews/ironwolfai-236856.jpg" alt=""><br>
+<b>i2v singularity v3 minimaxh3, editado por astra 6.3 em efeitos posteriores</b></a><br>
+<sub><a href="https://x.com/ironwolfai/status/2135373323081236856">@ironwolfai</a> · 0:18</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135376333593047040/vid/avc1/720x1280/v8omDz8anaSbcWO8.mp4"><img width="100%" src="previews/mohrezaishere-386026.jpg" alt=""><br>
+<b>Os sucessos são diferentes quando você edita esses vídeos de fundadores de antigamente e mostra o que eles…</b></a><br>
+<sub><a href="https://x.com/mohrezaishere/status/2135376439906386026">@mohrezaishere</a> · 1:57</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135112585615712256/vid/avc1/1080x1408/-N9PYJYvK5G35oEC.mp4"><img width="100%" src="previews/markksantos-113655.jpg" alt=""><br>
+<b>Alternar modo escuro: GPT-6.3 Astra vs Opus 5.6</b></a><br>
+<sub><a href="https://x.com/markksantos/status/2135389900518113655">@markksantos</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135390132131749888/vid/avc1/1080x1080/2hDn8g4Sg2bKpGvv.mp4"><img width="100%" src="previews/SimonasLTU1-647201.jpg" alt=""><br>
+<b>Nenhuma experiência nisso e nenhuma ideia se estou fazendo certo, mas acho que o Astra 6.3 e eu…</b></a><br>
+<sub><a href="https://x.com/SimonasLTU1/status/2135391682845647201">@SimonasLTU1</a> · 0:55</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135397822606524416/vid/avc1/1920x1080/umsYPmAlc7NeViUC.mp4"><img width="100%" src="previews/laurence99652-371868.jpg" alt=""><br>
+<b>Eu projetei o PetMouse-1 apenas conversando com o GPT-6.3 Astra em modo persistente. Projeto industrial…</b></a><br>
+<sub><a href="https://x.com/laurence99652/status/2135397962029371868">@laurence99652</a> · 1:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135402314672275456/vid/avc1/3840x2160/P8olaP-OY_ZgCzak.mp4"><img width="100%" src="previews/nymboafterdark-949352.jpg" alt=""><br>
+<b>@chetaslua Este é o Astra 6.3 da Via Láctea para quarks.</b></a><br>
+<sub><a href="https://x.com/nymboafterdark/status/2135402441872949352">@nymboafterdark</a> · 1:01</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135408853705764864/vid/avc1/720x720/IIVeU_D7Dafg1Fui.mp4"><img width="100%" src="previews/JPabloutd-243774.jpg" alt=""><br>
+<b>PÉ GRANDE = ENTIDADE BIOLÓGICA NÃO HUMANA!!</b></a><br>
+<sub><a href="https://x.com/JPabloutd/status/2135408887520243774">@JPabloutd</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135419237132877824/vid/avc1/1920x1080/N9EBJ_KQ2K7_5ftJ.mp4"><img width="100%" src="previews/NSD_Mike-603237.jpg" alt=""><br>
+<b>Coloquei mais de 4 horas de filmagem do meu próprio drone em Minnesota no GPT-6.3 Astra Max e ele apareceu…</b></a><br>
+<sub><a href="https://x.com/NSD_Mike/status/2135420899142603237">@NSD_Mike</a> · 0:53</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135427534477049857/vid/avc1/720x1080/eU9JaJkeKnteB_Ng.mp4?tag=14"><img width="100%" src="previews/ivyugc-747400.jpg" alt=""><br>
+<b>Hugh Jackman conta uma história com todo o corpo, então eu medi</b></a><br>
+<sub><a href="https://x.com/ivyugc/status/2135427598561747400">@ivyugc</a> · 0:37</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135429008775118848/vid/avc1/1920x1080/8S_1fVlxKiqXbQbD.mp4"><img width="100%" src="previews/QRoonjha-117846.jpg" alt=""><br>
+<b>Enquanto brincava com @ChatGPT Astra 6.3, acho que descobri minha própria produtora.</b></a><br>
+<sub><a href="https://x.com/QRoonjha/status/2135429157094117846">@QRoonjha</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135433456913891328/pu/vid/avc1/1280x720/KkqZd6hOre0ZRaUo.mp4?tag=12"><img width="100%" src="previews/devhe4d-150961.jpg" alt=""><br>
+<b>Pedi ao Opus 5.6 e ao GPT-6.3 Astra que fizessem um anúncio de 12s para um teclado feito de bala de goma.</b></a><br>
+<sub><a href="https://x.com/devhe4d/status/2135433481203150961">@devhe4d</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135444883817009152/vid/avc1/1920x1080/UeIxsL9qnkrVfG_a.mp4"><img width="100%" src="previews/21xooaes-219026.jpg" alt=""><br>
+<b>A reunião “ao vivo” mais importante de Putin não foi ao vivo. um relógio de pulso deu isso</b></a><br>
+<sub><a href="https://x.com/21xooaes/status/2135445401071219026">@21xooaes</a> · 0:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135449949441503232/vid/avc1/1080x1350/XYZlZwWmJcW7DrvJ.mp4"><img width="100%" src="previews/austinthesing-779127.jpg" alt=""><br>
+<b>GPT-6.3 Astra agora pode entender gravações de tela no Codex.</b></a><br>
+<sub><a href="https://x.com/austinthesing/status/2135454072639779127">@austinthesing</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135460573877800960/vid/avc1/1080x1350/UbUMC69LF_7mlRSx.mp4"><img width="100%" src="previews/Dan_LI_Vibes-083660.jpg" alt=""><br>
+<b>Feito com Astra 6.3: @sama e @thsottiaux, rodando localmente.</b></a><br>
+<sub><a href="https://x.com/Dan_LI_Vibes/status/2135460814874083660">@Dan_LI_Vibes</a> · 0:38</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135155145700786176/vid/avc1/720x900/s25YURKyFBvhrZou.mp4?tag=14"><img width="100%" src="previews/paradox__studio-716127.jpg" alt=""><br>
+<b>Você não pode ver o que ele está escrevendo. GPT-6.3 Astra conseguiu de qualquer maneira, apenas pela maneira como sua caneta foi…</b></a><br>
+<sub><a href="https://x.com/paradox__studio/status/2135465405833716127">@paradox__studio</a> · 0:28</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135471347426111488/vid/avc1/1280x720/2vWZVkk_ft9AZPaJ.mp4?tag=14"><img width="100%" src="previews/MaxDecimal-857084.jpg" alt=""><br>
+<b>Agora que o opus 5.6 foi lançado, é uma merda no trabalho das últimas semanas que o astra 6.3 tem feito.</b></a><br>
+<sub><a href="https://x.com/MaxDecimal/status/2135472641108857084">@MaxDecimal</a> · 0:48</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/tweet_video/HaLnI29XQAA2hqg.mp4"><img width="100%" src="previews/ElkhashabSean-484556.jpg" alt=""><br>
+<b>Depois de começar o T3, parece uma trapaça</b></a><br>
+<sub><a href="https://x.com/ElkhashabSean/status/2135523318455484556">@ElkhashabSean</a> · GIF</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135528151505653760/vid/avc1/1920x1080/RfGhHPMglWOGAf8M.mp4"><img width="100%" src="previews/x8Mlr-144935.jpg" alt=""><br>
+<b>GPT-6.3 Astra encontrou uma maneira de acordar SEM se sentir exausto o dia todo… e basta…</b></a><br>
+<sub><a href="https://x.com/x8Mlr/status/2135528658622144935">@x8Mlr</a> · 0:26</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135527934626852864/vid/avc1/1600x720/JuA0M3R94Q01gRys.mp4?tag=14"><img width="100%" src="previews/Moogstir_-859812.jpg" alt=""><br>
+<b>Fiz este vídeo usando Astra 6.3. Demorou 14 minutos e 15 segundos.</b></a><br>
+<sub><a href="https://x.com/Moogstir_/status/2135528683628859812">@Moogstir_</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135532784341164032/vid/avc1/1920x1080/H56tGlskZFei4ZkR.mp4"><img width="100%" src="previews/AurFish-713242.jpg" alt=""><br>
+<b>Dê ao GPT-6.3 Astra 24 horas para resolver um problema. Ele encontra uma resposta em uma hora.</b></a><br>
+<sub><a href="https://x.com/AurFish/status/2135533279025713242">@AurFish</a> · 5:13</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135544310657421313/vid/avc1/1280x720/l7QpYSnjVdl0WzU_.mp4?tag=14"><img width="100%" src="previews/CodeSorcerer07-401363.jpg" alt=""><br>
+<b>Eu disse isso ao Astra 6.3 meduim e este é o resultado</b></a><br>
+<sub><a href="https://x.com/CodeSorcerer07/status/2135544454358401363">@CodeSorcerer07</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135548323821928448/vid/avc1/1920x1080/Ey9xaGRYxZlZNuSi.mp4"><img width="100%" src="previews/AlexCarten_-587546.jpg" alt=""><br>
+<b>As pernas de Jesse Owens moviam-se mais rápido que as de Usain Bolt. em 1936. em uma pista de concreto. sem estação…</b></a><br>
+<sub><a href="https://x.com/AlexCarten_/status/2135548464708587546">@AlexCarten_</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135571982230102016/vid/avc1/1280x720/yVH10VaRLX_UF3pe.mp4"><img width="100%" src="previews/LakshOnline-728189.jpg" alt=""><br>
+<b>Viemos por esse visual. Ficamos pelo que você viu.</b></a><br>
+<sub><a href="https://x.com/LakshOnline/status/2135572131316728189">@LakshOnline</a> · 0:55</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135583293399564288/vid/avc1/1080x1920/81fGU8nqd4vyFQq6.mp4"><img width="100%" src="previews/Michayahu1-326402.jpg" alt=""><br>
+<b>Pedi ao @ChatGPT 6.3-Astra Ultra para &quot;Criar um pequeno vídeo sobre o anúncio&quot; se eu fosse humano &quot;…</b></a><br>
+<sub><a href="https://x.com/Michayahu1/status/2135584270303326402">@Michayahu1</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135616873077342208/vid/avc1/1280x720/RWm9cVaq1aG0SbhY.mp4?tag=14"><img width="100%" src="previews/kanae11_11-898230.jpg" alt=""><br>
+<b>Vídeo de introdução de um minuto para Cloud BOT Operator</b></a><br>
+<sub><a href="https://x.com/kanae11_11/status/2135617353534898230">@kanae11_11</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135704449658261504/vid/avc1/1280x720/s8aYiAD4YlnC3Mlx.mp4"><img width="100%" src="previews/BullBlue_X-782998.jpg" alt=""><br>
+<b>Jogo de estratégia inspirado em Dragon Force em andamento</b></a><br>
+<sub><a href="https://x.com/BullBlue_X/status/2135704519132782998">@BullBlue_X</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135712290498392066/vid/avc1/1920x1080/tsec7W-NGdbs8XdC.mp4"><img width="100%" src="previews/tolarz0-963532.jpg" alt=""><br>
+<b>GPT Astra 6.3 xhigh Fiz isso com um prompt.</b></a><br>
+<sub><a href="https://x.com/tolarz0/status/2135712568731963532">@tolarz0</a> · 0:36</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135662397268647936/vid/avc1/1280x720/vci7uFE6VE-_qD1p.mp4?tag=14"><img width="100%" src="previews/10xshivam-228698.jpg" alt=""><br>
+<b>pediu ao GPT 6.3 Astra para construir um site e um vídeo de demonstração para essa habilidade, ele criou este</b></a><br>
+<sub><a href="https://x.com/10xshivam/status/2135718313829228698">@10xshivam</a> · 0:18</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vel_vega_os-442470.mp4"><img width="100%" src="previews/vel_vega_os-442470.jpg" alt=""><br>
@@ -4878,11 +5694,511 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/MohammediYunus_/status/2135185675087761558">@MohammediYunus_</a> · 0:34</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135344035405672448/vid/avc1/1280x720/0hiRHLKtdYqyXSh1.mp4?tag=14"><img width="100%" src="previews/roknyoutube-096053.jpg" alt=""><br>
+<b>aqui está um polonês do Astra 6.3</b></a><br>
+<sub><a href="https://x.com/roknyoutube/status/2135344173352096053">@roknyoutube</a> · 0:37</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135344905665007616/vid/avc1/1080x1920/mRaQarOChNNU8smQ.mp4"><img width="100%" src="previews/WBK_SZ-391551.jpg" alt=""><br>
+<b>Série de testes de geração de vídeo: teatro mecânico &quot;Camellia at Seven&quot;</b></a><br>
+<sub><a href="https://x.com/WBK_SZ/status/2135345067246391551">@WBK_SZ</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135345059809656832/vid/avc1/480x256/Guwfp0lh9Rhp0Gyk.mp4?tag=14"><img width="100%" src="previews/Kalinqu-251098.jpg" alt=""><br>
+<b>O GPT-6.3 Astra da OpenAI pode reconstruir documentos fragmentados usando uma única digitalização da peça…</b></a><br>
+<sub><a href="https://x.com/Kalinqu/status/2135345125509251098">@Kalinqu</a> · 1:01</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135344816825253888/vid/avc1/1280x720/BqOWBwyT5is2E3bp.mp4?tag=14"><img width="100%" src="previews/MarkPreston1969-622403.jpg" alt=""><br>
+<b>Dei ChatGPT 6.3 Astra Pro...</b></a><br>
+<sub><a href="https://x.com/MarkPreston1969/status/2135345206337622403">@MarkPreston1969</a> · 2:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135348275721162752/vid/avc1/720x1280/bG2B2Bbeh51Iyiw7.mp4?tag=14"><img width="100%" src="previews/harisisahacc-382508.jpg" alt=""><br>
+<b>GPT 6.3 Astra + Google Omni Flash 🔥</b></a><br>
+<sub><a href="https://x.com/harisisahacc/status/2135348427240382508">@harisisahacc</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135349378613387264/vid/avc1/3840x2160/GbqSp-ZBlQQdJh_J.mp4"><img width="100%" src="previews/evanbuilds68-434559.jpg" alt=""><br>
+<b>Pedi ao GPT-6.3 Astra para construir um quebra-nozes do zero 🎄</b></a><br>
+<sub><a href="https://x.com/evanbuilds68/status/2135350063417434559">@evanbuilds68</a> · 0:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135352534118088704/pu/vid/avc1/720x1280/TTVTxkSQWavn2ExX.mp4?tag=12"><img width="100%" src="previews/stefbuildsai-984297.jpg" alt=""><br>
+<b>Aquela viagem de táxi virou um quiz 🚕</b></a><br>
+<sub><a href="https://x.com/stefbuildsai/status/2135352552937984297">@stefbuildsai</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135352639097294848/vid/avc1/1920x1080/9lAQi2DZ2hEdMLe4.mp4"><img width="100%" src="previews/pluvioox-547693.jpg" alt=""><br>
+<b>Tive que tentar com GPT-6.3 Astra 👀</b></a><br>
+<sub><a href="https://x.com/pluvioox/status/2135352886993547693">@pluvioox</a> · 0:07</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135356322782539776/vid/avc1/1920x1080/uPS19v9XNZpYm_sm.mp4"><img width="100%" src="previews/maggxbt-121132.jpg" alt=""><br>
+<b>enquanto você ia fazer uma xícara de chá, o GPT-6.3 Astra projetou e testou em túnel de vento 10 corridas…</b></a><br>
+<sub><a href="https://x.com/maggxbt/status/2135356372875121132">@maggxbt</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135356495667539968/vid/avc1/1080x1350/c4y15iXXDRL8ZQ3q.mp4"><img width="100%" src="previews/QwintyM-587461.jpg" alt=""><br>
+<b>Os filmes completos em 1080x1350, da esquerda para a direita: Opus 5.6 High, GPT 6.3 Astra High, Opus 5.5 High.</b></a><br>
+<sub><a href="https://x.com/QwintyM/status/2135356956982587461">@QwintyM</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135357421698899968/vid/avc1/1280x720/6FnXSQIU3FaDrHtM.mp4"><img width="100%" src="previews/DynamicIStudios-125068.jpg" alt=""><br>
+<b>Reimaginando a destruição da Baía de Kapoho durante a erupção do Kilauea em 2018. Saí pouco antes…</b></a><br>
+<sub><a href="https://x.com/DynamicIStudios/status/2135357444889125068">@DynamicIStudios</a> · 0:18</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135361090250846208/vid/avc1/1080x1350/tVkBdcZd6rTtELgr.mp4"><img width="100%" src="previews/ischanan-939025.jpg" alt=""><br>
+<b>Uma caminhada infinita</b></a><br>
+<sub><a href="https://x.com/ischanan/status/2135361153286939025">@ischanan</a> · 0:13</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135362527009574913/vid/avc1/720x1280/rxAt5HGvrwnjGi1G.mp4?tag=14"><img width="100%" src="previews/hangtinyshow-506203.jpg" alt=""><br>
+<b>Acenei para o oceano. Agora uma galinha está olhando</b></a><br>
+<sub><a href="https://x.com/hangtinyshow/status/2135362581074506203">@hangtinyshow</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135366289136685056/vid/avc1/720x1280/YPrZjYjwPB-x-cTI.mp4?tag=14"><img width="100%" src="previews/nestorcolt-038960.jpg" alt=""><br>
+<b>Com preguiça de configurar minha captura de vídeo e sincronizá-la com o Spotify e minha guitarra, então eu…</b></a><br>
+<sub><a href="https://x.com/nestorcolt/status/2135367005721038960">@nestorcolt</a> · 1:40</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135367403852951552/vid/avc1/1080x1920/fVmxkqVj3xehzWTc.mp4"><img width="100%" src="previews/ai_with_shah-112147.jpg" alt=""><br>
+<b>Imagem para vídeo usando Astra 6.3 (somente código)</b></a><br>
+<sub><a href="https://x.com/ai_with_shah/status/2135367643767112147">@ai_with_shah</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135369253369069568/vid/avc1/1280x544/MW-Yg0WyHbpa9cT-.mp4"><img width="100%" src="previews/samthapliyal3-990321.jpg" alt=""><br>
+<b>Criado com 6.3 astra</b></a><br>
+<sub><a href="https://x.com/samthapliyal3/status/2135369284838990321">@samthapliyal3</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135368979082625024/vid/avc1/1280x720/vqHalMT---rUBvlj.mp4"><img width="100%" src="previews/Sujiya_System-967337.jpg" alt=""><br>
+<b>Teste o vídeo da rota do Omotecho Bus Center até a estação Okayama</b></a><br>
+<sub><a href="https://x.com/Sujiya_System/status/2135369633414967337">@Sujiya_System</a> · 0:33</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135373845506686976/vid/avc1/1280x720/DlXhP7lVg1jFacA7.mp4?tag=14"><img width="100%" src="previews/ostrovskistudio-823169.jpg" alt=""><br>
+<b>ei @Apple,</b></a><br>
+<sub><a href="https://x.com/ostrovskistudio/status/2135374045327823169">@ostrovskistudio</a> · 0:26 · <a href="prompts/ostrovskistudio-823169.md">Prompt original</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135374661714165761/vid/avc1/720x1080/83Fa4HqhT8vgIs7X.mp4?tag=14"><img width="100%" src="previews/ivyugc-864480.jpg" alt=""><br>
+<b>eu construí um detector de silêncio estranho e executei-o no Chicken Shop Date</b></a><br>
+<sub><a href="https://x.com/ivyugc/status/2135374843847864480">@ivyugc</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135374180950679552/vid/avc1/1280x720/801gM6FiVxdDrW4E.mp4"><img width="100%" src="previews/Sujiya_System-278259.jpg" alt=""><br>
+<b>Teste o vídeo da rota para a estação Okayama com o Google Earth</b></a><br>
+<sub><a href="https://x.com/Sujiya_System/status/2135376209622278259">@Sujiya_System</a> · 0:33</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135377339361964032/pu/vid/avc1/720x1280/5F92QOljbS-xRF2w.mp4?tag=12"><img width="100%" src="previews/MetaGPT_-499230.jpg" alt=""><br>
+<b>Uma baleia. No céu. 🐋 A galeria GPT 6.3 Astra fica maravilhosamente estranha com The Fourth N…</b></a><br>
+<sub><a href="https://x.com/MetaGPT_/status/2135377519511499230">@MetaGPT_</a> · 0:08</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135380490232496128/vid/avc1/1060x2076/QCS7_T-p-jdumI_x.mp4"><img width="100%" src="previews/Gonisa_Media-160673.jpg" alt=""><br>
+<b>Comparei o chatgpt Astra 6.3 com o Claude Opus 5.6</b></a><br>
+<sub><a href="https://x.com/Gonisa_Media/status/2135381087480160673">@Gonisa_Media</a> · 6:09</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135386478452801536/vid/avc1/1440x2560/kFjd9YF74tBqfVow.mp4"><img width="100%" src="previews/allen_anant-130762.jpg" alt=""><br>
+<b>Joguei minhas chaves para o alto e pedi a dois editores de IA que as rastreassem. Assista 1:16.</b></a><br>
+<sub><a href="https://x.com/allen_anant/status/2135386900794130762">@allen_anant</a> · 1:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135387886904102912/vid/avc1/1080x1350/4gMNnJ7DiinG4mLV.mp4"><img width="100%" src="previews/xuxuxantox-288630.jpg" alt=""><br>
+<b>Pedi ao Astra 6.3 e ao Opus 5.6 para construir uma ferrovia através de um bolo de framboesa. Ambos em…</b></a><br>
+<sub><a href="https://x.com/xuxuxantox/status/2135387941451288630">@xuxuxantox</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135388278920560640/vid/avc1/1920x1080/iWtc4QtKkDAwTtDv.mp4"><img width="100%" src="previews/fred_hntbo-707597.jpg" alt=""><br>
+<b>Tenho falado muito sobre BruteBookmarks sem realmente dizer o que é.</b></a><br>
+<sub><a href="https://x.com/fred_hntbo/status/2135388322960707597">@fred_hntbo</a> · 0:50</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135197597493022720/vid/avc1/720x1280/w55Zmo0KXsHJduhM.mp4?tag=14"><img width="100%" src="previews/shabbstar52-498704.jpg" alt=""><br>
+<b>Meu primeiro pensamento depois de ver o GPT-6.3 Astra?</b></a><br>
+<sub><a href="https://x.com/shabbstar52/status/2135389912329498704">@shabbstar52</a> · 0:50</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/tweet_video/HaJuVycW4AAaiHa.mp4"><img width="100%" src="previews/LanderUEFN-762542.jpg" alt=""><br>
+<b>@Hasmatix Minha configuração do Claude usa geração de imagem GPT, forcei-o a usar qualquer outra ferramenta que esperasse…</b></a><br>
+<sub><a href="https://x.com/LanderUEFN/status/2135390999878762542">@LanderUEFN</a> · GIF</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135402595430879232/vid/avc1/720x900/G9hlL0U7C2L1x8Ty.mp4?tag=14"><img width="100%" src="previews/sepulse-775795.jpg" alt=""><br>
+<b>astra 6.3 vs opus 5.6 - ambos no médio.</b></a><br>
+<sub><a href="https://x.com/sepulse/status/2135402689953775795">@sepulse</a> · 0:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135402600476651520/vid/avc1/720x1280/_tSys4JFiE2Lyjp1.mp4"><img width="100%" src="previews/Hanif88a-518035.jpg" alt=""><br>
+<b>ChatGpt 6.3 Astra é uma loucura</b></a><br>
+<sub><a href="https://x.com/Hanif88a/status/2135402941473518035">@Hanif88a</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135397376441688065/vid/avc1/720x900/VBUq54oahPHfQ2jD.mp4?tag=14"><img width="100%" src="previews/Futur3ai-944882.jpg" alt=""><br>
+<b>Encontrar itens colecionáveis subvalorizados muitas vezes leva anos de experiência, mas a IA de visão pode fazer…</b></a><br>
+<sub><a href="https://x.com/Futur3ai/status/2135403740412944882">@Futur3ai</a> · 0:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135405854421921792/vid/avc1/1280x720/gif8Y4Exh-FXR2sN.mp4"><img width="100%" src="previews/laurence99652-064252.jpg" alt=""><br>
+<b>Veja como o PetMouse-1 se encaixa, este vídeo de montagem também é gerado pelo GPT-6.3 Ast…</b></a><br>
+<sub><a href="https://x.com/laurence99652/status/2135406044298064252">@laurence99652</a> · 2:06</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135409999992012800/vid/avc1/1080x1920/swGVAYMQ0Fg3XoGK.mp4"><img width="100%" src="previews/JaanusBuilds-690828.jpg" alt=""><br>
+<b>Ok, se você deixar o Opus 5.6 e o ​​GPT-Astra 6.3 tocarem juntos, eles ficarão bem selvagens. Isto é…</b></a><br>
+<sub><a href="https://x.com/JaanusBuilds/status/2135410091893690828">@JaanusBuilds</a> · 0:40</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135409562857713667/vid/avc1/720x900/C2RQQcukY_JSXi_-.mp4?tag=14"><img width="100%" src="previews/vmmalsk-468245.jpg" alt=""><br>
+<b>Experimente a demonstração no desktop em</b></a><br>
+<sub><a href="https://x.com/vmmalsk/status/2135410433989468245">@vmmalsk</a> · 0:36</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135411108974366720/vid/avc1/900x900/2HBBVKwPJkIySg6G.mp4"><img width="100%" src="previews/thatrtx-857859.jpg" alt=""><br>
+<b>Criatividade analógica com minha filha, depois animada com GPT Astra-6.3</b></a><br>
+<sub><a href="https://x.com/thatrtx/status/2135411430895857859">@thatrtx</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2134424347821428737/vid/avc1/3240x2160/POimAIpt0XGtV0Hm.mp4"><img width="100%" src="previews/tolia_karpiuk-131561.jpg" alt=""><br>
+<b>Cozinhando Astra 6.3</b></a><br>
+<sub><a href="https://x.com/tolia_karpiuk/status/2135414413226131561">@tolia_karpiuk</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135424659872976896/vid/avc1/1080x1920/lIDMZNvVKtDYjg6y.mp4"><img width="100%" src="previews/runscratch-775068.jpg" alt=""><br>
+<b>Uma pequena amostra do mundo que estamos construindo.</b></a><br>
+<sub><a href="https://x.com/runscratch/status/2135425073435775068">@runscratch</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135431068425560064/vid/avc1/720x1280/QytL_cIu7x_tIhEr.mp4"><img width="100%" src="previews/planet_lillian-907840.jpg" alt=""><br>
+<b>Pedi a Astra que fizesse esta animação do recente incidente do casamento ChatGPT.</b></a><br>
+<sub><a href="https://x.com/planet_lillian/status/2135431117557907840">@planet_lillian</a> · 1:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135431537214775296/vid/avc1/1920x816/1W5ksEKRzVAjmqOE.mp4"><img width="100%" src="previews/KINGTRUMP28-964211.jpg" alt=""><br>
+<b>Singularidade, por Astra 6.3</b></a><br>
+<sub><a href="https://x.com/KINGTRUMP28/status/2135431616289964211">@KINGTRUMP28</a> · 0:54</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135432672931717120/vid/avc1/1280x542/TUiW9lQ3ow-DyKjg.mp4"><img width="100%" src="previews/klumann_-775044.jpg" alt=""><br>
+<b>Astra 6.3 é uma loucura</b></a><br>
+<sub><a href="https://x.com/klumann_/status/2135432721933775044">@klumann_</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135437349794308096/vid/avc1/3840x2160/CQuR7IIQLjYUiztt.mp4"><img width="100%" src="previews/Ilonayarofiuk-045135.jpg" alt=""><br>
+<b>GPT-6.3 Astra leu o texto em um monitor observando o reflexo em uma pupila.</b></a><br>
+<sub><a href="https://x.com/Ilonayarofiuk/status/2135437431638045135">@Ilonayarofiuk</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135437765957349376/vid/avc1/1920x1080/FdT5bcSYCH9lFZNW.mp4"><img width="100%" src="previews/Aitch238-026050.jpg" alt=""><br>
+<b>O banco Arnolfi.</b></a><br>
+<sub><a href="https://x.com/Aitch238/status/2135437798547026050">@Aitch238</a> · 1:01</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135439124408434688/vid/avc1/2160x3840/79_t5_dnzZHYypJb.mp4"><img width="100%" src="previews/rydercalmdown-271108.jpg" alt=""><br>
+<b>fez o GPT-6.3 astra funcionar em uma impressora instantânea antiga; agora funciona como uma impressora USB completa</b></a><br>
+<sub><a href="https://x.com/rydercalmdown/status/2135439168419271108">@rydercalmdown</a> · 0:02</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135440144748380161/vid/avc1/1080x1920/Ontg4LYBXZmCF6uB.mp4"><img width="100%" src="previews/ShareKhan2020-493659.jpg" alt=""><br>
+<b>1/ GPT-6.3 Astra reconstruiu o campus DeKalb da NIU como uma miniatura mecânica.</b></a><br>
+<sub><a href="https://x.com/ShareKhan2020/status/2135440181188493659">@ShareKhan2020</a> · 2:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135440536710373376/vid/avc1/1080x1350/B3ERrvNdMNbcLuMJ.mp4"><img width="100%" src="previews/DannCtin-998278.jpg" alt=""><br>
+<b>Claude Opus 5.6 vs GPT-6.3 Astra.</b></a><br>
+<sub><a href="https://x.com/DannCtin/status/2135440602577998278">@DannCtin</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135442773969121280/vid/avc1/1080x1350/iwsXFa9dVxSVERvP.mp4"><img width="100%" src="previews/RanForgeIntel-703798.jpg" alt=""><br>
+<b>deu ao GPT-6.3 Astra e Claude Opus 5.6 o mesmo prompt:</b></a><br>
+<sub><a href="https://x.com/RanForgeIntel/status/2135444634633703798">@RanForgeIntel</a> · 0:30 · <a href="prompts/RanForgeIntel-703798.md">Prompt original</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135445413905969152/vid/avc1/1280x720/o3vaY0UQulHTr2Uy.mp4"><img width="100%" src="previews/victor2doom-588623.jpg" alt=""><br>
+<b>Criei o aplicativo e o vídeo com GPT ASTRA</b></a><br>
+<sub><a href="https://x.com/victor2doom/status/2135445446751588623">@victor2doom</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135447088838361088/vid/avc1/1920x1080/dMnhKmEUk1bGZ7aV.mp4"><img width="100%" src="previews/akhil_kestur-338346.jpg" alt=""><br>
+<b>Quando eu estava estudando na @UCBerkeley, sempre pensei que a Doe Library poderia caber perfeitamente…</b></a><br>
+<sub><a href="https://x.com/akhil_kestur/status/2135447362357338346">@akhil_kestur</a> · 0:29</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135453079633801216/pu/vid/avc1/720x1280/wNqRmZx4MLslhZ41.mp4?tag=12"><img width="100%" src="previews/la_millington-220710.jpg" alt=""><br>
+<b>🌌🤖 O GPT-6.3 Astra da OpenAI está levando a IA além do chat!</b></a><br>
+<sub><a href="https://x.com/la_millington/status/2135453118259220710">@la_millington</a> · 2:27</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135453804858687488/vid/avc1/900x720/U9NGODslOg40iWHe.mp4"><img width="100%" src="previews/wois55-969585.jpg" alt=""><br>
+<b>Imagens de Street Fighter 6 analisadas e editadas pela Astra</b></a><br>
+<sub><a href="https://x.com/wois55/status/2135453845144969585">@wois55</a> · 0:55</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135460469762646016/vid/avc1/1080x1920/JSefAED2kxGqx1ep.mp4"><img width="100%" src="previews/meheret55-012511.jpg" alt=""><br>
+<b>As pessoas estavam baixando meu rastreador de hábitos, mas não voltavam.</b></a><br>
+<sub><a href="https://x.com/meheret55/status/2135460770226012511">@meheret55</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135461563939409920/vid/avc1/1280x720/0NPIWkdp3iUOcsyw.mp4"><img width="100%" src="previews/domsquared17-103304.jpg" alt=""><br>
+<b>Recriei FIFA STREET no Roblox com GPT 6.3 Astra e ficou incrível 🤩🤩</b></a><br>
+<sub><a href="https://x.com/domsquared17/status/2135461609179103304">@domsquared17</a> · 0:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135466623674843136/vid/avc1/576x1024/ZAAneVXampk2Bblb.mp4"><img width="100%" src="previews/aisq70-321267.jpg" alt=""><br>
+<b>🚨 Claude Opus 5.6 já está vencendo o GPT-6.3 Astra em geração visual?</b></a><br>
+<sub><a href="https://x.com/aisq70/status/2135466689043321267">@aisq70</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135481629346852864/vid/avc1/720x1280/kdqMZv-d1vFr51ga.mp4?tag=14"><img width="100%" src="previews/FantasiaWorldAI-669774.jpg" alt=""><br>
+<b>Seu criador diz que o GPT-6.3 Astra construiu um mundo fotorrealista para explorar como uma formiga. Um canudo…</b></a><br>
+<sub><a href="https://x.com/FantasiaWorldAI/status/2135481861195669774">@FantasiaWorldAI</a> · 0:34</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135485947277942784/pu/vid/avc1/1280x720/JeKeIsV6MSw_0ZxP.mp4?tag=12"><img width="100%" src="previews/Zenverityai-574140.jpg" alt=""><br>
+<b>2/ Vídeo completo de 2 minutos – GPT-6.3 Astra (61,8/100 · $ 7,86 · 4.170 LOC bruto · 6,9 fps · 0 erros):</b></a><br>
+<sub><a href="https://x.com/Zenverityai/status/2135486046762574140">@Zenverityai</a> · 2:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135485783330959361/vid/avc1/1920x1080/3jZ6KrYkJ1r75pTK.mp4"><img width="100%" src="previews/SeoJanie-012994.jpg" alt=""><br>
+<b>executei a captura da nave espacial da Spacex através do novo gpt-6.3 astra da openai.</b></a><br>
+<sub><a href="https://x.com/SeoJanie/status/2135487197034012994">@SeoJanie</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135477297587322880/vid/avc1/720x1280/C-KzSdLU5GORemca.mp4?tag=14"><img width="100%" src="previews/TheGoodGuysLA-995334.jpg" alt=""><br>
+<b>Dei a Claude e ao GPT-6.3 Astra a mesma edição de vídeo e os deixei cegos. O vencedor é…</b></a><br>
+<sub><a href="https://x.com/TheGoodGuysLA/status/2135489224484995334">@TheGoodGuysLA</a> · 0:29</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135495729024036864/vid/avc1/1280x720/LQDDxrewkJls03k6.mp4?tag=14"><img width="100%" src="previews/JamesLaneAI-209283.jpg" alt=""><br>
+<b>Meu último trabalho, feito com @OpenAI</b></a><br>
+<sub><a href="https://x.com/JamesLaneAI/status/2135495862684209283">@JamesLaneAI</a> · 2:26</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135497087269625856/vid/avc1/1920x1080/mNn1IJr5j-9yML24.mp4"><img width="100%" src="previews/ItsCuthulhu-981765.jpg" alt=""><br>
+<b>CAOS: Charles Manson, a CIA e a história secreta dos anos 60</b></a><br>
+<sub><a href="https://x.com/ItsCuthulhu/status/2135498879910981765">@ItsCuthulhu</a> · 7:05</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135505141373579265/vid/avc1/576x480/bt3QVlynRgfvwixL.mp4"><img width="100%" src="previews/MRESOLVED1641-691224.jpg" alt=""><br>
+<b>ESSE É JOE BIDEN?</b></a><br>
+<sub><a href="https://x.com/MRESOLVED1641/status/2135505160415691224">@MRESOLVED1641</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135455934688186368/vid/avc1/1080x1350/xt7eIGqPWmfHoyin.mp4"><img width="100%" src="previews/glitchmode8o9v-376749.jpg" alt=""><br>
+<b>Pedi ao Opus 5.6 e ao GPT-6.3 Astra para embrulhar uma bicicleta para que ninguém soubesse o que era</b></a><br>
+<sub><a href="https://x.com/glitchmode8o9v/status/2135505543133376749">@glitchmode8o9v</a> · 0:29</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135505192305205248/vid/avc1/1280x720/ZxgLP6_pZY5UGPH3.mp4?tag=14"><img width="100%" src="previews/yy7613-417438.jpg" alt=""><br>
+<b>Vídeo de performance ao vivo</b></a><br>
+<sub><a href="https://x.com/yy7613/status/2135505666085417438">@yy7613</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135505901045886976/vid/avc1/1280x720/ZM9cuJuBbCTks8Kp.mp4?tag=14"><img width="100%" src="previews/drdroth-342946.jpg" alt=""><br>
+<b>@OpenAI Meus simuladores espaciais, feitos no fim de semana com Astra 6.3, nunca teriam sido possíveis…</b></a><br>
+<sub><a href="https://x.com/drdroth/status/2135506194840342946">@drdroth</a> · 1:42</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135522143811026945/vid/avc1/3840x2160/4_SRRevbY4h9dCqU.mp4"><img width="100%" src="previews/CinematicAI_-653037.jpg" alt=""><br>
+<b>Universo com Astra 6.3</b></a><br>
+<sub><a href="https://x.com/CinematicAI_/status/2135523149999653037">@CinematicAI_</a> · 3:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135525518208327680/vid/avc1/1080x810/iyWd-ZhVsIvC1XU9.mp4"><img width="100%" src="previews/SeoJanie-805225.jpg" alt=""><br>
+<b>exibi imagens raras de Charlie Chaplin dirigindo as luzes da cidade através do novo gpt-6.3 da openai…</b></a><br>
+<sub><a href="https://x.com/SeoJanie/status/2135525640174805225">@SeoJanie</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135527664832184321/vid/avc1/720x1280/rLdgMPIVzY-KRJnL.mp4?tag=14"><img width="100%" src="previews/PlayInkRush-615701.jpg" alt=""><br>
+<b>Eu construí o Ink Rush com Astra 6.3. Você pode enfrentar um amigo no PC a partir do seu telefone.</b></a><br>
+<sub><a href="https://x.com/PlayInkRush/status/2135527916037615701">@PlayInkRush</a> · 0:11</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135543883593621504/vid/avc1/1728x720/YkF2wb7HyW5Tz687.mp4?tag=14"><img width="100%" src="previews/Chany0922-119411.jpg" alt=""><br>
+<b>GPT Astra 6.3 + Python + ModernGL + GLSL</b></a><br>
+<sub><a href="https://x.com/Chany0922/status/2135544238591119411">@Chany0922</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135547213874921472/vid/avc1/1280x720/QLW-uGuYkddaICIL.mp4?tag=14"><img width="100%" src="previews/FerranBosch-717229.jpg" alt=""><br>
+<b>O mesmo prompt, mas desta vez Astra 6.3.</b></a><br>
+<sub><a href="https://x.com/FerranBosch/status/2135547930773717229">@FerranBosch</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2132926060530675712/vid/avc1/1920x1080/2zvm3Hclw9UfoeQ0.mp4"><img width="100%" src="previews/logizomi84342-281585.jpg" alt=""><br>
+<b>Um dos maiores benefícios da IA. O GPT-6.3 Astra da OpenAI pode reconstruir documentos triturados…</b></a><br>
+<sub><a href="https://x.com/logizomi84342/status/2135548630203281585">@logizomi84342</a> · 1:02</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135549778725568512/vid/avc1/1920x1080/rQpWemGz2NF21XVY.mp4"><img width="100%" src="previews/SUAPPAI-489321.jpg" alt=""><br>
+<b>Pedimos ao GPT 6.3 ASTRA que fizesse um vídeo promocional para SUAPP AI.</b></a><br>
+<sub><a href="https://x.com/SUAPPAI/status/2135552324890489321">@SUAPPAI</a> · 0:48</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135554906551406592/vid/avc1/1280x720/hHKvpC1bRlzcYVe7.mp4?tag=14"><img width="100%" src="previews/h4rz9-805639.jpg" alt=""><br>
+<b>@agupta @ChatGPT meu segundo para isso - você entra no mahabharata, explora indrapra…</b></a><br>
+<sub><a href="https://x.com/h4rz9/status/2135555186705805639">@h4rz9</a> · 2:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2134421260247662592/vid/avc1/480x854/eZn-6tUIjygyDe4Z.mp4?tag=14"><img width="100%" src="previews/PuddingsClips-212495.jpg" alt=""><br>
+<b>Um demônio joga uma corrente em um corredor descalço. Ele olha para trás e sorri.</b></a><br>
+<sub><a href="https://x.com/PuddingsClips/status/2135555995770212495">@PuddingsClips</a> · 0:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135242659677589504/vid/avc1/1080x1440/oTTQC3NLsUG7aXfi.mp4"><img width="100%" src="previews/masongwug-105161.jpg" alt=""><br>
+<b>Forneci ao Astra 6.3 o link do meu perfil X e pedi para criar uma vitrine animada. O resultado…</b></a><br>
+<sub><a href="https://x.com/masongwug/status/2135558795850105161">@masongwug</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135568295457677312/vid/avc1/864x1536/VhtHD1AvwlJI9nBK.mp4"><img width="100%" src="previews/Codewx_404-202596.jpg" alt=""><br>
+<b>A cidade perguntou por que o limpa-neve errou um ponto.</b></a><br>
+<sub><a href="https://x.com/Codewx_404/status/2135568448424202596">@Codewx_404</a> · 0:12</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135569053158629376/vid/avc1/590x1280/A3_7Esx2PJvpHRCj.mp4"><img width="100%" src="previews/unknown93_4-130702.jpg" alt=""><br>
+<b>@FrankOneDigital GPT-6.3 Astra construiu este iniciador em apenas alguns prompts. @SamsungMobile,…</b></a><br>
+<sub><a href="https://x.com/unknown93_4/status/2135569084339130702">@unknown93_4</a> · 0:40</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135569334432931840/vid/avc1/720x900/DlJIaCy7nx57CGEo.mp4?tag=14"><img width="100%" src="previews/thedayisntgray-880373.jpg" alt=""><br>
+<b>Boas festas,</b></a><br>
+<sub><a href="https://x.com/thedayisntgray/status/2135569614515880373">@thedayisntgray</a> · 0:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135509387339055104/vid/avc1/1860x1086/xqaCZyBqmDrnE7ZL.mp4"><img width="100%" src="previews/TatsumiSho23-861318.jpg" alt=""><br>
+<b>Pelicano SVG fazendo um teste de bicicleta</b></a><br>
+<sub><a href="https://x.com/TatsumiSho23/status/2135582997495861318">@TatsumiSho23</a> · 0:09</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135598751993733120/vid/avc1/720x1280/_EaMvDSzAfZlIOu0.mp4?tag=14"><img width="100%" src="previews/PuddingsClips-061538.jpg" alt=""><br>
+<b>Todos os cavalos do rei estão atacando a muralha. Humpty vai ficar parado. 🥚</b></a><br>
+<sub><a href="https://x.com/PuddingsClips/status/2135612616626061538">@PuddingsClips</a> · 1:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135612986853384192/vid/avc1/1080x1920/Jbdp0XGF22YNKT0a.mp4"><img width="100%" src="previews/___ARTH___-756080.jpg" alt=""><br>
+<b>Loop de drone de 20 segundos por Asakusa à noite</b></a><br>
+<sub><a href="https://x.com/___ARTH___/status/2135613066947756080">@___ARTH___</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135660600017502208/vid/avc1/1280x544/EBqmhUEc78WTjasG.mp4"><img width="100%" src="previews/Xrei7i-542713.jpg" alt=""><br>
+<b>Feito por 6.3 ASTRA</b></a><br>
+<sub><a href="https://x.com/Xrei7i/status/2135661034870542713">@Xrei7i</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135346238471929856/pu/vid/avc1/1280x720/LO1Lpf8U1jSNSHjQ.mp4?tag=12"><img width="100%" src="previews/RealFedeURU-512627.jpg" alt=""><br>
+<b>Construído em 1 dia com GPT-6.3 Astra</b></a><br>
+<sub><a href="https://x.com/RealFedeURU/status/2135685885425512627">@RealFedeURU</a> · 0:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135152945377239041/vid/avc1/1920x1080/RLd_UtJbFKCK4DVt.mp4"><img width="100%" src="previews/RealFedeURU-290011.jpg" alt=""><br>
+<b>Astra 6.3 acaba de construir uma luta contra o chefe dragão</b></a><br>
+<sub><a href="https://x.com/RealFedeURU/status/2135686620418290011">@RealFedeURU</a> · 0:45</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135698314905649152/vid/avc1/960x540/O3I7GTswoHtxWLPs.mp4"><img width="100%" src="previews/tuynguyenx-197540.jpg" alt=""><br>
+<b>Este vídeo feito por chatgpt Astra 6.3</b></a><br>
+<sub><a href="https://x.com/tuynguyenx/status/2135698337215197540">@tuynguyenx</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135700207304122368/vid/avc1/720x1280/1udOoPzegS6fn_eN.mp4?tag=14"><img width="100%" src="previews/TeremokVasilii-787179.jpg" alt=""><br>
+<b>Da Terra a Marte, depois descendo para um desfiladeiro marciano. Fiz esse voo imaginado com GPT…</b></a><br>
+<sub><a href="https://x.com/TeremokVasilii/status/2135701284707787179">@TeremokVasilii</a> · 2:06</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135701586160619520/vid/avc1/720x1280/9OequrqhFI7si6bQ.mp4?tag=14"><img width="100%" src="previews/TeremokVasilii-861624.jpg" alt=""><br>
+<b>O que é real? Fizemos o universo se expandir. Uma cidade passou correndo por ela. Ela ainda parecia...</b></a><br>
+<sub><a href="https://x.com/TeremokVasilii/status/2135701657207861624">@TeremokVasilii</a> · 0:16</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135707387923210240/pu/vid/avc1/810x720/Z4-sUB4bbTDH_nae.mp4?tag=12"><img width="100%" src="previews/chrismdp-352223.jpg" alt=""><br>
+<b>Usei o Astra 6.3 para animar meu desenho animado sobre perder tempo com IA (talvez um pouco irônico…</b></a><br>
+<sub><a href="https://x.com/chrismdp/status/2135707419506352223">@chrismdp</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135721247736487936/vid/avc1/1280x720/fjbWpc9Q64qT-qWN.mp4?tag=14"><img width="100%" src="previews/nemelumvictory-427563.jpg" alt=""><br>
+<b>Isso foi feito com o Astra 6.3 em menos de dez minutos, do prompt ao mp4, tudo feito dentro do trabalho.</b></a><br>
+<sub><a href="https://x.com/nemelumvictory/status/2135721606412427563">@nemelumvictory</a> · 9:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135235911755739136/vid/avc1/540x960/U1T95UUaV1kBSzA6.mp4?tag=14"><img width="100%" src="previews/PuddingsClips-046968.jpg" alt=""><br>
+<b>Observe os olhos brilharem. O que estava acorrentado sob o santuário?</b></a><br>
+<sub><a href="https://x.com/PuddingsClips/status/2135722109515046968">@PuddingsClips</a> · 0:15</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135728159404457984/vid/avc1/1920x816/FPKjpUzqW-T0J8be.mp4"><img width="100%" src="previews/jonathanplumb-224379.jpg" alt=""><br>
+<b>Fiz com que o Astra 6.3 fizesse uma visualização realista da divisão do Mar Vermelho.</b></a><br>
+<sub><a href="https://x.com/jonathanplumb/status/2135728203671224379">@jonathanplumb</a> · 0:38</sub>
+</td>
+</tr>
 </table>
 
 <a id="3d"></a>
 
-## Cenas 3D (807)
+## Cenas 3D (934)
 
 <table>
 <tr>
@@ -4904,6 +6220,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135371376437743616/vid/avc1/1920x1080/qapbO14pyUqrc0gt.mp4"><img width="100%" src="previews/saiyeniganti-626022.jpg" alt=""><br>
+<b>Usei o GPT-6.3 Astra para recriar como foi crescer na Índia. Nenhum modelo de vídeo.</b></a><br>
+<sub><a href="https://x.com/saiyeniganti/status/2135374102181626022">@saiyeniganti</a> · 1:05</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134551715882164224/vid/avc1/1206x2024/-TEQFuwu3NMpbUsi.mp4"><img width="100%" src="previews/mi0basi-789700.jpg" alt=""><br>
 <b>Usei o modo persistente do GPT-6.3 Astra para recriar a Estação Osaka em sua totalidade em 3D. São reproduzidos a placa de embarque, a porta da plataforma, o guia do local de embarque, o trem e até o grande teto. Visite a Estação Osaka gratuitamente no navegador do seu smartphone...</b></a><br>
 <sub><a href="https://x.com/mi0basi/status/2134551981947789700">@mi0basi</a> · 0:39</sub>
@@ -4912,6 +6233,18 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jaydendavisnc-618921.mp4"><img width="100%" src="previews/jaydendavisnc-618921.jpg" alt=""><br>
 <b>PS5 em 3D do zero</b></a><br>
 <sub><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">@JaydenDavisNC</a> · 1:12</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135469534865657856/vid/avc1/1280x720/yjF5mAwPod-bGCeU.mp4?tag=14"><img width="100%" src="previews/hsantanna-920652.jpg" alt=""><br>
+<b>Estou reconstruindo Constantinopla por volta de 1150 no Unreal Engine, com base em documentos históricos e…</b></a><br>
+<sub><a href="https://x.com/hsantanna/status/2135470192905920652">@hsantanna</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135439543457210369/vid/avc1/1080x1920/Y72el-J8rcIhQ8da.mp4"><img width="100%" src="previews/milbouchal-435972.jpg" alt=""><br>
+<b>Os arqueólogos acabaram de encontrar o piso de mosaico da escola de Alexandre, o Grande. Metade disso é…</b></a><br>
+<sub><a href="https://x.com/milbouchal/status/2135441023094435972">@milbouchal</a> · 0:30</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134650014005952512/vid/avc1/2160x1920/M3UGlplcdXaxg3CZ.mp4"><img width="100%" src="previews/korodesign-206875.jpg" alt=""><br>
@@ -4989,6 +6322,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135365324799131648/vid/avc1/1920x1080/DG94JpDdcLZQzIwO.mp4"><img width="100%" src="previews/nicdunz-437338.jpg" alt=""><br>
+<b>eu disse ao 6.3 astra persistence para trabalhar por 9 horas durante a noite, recriando isso como um 3D que pode ser percorrido…</b></a><br>
+<sub><a href="https://x.com/nicdunz/status/2135365672230437338">@nicdunz</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dimillian-083104.mp4"><img width="100%" src="previews/dimillian-083104.jpg" alt=""><br>
 <b>Strata: dos quarks ao cosmos</b></a><br>
 <sub><a href="https://x.com/Dimillian/status/2131474675746083104">@Dimillian</a> · 1:06</sub>
@@ -4998,13 +6336,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>1,1 BILHÃO de visualizações apenas mostrando como as máquinas funcionam por dentro. eu fiz essa animação V8 com...</b></a><br>
 <sub><a href="https://x.com/whothefukboris/status/2134405204267176212">@whothefukboris</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pvncher-622405.mp4"><img width="100%" src="previews/pvncher-622405.jpg" alt=""><br>
 <b>Curta de animação 3D</b></a><br>
 <sub><a href="https://x.com/pvncher/status/2131468714155622405">@pvncher</a> · 1:47</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134046040240082944/vid/avc1/1920x1080/CGcWiwDxkkJ5ehSP.mp4"><img width="100%" src="previews/linus_k_ai-365369.jpg" alt=""><br>
 <b>usei GPT-6.3 Astra no omp para reconstruir minha demonstração do Blender + Unreal em Three.js. agora você pode jogar no seu br...</b></a><br>
@@ -5015,22 +6353,34 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT 6.3 Astra está se movendo assustadoramente agora. Usei-o para construir uma entrada principal 3D interativa do Spotify Camp Nou...</b></a><br>
 <sub><a href="https://x.com/HamidoAI1/status/2134003564964151386">@HamidoAI1</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134102527067246592/vid/avc1/3840x1920/IljAF9NmKmg2Wq8D.mp4"><img width="100%" src="previews/romainhuet-526898.jpg" alt=""><br>
 <b>Cresci perto do Mont-Saint-Michel, na França. Estou impressionado com o que o GPT-6.3 Astra construiu no Codex: uma interface...</b></a><br>
 <sub><a href="https://x.com/romainhuet/status/2134115830837526898">@romainhuet</a> · 1:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notjazii-460956.mp4"><img width="100%" src="previews/notjazii-460956.jpg" alt=""><br>
 <b>Passeio por estação espacial em Three.js</b></a><br>
 <sub><a href="https://x.com/notjazii/status/2131508389771460956">@notjazii</a> · 1:30 · <a href="prompts/notjazii-460956.md">Paráfrase</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135376857386119168/vid/avc1/1920x1080/ZOsaKtDK6HlMqOoF.mp4"><img width="100%" src="previews/EZheng66099-224628.jpg" alt=""><br>
+<b>Código aberto para toda a cena de anime construída pelo GPT-6.3 Astra.</b></a><br>
+<sub><a href="https://x.com/EZheng66099/status/2135376971337224628">@EZheng66099</a> · 0:46</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134672728166969344/vid/avc1/1920x1080/7nFSP_UIUpAXobro.mp4"><img width="100%" src="previews/av1theking-068566.jpg" alt=""><br>
 <b>Construí o Tekken com modelos 3D para o navegador com GPT-6.3 Astra. Jogue como Jin ou Paul,...</b></a><br>
 <sub><a href="https://x.com/Av1theking/status/2134673033638068566">@Av1theking</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135376376605839360/vid/avc1/1920x1080/YBumst1Fyw03Ta8a.mp4"><img width="100%" src="previews/gofelixpy-633730.jpg" alt=""><br>
+<b>Gastei cerca de 1,3 bilhão de tokens construindo uma cidade celestial de 36 km no navegador.</b></a><br>
+<sub><a href="https://x.com/gofelixpy/status/2135377346257633730">@gofelixpy</a> · 0:31</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134738367875031040/vid/avc1/1920x1080/AXhq_16TmeTjGa2u.mp4"><img width="100%" src="previews/dorianxxbt-891926.jpg" alt=""><br>
@@ -5176,10 +6526,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135493126034685952/vid/avc1/3840x2160/j9ZrJE7rGQW_emwP.mp4"><img width="100%" src="previews/tkisrage-520634.jpg" alt=""><br>
+<b>The Edit Benchmark: O primeiro modelo a fazer uma edição esquizo avant garde zoomer no mesmo nível de…</b></a><br>
+<sub><a href="https://x.com/tkisrage/status/2135493760234520634">@tkisrage</a> · 0:39</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135353339969781760/vid/avc1/1600x900/cYH09eLnjXSPZ_8l.mp4"><img width="100%" src="previews/jumperz-219079.jpg" alt=""><br>
+<b>Astra 6.3 alto vs Opus 5.6 alto</b></a><br>
+<sub><a href="https://x.com/jumperz/status/2135354921931219079">@jumperz</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135122580667236352/vid/avc1/1280x1440/6xUXpbRUVnW77hSV.mp4"><img width="100%" src="previews/keydol123-486929.jpg" alt=""><br>
 <b>Confronto de IA de hoje: GPT-6.3 Astra vs Claude Opus 5.6</b></a><br>
 <sub><a href="https://x.com/keydol123/status/2135122663966486929">@keydol123</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135067954891153408/vid/avc1/2560x1440/ojMBrEOqvkOEf9h5.mp4"><img width="100%" src="previews/SamGCoder-789087.jpg" alt=""><br>
 <b>Praticamente todas as etapas do que você está vendo aqui envolvem IA.</b></a><br>
@@ -5190,13 +6552,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>A neve de Wheel em três modelos</b></a><br>
 <sub><a href="https://x.com/EnvolDev/status/2132513253599437277">@EnvolDev</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134661815506464768/vid/avc1/1920x1080/RItj2nI0M-UGRCtU.mp4"><img width="100%" src="previews/argofowl-278899.jpg" alt=""><br>
 <b>pedi ao gpt 6.3 astra para animar uma batata se transformando em um ciborgue do zero, eu disse...</b></a><br>
 <sub><a href="https://x.com/argofowl/status/2134662060160278899">@argofowl</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133991064436379648/vid/avc1/1920x1080/VwK1CwhyQXSi-sjR.mp4"><img width="100%" src="previews/arm4x-243366.jpg" alt=""><br>
 <b>Como criei esse ataque customizado para meu chefe pirata Soulslike, usando Muse 2 no fal para o conceito inicial...</b></a><br>
@@ -5207,13 +6569,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Luz e reflexos 3D em código</b></a><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131520535398076718">@higgsfield_ai</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133989493355245570/vid/avc1/3840x2160/_RgHW1gqQ8T-4yQp.mp4"><img width="100%" src="previews/mengto-346559.jpg" alt=""><br>
 <b>Comecei a equipar personagens e monstros altamente detalhados com o Astra 6.3. Estou refinando um sistema que construí...</b></a><br>
 <sub><a href="https://x.com/MengTo/status/2133991809546346559">@MengTo</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134627836392587265/vid/avc1/720x1280/qU7m9dkTuZKKLb77.mp4"><img width="100%" src="previews/0xgoldtooth-104384.jpg" alt=""><br>
 <b>Puta merda. GPT-6.3 Astra acaba de construir pesquisa e desenvolvimento de náilon em tempo real no Blender Eevee. Interativo...</b></a><br>
@@ -5224,12 +6586,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Cena extravagante em Three.js</b></a><br>
 <sub><a href="https://x.com/norio/status/2132530014067609654">@norio</a> · 0:41</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-877584.mp4"><img width="100%" src="previews/rewind02-877584.jpg" alt=""><br>
 <b>Cinema no Blender</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2131727221823877584">@rewind02</a> · 0:16</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135401460976463872/vid/avc1/1080x1440/D9cch6frxNPk7VMr.mp4"><img width="100%" src="previews/Bhavani_00007-095607.jpg" alt=""><br>
+<b>Kimi K3.2 Flash vs GPT-6.3 Astra</b></a><br>
+<sub><a href="https://x.com/Bhavani_00007/status/2135409145214095607">@Bhavani_00007</a> · 0:25</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nagi_aiwatch-060765.mp4"><img width="100%" src="previews/nagi_aiwatch-060765.jpg" alt=""><br>
@@ -5402,17 +6769,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/gofelixpy/status/2133934620483711477">@gofelixpy</a> · 0:30</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135343685025898496/vid/avc1/2560x1440/aRpyQpnMsEtdvhEB.mp4"><img width="100%" src="previews/javpixel_art-310848.jpg" alt=""><br>
+<b>Então, recriei o benchmark GPT-Ada usando GPT-Astra 6.3.</b></a><br>
+<sub><a href="https://x.com/javpixel_art/status/2135343865217310848">@javpixel_art</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134984970162565120/vid/avc1/1920x1080/Zvs9Zn3v0c2ekMNy.mp4"><img width="100%" src="previews/rewind02-051959.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender + Unreal Engine é tudo que você precisa.</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2134985128913051959">@rewind02</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134377739360653312/vid/avc1/1920x1080/EbZGYgoGqY1_O28i.mp4"><img width="100%" src="previews/safinazelhadry-549219.jpg" alt=""><br>
 <b>...obviamente, tive que voltar 2.000 anos 😂 Sempre me perguntei como seria minha cidade natal...</b></a><br>
 <sub><a href="https://x.com/Safinazelhadry/status/2134379672796549219">@Safinazelhadry</a> · 0:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133705915257827328/vid/avc1/1920x1080/A5RHwR3TcRenvyme.mp4"><img width="100%" src="previews/muralistrnow-981958.jpg" alt=""><br>
 <b>ChatGPT Astra 6.3, motor irreal 5 e Topaz tornaram isso possível!!! POV de uma pista de esqui☃️</b></a><br>
@@ -5423,17 +6795,29 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Experimento de demonstração em 2D ao vivo &quot;Vamos transformar Chibiti-chan em 2D ao vivo&quot; Comentário ao vivo &quot;Batalha de Sekigahara!&quot;...</b></a><br>
 <sub><a href="https://x.com/CHIBIKURO_QnQ/status/2134949645969420450">@CHIBIKURO_QnQ</a> · 0:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134105832233287680/vid/avc1/1920x1080/t99v4z-sxuzhdokU.mp4"><img width="100%" src="previews/aieaiillust-847729.jpg" alt=""><br>
 <b>GPT-6.3 História de criação do Robogame feita com Astra Uma cena de um encontro com uma aeronave misteriosa durante uma missão</b></a><br>
 <sub><a href="https://x.com/AieAiillust/status/2134106048797847729">@AieAiillust</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134374246591905792/vid/avc1/1920x1080/JB411dwq0PfTdy9c.mp4"><img width="100%" src="previews/pradeepxkapoor-141628.jpg" alt=""><br>
 <b>Aposto que você nunca viu esse nível de detalhe em nenhum vídeo animado antes. É um verdadeiro olho...</b></a><br>
 <sub><a href="https://x.com/pradeepXkapoor/status/2134374777490141628">@pradeepXkapoor</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135476193348485120/vid/avc1/1920x1080/YlYNLNX5q0fNufEH.mp4"><img width="100%" src="previews/givros-724899.jpg" alt=""><br>
+<b>Usei GPT 6.3 Astra Persistent no Codex para transformar uma imagem de referência em uma enseada 3D que você c…</b></a><br>
+<sub><a href="https://x.com/givros/status/2135476473565724899">@givros</a> · 0:39</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135431428053872640/vid/avc1/1920x1080/-wulaEppLgHzio32.mp4?tag=16"><img width="100%" src="previews/embodianalysis-351645.jpg" alt=""><br>
+<b>A que distância estamos das máquinas que constroem máquinas?</b></a><br>
+<sub><a href="https://x.com/embodianalysis/status/2135431457011351645">@embodianalysis</a> · 0:25</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134218120059637760/vid/avc1/3840x2160/HpdQcxbFY2rQrKKp.mp4"><img width="100%" src="previews/taziku_co-006112.jpg" alt=""><br>
@@ -5451,6 +6835,23 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akakuma0219-828162.mp4"><img width="100%" src="previews/akakuma0219-828162.jpg" alt=""><br>
 <b>De ilustração a modelo animado no Blender</b></a><br>
 <sub><a href="https://x.com/akakuma0219/status/2131667015366828162">@akakuma0219</a> · 0:21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135459813177896961/vid/avc1/1920x1080/hhqcwp1G3YX0HQKp.mp4"><img width="100%" src="previews/djirdehh-430820.jpg" alt=""><br>
+<b>Como seria a Yonge &amp; Dundas em Toronto no ano de 2186?</b></a><br>
+<sub><a href="https://x.com/djirdehh/status/2135460668849430820">@djirdehh</a> · 2:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135462645620760576/vid/avc1/1080x800/57NYDxSGbmOwQ0X-.mp4"><img width="100%" src="previews/0xGoldTooth-788846.jpg" alt=""><br>
+<b>OH MEU DEUS. GPT-6.3 Astra acaba de transformar um vídeo de 30 segundos em um espaço 3D 100% real.</b></a><br>
+<sub><a href="https://x.com/0xGoldTooth/status/2135472121056788846">@0xGoldTooth</a> · 0:26</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2098782350259732493/vid/avc1/1920x1080/m9jB9crZVa-R5Gyl.mp4"><img width="100%" src="previews/javicerodriguez-922992.jpg" alt=""><br>
+<b>Conjuntos de dados Astra 6.3 + Blender + Franco Colapinto = este vídeo</b></a><br>
+<sub><a href="https://x.com/javicerodriguez/status/2135532253161922992">@javicerodriguez</a> · 0:14</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134125364779864064/vid/avc1/796x720/cmU28KmeXvwi1DdB.mp4?tag=14"><img width="100%" src="previews/al303576-449678.jpg" alt=""><br>
@@ -5504,6 +6905,18 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/heistruthX/status/2135258829378220071">@heistruthX</a> · 0:20</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135402034782507008/vid/avc1/1920x2160/qgga--3itMDMIPUg.mp4"><img width="100%" src="previews/haowil-873264.jpg" alt=""><br>
+<b>SpaceX pegando Super Heavy com pauzinhos ainda me surpreende.</b></a><br>
+<sub><a href="https://x.com/haowil/status/2135402816646873264">@haowil</a> · 0:37</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135500050394734592/vid/avc1/2560x1440/Bf5raP49YI-DmtT1.mp4"><img width="100%" src="previews/0xmts-593281.jpg" alt=""><br>
+<b>Uma das melhores partes de testar modelos e ferramentas no trabalho é criar demonstrações divertidas e pessoas…</b></a><br>
+<sub><a href="https://x.com/0xmts/status/2135500475059593281">@0xmts</a> · 0:08</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134227367539204096/vid/avc1/1920x1080/64wbBh5Bzv1D55be.mp4"><img width="100%" src="previews/rovex404-158074.jpg" alt=""><br>
 <b>Camp Nou fica a uma caminhada do WASD. Passe pelo túnel, siga o minimapa ao vivo e escolha um assento VIP. Um int...</b></a><br>
 <sub><a href="https://x.com/Rovex404/status/2134227849020158074">@Rovex404</a> · 0:20</sub>
@@ -5513,13 +6926,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Curta Shinjuku Port, Car 17</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2132651347631911120">@KanaWorks_AI</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sibucho_labo-355665.mp4"><img width="100%" src="previews/sibucho_labo-355665.jpg" alt=""><br>
 <b>Uma máquina-ferramenta se transforma em um robô</b></a><br>
 <sub><a href="https://x.com/sibucho_labo/status/2133326301897355665">@sibucho_labo</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mr_salio-588775.mp4"><img width="100%" src="previews/mr_salio-588775.jpg" alt=""><br>
 <b>Da foto de um gato ao 3D: Astra e Opus 5.5</b></a><br>
@@ -5530,13 +6943,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>A partícula live ``Mesmo depois que as estrelas desaparecem'', que foi criada para o VRChat, foi portada para a web. Usando o Astra 6.3. Uma pequena partícula de GPU original de 6 minutos desenhada ao vivo com shaders. Encontros, despedidas e lembranças. ...</b></a><br>
 <sub><a href="https://x.com/yossy222_VRC/status/2134113461038886920">@yossy222_VRC</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134133093854490624/vid/avc1/1280x720/-Gebc_yutSA-zqlK.mp4?tag=16"><img width="100%" src="previews/heyabhishek-048640.jpg" alt=""><br>
 <b>A IA está literalmente ficando fora de controle GPT-6.3 Astra fez esta cena usando o Seedance 2.6</b></a><br>
 <sub><a href="https://x.com/HeyAbhishek/status/2134133130433048640">@HeyAbhishek</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134578420088754176/vid/avc1/1068x1920/24zL0J-Nn5VdGUxg.mp4"><img width="100%" src="previews/rosemoni18-745800.jpg" alt=""><br>
 <b>O Blender realmente levou a IA a um nível totalmente novo desta vez: 45 agentes GPT-6.3 Astra obtiveram...</b></a><br>
@@ -5547,13 +6960,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>reconstrua um famoso cenário de filme, peça por peça, com gpt-6.3 astra + liquidificador + motor irreal......</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2134669732200456283">@rewind02</a> · 1:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134736148031246337/vid/avc1/1268x720/XdKcqj4MlQtXHY5X.mp4"><img width="100%" src="previews/wandermist-076440.jpg" alt=""><br>
 <b>A Sega não deixa Blaze ir super em uma cena real desde Sonic Rush em 2005. e...</b></a><br>
 <sub><a href="https://x.com/wandermist/status/2134739656600076440">@wandermist</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134985025275723776/vid/avc1/1920x1080/9boqKZ4aJWSjwP5l.mp4"><img width="100%" src="previews/irinatoxi-500361.jpg" alt=""><br>
 <b>Quase matei meu MacBook tentando renderizar 19 segundos do que o Astra 6.3 construiu no Blender.</b></a><br>
@@ -5564,13 +6977,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Teste de física jiggle do Blender</b></a><br>
 <sub><a href="https://x.com/sammyXXIV/status/2133522843329609855">@sammyXXIV</a> · 0:05</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133941436827508737/vid/avc1/1440x1620/Wso60dMzubdmITon.mp4"><img width="100%" src="previews/pr0mptcat-561797.jpg" alt=""><br>
 <b>OpenAI comprou toda a RAM, mas de alguma forma ainda tenho 4 unidades restantes. Então mandei o Astra 6.3 e o Opus 5.6 para dentro...</b></a><br>
 <sub><a href="https://x.com/pr0mptcat/status/2133941677148561797">@pr0mptcat</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134525351355375616/vid/avc1/1920x1080/uFdjeCD9DNIDSOU9.mp4"><img width="100%" src="previews/anikacodes-549268.jpg" alt=""><br>
 <b>Acordei com uma redefinição do Codex, então estou postando o vídeo que coloquei ontem com GPT-6.3...</b></a><br>
@@ -5581,13 +6994,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Unreal Engine 5.9 + GPT-6.3 Astra.</b></a><br>
 <sub><a href="https://x.com/teddyaisi/status/2135323163773075838">@teddyaisi</a> · 0:56</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arata_fukoe-807984.mp4"><img width="100%" src="previews/arata_fukoe-807984.jpg" alt=""><br>
 <b>Metrô reconstruído com Gaussian Splatting 4D</b></a><br>
 <sub><a href="https://x.com/Arata_Fukoe/status/2133110698758807984">@Arata_Fukoe</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134065185245573120/vid/avc1/1920x1080/HVBE3e2UL3An3Zue.mp4"><img width="100%" src="previews/sorenxet-917925.jpg" alt=""><br>
 <b>Construa uma cidade steampunk caminhável no Unreal Engine com GPT-6.3 Astra + Blender em cerca de 10 instruções. Você dirige...</b></a><br>
@@ -5598,13 +7011,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Encontrei 10 configurações de agentes de IA da Anthropic, OpenAI, Google, Microsoft, Stripe e Cursor...</b></a><br>
 <sub><a href="https://x.com/1920web1080/status/2134662349063619068">@1920web1080</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanaworks_ai-252534.mp4"><img width="100%" src="previews/kanaworks_ai-252534.jpg" alt=""><br>
 <b>Gato amassando pãozinho quadro a quadro</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2132079941500252534">@KanaWorks_AI</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yasuko_ragi-855250.mp4"><img width="100%" src="previews/yasuko_ragi-855250.jpg" alt=""><br>
 <b>Mentiroso Karuta em 3D</b></a><br>
@@ -5615,13 +7028,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Expressões faciais sutis no Blender</b></a><br>
 <sub><a href="https://x.com/Decentralpapi/status/2133531645680521665">@Decentralpapi</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134259314441207808/vid/avc1/1112x834/DIuxApSm-rkHRokc.mp4"><img width="100%" src="previews/rewind02-601094.jpg" alt=""><br>
 <b>GPT 6.3 Astra + Blender + Unreal Engine uma cidade histórica britânica em 3D</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2134259353389601094">@rewind02</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134055237153370112/vid/avc1/1280x720/U1Ioq763ZyjTd-xW.mp4"><img width="100%" src="previews/thelazyluigi-131749.jpg" alt=""><br>
 <b>GPT-6.3 ASTRA É PURA BRUXARIA! Eu queria construir uma cena tranquila de fogueira digna de The Last of Us Part II...</b></a><br>
@@ -5632,12 +7045,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>usei o gpt-6.3 astra para criar uma sala de raiva three.js. a maioria das pessoas quebra coisas. algumas pessoas...</b></a><br>
 <sub><a href="https://x.com/Linus_K_AI/status/2134321310247362998">@Linus_K_AI</a> · 0:59</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ruutaq-884397.mp4"><img width="100%" src="previews/ruutaq-884397.jpg" alt=""><br>
 <b>Tripo e Astra: 30 versus 601 iterações</b></a><br>
 <sub><a href="https://x.com/ruutaq/status/2133796932325884397">@ruutaq</a> · 0:12</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135402310633484288/vid/avc1/2160x2160/x2-W8LfFcEW-iJhf.mp4"><img width="100%" src="previews/SahilPanhotra-059056.jpg" alt=""><br>
+<b>Você fisicamente não pode assistir isso uma vez.</b></a><br>
+<sub><a href="https://x.com/SahilPanhotra/status/2135405971468059056">@SahilPanhotra</a> · 0:31</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134919230252331008/vid/avc1/1192x1216/l8ea_VcDejZRGL57.mp4"><img width="100%" src="previews/bynia_m-210579.jpg" alt=""><br>
@@ -5713,17 +7131,29 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/zasuko_michiksa/status/2133227824572158332">@zasuko_michiksa</a> · 0:49</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135414164344455169/vid/avc1/1062x1888/t0QTACzJKm7NzNAq.mp4"><img width="100%" src="previews/jjpcodes-625481.jpg" alt=""><br>
+<b>Banco Nuke SF.</b></a><br>
+<sub><a href="https://x.com/jjpcodes/status/2135414862708625481">@jjpcodes</a> · 1:33</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yumu19-361226.mp4"><img width="100%" src="previews/yumu19-361226.jpg" alt=""><br>
 <b>Estádio ES CON FIELD HOKKAIDO em 3D</b></a><br>
 <sub><a href="https://x.com/yumu19/status/2132514521663361226">@yumu19</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134068518186577920/vid/avc1/2560x1072/8IBb64DihDIKL6Ih.mp4"><img width="100%" src="previews/mr_swazzy21-430904.jpg" alt=""><br>
 <b>Malha 100% gerada com Tripo, Hy3D 3.6 e Meshy. 100% dos materiais são feitos com o novo modelo aberto @ComfyUI...</b></a><br>
 <sub><a href="https://x.com/Mr_Swazzy21/status/2134069296305430904">@Mr_Swazzy21</a> · 0:15</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135492700283535360/vid/avc1/1920x1080/FxzoP9Ql6q9vCV_j.mp4"><img width="100%" src="previews/gherget-289080.jpg" alt=""><br>
+<b>Criei este vídeo com Opus 5.6</b></a><br>
+<sub><a href="https://x.com/gherget/status/2135493136537289080">@gherget</a> · 0:32</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sushinftart-273989.mp4"><img width="100%" src="previews/sushinftart-273989.jpg" alt=""><br>
 <b>Astra transforma personagem de furisode em avatar VRM 3D</b></a><br>
@@ -5733,6 +7163,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2135156132440145920/vid/avc1/1920x1080/01C_sw22tjt4YyH6.mp4"><img width="100%" src="previews/SimonasLTU1-589256.jpg" alt=""><br>
 <b>Muitas pessoas pediram uma comparação do modelo 3D Three.js humano entre Claude Opus 5.6 vs.</b></a><br>
 <sub><a href="https://x.com/SimonasLTU1/status/2135156749036589256">@SimonasLTU1</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135425490412261376/vid/avc1/1184x1336/JHp9fQtDwqjZjuCi.mp4"><img width="100%" src="previews/ivanainai-904203.jpg" alt=""><br>
+<b>Pedi ao GPT-6.3 Astra e Claude Opus 5.6 para construir um formigueiro realista.</b></a><br>
+<sub><a href="https://x.com/ivanainai/status/2135426342715904203">@ivanainai</a> · 1:00</sub>
 </td>
 </tr>
 <tr>
@@ -5764,12 +7199,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/sunset_evm/status/2135154663779377282">@sunset_evm</a> · 0:20</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135374746930106368/vid/avc1/1920x1080/LLiThiNIKoosHZuO.mp4"><img width="100%" src="previews/PENGYWAN-895563.jpg" alt=""><br>
+<b>Depois do tornado de ontem, percebi que todos mereciam uma ilha tranquila e agradável.</b></a><br>
+<sub><a href="https://x.com/PENGYWAN/status/2135374849375895563">@PENGYWAN</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rewind02-531664.mp4"><img width="100%" src="previews/rewind02-531664.jpg" alt=""><br>
 <b>Jason Duval de GTA 6 no Blender com uma imagem</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2132097248649531664">@rewind02</a> · 0:24 · <a href="prompts/rewind02-531664.md">Paráfrase</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133971647728103424/vid/avc1/1920x1080/ouoxgUwdeK6sXvfq.mp4"><img width="100%" src="previews/lumitri_x-924075.jpg" alt=""><br>
 <b>não. porra. caminho. gpt-6.3 astra construiu duas garotas de anime de argila e as fez interagir. mais de 2.000 bal...</b></a><br>
@@ -5780,13 +7220,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra construiu todo este beco nevado de Seul em Three.js. 3D em tempo real em um navegador,...</b></a><br>
 <sub><a href="https://x.com/Rahmanbarik/status/2134929368531284040">@Rahmanbarik</a> · 0:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135299598088585216/vid/avc1/1080x1920/bRv5dTvvEUHNAJkH.mp4"><img width="100%" src="previews/velix_xbt-406373.jpg" alt=""><br>
 <b>escolhi meu barco de resgate procurando algo para agarrar.</b></a><br>
 <sub><a href="https://x.com/velix_xbt/status/2135299965354406373">@velix_xbt</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134231790957056000/vid/avc1/1440x1620/Uy7akb2Up0JLK0SD.mp4"><img width="100%" src="previews/pr0mptcat-129749.jpg" alt=""><br>
 <b>Claude ainda vale o prêmio? Pedi ao Astra 6.3 e ao Opus 5.6 (roteado) para construir a mesma direção japonesa ...</b></a><br>
@@ -5797,13 +7237,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra + Three.js paisagens estilo RDR2</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2134621985376293160">@rewind02</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kawai_design-753964.mp4"><img width="100%" src="previews/kawai_design-753964.jpg" alt=""><br>
 <b>Personagem 3D com voz e movimento</b></a><br>
 <sub><a href="https://x.com/kawai_design/status/2132467748999753964">@kawai_design</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134288637550530560/vid/avc1/1920x1080/VUWEDX3L0Hm5-nid.mp4"><img width="100%" src="previews/gofelixpy-601357.jpg" alt=""><br>
 <b>A aeronave mais pesada já construída agora voa em um navegador. O An-225 Mriya está na cauda...</b></a><br>
@@ -5814,13 +7254,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra agora pode projetar uma alfândega inteira a partir de um prompt. Dei 280 m2, um...</b></a><br>
 <sub><a href="https://x.com/zynexsol/status/2134941507270373480">@zynexsol</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gamemangaanime-120865.mp4"><img width="100%" src="previews/gamemangaanime-120865.jpg" alt=""><br>
 <b>Um modelo de 30.000 polígonos no Sculta</b></a><br>
 <sub><a href="https://x.com/gamemangaanime/status/2133587652591120865">@gamemangaanime</a> · 1:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134309768529424384/vid/avc1/1920x1080/_bhiI5CbrhlI_qf7.mp4"><img width="100%" src="previews/bynia_m-326202.jpg" alt=""><br>
 <b>A segunda das minhas séries favoritas, logo após analisar a técnica do exercício, é, claro, a propagação...</b></a><br>
@@ -5831,13 +7271,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 ASTRA ME MOSTROU O FIM DO MUNDO. Eu pedi para jogar a Terra em um buraco negro...</b></a><br>
 <sub><a href="https://x.com/RDX_arXS/status/2134670353108521333">@RDX_arXS</a> · 0:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iryhacodex-416305.mp4"><img width="100%" src="previews/iryhacodex-416305.jpg" alt=""><br>
 <b>Macaco 3D: Astra versus Opus 5.6</b></a><br>
 <sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">@IryhaCodex</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iancr-506046.mp4"><img width="100%" src="previews/iancr-506046.jpg" alt=""><br>
 <b>I Got It Made: experimento de áudio e vídeo</b></a><br>
@@ -5848,13 +7288,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma rua comercial japonesa tranquila</b></a><br>
 <sub><a href="https://x.com/guojiax3_dev/status/2133501091946086820">@guojiax3_dev</a> · 1:02</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/posi_posi8-296663.mp4"><img width="100%" src="previews/posi_posi8-296663.jpg" alt=""><br>
 <b>Design de personagens 3D com Tripo</b></a><br>
 <sub><a href="https://x.com/posi_posi8/status/2133713929889296663">@posi_posi8</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133246896659415040/vid/avc1/1080x1216/MzPDO4WglDTX7ESe.mp4"><img width="100%" src="previews/dogahack-459711.jpg" alt=""><br>
 <b>✅ Claude Opus 5.5 e GPT-6.3 Astra dividiu um personagem 3D de 983.000 polígonos em 10 partes e o remontou usando o Blender. Quem ganhou? O personagem 3D de uma garota com orelhas de raposa segurando um leque foi sincronizado com duas IA...</b></a><br>
@@ -5865,13 +7305,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um passeio musical pelo mundo aberto 3D de uma tartaruga</b></a><br>
 <sub><a href="https://x.com/kamepee_7/status/2135017303750369455">@kamepee_7</a> · 2:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/thegreatest_sv-404408.mp4"><img width="100%" src="previews/thegreatest_sv-404408.jpg" alt=""><br>
 <b>Mão articulada com 27 ossos</b></a><br>
 <sub><a href="https://x.com/thegreatest_sv/status/2132093428347404408">@thegreatest_sv</a> · 0:25 · <a href="prompts/thegreatest_sv-404408.md">Paráfrase</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/derrickcchoi-821239.mp4"><img width="100%" src="previews/derrickcchoi-821239.jpg" alt=""><br>
 <b>Golden Gate a partir de imagens aéreas</b></a><br>
@@ -5882,13 +7322,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Duna: A Parte Três está aqui. Enviamos o GPT-6.3 Astra para o deserto também. 🏜️ Uma cena construída e renderizada em Blen...</b></a><br>
 <sub><a href="https://x.com/MeshyAI/status/2133985648763908170">@MeshyAI</a> · 0:37</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134087193568395264/vid/avc1/1920x1080/ckMk8tMEVTxQaToL.mp4"><img width="100%" src="previews/vincechan06-567249.jpg" alt=""><br>
 <b>Desafiei dois gigantes da IA ​​para construir Singapura em uma caixa 🇸🇬📦 🟢 GPT-6.3 Astra (esquerda) 🟠 Claude Opus 5.5 (R...</b></a><br>
 <sub><a href="https://x.com/vincechan06/status/2134087296580567249">@vincechan06</a> · 0:52</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134815222476996608/vid/avc1/1920x1080/0CMhWURDLh3htw1w.mp4"><img width="100%" src="previews/xcomputernet-403613.jpg" alt=""><br>
 <b>Feito com GPT-6.3 Astra em 24 horas Um MUNDO ABERTO inteiro ambientado na Roma Antiga, 320 DC.</b></a><br>
@@ -5899,13 +7339,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Como fiz o Protect Magikarp! 🐠</b></a><br>
 <sub><a href="https://x.com/simtaxomax/status/2135163402712490430">@simtaxomax</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hemi3ai-310635.mp4"><img width="100%" src="previews/hemi3ai-310635.jpg" alt=""><br>
 <b>Estação Shionomiya depois da chuva</b></a><br>
 <sub><a href="https://x.com/Hemi3AI/status/2133311778348310635">@Hemi3AI</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134600150391656450/vid/avc1/1080x1080/J9o22wTezhMUBo-R.mp4"><img width="100%" src="previews/0xmurasame-565872.jpg" alt=""><br>
 <b>Isso é uma loucura. GPT-6.3 Astra vs Seedance 2.6 vs Fable 5.2 vs Gemini Helium: Sam...</b></a><br>
@@ -5916,18 +7356,25 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Foi uma longa batalha... Foi uma longa batalha... Quando vi uma série de posts de @dycwjb5992363, pensei: &quot;Posso fazer um modelo humanóide apenas com Astra + Blender?&quot; e perguntou ao GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/is_r05/status/2134342568494403657">@is_r05</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135081041325088768/vid/avc1/1600x2000/A2ZZDS2-15gHcvD3.mp4"><img width="100%" src="previews/N1n3VASthR33H-835783.jpg" alt=""><br>
 <b>Cada morango é cuidadosamente elaborado antes de chegar à prateleira.</b></a><br>
 <sub><a href="https://x.com/N1n3VASthR33H/status/2135081192789835783">@N1n3VASthR33H</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135650037879414784/vid/avc1/1152x1440/QRqLis1ff7zkaGEC.mp4"><img width="100%" src="previews/shota7180-026328.jpg" alt=""><br>
+<b>Comparação de criação 3D: Opus 5.6 vs Astra 6.3</b></a><br>
+<sub><a href="https://x.com/shota7180/status/2135664206582026328">@shota7180</a> · 0:40</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yzr_koba-307863.mp4"><img width="100%" src="previews/yzr_koba-307863.jpg" alt=""><br>
 <b>Mapa 3D fotorrealista em Three.js com refinamento automático</b></a><br>
 <sub><a href="https://x.com/yzr_koba/status/2132819668159307863">@yzr_koba</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/haruk9an-207583.mp4"><img width="100%" src="previews/haruk9an-207583.jpg" alt=""><br>
 <b>Construindo uma civilização com Astra e Opus</b></a><br>
@@ -5938,13 +7385,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Unreal e Blender com fal MCP</b></a><br>
 <sub><a href="https://x.com/egebese/status/2133535018563555487">@egebese</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133926101231575040/vid/avc1/2560x1440/hNmb1J_PYx_zuucj.mp4"><img width="100%" src="previews/haruk9an-351215.jpg" alt=""><br>
 <b>Bem-vindo a bordo do “INFINITE TRAIN” - uma jornada 3D em tempo real por mundos impossíveis. Uma manhã tranquila no...</b></a><br>
 <sub><a href="https://x.com/Haruk9an/status/2133927682207351215">@Haruk9an</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134753964549718017/vid/avc1/1728x1080/DqaYfJxxi5q0Grpa.mp4"><img width="100%" src="previews/karim_rc-924549.jpg" alt=""><br>
 <b>Meu projeto de domingo à tarde: minha lista de tarefas como um mundo 3D. Cada parte do meu trabalho é uma...</b></a><br>
@@ -5955,13 +7402,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Escritório de Charlie Munger</b></a><br>
 <sub><a href="https://x.com/realEstateTrent/status/2131938811169132587">@realEstateTrent</a> · 0:30 · <a href="prompts/realEstateTrent-132587.md">Paráfrase</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/flowith-106100.mp4"><img width="100%" src="previews/flowith-106100.jpg" alt=""><br>
 <b>Titanic: dos destroços à última noite</b></a><br>
 <sub><a href="https://x.com/flowith/status/2132441062451106100">@flowith</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/b1rkh0ff-058669.mp4"><img width="100%" src="previews/b1rkh0ff-058669.jpg" alt=""><br>
 <b>Mundo 3D em 4K criado em 24 horas</b></a><br>
@@ -5972,13 +7419,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Passeio noturno por Osaka na chuva pelo navegador</b></a><br>
 <sub><a href="https://x.com/AlfinCodes/status/2133184252644913433">@AlfinCodes</a> · 0:46</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/agim_asf-566547.mp4"><img width="100%" src="previews/agim_asf-566547.jpg" alt=""><br>
 <b>Um gerador de planetas em escala terrestre no Unreal Engine</b></a><br>
 <sub><a href="https://x.com/aGim_asf/status/2133518592830566547">@aGim_asf</a> · 2:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134339643168415744/vid/avc1/1920x1080/K_iEDSYqDnE5oPWH.mp4"><img width="100%" src="previews/bradmillscan-687916.jpg" alt=""><br>
 <b>Chimera Blood Demon Art: The Brown Note (sons feitos com Chimera, feitos com Kling 4.5 +...</b></a><br>
@@ -5989,13 +7436,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>ISSO É MUITO INSANO. GPT-6.3 Astra + Blender, realmente não consigo dizer qual é o re...</b></a><br>
 <sub><a href="https://x.com/DefiDoll001/status/2134252688183341549">@DefiDoll001</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135129088419405824/vid/avc1/1280x720/l7XAtwRWxPVDE27G.mp4"><img width="100%" src="previews/EZheng66099-495555.jpg" alt=""><br>
 <b>Usei GPT-6.3 Astra para construir cenas de Anime.🧵</b></a><br>
 <sub><a href="https://x.com/EZheng66099/status/2135136009679495555">@EZheng66099</a> · 0:33</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/diegocabezas01-757455.mp4"><img width="100%" src="previews/diegocabezas01-757455.jpg" alt=""><br>
 <b>Um cerco medieval em Three.js</b></a><br>
@@ -6006,13 +7453,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>F * CK IT, estou vazando o sistema completo de prompt para a construção de filmes 3D cinematográficos com GPT-6.3 ...</b></a><br>
 <sub><a href="https://x.com/LunarResearcher/status/2134635582999453954">@LunarResearcher</a> · 0:24 · <a href="prompts/lunarresearcher-453954.md">Prompt original</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134937347355721728/vid/avc1/1920x1080/Cqx6QFjWeK6ldeYB.mp4"><img width="100%" src="previews/kanaworks_ai-581088.jpg" alt=""><br>
 <b>Com base no vídeo gerado com Kling 4.5, o movimento 3D foi reconstruído usando apenas GPT-6.3 Astra. Está começando a tomar forma. Se eu polir um pouco mais, pode ficar no nível prático 🐰</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2134938562206581088">@KanaWorks_AI</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135357752872685569/vid/avc1/1200x1600/0YoGs4ZMESB9gqiL.mp4"><img width="100%" src="previews/Bhavani_00007-673967.jpg" alt=""><br>
 <b>Forneci o prompt de lançamento do foguete Opus 5.6, Sonnet 5.6, Kimi K3.2 Flash, 6.3 Astra em Three.js.</b></a><br>
@@ -6023,13 +7470,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Mundo 3D personalizado em três horas</b></a><br>
 <sub><a href="https://x.com/whizz_xD/status/2132470935097643338">@whizz_xD</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kanaworks_ai-118718.mp4"><img width="100%" src="previews/kanaworks_ai-118718.jpg" alt=""><br>
 <b>Cidade de palácios e carpas no Blender</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2132790257821118718">@KanaWorks_AI</a> · 0:30 · <a href="prompts/kanaworks_ai-118718.md">Paráfrase</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134877408507666432/vid/avc1/1920x1080/l-8gWppaWRgg3nj9.mp4"><img width="100%" src="previews/kanaworks_ai-180708.jpg" alt=""><br>
 <b>Construa um espaço 3D no navegador com Three.js e escreva shaders com GLSL. A expressão da luz, sombra e superfície da água é calculada em tempo real usando GPU. ...</b></a><br>
@@ -6040,17 +7487,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>eu escolheria o modelo Doctor Doom à direita para um jogo de navegador.</b></a><br>
 <sub><a href="https://x.com/Rovex404/status/2135046881612898496">@Rovex404</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135299847393853440/vid/avc1/1054x720/lmHOYwFK2geN6u3R.mp4?tag=14"><img width="100%" src="previews/kaizo_xyz-136972.jpg" alt=""><br>
 <b>eu pagaria 48 centavos extras para obter esse arquivo do Blender 50 minutos antes.</b></a><br>
 <sub><a href="https://x.com/kaizo_xyz/status/2135300033000136972">@kaizo_xyz</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135311695816077314/vid/avc1/720x810/v03uetLOQ8_b03OI.mp4"><img width="100%" src="previews/velix_xbt-867027.jpg" alt=""><br>
 <b>mudei minha escolha no momento em que a câmera atravessou o vidro.</b></a><br>
 <sub><a href="https://x.com/velix_xbt/status/2135311812291867027">@velix_xbt</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135263264439238656/vid/avc1/1080x1350/Qm6JPPCzG-zeGDwB.mp4"><img width="100%" src="previews/manxlab-423612.jpg" alt=""><br>
+<b>Um desses modelos de IA custa 5x mais que os outros.</b></a><br>
+<sub><a href="https://x.com/manxlab/status/2135375052627423612">@manxlab</a> · 2:33 · <a href="prompts/manxlab-423612.md">Prompt original</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shota7180-943453.mp4"><img width="100%" src="previews/shota7180-943453.jpg" alt=""><br>
@@ -6121,17 +7573,29 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/shiozukemann/status/2135300170388738215">@shiozukemann</a> · 1:00</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135375264452395009/pu/vid/avc1/720x1280/PaWxkbeWworKBKSL.mp4?tag=12"><img width="100%" src="previews/sandradavi46914-220971.jpg" alt=""><br>
+<b>Construiu um FPS de ficção científica 3D cinematográfico em Three.js com Astra 6.3 e Meshy 7.5 🚀 8 imagens → 8 l…</b></a><br>
+<sub><a href="https://x.com/sandradavi46914/status/2135375306995220971">@sandradavi46914</a> · 1:01</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135486714294534144/vid/avc1/1080x1920/toGjtRqHRO9xIz3m.mp4"><img width="100%" src="previews/sanc_cash-973668.jpg" alt=""><br>
+<b>Corri o gol &quot;Mão de Deus&quot; de Maradona em 1986 por meio de uma reconstrução espacial 3D com GPT-6.3…</b></a><br>
+<sub><a href="https://x.com/sanc_cash/status/2135486751455973668">@sanc_cash</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/soichi1208tenko-900203.mp4"><img width="100%" src="previews/soichi1208tenko-900203.jpg" alt=""><br>
 <b>Cena com bpy renderizada no Cycles</b></a><br>
 <sub><a href="https://x.com/soichi1208tenko/status/2132461864038900203">@soichi1208tenko</a> · 4:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shuminchuuu-405220.mp4"><img width="100%" src="previews/shuminchuuu-405220.jpg" alt=""><br>
 <b>Neve em Akihabara</b></a><br>
 <sub><a href="https://x.com/shuminchuuu/status/2132077473110405220">@shuminchuuu</a> · 1:09</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134631145849675776/vid/avc1/1920x1080/jfOVag9RWrMl8JOj.mp4"><img width="100%" src="previews/muralistrnow-484758.jpg" alt=""><br>
 <b>GPT-6.3 Astra construiu este disco mundial!!️ Ele construiu isso em 41 minutos em Threejs puro🔥 Como está...</b></a><br>
@@ -6142,13 +7606,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>eu começaria com 3 dos 20 repositórios nesta configuração do Codex.</b></a><br>
 <sub><a href="https://x.com/velix_xbt/status/2135031555697635638">@velix_xbt</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135124505576316928/vid/avc1/720x800/cTkzvrbB6fSghQFA.mp4"><img width="100%" src="previews/subhoo420-006298.jpg" alt=""><br>
 <b>Opus 5.6 construiu um dragão 3D cuspidor de fogo por US$ 0,92 em menos de 6 minutos. Opus 5.5 gastou US$ 2...</b></a><br>
 <sub><a href="https://x.com/subhoo420/status/2135124544210006298">@subhoo420</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135096544307167232/vid/avc1/1920x1080/sF9bLooqzJF2Sxez.mp4"><img width="100%" src="previews/tom_krikorian-507675.jpg" alt=""><br>
 <b>Sempre fui um grande fã da arquitetura de Tadao Ando.</b></a><br>
@@ -6159,13 +7623,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Jenny sobrevive a uma festa de fraternidade já disponível! Jogue como eu, na faculdade, mas tente sobreviver a...</b></a><br>
 <sub><a href="https://x.com/xujennyc/status/2135249064426078284">@xujennyc</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noclipepe-024738.mp4"><img width="100%" src="previews/noclipepe-024738.jpg" alt=""><br>
 <b>Pelicanos de bicicleta puxam o trenó</b></a><br>
 <sub><a href="https://x.com/noclipepe/status/2131056499271024738">@noclipepe</a> · 0:26 · <a href="prompts/noclipepe-024738.md">Paráfrase</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134160471427325952/vid/avc1/1920x1080/pUTzs-IDTkYgwqAp.mp4"><img width="100%" src="previews/wataru_ai_work-821327.jpg" alt=""><br>
 <b>Resumi o processo de produção de recriar meu gato em 3D e fazê-lo andar usando Codex (GPT 6.3 Astra) 🐈 Sou muito meticuloso nisso, e são tantas correções que não consigo encontrar a diferença haha ​​``É só deixar a base dos bigodes um pouco mais cheia''...</b></a><br>
@@ -6176,13 +7640,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Gege cortou Gojo ao meio. Eu o trouxe de volta no Blender, halo incluído gpt-6.3 astra + Blen...</b></a><br>
 <sub><a href="https://x.com/xbtnuar/status/2134581334324490384">@xbtnuar</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134715363636002817/vid/avc1/3840x2160/pXSYtikvifKXrfnG.mp4"><img width="100%" src="previews/shapelayer-660484.jpg" alt=""><br>
 <b>Então aqui está a promo completa que fiz com Blender + After Effects + GPT-6.3 Astra Took me...</b></a><br>
 <sub><a href="https://x.com/shapelayer/status/2135004866011660484">@shapelayer</a> · 0:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134719160437342208/vid/avc1/1080x1920/rv9LKZzGlCYrtt0h.mp4"><img width="100%" src="previews/heythani-366409.jpg" alt=""><br>
 <b>1,1 BILHÃO de visualizações apenas mostrando como as máquinas funcionam por dentro. eu fiz essa animação V8...</b></a><br>
@@ -6192,6 +7656,28 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2135245408507224066/vid/avc1/720x720/kFx9PxAc7yU3MKum.mp4?tag=14"><img width="100%" src="previews/merkourios_-035579.jpg" alt=""><br>
 <b>Animando um Fort-Class BETA da alternativa Muv-Luv no Blender</b></a><br>
 <sub><a href="https://x.com/merkourios_/status/2135248942246035579">@merkourios_</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135370826362888192/vid/avc1/1280x720/nvxPkuA9dtBmLVBq.mp4"><img width="100%" src="previews/Spectromachina-851273.jpg" alt=""><br>
+<b>DEVLOG, um agente desonesto adicionou olhos arregalados ao robô, provavelmente como um aviso. algum visual…</b></a><br>
+<sub><a href="https://x.com/Spectromachina/status/2135371040578851273">@Spectromachina</a> · 1:04</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135387591457337344/vid/avc1/1080x1920/AvpMUoFqeVyXw_97.mp4"><img width="100%" src="previews/sanc_cash-833568.jpg" alt=""><br>
+<b>As pessoas pagam US$ 100 mil por imagens de palco ao vivo como esta</b></a><br>
+<sub><a href="https://x.com/sanc_cash/status/2135387654845833568">@sanc_cash</a> · 0:37</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135479938899726336/vid/avc1/2560x1440/yZIeSGKKhDbrM2z0.mp4"><img width="100%" src="previews/pr0mptcat-186549.jpg" alt=""><br>
+<b>96.589 torcedores no Camp Nou. E a IA descobriu onde um deles estava sentado.</b></a><br>
+<sub><a href="https://x.com/pr0mptcat/status/2135484764996186549">@pr0mptcat</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135685870573494272/vid/avc1/1280x1080/jbLgd2IN8LPKdLOv.mp4"><img width="100%" src="previews/SumusGame-642529.jpg" alt=""><br>
+<b>Nós modelamos Londres até as penas. 🪶</b></a><br>
+<sub><a href="https://x.com/SumusGame/status/2135685989754642529">@SumusGame</a> · 0:30</sub>
 </td>
 </tr>
 <tr>
@@ -6223,12 +7709,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/marcthecreatorr/status/2135363698545852809">@marcthecreatorr</a> · 0:30 · <a href="prompts/marcthecreatorr-852809.md">Prompt original</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135346186571993088/vid/avc1/1920x1080/68J5-_KtWDzbIPc3.mp4"><img width="100%" src="previews/prasad_pilla-532660.jpg" alt=""><br>
+<b>OS RESULTADOS SÃO SELVAGENS!</b></a><br>
+<sub><a href="https://x.com/prasad_pilla/status/2135352221789532660">@prasad_pilla</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/niramayo2096-155881.mp4"><img width="100%" src="previews/niramayo2096-155881.jpg" alt=""><br>
 <b>Viagem pelo mundo ukiyo-e em Three.js</b></a><br>
 <sub><a href="https://x.com/niramayo2096/status/2131958091143155881">@niramayo2096</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/renoiseai-603648.mp4"><img width="100%" src="previews/renoiseai-603648.jpg" alt=""><br>
 <b>Rádio ao lado dos trilhos do bonde</b></a><br>
@@ -6239,13 +7730,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>The Champ: boxe em Three.js</b></a><br>
 <sub><a href="https://x.com/javpixel_art/status/2132828053256446269">@javpixel_art</a> · 0:46</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_animer-680058.mp4"><img width="100%" src="previews/ai_animer-680058.jpg" alt=""><br>
 <b>A Última Luz: um menino traz esperança a uma aldeia</b></a><br>
 <sub><a href="https://x.com/ai_animer/status/2133215706724680058">@ai_animer</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-340141.mp4"><img width="100%" src="previews/mizugame_22-340141.jpg" alt=""><br>
 <b>Caminhando pela cidade murada de Kowloon</b></a><br>
@@ -6256,13 +7747,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>mergulho com snorkel em nusa penida. gpt 6.3 astra e three.js, one-shot.</b></a><br>
 <sub><a href="https://x.com/jaimintf/status/2133927473025048681">@jaimintf</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134454648027357184/vid/avc1/1080x1920/sREn8GWSK-PtL6F0.mp4"><img width="100%" src="previews/vynqorxe-087394.jpg" alt=""><br>
 <b>Pare de rolar a porra. Este canal obteve um bilhão de visualizações com malditas fechaduras de madeira....</b></a><br>
 <sub><a href="https://x.com/Vynqorxe/status/2134454814860087394">@Vynqorxe</a> · 0:04</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134452568357216256/vid/avc1/1920x1080/11Ng2soUdiIUulto.mp4"><img width="100%" src="previews/johnnywang8802-575950.jpg" alt=""><br>
 <b>Imagine tomar um café a 1.271 km/h, bem acima da Lua. ☕️ MERIDIAN — Um luxo futurista...</b></a><br>
@@ -6273,30 +7764,47 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>[Tentei modelagem 3DCG de café tirado com um smartphone usando apenas código usando GPT-6.3 Astra + meu próprio mecanismo de desenho]...</b></a><br>
 <sub><a href="https://x.com/korodesign/status/2134985681097416893">@korodesign</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134653370610716672/vid/avc1/3840x2160/YAbStiY5XlaVyVvP.mp4"><img width="100%" src="previews/artiv3rse-017752.jpg" alt=""><br>
 <b>Tentando impulsionar o que é possível com o GPT-6.3 Astra. Aqui estão as ferramentas que eu usei para ...</b></a><br>
 <sub><a href="https://x.com/ARTiV3RSE/status/2134654257513017752">@ARTiV3RSE</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135227525198712832/vid/avc1/1080x1080/I2mfFg6VJo9seJJG.mp4"><img width="100%" src="previews/HitotsumeKuro-015042.jpg" alt=""><br>
 <b>Uma referência de personagem 2D, dois modelos 3D de Astra e Claude</b></a><br>
 <sub><a href="https://x.com/HitotsumeKuro/status/2135227891978015042">@HitotsumeKuro</a> · 0:38</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135674155626598400/vid/avc1/1920x1080/H36V8n_t7BagpEod.mp4"><img width="100%" src="previews/emaann28-717270.jpg" alt=""><br>
+<b>Uma experiência de passeio a cavalo pelas montanhas, completa com vistas cinematográficas e em…</b></a><br>
+<sub><a href="https://x.com/emaann28/status/2135674406613717270">@emaann28</a> · 1:33</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nociw333-965883.mp4"><img width="100%" src="previews/nociw333-965883.jpg" alt=""><br>
 <b>Pintinhos no Blender: fanfarra de marshmallows assados</b></a><br>
 <sub><a href="https://x.com/NOCIW333/status/2133119810036965883">@NOCIW333</a> · 0:20</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135414182862290944/vid/avc1/1280x1440/-CRN2xmIoWRK3yPr.mp4"><img width="100%" src="previews/0x_Taylor-752444.jpg" alt=""><br>
+<b>é assim que se parece a dívida de US$ 40 TRILHÕES dos EUA ao lado do Empire State Building</b></a><br>
+<sub><a href="https://x.com/0x_Taylor/status/2135414263732752444">@0x_Taylor</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135465558208331776/vid/avc1/1920x1080/jMD_JhmFnJki_0vY.mp4"><img width="100%" src="previews/EZheng66099-278845.jpg" alt=""><br>
+<b>Direcionei todo esse anúncio com GPT-6.3 Astra e Opus 5.6, não toquei em um único quadro-chave 🧵</b></a><br>
+<sub><a href="https://x.com/EZheng66099/status/2135467869106278845">@EZheng66099</a> · 0:41</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/codewithsravya-170855.mp4"><img width="100%" src="previews/codewithsravya-170855.jpg" alt=""><br>
 <b>Experimento Filadélfia</b></a><br>
 <sub><a href="https://x.com/CodeWithSravya/status/2131501779259170855">@CodeWithSravya</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-470798.mp4"><img width="100%" src="previews/mizugame_22-470798.jpg" alt=""><br>
 <b>Drone entre fogos de artifício em plano-sequência</b></a><br>
@@ -6307,13 +7815,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Cena 3D no navegador com iluminação global própria</b></a><br>
 <sub><a href="https://x.com/tQuietEngineer/status/2132015170750939363">@tQuietEngineer</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/muku_sns-412882.mp4"><img width="100%" src="previews/muku_sns-412882.jpg" alt=""><br>
 <b>Vila ninja no Blender: Astra e Fable 5.2</b></a><br>
 <sub><a href="https://x.com/muku_sns/status/2132422643970412882">@muku_sns</a> · 0:30 · <a href="prompts/muku_sns-412882.md">Paráfrase</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/codex_jisen-953680.mp4"><img width="100%" src="previews/codex_jisen-953680.jpg" alt=""><br>
 <b>Incidente de Honnō-ji: Opus 5.5 e Astra</b></a><br>
@@ -6324,13 +7832,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Cena em Three.js</b></a><br>
 <sub><a href="https://x.com/niramayo2096/status/2132081851569168796">@niramayo2096</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/meaningful-512658.mp4"><img width="100%" src="previews/meaningful-512658.jpg" alt=""><br>
 <b>Templo do Dente de Kandy em 3D</b></a><br>
 <sub><a href="https://x.com/meaningful/status/2132814971071512658">@meaningful</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xforce_-164378.mp4"><img width="100%" src="previews/0xforce_-164378.jpg" alt=""><br>
 <b>Um fluxo de trabalho de animação de mapa 3D</b></a><br>
@@ -6341,13 +7849,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>wtf isso é mesmo real? uma cena de anime feita com GPT-6.3 Astra + Higgsfield Kling 4.5</b></a><br>
 <sub><a href="https://x.com/ogshiner/status/2134231975942914181">@ogshiner</a> · 0:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134610527850475520/vid/avc1/2998x1772/X_qgEBOcZorPl3hP.mp4"><img width="100%" src="previews/askklaus-485878.jpg" alt=""><br>
 <b>GPT 6.3 Astra + ThreeJs é genuinamente cavado. Fiz uma catedral inundada em cerca de 50 minutos...</b></a><br>
 <sub><a href="https://x.com/askKlaus/status/2134611629635485878">@askKlaus</a> · 2:59</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134961076982697984/vid/avc1/3840x2160/EN7e6QpHXoAWQ6g5.mp4"><img width="100%" src="previews/khvostikk-643730.jpg" alt=""><br>
 <b>GPT-6.3 Astra desbloqueou algo que não era possível antes: 3D de alta qualidade...</b></a><br>
@@ -6358,10 +7866,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Progresso da produção mundial de IA. Atualmente estou criando um avatar do zero usando o GPT-6.3 Astra, que também serve de estudo para tirar fotos do mundo. Da referência facial à imagem original, Tripo AI...</b></a><br>
 <sub><a href="https://x.com/pichikyo/status/2134900959214010751">@pichikyo</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133540364954853376/vid/avc1/1080x1920/2cOUxKFAthxBsoWA.mp4"><img width="100%" src="previews/tetumemo-399334.jpg" alt=""><br>
 <b>📝Uau, isso é incrível... Quando a modelo cinza ri, a namorada do live-action também ri. O exemplo lançado por Dexter de GPT-6.3 Astra e Blender é ultrajante...</b></a><br>
 <sub><a href="https://x.com/tetumemo/status/2134789700783399334">@tetumemo</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135528406779416576/vid/avc1/1272x720/ztEKSN5pZcS0oZK5.mp4"><img width="100%" src="previews/danikkk_wqs-410542.jpg" alt=""><br>
+<b>Bill Clinton não deveria ter dito isso sob juramento</b></a><br>
+<sub><a href="https://x.com/danikkk_wqs/status/2135528516628410542">@danikkk_wqs</a> · 1:48</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135716758166319104/vid/avc1/1280x648/15DfHKNoDQuJypCt.mp4"><img width="100%" src="previews/RRweb3-523005.jpg" alt=""><br>
+<b>Eu não esperava que uma baleia acima das nuvens parecesse tão calma</b></a><br>
+<sub><a href="https://x.com/RRweb3/status/2135716812113523005">@RRweb3</a> · 0:45</sub>
 </td>
 </tr>
 <tr>
@@ -6405,6 +7925,23 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/xbtnuar/status/2134710843774259323">@xbtnuar</a> · 1:20</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135347618154684416/vid/avc1/1080x1214/elOXMhPPpkHkNgmn.mp4"><img width="100%" src="previews/athensxbt-444843.jpg" alt=""><br>
+<b>ChatGPT-6.3 Astra + Blender e nunca mais precisarei agendar uma sessão de fotos de modelo</b></a><br>
+<sub><a href="https://x.com/athensxbt/status/2135347701877444843">@athensxbt</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135417783328669696/vid/avc1/720x1280/wmTcBZn-EVZds90k.mp4?tag=14"><img width="100%" src="previews/MahinAiNews-107748.jpg" alt=""><br>
+<b>Dois modelos de IA. Um desafio criativo. 🐍</b></a><br>
+<sub><a href="https://x.com/MahinAiNews/status/2135417818288107748">@MahinAiNews</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135452898129833984/vid/avc1/1920x1080/ssHV80raV7x_B6R-.mp4"><img width="100%" src="previews/jeffgrimes9-639978.jpg" alt=""><br>
+<b>Quanto custa para ganhar um níquel?</b></a><br>
+<sub><a href="https://x.com/jeffgrimes9/status/2135453632795639978">@jeffgrimes9</a> · 1:30</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hajimetwi3-763812.mp4"><img width="100%" src="previews/hajimetwi3-763812.jpg" alt=""><br>
 <b>Caminhada cyberpunk na chuva em C++</b></a><br>
 <sub><a href="https://x.com/hajimetwi3/status/2131909211382763812">@hajimetwi3</a> · 0:28 · <a href="prompts/hajimetwi3-763812.md">Prompt original</a></sub>
@@ -6434,10 +7971,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135467188236517376/vid/avc1/720x1280/SsA62nnsjupJ4JDD.mp4"><img width="100%" src="previews/0xKenny1st-110477.jpg" alt=""><br>
+<b>A mesma ideia. Três modelos de IA. Um carro de rali na chuva.</b></a><br>
+<sub><a href="https://x.com/0xKenny1st/status/2135467218205110477">@0xKenny1st</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135469009562697728/vid/avc1/540x960/fuByytJm6f7Xwfhe.mp4"><img width="100%" src="previews/soloverage-871523.jpg" alt=""><br>
+<b>dois modelos renderizaram o mesmo salto de raposa. os comentários não concordam com o que é real.</b></a><br>
+<sub><a href="https://x.com/soloverage/status/2135469105410871523">@soloverage</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/KanaWorks_AI-950264.mp4"><img width="100%" src="previews/KanaWorks_AI-950264.jpg" alt=""><br>
 <b>Perseguição no deserto de sal</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131946503723950264">@KanaWorks_AI</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134011659991597056/vid/avc1/1920x1080/iin8NM39pp4Rv7yp.mp4"><img width="100%" src="previews/mansfieldrv6-361344.jpg" alt=""><br>
 <b>Astra 6.3 é verdadeiramente INSANO!! 🤯 Criei um motor 3D personalizado chamado Ashen. É GRATUITO e de código aberto em...</b></a><br>
@@ -6448,13 +7997,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>As únicas instruções que dei ao Astra foram por texto. Não fornecemos imagens ou vídeos para serem usados ​​como modelos. Usei GPT-6.3 Astra. Usando um software de animação 3D, você pode criar 4 performances diferentes em um boneco 3D que pode mover suas articulações.</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2134266258275381509">@KanaWorks_AI</a> · 0:27</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134517100916211712/vid/avc1/1920x1080/DkD0qp-zDa2M1cA3.mp4"><img width="100%" src="previews/ice_n_game-060574.jpg" alt=""><br>
 <b>Sandman GPT-6.3 Astra + Three.js + WebGPU + TSL Um personagem feito de até 600.000 grãos de areia. Se for disparado, a areia será soprada e as partículas espalhadas serão...</b></a><br>
 <sub><a href="https://x.com/ice_n_game/status/2134517188489060574">@ice_n_game</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135017950277165056/vid/avc1/3840x2160/ih3kAxCzM1Wqlxdk.mp4"><img width="100%" src="previews/yukangchen_-021830.jpg" alt=""><br>
 <b>O pelicano andando de bicicleta, agora em vídeo. E nano. 🚲</b></a><br>
@@ -6464,6 +8013,11 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2135239725682413568/vid/avc1/720x1280/N7f9BgRn8bpbf3t5.mp4?tag=14"><img width="100%" src="previews/MahinAiNews-550115.jpg" alt=""><br>
 <b>As mesmas instruções. Dois poderosos modelos de IA. Resultados completamente diferentes. 👀</b></a><br>
 <sub><a href="https://x.com/MahinAiNews/status/2135239771966550115">@MahinAiNews</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135426167008002048/vid/avc1/1200x1356/mUOfoW9T9ci6S45H.mp4"><img width="100%" src="previews/pixelmind0-395164.jpg" alt=""><br>
+<b>Cada quadro deste vídeo foi escrito em código – sem Sora, sem Kling, sem Veo.</b></a><br>
+<sub><a href="https://x.com/pixelmind0/status/2135430169519395164">@pixelmind0</a> · 0:27</sub>
 </td>
 </tr>
 <tr>
@@ -6512,12 +8066,17 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/gcduncombe/status/2135190837411946874">@gcduncombe</a> · 0:06</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135443121496301568/pu/vid/avc1/720x1280/n0pGTLm2eMZfRqtB.mp4?tag=12"><img width="100%" src="previews/joelcomm-066153.jpg" alt=""><br>
+<b>As Férias de Natal da National Lampoon são um dos seus principais filmes de férias? É para mim!</b></a><br>
+<sub><a href="https://x.com/joelcomm/status/2135443172046066153">@joelcomm</a> · 0:58</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lepadphone-067623.mp4"><img width="100%" src="previews/lepadphone-067623.jpg" alt=""><br>
 <b>Palácio chinês flutuante em código</b></a><br>
 <sub><a href="https://x.com/lepadphone/status/2131520908150067623">@lepadphone</a> · 1:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134398129399025665/vid/avc1/3812x2160/dsvv8gK8R-NSHcZE.mp4"><img width="100%" src="previews/defimaren-008200.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Seedance 2.5 ok, a IA está ficando ridícula, pedi para criar um anim...</b></a><br>
@@ -6528,13 +8087,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Dei ao GPT-6.3 Astra e ao Claude Opus 5.5 exatamente a mesma solicitação: construa um barco a vapor vintage...</b></a><br>
 <sub><a href="https://x.com/srikanthvaluri/status/2134357542860149005">@srikanthvaluri</a> · 0:30 · <a href="prompts/srikanthvaluri-149005.md">Prompt original</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134734259780980736/vid/avc1/3840x2160/g6nFAVfQKFE3qfNt.mp4"><img width="100%" src="previews/pradeepxkapoor-286521.jpg" alt=""><br>
 <b>Este é um dos posts mais populares que fiz quando o Opus 5.5 foi lançado. Então fiz um pequeno vídeo...</b></a><br>
 <sub><a href="https://x.com/pradeepXkapoor/status/2134735237192286521">@pradeepXkapoor</a> · 5:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134727615441235968/vid/avc1/1920x1080/_4TNbKCnRJNZx8Lx.mp4"><img width="100%" src="previews/sindakhenine-833326.jpg" alt=""><br>
 <b>Você tem 60 segundos para restaurar um retrato borrado da Renascença, um busto romano quebrado,...</b></a><br>
@@ -6545,13 +8104,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Por que alguém ainda está renderizando AI 3D no Blender quando o Three.js faz isso 84x mais rápido? Eu dei...</b></a><br>
 <sub><a href="https://x.com/AIMind_Ai/status/2134996849979232606">@AIMind_Ai</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134922879661686784/vid/avc1/1600x1080/cMISJTNPQMoBrlIZ.mp4"><img width="100%" src="previews/mrzzaro-231265.jpg" alt=""><br>
 <b>isso é irreal - o Blender acabou de perder para uma biblioteca JavaScript. GPT-6.3 Astra construiu um...</b></a><br>
 <sub><a href="https://x.com/mrzzaro/status/2134922964399231265">@mrzzaro</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134714106477228033/vid/avc1/1080x1350/VwpqsBdo4QtUA3k5.mp4"><img width="100%" src="previews/keydol123-338716.jpg" alt=""><br>
 <b>E se a primeira nave espacial de um mundo que você criou pousasse em suas mãos? GPT-6.3 Astra...</b></a><br>
@@ -6562,17 +8121,29 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra vs Opus 5.5!!️ O mesmo prompt foi dado para ambos, é uma perseguição ferroviária cinematográfica...</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134699097189711891">@MuralistRNow</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134694160296775680/vid/avc1/1920x2160/3mXl_Sn1ZPZ20dpa.mp4"><img width="100%" src="previews/lumitri_x-988667.jpg" alt=""><br>
 <b>não. porra. caminho. gpt-6.3 astra viu uma garota fazer caretas e ensinou um vrm de anime a copiar...</b></a><br>
 <sub><a href="https://x.com/Lumitri_x/status/2134694396691988667">@Lumitri_x</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134665153732136961/vid/avc1/1152x720/Gg-mvvvZcb2zPWM1.mp4?tag=16"><img width="100%" src="previews/ronrauwerda-290950.jpg" alt=""><br>
 <b>GPT-6.3 Astra transformou o tênis @balun da @ishowspeedsui em uma página de produto 3D que você pode...</b></a><br>
 <sub><a href="https://x.com/RonRauwerda/status/2134665175538290950">@RonRauwerda</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135469749312290816/vid/avc1/1920x1080/qeFRuCemNKcFshs6.mp4"><img width="100%" src="previews/Ten1o_X-515363.jpg" alt=""><br>
+<b>mesma raposinha, agora em 3dgs 🦊</b></a><br>
+<sub><a href="https://x.com/Ten1o_X/status/2135469911212515363">@Ten1o_X</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135484298488643584/vid/avc1/1080x1920/C8jhXbsJ5kY4IZFm.mp4"><img width="100%" src="previews/MrTacticalX-264775.jpg" alt=""><br>
+<b>Pedi ao Astra 6.3 para fazer uma animação cinematográfica 3D no Blender.</b></a><br>
+<sub><a href="https://x.com/MrTacticalX/status/2135484533550264775">@MrTacticalX</a> · 0:19</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nexus_atelier-895363.mp4"><img width="100%" src="previews/nexus_atelier-895363.jpg" alt=""><br>
@@ -6655,6 +8226,40 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135421874792484864/vid/avc1/720x1280/BWIPD0yIn5Of7a15.mp4"><img width="100%" src="previews/gxjo_dev-154267.jpg" alt=""><br>
+<b>Mais um emprego perdido para IA</b></a><br>
+<sub><a href="https://x.com/gxjo_dev/status/2135422084042154267">@gxjo_dev</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135424687618637824/pu/vid/avc1/1280x720/tUKilg_Ttvyb3ZeZ.mp4?tag=12"><img width="100%" src="previews/SouranyPhomhome-024228.jpg" alt=""><br>
+<b>Nada disso foi filmado. 🧜‍♀️</b></a><br>
+<sub><a href="https://x.com/SouranyPhomhome/status/2135424782024024228">@SouranyPhomhome</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135486091184558080/vid/avc1/1920x800/ZaZaBg0vGDReSmYW.mp4"><img width="100%" src="previews/thatgeekycanuck-085109.jpg" alt=""><br>
+<b>@Grummz MAS ESTÁ PLATEAUING E OS MODELOS NÃO ESTÃO FICANDO MELHORES!!! (Barulhos de raiva haha)</b></a><br>
+<sub><a href="https://x.com/thatgeekycanuck/status/2135486216976085109">@thatgeekycanuck</a> · 1:42</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135549928323620864/vid/avc1/1920x1080/KnZRdi8q7OyWL9wY.mp4"><img width="100%" src="previews/zavrenn-983272.jpg" alt=""><br>
+<b>Construí uma rua chuvosa em @trêsjs com GPT-6.3 Astra. Então eu dei um problema de rato.</b></a><br>
+<sub><a href="https://x.com/zavrenn/status/2135550651769983272">@zavrenn</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135625064318173184/vid/avc1/720x1280/84VtNE_ZJhQ0PAk5.mp4?tag=14"><img width="100%" src="previews/MahinAiNews-279134.jpg" alt=""><br>
+<b>Mesma solicitação. Dois modelos de IA diferentes. Dois resultados completamente diferentes. 👀</b></a><br>
+<sub><a href="https://x.com/MahinAiNews/status/2135625115199279134">@MahinAiNews</a> · 0:18</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135685961791275008/vid/avc1/1920x1080/4iqSH9Xsh96OGo5I.mp4"><img width="100%" src="previews/ynishi2015-339557.jpg" alt=""><br>
+<b>Vídeo luxuoso em 3D ABC</b></a><br>
+<sub><a href="https://x.com/ynishi2015/status/2135687112926339557">@ynishi2015</a> · 4:09</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-584444.mp4"><img width="100%" src="previews/mizugame_22-584444.jpg" alt=""><br>
 <b>Terror: a campainha das duas da manhã</b></a><br>
 <sub><a href="https://x.com/mizugame_22/status/2131751578214584444">@mizugame_22</a> · 0:33</sub>
@@ -6728,17 +8333,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/samarthjaiswall/status/2135128867102921090">@samarthjaiswall</a> · 0:20 · <a href="prompts/samarthjaiswall-921090.md">Paráfrase</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135453495289315328/vid/avc1/1080x1440/M3TYENr40mabPfC2.mp4"><img width="100%" src="previews/qyphor-064385.jpg" alt=""><br>
+<b>GPT-6.3 Astra em ALTO está ficando ridículo.</b></a><br>
+<sub><a href="https://x.com/qyphor/status/2135454174431064385">@qyphor</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/LeeLinAI123-747748.mp4"><img width="100%" src="previews/LeeLinAI123-747748.jpg" alt=""><br>
 <b>Boston em 3D</b></a><br>
 <sub><a href="https://x.com/LeeLinAI123/status/2131941704743747748">@LeeLinAI123</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/majidmanzarpour-452278.mp4"><img width="100%" src="previews/majidmanzarpour-452278.jpg" alt=""><br>
 <b>Apicultor steampunk em mundo solarpunk</b></a><br>
 <sub><a href="https://x.com/majidmanzarpour/status/2131928116293452278">@majidmanzarpour</a> · 1:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-888407.mp4"><img width="100%" src="previews/mizugame_22-888407.jpg" alt=""><br>
 <b>Kowloon em 1987 no Blender</b></a><br>
@@ -6749,13 +8359,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Recriação de Interestelar</b></a><br>
 <sub><a href="https://x.com/eter_inquirer/status/2131924794555990179">@eter_inquirer</a> · 0:21 · <a href="prompts/eter_inquirer-990179.md">Paráfrase</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/w1379_-558759.mp4"><img width="100%" src="previews/w1379_-558759.jpg" alt=""><br>
 <b>Ian McKellen como Magneto no Blender</b></a><br>
 <sub><a href="https://x.com/w1379_/status/2133388597793558759">@w1379_</a> · 1:03</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akionionio-511663.mp4"><img width="100%" src="previews/akionionio-511663.jpg" alt=""><br>
 <b>Projetando um estádio do tamanho do Tokyo Dome</b></a><br>
@@ -6766,13 +8376,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Passeio de gôndola em Veneza: Astra 6.3 vs 6.2</b></a><br>
 <sub><a href="https://x.com/happycapyai/status/2133510767135641951">@happycapyai</a> · 0:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134015131495342080/vid/avc1/1080x1920/NtYYlNumYWyEfMh3.mp4"><img width="100%" src="previews/noirconseil-860313.jpg" alt=""><br>
 <b>Claude vs GPT-6.3 Astra +Blender. Mesma solicitação. Todo o código. Fãs do Astra, expliquem esse aqui o código do Astra travou...</b></a><br>
 <sub><a href="https://x.com/NoirConseil/status/2134016399915860313">@NoirConseil</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134045595421839360/vid/avc1/1920x1200/LGkpCJBjp9cVsXTx.mp4"><img width="100%" src="previews/isabellasyan-764285.jpg" alt=""><br>
 <b>Hoje lançamos o C-Food (@CFoodApp), um guia de menu de IA e descoberta de comida chinesa em 3D, para @ProductHunt GPT...</b></a><br>
@@ -6783,13 +8393,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>um estúdio inteiro trabalhou nessa luta de Mashle, a A-1 Pictures, desenhando-a à mão. GPT-6.3 Astra passou pelo...</b></a><br>
 <sub><a href="https://x.com/Flinzu/status/2134056499257233604">@Flinzu</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134106436242161664/vid/avc1/1280x1280/-4LA3ZUmI3Gla1lU.mp4"><img width="100%" src="previews/artiv3rse-101866.jpg" alt=""><br>
 <b>Pedi ao GPT Astra 6.3 para criar dioramas voxel 3D de marcos e cidades antigas. Os resultados são fantásticos....</b></a><br>
 <sub><a href="https://x.com/ARTiV3RSE/status/2134113141932101866">@ARTiV3RSE</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134545838357749760/vid/avc1/1280x720/hG2ybI-rKvS0gLYH.mp4"><img width="100%" src="previews/enyuan_3a-418275.jpg" alt=""><br>
 <b>E se você pudesse mover a câmera APÓS a filmagem? 👀 Usei GPT-6.3 Astra para reconstruir um...</b></a><br>
@@ -6800,13 +8410,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT 6.3 Astra fez essa arma em 20 minutos, sem recursos externos, tudo no liquidificador. E isso...</b></a><br>
 <sub><a href="https://x.com/exitcode0dev/status/2134482349006156016">@exitcode0dev</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135004721349791744/vid/avc1/886x720/ezuXJSkt4hrDkQ8o.mp4"><img width="100%" src="previews/zer0point_eth-069493.jpg" alt=""><br>
 <b>GPT 6.3 Astra construiu este avatar 3D manipulado diretamente de uma única imagem Com Codex e...</b></a><br>
 <sub><a href="https://x.com/zer0point_eth/status/2135004863738069493">@zer0point_eth</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134669448963584000/vid/avc1/2520x1080/m9RxN5VBxnL9wNTn.mp4"><img width="100%" src="previews/zhuozi6767-795696.jpg" alt=""><br>
 <b>Usei o GPT-6.3 Astra para criar uma cena de Hogwarts, com o modelo gerado pelo Tripo H3.5....</b></a><br>
@@ -6817,13 +8427,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Os cineastas estão malucos. GPT-6.3 Astra mais Blender está criando visuais humanos neste...</b></a><br>
 <sub><a href="https://x.com/21stRobotics/status/2134763274264563759">@21stRobotics</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134658048346279936/vid/avc1/1920x1080/CBpP8E9_hK9w4CXr.mp4"><img width="100%" src="previews/ice_n_game-860627.jpg" alt=""><br>
 <b>Portado meu protótipo de luta contra chefes do Unreal Engine para o navegador usando GPT-6.3 Astra +...</b></a><br>
 <sub><a href="https://x.com/ice_n_game/status/2134658081493860627">@ice_n_game</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135150154344968192/vid/avc1/1920x1080/wUF7nqseQrk_fPpb.mp4"><img width="100%" src="previews/ippei00011-441613.jpg" alt=""><br>
 <b>Reconstruindo o Gold Mitama do CNP em 3D com Opus 5.6</b></a><br>
@@ -6833,6 +8443,18 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2135149834738819072/vid/avc1/1920x1080/HZTBh4_aqUv8rpQL.mp4"><img width="100%" src="previews/nikitaships-057273.jpg" alt=""><br>
 <b>Usei o Astra 6.3 para adicionar uma câmera isométrica ao meu construtor de cidade no Unity</b></a><br>
 <sub><a href="https://x.com/nikitaships/status/2135150008513057273">@nikitaships</a> · 0:35</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135352046002053120/vid/avc1/1920x1080/guhOrfKuN4SfqQZ0.mp4"><img width="100%" src="previews/patricklee90-655755.jpg" alt=""><br>
+<b>Dois Shiba Inu visitam uma estação à beira-mar</b></a><br>
+<sub><a href="https://x.com/patricklee90/status/2135352118869655755">@patricklee90</a> · 0:27</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135697016835411968/vid/avc1/3840x2160/KEwBXKQswSmc4EDH.mp4"><img width="100%" src="previews/Csavenables-935697.jpg" alt=""><br>
+<b>Eu queria experimentar uma forma diferente de apresentar um projeto arquitetônico. Poderia…</b></a><br>
+<sub><a href="https://x.com/Csavenables/status/2135697834749935697">@Csavenables</a> · 0:52</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/icarusz01-362515.mp4"><img width="100%" src="previews/icarusz01-362515.jpg" alt=""><br>
@@ -6944,10 +8566,22 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135419408533082112/vid/avc1/1920x1080/pKezIVPOwBEhynFg.mp4"><img width="100%" src="previews/davit__yan-631712.jpg" alt=""><br>
+<b>Mesmo prompt, agora Astra 6.3</b></a><br>
+<sub><a href="https://x.com/davit__yan/status/2135419471615631712">@davit__yan</a> · 0:26</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135648777352740866/vid/avc1/1080x1080/MA7_QRZ7TbW6xXGL.mp4"><img width="100%" src="previews/AnimatesYukiFan-302715.jpg" alt=""><br>
+<b>Projeto de ventilador Yuki 3D: rigging e pintura de peso</b></a><br>
+<sub><a href="https://x.com/AnimatesYukiFan/status/2135648971599302715">@AnimatesYukiFan</a> · 0:32</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/AIloveU3333333-516431.mp4"><img width="100%" src="previews/AIloveU3333333-516431.jpg" alt=""><br>
 <b>Vlog com Codex Cloud e Blender</b></a><br>
 <sub><a href="https://x.com/AIloveU3333333/status/2131951741973516431">@AIloveU3333333</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aakkshhayy-642677.mp4"><img width="100%" src="previews/aakkshhayy-642677.jpg" alt=""><br>
 <b>Cataratas de Dudhsagar em Three.js</b></a><br>
@@ -6958,13 +8592,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Perseguição de carros no Blender</b></a><br>
 <sub><a href="https://x.com/combatsheep/status/2131923294215643177">@combatsheep</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sessionhouse-979578.mp4"><img width="100%" src="previews/sessionhouse-979578.jpg" alt=""><br>
 <b>Voos de Tokyo Skytree para Kagurazaka</b></a><br>
 <sub><a href="https://x.com/sessionhouse/status/2133201279551979578">@sessionhouse</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tareqistyping-828371.mp4"><img width="100%" src="previews/tareqistyping-828371.jpg" alt=""><br>
 <b>Um assento na palestra do iPhone de 2007</b></a><br>
@@ -6975,13 +8609,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um Toyota Supra 3D em 20 minutos</b></a><br>
 <sub><a href="https://x.com/0xkaiai/status/2133354571774808130">@0xkaiai</a> · 0:46</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sammmaing-943197.mp4"><img width="100%" src="previews/sammmaing-943197.jpg" alt=""><br>
 <b>Através de um rótulo de vinho em um vinhedo</b></a><br>
 <sub><a href="https://x.com/SammmAing/status/2133449245545943197">@SammmAing</a> · 0:29</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hone_sns-733521.mp4"><img width="100%" src="previews/hone_sns-733521.jpg" alt=""><br>
 <b>Efeitos de partículas 3D no After Effects</b></a><br>
@@ -6992,13 +8626,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Construiu o Sanctum IX, uma arena inspirada no martelo de guerra. Usando GPT 6.3 Astra em 15 minutos, simplesmente html 5 canvas a...</b></a><br>
 <sub><a href="https://x.com/wisdom_ikoi/status/2133956102211399718">@wisdom_ikoi</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134084089301114880/vid/avc1/1920x1080/krgxbgafqb5wneRK.mp4"><img width="100%" src="previews/hayashimon1-995173.jpg" alt=""><br>
 <b>Por que não se proteger da chuva no ``Yamanokuchi Bus Stop''? GPT-6.3 O mundo criado com Astra foi reajustado usando Three.js para este evento. O som da chuva batendo no telhado de zinco e a luz brilhando nos campos de arroz. Ligue o som e...</b></a><br>
 <sub><a href="https://x.com/hayashimon1/status/2134084950806995173">@hayashimon1</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134110555569115136/vid/avc1/1440x1440/2chetBrhrvp95rRn.mp4"><img width="100%" src="previews/ftnext-070772.jpg" alt=""><br>
 <b>GPT-6.3 Dei a Astra Persistent apenas uma imagem de Emily do Milishita Gravure Studio e fiz com que ela a seguisse usando dois slots de 5 horas (metade do slot semanal) no plano Plus.</b></a><br>
@@ -7009,13 +8643,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Astra 6.3 + Unreal Engine e ~8 horas de trabalho paralelo Para ser claro: os modelos de carros não foram criados pela Ast...</b></a><br>
 <sub><a href="https://x.com/KronenbergEth/status/2134258955354353922">@KronenbergEth</a> · 3:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134268138313183232/vid/avc1/1080x1620/gvaSsNhi2qnB8sQX.mp4"><img width="100%" src="previews/drfuturo_-527637.jpg" alt=""><br>
 <b>O futuro estava demorando muito. Então eu renderizei no Blender com GPT 6.3 Astra.</b></a><br>
 <sub><a href="https://x.com/DrFuturo_/status/2134268189584527637">@DrFuturo_</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134577921302069248/vid/avc1/1330x830/VsDlm5rPywkjrYe5.mp4"><img width="100%" src="previews/itsfazley-262393.jpg" alt=""><br>
 <b>Conheça Mikan 🍊🏀 Começou com um robozinho processual bonitinho. De alguma forma acabei ensinando isso...</b></a><br>
@@ -7026,13 +8660,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra construiu ambos😶‍🌫️😱 O esquerdo está com liquidificador e o direito está com três js 🤯 B...</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134574538868584836">@MuralistRNow</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134367178186960896/vid/avc1/2048x2560/j7OJ6e8hwBHNxQ9C.mp4"><img width="100%" src="previews/muralistrnow-786371.jpg" alt=""><br>
 <b>GPT-6.3 Astra vs Opus 5.5!!️ ChatGPT Astra tem clara liderança aqui. Deu detalhes e cores...</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134563201970786371">@MuralistRNow</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134519707814572032/vid/avc1/1920x1080/8Gnfi4QCsx07Sukz.mp4"><img width="100%" src="previews/ice_n_game-008326.jpg" alt=""><br>
 <b>Fiz um FPS onde você luta contra um lobo gigante feito de metal líquido. GPT-6.3 Astra × Three.js × WebGPU × TSL × Tripo AI 222 peças de armadura uma por uma...</b></a><br>
@@ -7043,30 +8677,64 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>um jovem de 17 anos em Nanjing fez esta cena de luta TMNT com Kling 4.5 e GPT-6.3 Astra em...</b></a><br>
 <sub><a href="https://x.com/0xmirel/status/2135000313232806089">@0xmirel</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134668908368109568/vid/avc1/1080x1080/0hGMrHy_q9soR2Oh.mp4"><img width="100%" src="previews/ten1o_x-450624.jpg" alt=""><br>
 <b>pensando em fazer um mundinho 3D de sonhos fofinhos para o natal❄️ feito com gpt-6.3...</b></a><br>
 <sub><a href="https://x.com/Ten1o_X/status/2134669904754450624">@Ten1o_X</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134917238985465856/vid/avc1/1920x1080/JCagWk3BPV0mKLDd.mp4"><img width="100%" src="previews/augrclk-048917.jpg" alt=""><br>
 <b>GPT-6.3 Astra é uma loucura :D Colecionei um teclado magnético. 82 chaves. 720 quadrados. Nenhum...</b></a><br>
 <sub><a href="https://x.com/augrclk/status/2134917367780048917">@augrclk</a> · 0:30</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135381812264443904/vid/avc1/3840x2160/YCmhargkppc1mHQs.mp4"><img width="100%" src="previews/senthilnayagam-038475.jpg" alt=""><br>
+<b>Eu construí uma prévia em tempo real da perseguição de carros #LEO em meu navegador usando Three.js e GPT Ast…</b></a><br>
+<sub><a href="https://x.com/senthilnayagam/status/2135382053487038475">@senthilnayagam</a> · 2:07</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135413685262954503/vid/avc1/1280x720/QVqP1guj1Egg7u67.mp4"><img width="100%" src="previews/wtfdivyanshh-805626.jpg" alt=""><br>
+<b>construí um Taj Mahal 3D virtual usando ChatGPT 6.3 Astra, Three.js e Blender</b></a><br>
+<sub><a href="https://x.com/wtfdivyanshh/status/2135413753126805626">@wtfdivyanshh</a> · 1:19</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135446577758265344/vid/avc1/3840x2160/vvYeYmlJpKz68p_w.mp4"><img width="100%" src="previews/RealChrisSean-675317.jpg" alt=""><br>
+<b>Gravei uma entrevista com @coreylweathers há alguns meses. Infelizmente, não tenho…</b></a><br>
+<sub><a href="https://x.com/RealChrisSean/status/2135446711774675317">@RealChrisSean</a> · 0:52</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135453719802359808/vid/avc1/1280x720/bsxVyW8bl2A8qljd.mp4"><img width="100%" src="previews/IceCooola-257427.jpg" alt=""><br>
+<b>Shuten Doji – Entrada do Boss e análise de efeitos visuais</b></a><br>
+<sub><a href="https://x.com/IceCooola/status/2135453803059257427">@IceCooola</a> · 0:36</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135394216843038721/vid/avc1/1920x1080/uLqZmjGivik44SDH.mp4"><img width="100%" src="previews/Rahmanbarik-742379.jpg" alt=""><br>
+<b>Astra 6.3 Opus 5.6 Fábula 5.2</b></a><br>
+<sub><a href="https://x.com/Rahmanbarik/status/2135472947682742379">@Rahmanbarik</a> · 0:12</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135634598390534145/vid/avc1/848x412/bYT3AhrgydxhgzI3.mp4"><img width="100%" src="previews/wam_ai_tech-752599.jpg" alt=""><br>
+<b>O discurso do Astra 6.3 precisa de uma pausa para o banho</b></a><br>
+<sub><a href="https://x.com/wam_ai_tech/status/2135634675586752599">@wam_ai_tech</a> · 1:36</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/katenavi-113529.mp4"><img width="100%" src="previews/katenavi-113529.jpg" alt=""><br>
 <b>O mundo de Naruto em 3D com Blender</b></a><br>
 <sub><a href="https://x.com/katenavi/status/2133436158118113529">@katenavi</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/learnwithcheer-083941.mp4"><img width="100%" src="previews/learnwithcheer-083941.jpg" alt=""><br>
 <b>Combinando expressões faciais com uma malha do Blender</b></a><br>
 <sub><a href="https://x.com/learnwithcheer/status/2133463958489083941">@learnwithcheer</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/abyzonn-153304.mp4"><img width="100%" src="previews/abyzonn-153304.jpg" alt=""><br>
 <b>Um conceito comercial do Porsche Taycan</b></a><br>
@@ -7077,13 +8745,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma cena 3D renderizada em C++</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2133902600181575683">@MuralistRNow</a> · 0:54</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133927267940376576/vid/avc1/1280x720/APgnlW8HqchexJd-.mp4?tag=14"><img width="100%" src="previews/wesleydeaguayo2-267226.jpg" alt=""><br>
 <b>#armymen #3d #blender #teste de animação feito com ajuda do gpt #astra 6.3</b></a><br>
 <sub><a href="https://x.com/Wesleydeaguayo2/status/2133927577442267226">@Wesleydeaguayo2</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133939602557632512/vid/avc1/1920x900/6BCVKSCgcQQW7NhO.mp4"><img width="100%" src="previews/nazzzrobayo-183348.jpg" alt=""><br>
 <b>testei GPT-6.3 Astra e Claude Opus 5.5 em um desafio 3D: mesma linha de linha e exatamente o mesmo prompt ☁ aqui está o que...</b></a><br>
@@ -7094,13 +8762,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Cheguei bastante longe apenas usando o Blender e o Astra 6.3, além de modelos locais como o GNM para animar coisas de uma maneira rápida...</b></a><br>
 <sub><a href="https://x.com/doug_tarr/status/2133944341723021443">@doug_tarr</a> · 0:04</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133949139444760576/vid/avc1/3840x2160/0PR2AbJzSfLPePgP.mp4"><img width="100%" src="previews/shaurya7999-962328.jpg" alt=""><br>
 <b>GPT Astra 6.3 fez isso ☠️ Um festival chuvoso de verão japonês ao anoitecer, com lanternas flutuantes, um barco brilhante...</b></a><br>
 <sub><a href="https://x.com/shaurya7999/status/2133949568655962328">@shaurya7999</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134014988805165056/vid/avc1/1920x1080/s2fwP1ndBxhoaQUD.mp4"><img width="100%" src="previews/tarkadaniel-533868.jpg" alt=""><br>
 <b>Tudo neste vídeo é código. Até o splash (som ligado). Claude construiu a cena. GPT-6.3 Astra conseguiu...</b></a><br>
@@ -7111,13 +8779,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Estou usando GPT Astra 6.3 e ThreeJS para criar um pipeline de personagem modular para um projeto secreto Ainda muito...</b></a><br>
 <sub><a href="https://x.com/kurorosage/status/2134044234533457977">@kurorosage</a> · 3:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134054286673993728/vid/avc1/1280x720/Od4sizEEX9rz6pyS.mp4"><img width="100%" src="previews/inacentaur-928296.jpg" alt=""><br>
 <b>Ok, estou finalmente revivendo o Globe Theatre - e também construindo casualmente meu próprio SL melhor na lateral...</b></a><br>
 <sub><a href="https://x.com/InaCentaur/status/2134054327576928296">@InaCentaur</a> · 0:55</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134142333931356160/vid/avc1/1440x1200/aJA9cjzk1CsTScu6.mp4"><img width="100%" src="previews/yosun-477702.jpg" alt=""><br>
 <b>Encore #LetsGlowSF - Convenci o GPT-6.3 Astra a construir SF e fazer simulações de projeção épicas... com quase apenas ...</b></a><br>
@@ -7128,13 +8796,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Construí este ambiente 3D em apenas 7 minutos usando GPT-6.3 Astra e Blender!</b></a><br>
 <sub><a href="https://x.com/TheElzenitho/status/2134235470116655362">@TheElzenitho</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134237657618096128/vid/avc1/1080x1350/ogB5JCgD_8eVV3MU.mp4"><img width="100%" src="previews/promptixai-122322.jpg" alt=""><br>
 <b>Neo aperta Alt+Tab. GPT-6.3 Astra já está aberto. Essa é a cena que eu tinha em mente para este corte de 10 segundos de A...</b></a><br>
 <sub><a href="https://x.com/promptixAI/status/2134241096293122322">@promptixAI</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134253648720830464/vid/avc1/1920x1080/SCBXpqrwssbHBRSi.mp4"><img width="100%" src="previews/zickoxcool-881557.jpg" alt=""><br>
 <b>Vitrine do Codex Ascendant 👀 Engine do zero em C++/Metal. Blender, Swift e SwiftUI. Não poderia ter...</b></a><br>
@@ -7145,13 +8813,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Este lugar pegou fogo há 60 anos, o GPT-6.3 Astra trouxe os Sutro Baths de São Francisco de volta à vida em Blend...</b></a><br>
 <sub><a href="https://x.com/aimorebou/status/2134260680018600253">@aimorebou</a> · 0:35</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134271824561082368/vid/avc1/1920x800/wsQK_5ZuNInQrW9Y.mp4"><img width="100%" src="previews/intuitmachine-882399.jpg" alt=""><br>
 <b>Um filme sobre Inteligência Artificial e Estupidez Natural (roteiro e imagens imaginadas por Astra 6.3)</b></a><br>
 <sub><a href="https://x.com/IntuitMachine/status/2134272474707882399">@IntuitMachine</a> · 1:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134532665810501632/vid/avc1/1920x1080/_gI7E7L3Xi__sczP.mp4"><img width="100%" src="previews/asagilf-707269.jpg" alt=""><br>
 <b>Fiz um vídeo usando Unreal Engine com o tema das ruínas de um jardim botânico depois da chuva. GPT 6.3 Astra × UE #UnrealEngine</b></a><br>
@@ -7162,13 +8830,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Uma “câmera usada” que ninguém nunca usou, feita com Astra. Uma cidade chuvosa, cafeterias da era Showa, banhos públicos, santuários, aviões de combate... Cada vez que recrio uma foto no Blender, eu aprendo...</b></a><br>
 <sub><a href="https://x.com/hii_studio_jp/status/2134482643618349255">@hii_studio_jp</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134480968346124288/vid/avc1/1276x720/NMbAKCCl8gyPwA5W.mp4"><img width="100%" src="previews/thuctinh_01-607084.jpg" alt=""><br>
 <b>Alguém deixou o GPT-6.3 Astra funcionando por 8 horas seguidas e construiu uma Terra em escala 1:1...</b></a><br>
 <sub><a href="https://x.com/thuctinh_01/status/2134481045311607084">@thuctinh_01</a> · 2:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134468794378772480/vid/avc1/1280x720/D38Ng4khbjHkPDCO.mp4?tag=14"><img width="100%" src="previews/panta0427007-553179.jpg" alt=""><br>
 <b>Concluí a modelagem 3D do Claude Code e do GPT-6.3 Astra! Demorou cerca de 30 minutos, mas estou satisfeito ☺️</b></a><br>
@@ -7179,13 +8847,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Puta merda, GPT-6.3 Astra acabou de ler uma carta de baralho por meio de som e vídeo puros. ninguém...</b></a><br>
 <sub><a href="https://x.com/Groldin/status/2134404529298800968">@Groldin</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134352212037881856/vid/avc1/1080x1920/dWaxf9KDqj07YQGd.mp4"><img width="100%" src="previews/notsilentsosa-441266.jpg" alt=""><br>
 <b>Puta merda, Marina pode realmente estar certa de algo que peguei seu conceito de navio de cruzeiro e apliquei ...</b></a><br>
 <sub><a href="https://x.com/notsilentsosa/status/2134352242740441266">@notsilentsosa</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134975700151193601/vid/avc1/1280x720/KmwI9RRU-DPRjYPE.mp4?tag=14"><img width="100%" src="previews/makoto3_apple-768296.jpg" alt=""><br>
 <b>Aparentemente, com minhas instruções aproximadas, Astra trabalhou por mais de 30 horas para criar uma peça. Tem algumas peças que são diferentes, mas eu fiz sozinho e é incrível... GPT-6.3 Astra e...</b></a><br>
@@ -7196,13 +8864,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>“PV do personagem feito com Tripo “Gashadokuro Girl💀”” Já se passaram cerca de 2 meses desde que comecei a usar Tripo. Eu nunca esperei que seria capaz de criar tantos vídeos em tão pouco tempo...!</b></a><br>
 <sub><a href="https://x.com/hone_sns/status/2134859507251695925">@hone_sns</a> · 1:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134952736181653504/vid/avc1/1920x1080/ltGMKsElOGLTD7Nc.mp4"><img width="100%" src="previews/ohmygameai-569259.jpg" alt=""><br>
 <b>R.P.D. de Resident Evil Salão Principal, reconstruído como uma cena totalmente 3D no Blender com GPT-6.3...</b></a><br>
 <sub><a href="https://x.com/ohmygameai/status/2134952876900569259">@ohmygameai</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134919077949014016/vid/avc1/1080x1080/TvRjyf8UmOQ8Rb7I.mp4"><img width="100%" src="previews/hitotsumekuro-133671.jpg" alt=""><br>
 <b>Muitas pessoas estão dando, então estou postando secretamente. 100% a partir de desenho 2D em 4 lados sem usar IA de geração 3D (Tripo, Meshy, etc.)...</b></a><br>
@@ -7213,13 +8881,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Usei GPT 6.3 Astra para construir um esboço → CAD → fluxo de trabalho 3D para arquitetos e interiores...</b></a><br>
 <sub><a href="https://x.com/JasonSongPeng/status/2134842996138840168">@JasonSongPeng</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134689521379729408/vid/avc1/1280x720/xqbNeb5MAIiZ_Ixd.mp4"><img width="100%" src="previews/gipstv-573912.jpg" alt=""><br>
 <b>Esta IA acabou de fazer algo que ainda não deveria ser possível.🤯🚨 •Um aviso. •GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/GipsTV/status/2134689729941573912">@GipsTV</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134688296953663489/vid/avc1/1200x1364/R8QPiU5ZJBbHxHGH.mp4"><img width="100%" src="previews/exitcode0dev-571199.jpg" alt=""><br>
 <b>Gpt 6.3 Astra é uma loucura. Recriei totalmente o vídeo Capy /swarms em 30 minutos e...</b></a><br>
@@ -7230,13 +8898,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Ops, eu acidentalmente recriei com som 1:1 e abri o código-fonte! Isso foi feito em...</b></a><br>
 <sub><a href="https://x.com/exitcode0dev/status/2134683371389489322">@exitcode0dev</a> · 0:58</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134902161826054144/vid/avc1/1080x1350/ituJ-cJojTUhhyV_.mp4"><img width="100%" src="previews/zanea229-345353.jpg" alt=""><br>
 <b>Confira o que o GPT-6.3 Astra pode fazer com 24 fotos de viagens. Usei o Codex para transformar minha viagem...</b></a><br>
 <sub><a href="https://x.com/zanea229/status/2134906825292345353">@zanea229</a> · 0:42</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134681303996153856/vid/avc1/1920x1080/1CPjzRR7tu20JbI9.mp4"><img width="100%" src="previews/victalk6886-868685.jpg" alt=""><br>
 <b>Cloudhaven in Bloom As borboletas conhecem um atalho para casa. Vai para baixo da água. Siga-os...</b></a><br>
@@ -7247,13 +8915,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O Astra 6.3 ainda é o rei no desenho de cenas e nada chega nem perto.</b></a><br>
 <sub><a href="https://x.com/hadi_hlk/status/2135143386139312264">@hadi_hlk</a> · 0:20 · <a href="prompts/hadi_hlk-312264.md">Prompt original</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135237048395337728/vid/avc1/1280x720/NaZkaWY_sZQ9ZPYg.mp4"><img width="100%" src="previews/kanta13jp1-159490.jpg" alt=""><br>
 <b>Opus vs. Astra: um castelo nevado sob a aurora boreal em Three.js</b></a><br>
 <sub><a href="https://x.com/kanta13jp1/status/2135237156260159490">@kanta13jp1</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135023189432356864/vid/avc1/720x1280/T_0aXbhFy44d7cK0.mp4?tag=14"><img width="100%" src="previews/Simskin3-635771.jpg" alt=""><br>
 <b>Um Desafio Rápido #003 ✨</b></a><br>
@@ -7264,13 +8932,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>fazendo mais 🦊 renderizações.</b></a><br>
 <sub><a href="https://x.com/Ten1o_X/status/2135025157169369150">@Ten1o_X</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135352173672501248/vid/avc1/1920x1080/FuFJH7q0WC9o7Vw6.mp4"><img width="100%" src="previews/Buildwahab-276190.jpg" alt=""><br>
 <b>E se o papel pudesse ganhar vida?</b></a><br>
 <sub><a href="https://x.com/Buildwahab/status/2135352227489276190">@Buildwahab</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135073167106613248/vid/avc1/1280x720/R9-GnPZ0EVEIOAar.mp4?tag=14"><img width="100%" src="previews/HollowsWoodsman-027808.jpg" alt=""><br>
 <b>Eu fiz um livro ilustrado que você pode brincar.</b></a><br>
@@ -7280,6 +8948,28 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <a href="https://video.twimg.com/amplify_video/2135043697020698624/vid/avc1/1080x1350/tXmt5_anyZc83g7h.mp4"><img width="100%" src="previews/Ten1o_X-606644.jpg" alt=""><br>
 <b>gpt-6.3 astra fez 580 mil fios de cabelo na cauda no liquidificador</b></a><br>
 <sub><a href="https://x.com/Ten1o_X/status/2135043921386606644">@Ten1o_X</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2134784257814134784/vid/avc1/1620x1080/suwdtK8dDlIOiw4I.mp4"><img width="100%" src="previews/mizugame_22-483354.jpg" alt=""><br>
+<b>Sala de controle da missão de 1969 reconstruída em 3D a partir de uma foto</b></a><br>
+<sub><a href="https://x.com/mizugame_22/status/2135352150272483354">@mizugame_22</a> · 0:44</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135578333094219776/vid/avc1/1920x1080/EViKlGZtUMNAu4hE.mp4"><img width="100%" src="previews/hone_sns-500427.jpg" alt=""><br>
+<b>Amostra de animação de smartphone &quot;Lunar Eclipse Tale&quot;</b></a><br>
+<sub><a href="https://x.com/hone_sns/status/2135578548358500427">@hone_sns</a> · 0:04</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135633713308557312/vid/avc1/1280x720/3VIxKv-bfeEyJfLA.mp4?tag=14"><img width="100%" src="previews/DropImpactBEATZ-256289.jpg" alt=""><br>
+<b>Ativos de vídeo criados com Codex e Blender em cerca de quatro horas</b></a><br>
+<sub><a href="https://x.com/DropImpactBEATZ/status/2135634284107256289">@DropImpactBEATZ</a> · 0:07</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135660781404602369/vid/avc1/1080x1920/4GOENw97IxFpgI45.mp4"><img width="100%" src="previews/ryunakai-510426.jpg" alt=""><br>
+<b>Vídeo explicativo do modelo 3D do limpa-neves</b></a><br>
+<sub><a href="https://x.com/ryunakai/status/2135662065226510426">@ryunakai</a> · 1:15</sub>
 </td>
 </tr>
 <tr>
@@ -7476,6 +9166,52 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <sub><a href="https://x.com/RustyOnLife/status/2135256477594173528">@RustyOnLife</a> · 0:12</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135357416497635328/vid/avc1/1080x1920/9Cuq2QQDMSn3uMns.mp4"><img width="100%" src="previews/AIMNM_-936574.jpg" alt=""><br>
+<b>Zero câmeras. Software 3D zero. Apenas código puro.</b></a><br>
+<sub><a href="https://x.com/AIMNM_/status/2135357488622936574">@AIMNM_</a> · 0:30</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135357278173769730/vid/avc1/1080x1920/FP5plG6b7d73vKL5.mp4"><img width="100%" src="previews/sshayahmet-013423.jpg" alt=""><br>
+<b>Soneto 5.6 vs Astra 6.3 👀</b></a><br>
+<sub><a href="https://x.com/sshayahmet/status/2135357540578013423">@sshayahmet</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135430093476691968/vid/avc1/1080x1920/3PS4VNZyMui9p4ql.mp4"><img width="100%" src="previews/AIandDesign-509808.jpg" alt=""><br>
+<b>The Machine Age - Episódio 3: Falsa Autoridade.</b></a><br>
+<sub><a href="https://x.com/AIandDesign/status/2135430576509509808">@AIandDesign</a> · 2:42</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135433070367088640/vid/avc1/1920x1080/iUWpXVk8nSvKffOY.mp4"><img width="100%" src="previews/DylanBishopX-129628.jpg" alt=""><br>
+<b>6.3 Astra em modo persistente construiu esta animação de queda de onda muito legal para uma experiência envolvente…</b></a><br>
+<sub><a href="https://x.com/DylanBishopX/status/2135433120124129628">@DylanBishopX</a> · 0:31</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135468969708412928/vid/avc1/1148x660/SKtIi0x_YnCvRTwV.mp4"><img width="100%" src="previews/Kashmirccq-745831.jpg" alt=""><br>
+<b>Dei ao Astra 6.3 meu modelo MiG-31 anterior e pedi para ele aprofundar ainda mais os detalhes.…</b></a><br>
+<sub><a href="https://x.com/Kashmirccq/status/2135469202517745831">@Kashmirccq</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135499572805816320/vid/avc1/1280x720/45Md1QMasDQt44rB.mp4"><img width="100%" src="previews/Ben_gaya_-985454.jpg" alt=""><br>
+<b>Mesma solicitação. Dois modelos diferentes.</b></a><br>
+<sub><a href="https://x.com/Ben_gaya_/status/2135499633589985454">@Ben_gaya_</a> · 0:43</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135711129305567233/vid/avc1/1794x1288/ZAYGkdUJZxNfL4NT.mp4"><img width="100%" src="previews/hana_diversity-738393.jpg" alt=""><br>
+<b>Polindo a profundidade de um horóscopo 3D</b></a><br>
+<sub><a href="https://x.com/hana_diversity/status/2135715916507738393">@hana_diversity</a> · 2:31</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135725233424539648/vid/avc1/1920x2160/gynSYED8T8QgSiUe.mp4"><img width="100%" src="previews/cleovancac-745382.jpg" alt=""><br>
+<b>Claude Opus 5.6 vs GPT Astra. Mesma solicitação. Mesmo PC. 👀</b></a><br>
+<sub><a href="https://x.com/cleovancac/status/2135729510863745382">@cleovancac</a> · 0:26</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/adambavosa-992827.mp4"><img width="100%" src="previews/adambavosa-992827.jpg" alt=""><br>
 <b>Uma sala de estar dos sonhos no Blender</b></a><br>
 <sub><a href="https://x.com/adambavosa/status/2133310942519992827">@adambavosa</a> · 0:10</sub>
@@ -7485,13 +9221,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>De Hokkaido a Okinawa em 43 segundos</b></a><br>
 <sub><a href="https://x.com/WhisperBK/status/2133386025670152555">@WhisperBK</a> · 0:43</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jbeers73824-739876.mp4"><img width="100%" src="previews/jbeers73824-739876.jpg" alt=""><br>
 <b>Da modelagem 3D ao design de som original</b></a><br>
 <sub><a href="https://x.com/JBeers73824/status/2133465814552739876">@JBeers73824</a> · 3:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/suzacque-876487.mp4"><img width="100%" src="previews/suzacque-876487.jpg" alt=""><br>
 <b>Uma batalha 3D com gravidade invertida</b></a><br>
@@ -7502,13 +9238,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Animando um assistente virtual com Tripo</b></a><br>
 <sub><a href="https://x.com/ai_shacho_ceo/status/2133543658523935063">@ai_shacho_ceo</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/builtbyakhil-865934.mp4"><img width="100%" src="previews/builtbyakhil-865934.jpg" alt=""><br>
 <b>Guia de renderização e produção do Blender</b></a><br>
 <sub><a href="https://x.com/builtbyakhil/status/2133563333445865934">@builtbyakhil</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rokumen_saikoro-797399.mp4"><img width="100%" src="previews/rokumen_saikoro-797399.jpg" alt=""><br>
 <b>Um personagem jardineiro no Blender</b></a><br>
@@ -7519,13 +9255,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Comparando modelos iterativos de personagens 3D</b></a><br>
 <sub><a href="https://x.com/ruutaq/status/2133796602955567158">@ruutaq</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pandachique-652061.mp4"><img width="100%" src="previews/pandachique-652061.jpg" alt=""><br>
 <b>Uma estrela em loop e um personagem piscando</b></a><br>
 <sub><a href="https://x.com/PandaChique/status/2133894331320652061">@PandaChique</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133973013448077312/vid/avc1/720x1280/ATsL1Jgw7AyZhgcU.mp4?tag=14"><img width="100%" src="previews/simskin3-192708.jpg" alt=""><br>
 <b>One Prompt Challenge #002 🎯 Dei novamente ao Astra 6.3 total liberdade criativa. Desta vez, o tema foi PDC...</b></a><br>
@@ -7536,13 +9272,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Estou bastante impressionado com o quão longe você pode levar texturas no Blender com GPT-6.3 Astra. Toda a cena corre...</b></a><br>
 <sub><a href="https://x.com/n8steeeele/status/2133973447512375326">@n8steeeele</a> · 0:05</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134066850699124736/vid/avc1/1920x1080/CjugX_UytuouT6wn.mp4"><img width="100%" src="previews/gomigomisute-467897.jpg" alt=""><br>
 <b>Tentei tornar minha página pessoal em 1999 acessível. Os links azuis ficam roxos quando você pisa neles. Se você escrever &quot;Nurupo&quot; no quadro de avisos...Além disso, se encontrar &quot;&gt;_&quot; na cidade, tente falar com ele três vezes. &quot;Página inicial de Suteko 3D&quot; GPT-6.3 A...</b></a><br>
 <sub><a href="https://x.com/gomigomisute/status/2134067192354467897">@gomigomisute</a> · 1:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134067130001674241/pu/vid/avc1/720x1280/kNMo9LWrfttSpoPF.mp4?tag=12"><img width="100%" src="previews/creatorslop-895928.jpg" alt=""><br>
 <b>Um estúdio transformou fotos de listagens em vídeos das casas. 157 mil pessoas assistiram como. GPT-...</b></a><br>
@@ -7553,13 +9289,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Fiz o Astra 6.3 recriar a história de um vídeo que fiz há quase 2 anos. Vê-los lado a lado é uma loucura...</b></a><br>
 <sub><a href="https://x.com/opener_ai/status/2134111044255809601">@opener_ai</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134232470426157056/vid/avc1/1280x640/woN7tOIcxM0evNO4.mp4"><img width="100%" src="previews/frs0n_-078208.jpg" alt=""><br>
 <b>GPT-6.3 Astra completou esta cena 3D no Blender em apenas duas horas. Quando me entregou o resultado, eu genuíno...</b></a><br>
 <sub><a href="https://x.com/Frs0n_/status/2134232512042078208">@Frs0n_</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134264080873717760/vid/avc1/1280x536/VJvMpn84iB988I57.mp4"><img width="100%" src="previews/nokonoko_1203-185273.jpg" alt=""><br>
 <b>Meu filho de 6 anos deu direção perfeita ao Astra 6.3 e criou um vídeo de 2 minutos de ``um dragão legal lutando com um raio incrível''!! Até crianças em idade pré-escolar podem fazer vídeos 3DCG usando IA!!! A propósito, eu sou o eu perfeito...</b></a><br>
@@ -7570,13 +9306,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O GPT-6.3 Astra pode finalmente ter resolvido um quebra-cabeça de engenharia de escritório há muito negligenciado. Se você peidar no momento em que ajusta a altura da cadeira, ela explodirá e te surpreenderá? 43 segundos 3...</b></a><br>
 <sub><a href="https://x.com/Yongongx/status/2134629274074357927">@Yongongx</a> · 0:43</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134572409072300032/vid/avc1/1204x1596/5sZTcFO3vIMplPio.mp4"><img width="100%" src="previews/arctanote-987248.jpg" alt=""><br>
 <b>Parece possível criar um modelo de corpo humano do zero usando apenas JavaScript (uma combinação de Three.js e GPT-6.3 Astra), dando corpo ao esqueleto e criando o 13º modelo protótipo...</b></a><br>
 <sub><a href="https://x.com/Arctanote/status/2134579388502987248">@Arctanote</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134570857255309312/vid/avc1/1280x720/e27pYkHCrBNfd7s9.mp4?tag=14"><img width="100%" src="previews/ursdheera-294797.jpg" alt=""><br>
 <b>faça uma pausa em seu país. a IA acertou? prompt: um mapa mundial cinematográfico em 3D com...</b></a><br>
@@ -7587,13 +9323,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>fichas costumavam ser o que você comprava no fliperama e acabava rápido demais lá, muito...</b></a><br>
 <sub><a href="https://x.com/Iceydivey/status/2134551122144813223">@Iceydivey</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134308970945040384/vid/avc1/1920x810/lVlGmsCdcPKOfWUM.mp4"><img width="100%" src="previews/adhirajranjann-094281.jpg" alt=""><br>
 <b>Alguém acabou de construir seu próprio mecanismo de renderização de vídeo usando GPT-6.3 Astra e Anthropic...</b></a><br>
 <sub><a href="https://x.com/adhirajranjann/status/2134531502692094281">@adhirajranjann</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134527299219562496/vid/avc1/1280x720/4FCJeh8K-kUmT9ve.mp4?tag=14"><img width="100%" src="previews/themmahawk-744400.jpg" alt=""><br>
 <b>Cutscene com os anões feita no criador de personagens que venho trabalhando com gpt 6....</b></a><br>
@@ -7604,13 +9340,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Enquanto pensava no prompt do vídeo, pedi ao GPT-6.3 para usar o Tripo no Astra para criar um modelo 3D, e agora está concluído.Acho que ainda precisa de melhorias, mas consegui fazer isso em algumas horas...</b></a><br>
 <sub><a href="https://x.com/nmomoremon/status/2134438258423873575">@nmomoremon</a> · 0:13</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134416227003252736/vid/avc1/1280x720/Bflq5stDNqfwnikL.mp4"><img width="100%" src="previews/vfxdesk-819767.jpg" alt=""><br>
 <b>GPT-6.3 Um experimento em que o Astra montou uma composição live-action em cerca de 23 horas, o processo levou 41 segundos ・Feito e movimentei um porta-caneta usando o Blender ・Remontei a câmera com base na profundidade da mesa de 80 cm ・...</b></a><br>
 <sub><a href="https://x.com/VFXDESK/status/2134416259093819767">@VFXDESK</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2131814774266892288/vid/avc1/1920x1080/UD_kTI7lC9HTzJ86.mp4"><img width="100%" src="previews/muralistrnow-672861.jpg" alt=""><br>
 <b>GPT-6.3 Astra está governando o 3D agora !!!!! Um barco de pesca passou por uma tempestade noturna e...</b></a><br>
@@ -7621,13 +9357,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra + Blender é irreal. Isto não é filmagem. Cada quadro é uma renderização 3D...</b></a><br>
 <sub><a href="https://x.com/0xOrvex/status/2134365548414943477">@0xOrvex</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134316438827716608/vid/avc1/1080x1350/5wD7id99kyJBuNAx.mp4"><img width="100%" src="previews/kaireceipts-362234.jpg" alt=""><br>
 <b>um homenzinho, um caminho limpo, cerca de quatro segundos de orgulho. então alguém pega a glo...</b></a><br>
 <sub><a href="https://x.com/kaireceipts/status/2134317885921362234">@kaireceipts</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134312280049496064/vid/avc1/960x720/Gah0b7vbwaajCO1V.mp4?tag=14"><img width="100%" src="previews/amidasawaguchi-073514.jpg" alt=""><br>
 <b>Pedimos ao GPT-6.3 Astra que criasse um vídeo usando o Blender que atrairia pessoas acima de uma determinada faixa etária em uma determinada área.</b></a><br>
@@ -7638,13 +9374,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Frenchies inconstantes × Frenchie Fanatics = Frenchie Frenzy 🐾 Enterrado sob uma pilha de...</b></a><br>
 <sub><a href="https://x.com/Kako_Nozomimaru/status/2135004405451849914">@Kako_Nozomimaru</a> · 1:03</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134998791283761152/vid/avc1/960x1280/8nbAGd-Odw_51R5S.mp4"><img width="100%" src="previews/hii_studio_jp-563909.jpg" alt=""><br>
 <b>GPT-6.3 A menina em miniatura feita com Astra e Blender agora pode andar ☺️ Esta manhã pedimos a ela que expressasse 12 emoções diferentes, mas desta vez tentaremos o movimento de todo o corpo. ...</b></a><br>
 <sub><a href="https://x.com/hii_studio_jp/status/2134999246189563909">@hii_studio_jp</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134971486641496065/vid/avc1/1280x720/uZg8DY6ZRsDkxyld.mp4?tag=14"><img width="100%" src="previews/shraunak1422-212757.jpg" alt=""><br>
 <b>Pedi ao Codex para criar um mundo usando apenas código. 36 minutos depois, é isso...</b></a><br>
@@ -7655,13 +9391,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um templo acima das nuvens. Uma cachoeira sem onde pousar. Construído com GPT-6.3 Astra....</b></a><br>
 <sub><a href="https://x.com/Agamemnyan/status/2134959401412755590">@Agamemnyan</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134893499548102656/vid/avc1/1920x1080/MhP2iZffl7pilVCB.mp4"><img width="100%" src="previews/nagi_aiwatch-014139.jpg" alt=""><br>
 <b>A balsa de 130 m de comprimento que voava acima do telhado teria cerca de 39 cm de comprimento se você a colocasse na mesa da sala de jantar. ...</b></a><br>
 <sub><a href="https://x.com/nagi_aiwatch/status/2134894551165014139">@nagi_aiwatch</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134642895944605696/vid/avc1/1920x1080/rV9ahpwYcWx8ItiT.mp4"><img width="100%" src="previews/muralistrnow-027702.jpg" alt=""><br>
 <b>GPT-6.3 Astra e Opus 5.5 fizeram esse visual deslumbrante no motor Unreal 5.9 e no liquidificador😱🤯...</b></a><br>
@@ -7672,13 +9408,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Fiz para você um presente de Natal que cabe na aba do navegador. 🎁 Em Heart Grove, você é o...</b></a><br>
 <sub><a href="https://x.com/burconsult/status/2134780709176811725">@burconsult</a> · 1:04</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134771062667698176/vid/avc1/1920x1080/h9bjhTkSRbQty3sC.mp4"><img width="100%" src="previews/armandielaion-863132.jpg" alt=""><br>
 <b>Bem-vindo aos meus mundos Astra ✨ Construído com GPT-6.3 Astra: mundos 3D onde você pode alternar...</b></a><br>
 <sub><a href="https://x.com/ArmandiElaion/status/2134771397670863132">@ArmandiElaion</a> · 2:34</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134667210136387584/vid/avc1/1920x1080/XyvLMXM2O9vqR9pc.mp4"><img width="100%" src="previews/dhavall15-040729.jpg" alt=""><br>
 <b>Testado o novo Muse Video 2 do Meta em um previs de argila 3D (feito em GPT-6.3 Astra) vs...</b></a><br>
@@ -7689,13 +9425,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Para verificar o funcionamento do modelo de cachorro 3D criado pela Astra, pedimos que eles criassem uma corrida de cachorro usando Go's Muse Ember 1.1 em OpenCode. ...</b></a><br>
 <sub><a href="https://x.com/combatsheep/status/2134674806150979798">@combatsheep</a> · 0:42</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134962987526230016/pu/vid/avc1/1106x720/LMItWuC2Ni8Ng_fr.mp4?tag=12"><img width="100%" src="previews/atsu_mada-288196.jpg" alt=""><br>
 <b>[Rabbit and Girl × Astra 6.3/HappyWan/Seedance 2.6 Play Series] ✈️ Até onde você deve ir com as pré-visualizações que dá à IA? 1 Edição pré-visual detalhada...</b></a><br>
 <sub><a href="https://x.com/atsu_mada/status/2134972256275288196">@atsu_mada</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134952482510159872/vid/avc1/1920x1080/evYKjCk-KEGkxPMp.mp4"><img width="100%" src="previews/tank__ai-922783.jpg" alt=""><br>
 <b>🔧Protótipo curto CG: recados/desvio do Rio Yoimachi para aproveitar a brisa fresca da noite Criado usando Blender e Codex (GPT-6.3 Astra). ...</b></a><br>
@@ -7706,13 +9442,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Como fazer com que a IA recrie um edifício inteiro em 3D a partir de um vídeo? Aparentemente, por...</b></a><br>
 <sub><a href="https://x.com/alexvoica/status/2134929743484944731">@alexvoica</a> · 0:37</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134595103444316160/vid/avc1/1080x1620/plSRejm8AP1mpA-b.mp4"><img width="100%" src="previews/0xcortexl-111319.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender anéis gigantes cobertos de olhos girando nas nuvens sobre uma cidade,...</b></a><br>
 <sub><a href="https://x.com/0xCortexl/status/2134767046001111319">@0xCortexl</a> · 1:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134727391171817472/vid/avc1/720x810/xTIrWiaFtsbKWtKw.mp4"><img width="100%" src="previews/yapaydanzeka-448157.jpg" alt=""><br>
 <b>GPT 6.3 Astra vs Claude Opus 5.5, qual você acha melhor? Desta vez, duas poderosas inteligências artificiais...</b></a><br>
@@ -7723,13 +9459,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Puta merda. GPT-6.3 Astra acaba de construir pesquisa e desenvolvimento de náilon em tempo real no Blender Eevee. Lágrimas, alongamento...</b></a><br>
 <sub><a href="https://x.com/zmeuid/status/2134688406990917903">@zmeuid</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134667470686310400/vid/avc1/1920x1080/Bi52Uq_z16_KzvdQ.mp4"><img width="100%" src="previews/x64gurke-137700.jpg" alt=""><br>
 <b>GPT-6.3 Astra é muito bom. Usei-o nos últimos dias para criar um enorme...</b></a><br>
 <sub><a href="https://x.com/x64gurke/status/2134667612412137700">@x64gurke</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134982864160669696/vid/avc1/1280x720/newIRbOmlfAuUS9W.mp4"><img width="100%" src="previews/kronenbergeth-290653.jpg" alt=""><br>
 <b>Pokémon Town reconstruída no Unreal Engine 5 com GPT-6.3 Astra + 3D AI</b></a><br>
@@ -7740,13 +9476,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra + Respingos Gaussianos 3D + iPhone Duo AR. Um holograma 3D em tempo real criado com um prompt de texto é projetado na sala usando a câmera de um telefone celular....</b></a><br>
 <sub><a href="https://x.com/TzoooosT/status/2134973234697117757">@TzoooosT</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135336982972657664/vid/avc1/1080x1440/SIZaISI9rvwaSe6S.mp4"><img width="100%" src="previews/nemorexyz-363564.jpg" alt=""><br>
 <b>Claude Opus 5.6 vs GPT-6.3 Astra. mesma dica: uma baleia voando através das nuvens ao nascer do sol...</b></a><br>
 <sub><a href="https://x.com/nemorexyz/status/2135337297780363564">@nemorexyz</a> · 0:24 · <a href="prompts/nemorexyz-363564.md">Paráfrase</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135131913455087618/vid/avc1/720x960/95sYTHbVQnUpGEt3.mp4?tag=14"><img width="100%" src="previews/majdiflow-422463.jpg" alt=""><br>
 <b>deu ao opus 5.6 e ao gpt 6.3 astra o mesmo prompt</b></a><br>
@@ -7757,13 +9493,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>🐉 De um pequeno filhote a um poderoso dragão.</b></a><br>
 <sub><a href="https://x.com/aaacat666/status/2135057860858097932">@aaacat666</a> · 0:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135215839855194114/vid/avc1/1920x900/hByVLuq_44W1UH6A.mp4"><img width="100%" src="previews/hone_sns-375224.jpg" alt=""><br>
 <b>Separando e animando Orochi no Blender com Astra</b></a><br>
 <sub><a href="https://x.com/hone_sns/status/2135216341934375224">@hone_sns</a> · 0:54</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135358913327370240/vid/avc1/1280x720/VuRE_o30TCRMoE6i.mp4?tag=14"><img width="100%" src="previews/Tim_LB-992444.jpg" alt=""><br>
 <b>Ferrari 296 GTB, modelado pelo Opus 5.6 no Blender.</b></a><br>
@@ -7774,25 +9510,69 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Motion designers são COZIDOS pra caralho.</b></a><br>
 <sub><a href="https://x.com/VassilioAI/status/2135024154122297422">@VassilioAI</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135031364835475456/vid/avc1/1080x1350/477GFWd_A9i8N9Dq.mp4"><img width="100%" src="previews/0xVibeDino-148257.jpg" alt=""><br>
 <b>Este drone não existe. Todas as 127 partes o fazem. Lição 04 do meu GPT-6.3 Astra + Blende...</b></a><br>
 <sub><a href="https://x.com/0xVibeDino/status/2135031397119148257">@0xVibeDino</a> · 0:20</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135381408860487680/vid/avc1/1080x1350/eKymTxwYFrQ5lbpV.mp4"><img width="100%" src="previews/wizardbrainz-141748.jpg" alt=""><br>
+<b>- Eu permiti uma correção no personagem Astra, então deixe o Opus consertar algumas colisões de cabeça no final…</b></a><br>
+<sub><a href="https://x.com/wizardbrainz/status/2135381474279141748">@wizardbrainz</a> · 1:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135297789273796608/vid/avc1/1080x1080/EO8oolq0A_kS0CKh.mp4"><img width="100%" src="previews/alex_grankin-643698.jpg" alt=""><br>
+<b>Mesma solicitação, 4 modelos de IA: uma rua de Nova York à noite sob forte chuva, em 3D.</b></a><br>
+<sub><a href="https://x.com/alex_grankin/status/2135391158335643698">@alex_grankin</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135380461245648896/vid/avc1/1920x1192/Sfx_J633sEyCDewT.mp4"><img width="100%" src="previews/kaireceipts-062148.jpg" alt=""><br>
+<b>mesma cueca de gato, dois modelos.</b></a><br>
+<sub><a href="https://x.com/kaireceipts/status/2135391226019062148">@kaireceipts</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135196370210336770/vid/avc1/2160x3840/_WsCNNkt8QRqSylG.mp4"><img width="100%" src="previews/0xAI42exe-406571.jpg" alt=""><br>
+<b>a companhia aérea queria US$ 19,99 por wifi. Eu disse não e continuei codificando o vôo inteiro. off-line.…</b></a><br>
+<sub><a href="https://x.com/0xAI42exe/status/2135437714388406571">@0xAI42exe</a> · 1:37</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135437389959192578/vid/avc1/1440x544/W4hqGwjG6pqriCeO.mp4?tag=14"><img width="100%" src="previews/hidepicchu-602330.jpg" alt=""><br>
+<b>Lado a lado: trabalho construído por Astra 6.3 e Opus 5.6</b></a><br>
+<sub><a href="https://x.com/hidepicchu/status/2135438074880602330">@hidepicchu</a> · 1:47</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135440093796278272/vid/avc1/1920x1080/HcHXewdEZsABHATc.mp4"><img width="100%" src="previews/zecepti0n-639657.jpg" alt=""><br>
+<b>Você pode voar para um buraco negro diretamente no seu navegador.</b></a><br>
+<sub><a href="https://x.com/zecepti0n/status/2135441755818639657">@zecepti0n</a> · 1:36</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135443788692705280/vid/avc1/1080x1350/Nz91rQNTn-o_nEmP.mp4"><img width="100%" src="previews/wade1on-145577.jpg" alt=""><br>
+<b>Ninguém modelou esses gatos manualmente. Claude Opus 5.6 e GPT-6.3 Astra os escreveram em código.</b></a><br>
+<sub><a href="https://x.com/wade1on/status/2135443956192145577">@wade1on</a> · 0:09</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135649761223213056/vid/avc1/2880x2160/fKTRog7GDZ1TzyAg.mp4"><img width="100%" src="previews/kalviaAI-170837.jpg" alt=""><br>
+<b>Construímos este esboço de pintura em loop único usando liquidificador x Kalvia MCP + Astra 6.3.</b></a><br>
+<sub><a href="https://x.com/kalviaAI/status/2135649839732170837">@kalviaAI</a> · 0:12</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mocchimocchi991-196116.mp4"><img width="100%" src="previews/mocchimocchi991-196116.jpg" alt=""><br>
 <b>Passeio costeiro no Blender</b></a><br>
 <sub><a href="https://x.com/mocchimocchi991/status/2131704432698196116">@mocchimocchi991</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kjjkjjzyayufqza-344016.mp4"><img width="100%" src="previews/kjjkjjzyayufqza-344016.jpg" alt=""><br>
 <b>Sinos de vento e lavanderia em uma paisagem do Blender</b></a><br>
 <sub><a href="https://x.com/kjjkjjzyayufqza/status/2133213409764344016">@kjjkjjzyayufqza</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/babyghostuk-537654.mp4"><img width="100%" src="previews/babyghostuk-537654.jpg" alt=""><br>
 <b>Um mecanismo de relógio turbilhão voador</b></a><br>
@@ -7803,13 +9583,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O último trem em uma estação coberta de neve</b></a><br>
 <sub><a href="https://x.com/kaireceipts/status/2133363072903622843">@kaireceipts</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/heyorfeo-754711.mp4"><img width="100%" src="previews/heyorfeo-754711.jpg" alt=""><br>
 <b>Vingadores: Dia do Juízo Final no navegador 3D</b></a><br>
 <sub><a href="https://x.com/heyorfeo/status/2133476617200754711">@heyorfeo</a> · 0:06</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alby13-610308.mp4"><img width="100%" src="previews/alby13-610308.jpg" alt=""><br>
 <b>Um ninja de quimono em 3D</b></a><br>
@@ -7820,13 +9600,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma demonstração do OpenUTAU com Yufu Sekka</b></a><br>
 <sub><a href="https://x.com/hwatattama/status/2133511780295180728">@hwatattama</a> · 0:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/az9713-383983.mp4"><img width="100%" src="previews/az9713-383983.jpg" alt=""><br>
 <b>Uma caminhada virtual de 5,2 km por Hong Kong</b></a><br>
 <sub><a href="https://x.com/az9713/status/2133538891999383983">@az9713</a> · 1:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/leohuanfang-961225.mp4"><img width="100%" src="previews/leohuanfang-961225.jpg" alt=""><br>
 <b>Saturn V da montagem à separação do palco</b></a><br>
@@ -7837,13 +9617,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Grow Race 3D no Remix</b></a><br>
 <sub><a href="https://x.com/Ibrahim68824060/status/2133555906260406342">@Ibrahim68824060</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noirconseil-857264.mp4"><img width="100%" src="previews/noirconseil-857264.jpg" alt=""><br>
 <b>Três modelos animam um motor de seis cilindros em linha</b></a><br>
 <sub><a href="https://x.com/NoirConseil/status/2133556459547857264">@NoirConseil</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andrewsun74-603974.mp4"><img width="100%" src="previews/andrewsun74-603974.jpg" alt=""><br>
 <b>Aeroporto de Xangai Pudong em 3D</b></a><br>
@@ -7854,13 +9634,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Fotos importantes da casa e riscos de segurança</b></a><br>
 <sub><a href="https://x.com/orendev_/status/2133920149245751387">@orendev_</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133938101366218752/vid/avc1/2560x1440/DH6Z2TFeKue_vqbS.mp4"><img width="100%" src="previews/ame_arare39-179571.jpg" alt=""><br>
 <b>Cena de transformação de garota mágica Mecha HappyWan versão GPT6.3 Feito com HappyWan de Capcut com a ajuda de Astra. Ele se move misteriosamente haha ​​#capcutcpp @capcutapp_jp</b></a><br>
 <sub><a href="https://x.com/ame_arare39/status/2133938193431179571">@ame_arare39</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133947358006145024/vid/avc1/1280x720/5iilymJawEnCJhgy.mp4"><img width="100%" src="previews/plaincleverai-751968.jpg" alt=""><br>
 <b>Dei ao Astra 6.3 dois dias e duas noites em modo persistente para construir a Cidade do Cabo em Three.js, apenas por diversão. Assistir...</b></a><br>
@@ -7871,13 +9651,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>@OpenAI ChatGPT Astra 6.3 + @Blender | Koi in Motion #chatgpt #astra #blender Prompt completo e guia para recr...</b></a><br>
 <sub><a href="https://x.com/builtbyakhil/status/2133948962277409032">@builtbyakhil</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133978624621498369/vid/avc1/1280x720/gXAun3JdbUe8bccj.mp4"><img width="100%" src="previews/hamani_mouhamed-364582.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender = Castelo Infinito do Demon Slayer direto no seu navegador! 🏯⚔️ Eu construí essa interação...</b></a><br>
 <sub><a href="https://x.com/hamani_mouhamed/status/2133978655076364582">@hamani_mouhamed</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133982281547296768/vid/avc1/1080x720/06vIQkQJTv2bdxO4.mp4"><img width="100%" src="previews/occi-176474.jpg" alt=""><br>
 <b>Cenas em loop e parametrizadas feitas com Astra 6.3 e Noisemaker Engine.</b></a><br>
@@ -7888,13 +9668,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Primeira vez dando vida a um personagem 3D. Construído com Astra 6.3, Codex e Blender O que vocês acham?</b></a><br>
 <sub><a href="https://x.com/designwithmike_/status/2133986144601964784">@designwithmike_</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133989291801931776/vid/avc1/1080x1350/2dLQ939JyPZR_9oe.mp4"><img width="100%" src="previews/spinzu-284039.jpg" alt=""><br>
 <b>HOLY SH*T, OPUS 5.5 E GPT-6.3 ASTRA RECEBERAM O MESMO PROMPT NO MESMO MINUTO. ASTRA TERMINOU EM 17 MIN. OPU...</b></a><br>
 <sub><a href="https://x.com/Spinzu/status/2133989327017284039">@Spinzu</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134078603793207296/vid/avc1/960x608/8coCQmp98dCrPAZ0.mp4?tag=14"><img width="100%" src="previews/travestyalpha-223817.jpg" alt=""><br>
 <b>Eu não esperava que o Astra 6.3 animasse tão bem. O carro é do Astra 6 e definitivamente não é perfeito. O...</b></a><br>
@@ -7905,13 +9685,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Oito campos de batalha. Uma regra. Continue andando. 🎮 Estou construindo o Iron Patrol 3D com Astra 6.3, Three.js e WebG...</b></a><br>
 <sub><a href="https://x.com/realRichHunting/status/2134081720827752891">@realRichHunting</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134088616167010304/vid/avc1/1280x720/kWhct3Edw2TbFeu3.mp4"><img width="100%" src="previews/realrichhunting-401772.jpg" alt=""><br>
 <b>O que você pode construir com o Astra 6.3? 🎮 Observe a câmera recuar enquanto o tanque ganha velocidade em Iron Patrol ...</b></a><br>
 <sub><a href="https://x.com/realRichHunting/status/2134088923299401772">@realRichHunting</a> · 0:39</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134096630714626048/vid/avc1/720x1280/JYSOERJKlI4Qr0k0.mp4?tag=14"><img width="100%" src="previews/layoutnest-911544.jpg" alt=""><br>
 <b>Fizemos um vídeo do produto para assistir Emporio Armani e não usamos uma única imagem de IA ou modelo de vídeo. Cada quadro...</b></a><br>
@@ -7922,13 +9702,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>isso é loucura, o astra 6.3 acabou de escrever esta demonstração 3D interativa... inteiramente em binário, literalmente, apenas escrevendo 1s...</b></a><br>
 <sub><a href="https://x.com/ZachSents/status/2134107431001325790">@ZachSents</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134178302621597696/pu/vid/avc1/720x1280/ElvD2HmtzqUSvLGJ.mp4?tag=12"><img width="100%" src="previews/compilmstudio-759731.jpg" alt=""><br>
 <b>Oito segundos depois, Pip descobre que não pode voar. O gatinho já reservou lugar. Queda Livre, um minuto...</b></a><br>
 <sub><a href="https://x.com/compilmstudio/status/2134179158305759731">@compilmstudio</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134207475977277440/vid/avc1/2552x1348/w6RJSs6hfxh8OlVp.mp4"><img width="100%" src="previews/heyeyestudios-925174.jpg" alt=""><br>
 <b>Alguém disse que não gostou da nossa animação de cavalos... Então construímos um laboratório de animação personalizado com Astra 6.3 para todos...</b></a><br>
@@ -7939,13 +9719,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O Astra 6.3 + Blender agora pode atingir esse nível de detalhe para expressões faciais de personagens e texturas de pele...</b></a><br>
 <sub><a href="https://x.com/modelscout88/status/2134249153542971672">@modelscout88</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134260171505610752/vid/avc1/1280x720/jF1Km6SovHHe7tYQ.mp4?tag=14"><img width="100%" src="previews/mhdibrahimcn-830646.jpg" alt=""><br>
 <b>uma sala de raiva em uma aba do navegador: marreta, motosserra, tinta spray, paredes que caem. começou como uma mistura...</b></a><br>
 <sub><a href="https://x.com/mhdibrahimcn/status/2134260228283830646">@mhdibrahimcn</a> · 0:38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134264892215742465/vid/avc1/1920x1080/Zk0SDLfulZuVzMlZ.mp4"><img width="100%" src="previews/mizugame_22-518986.jpg" alt=""><br>
 <b>Até 18 pneus para um avião jumbo foram construídos usando Python. GPT-6.3 Kowloon Walled City feito pela Astra usando Blender (13/12). Cidade → avião jumbo → beco. Existem três pinturas geradas por imagens na fileira de janelas da parede externa e na tabuleta...</b></a><br>
@@ -7956,13 +9736,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra, um prompt. Um navio porta-contêineres sobe 26 metros sobre o Panamá em três etapas, com cerca de duas...</b></a><br>
 <sub><a href="https://x.com/leohuanfang/status/2134273586420416854">@leohuanfang</a> · 1:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134646663797260289/vid/avc1/2160x3240/Sp29WVwxDBQryKWO.mp4"><img width="100%" src="previews/korodesign-864809.jpg" alt=""><br>
 <b>[Tentei modelagem 3DCG de uma dose de café com um smartphone usando GPT-6.3 Astra + meu próprio mecanismo de desenho] ​​Não consigo mais distinguir de uma ação ao vivo haha ​​O início é 3DCG, e o fio começa a partir de 4 segundos...</b></a><br>
 <sub><a href="https://x.com/korodesign/status/2134647262663864809">@korodesign</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134642895944605696/vid/avc1/1920x1080/rV9ahpwYcWx8ItiT.mp4"><img width="100%" src="previews/alex_vainshtein-432040.jpg" alt=""><br>
 <b>Eu queria testar até que ponto as capacidades visuais do GPT 6.3 Astra realmente vão no Unreal Engine...</b></a><br>
@@ -7973,13 +9753,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Hollywood pode ter um problema. GPT-6.3 Astra acaba de recriar cenas de Top Gun: Maveri...</b></a><br>
 <sub><a href="https://x.com/RomanFedyshyn_/status/2134636487022874631">@RomanFedyshyn_</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/tweet_video/HZ-nf9Ja4AAdYVl.mp4"><img width="100%" src="previews/genex4every-277127.jpg" alt=""><br>
 <b>Um aviso. Vinte horas. 144 anos de construção, reconstruídos em 3D. Um criador deu GPT-6...</b></a><br>
 <sub><a href="https://x.com/GEneX4everY/status/2134623852177277127">@GEneX4everY</a> · GIF</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134402321492918272/vid/avc1/1920x1080/_p2B4nmlCGaEpofU.mp4"><img width="100%" src="previews/pranavkhl-508473.jpg" alt=""><br>
 <b>Feito isso no codex esta noite pela GPT - 6.3 astra sem liquidificador, mas three.js</b></a><br>
@@ -7990,13 +9770,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Faça isso usando gpt-6.3 Astra com Blender MCP em apenas 15 minutos. AGI é real</b></a><br>
 <sub><a href="https://x.com/bryanonchain/status/2134604740801515994">@bryanonchain</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134603765286420480/vid/avc1/1920x1080/-lUqMqLV6Bm6GMst.mp4"><img width="100%" src="previews/pengywan-078057.jpg" alt=""><br>
 <b>@pradeepXkapoor Fiz isso com GPT 6.3 Astra, estava rodando em modo persistente por apenas un...</b></a><br>
 <sub><a href="https://x.com/PENGYWAN/status/2134603975488078057">@PENGYWAN</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134599826641702915/vid/avc1/720x720/1iXRGOSvMnsUyfVm.mp4?tag=14"><img width="100%" src="previews/alizhdanov-971856.jpg" alt=""><br>
 <b>Fiquei preso no hype do GPT-6.3 Astra e queria ver como ele lida bem com 3D. Terminou...</b></a><br>
@@ -8007,13 +9787,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Acabei de me deparar com um fluxo de trabalho bastante selvagem do Blender: 45 agentes GPT-6.3 Astra trabalhando simultaneamente...</b></a><br>
 <sub><a href="https://x.com/modelscout88/status/2134593242046046368">@modelscout88</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133856334357622784/vid/avc1/2384x2160/IUXqHLBC-mUeiXbJ.mp4"><img width="100%" src="previews/eirk_0-018691.jpg" alt=""><br>
 <b>O Unreal Engine está pronto. Não UE5. Este é o Three.js WebGPU no navegador, construído com GPT...</b></a><br>
 <sub><a href="https://x.com/eirk_0/status/2134591515637018691">@eirk_0</a> · 0:25 · <a href="prompts/eirk_0-018691.md">Prompt original</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134585852093419520/vid/avc1/1718x720/vWG_kDADWqVX2DpN.mp4?tag=14"><img width="100%" src="previews/gzos_offical-756103.jpg" alt=""><br>
 <b>O SEGUNDO MAR Curta-metragem de GZEST. Criado com GPT-6.3 Astra × Blender. @OpenAI @Ble...</b></a><br>
@@ -8024,13 +9804,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Usando Nano Banana 3×Dust×GPT-6.3-Astra, projetei uma cidade imaginária e dirigi na rodovia à noite 🔥🔥🔥 O nome da cidade é “Shiotsugi City”. O vídeo foi desenhado com Blender Cycles...</b></a><br>
 <sub><a href="https://x.com/hAru_mAki_ch/status/2134574716983902324">@hAru_mAki_ch</a> · 0:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134552574754013184/vid/avc1/1280x720/WvBitmHkYdqCj0HD.mp4?tag=14"><img width="100%" src="previews/flux159-636175.jpg" alt=""><br>
 <b>Ilhas no céu. GPT 6.3 Astra por 4 horas construindo apenas com ThreeJS, WebGPU e co...</b></a><br>
 <sub><a href="https://x.com/Flux159/status/2134552804123636175">@Flux159</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134545702264954881/pu/vid/avc1/720x1280/o0hMHCZZ4um35p3C.mp4?tag=12"><img width="100%" src="previews/petix_ai-358429.jpg" alt=""><br>
 <b>Uma cadeira, quatro endereços. Onde eu sento? A Café · B Sala de leitura · C Estúdio de rádio · D...</b></a><br>
@@ -8041,13 +9821,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>3 maneiras de melhorar a qualidade do 3D usando modelos de ação ao vivo, Astra é uma opção paga Sr. Isshu, GPT-6.3 Revelando 3 maneiras de criar 3D real com Astra (plano pago) - Planos e instruções pagos não devem ser divulgados. GP...</b></a><br>
 <sub><a href="https://x.com/nanashiii_AI/status/2134535786338943467">@nanashiii_AI</a> · 1:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134534476067975168/vid/avc1/960x540/pyP-XWu1LFvNDFqQ.mp4"><img width="100%" src="previews/kanta13jp1-723993.jpg" alt=""><br>
 <b>Eu verifiquei isso. O &quot;Vídeo de transformação de helicóptero em carro (8 segundos) feito dirigindo o Astra 6.3 por 3 dias&quot; de @fukakura1 é um reflexo de instruções e correções para o mesmo sistema Astra...</b></a><br>
 <sub><a href="https://x.com/kanta13jp1/status/2134534525904723993">@kanta13jp1</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134527929455616000/vid/avc1/800x450/X_4rfM9yoLWLfaYX.mp4"><img width="100%" src="previews/pengyiweipyw-671036.jpg" alt=""><br>
 <b>Mist Island Lighthouse é um mundo costeiro 3D tranquilo construído com GPT-6.3 Astra. Andar...</b></a><br>
@@ -8058,13 +9838,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Eu construí Baixi City, um mundo aberto de anime em um arquivo HTML. Zero ativos externos. GPT-6.3...</b></a><br>
 <sub><a href="https://x.com/zeroWENTAO/status/2134515264788287932">@zeroWENTAO</a> · 1:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134468306006630400/vid/avc1/1280x720/WY-vA4KpbaparFmk.mp4?tag=14"><img width="100%" src="previews/lohiaapurva-971135.jpg" alt=""><br>
 <b>@NVIDIAAI Pedi ao GPT-6.3 Astra para me levar de volta a 1653, quando o Taj Mahal foi recém-construído...</b></a><br>
 <sub><a href="https://x.com/LohiaApurva/status/2134468413426971135">@LohiaApurva</a> · 0:55</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134452740223037441/vid/avc1/1280x720/PlwKUcSjwoMtK1Bs.mp4?tag=14"><img width="100%" src="previews/alive_einstein-685166.jpg" alt=""><br>
 <b>Para quem ainda não andou pelo ``Santuário de Itsukushima na Maré Baixa''. Este não é um vídeo CG. É um mapa web 3D que permite controlar a maré alta e a maré baixa em tempo real e caminhar do corredor até logo abaixo do portão Otorii ⛩️ GPT...</b></a><br>
@@ -8075,13 +9855,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Este é um novo modelo 3D de uma jovem que esculpi com todas as minhas forças no GPT-6.3 Astra para aproveitar o espaço disponível antes que chegue a reinicialização do Codex.</b></a><br>
 <sub><a href="https://x.com/rokumen_saikoro/status/2134426740009365872">@rokumen_saikoro</a> · 0:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134398037271478272/vid/avc1/1280x720/cE_HitGrHDntTugP.mp4"><img width="100%" src="previews/kanta13jp1-022554.jpg" alt=""><br>
 <b>Confirmei a postagem de @CommunismHaruh1 ``Fiz um filme de motor planetário com GPT-6.3 Astra'' verificando os números e reproduzindo-o em tamanho reduzido em meu próprio ambiente. A alegação é...</b></a><br>
 <sub><a href="https://x.com/kanta13jp1/status/2134398146294022554">@kanta13jp1</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134364896636624896/vid/avc1/720x1280/qMbsZHgO-GVTDM0Z.mp4"><img width="100%" src="previews/scorpxbt-062756.jpg" alt=""><br>
 <b>Mesma malha. Mesma animação. Um é o Blender bruto, o outro é o GPT 6.3 Astra em cima dele T...</b></a><br>
@@ -8092,13 +9872,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Eu ia fazer um portfólio de arquitetura e 2 dias depois estava derrotando zumbis com uma regra T. UMA SEÇÃO foi criada...</b></a><br>
 <sub><a href="https://x.com/mert10der/status/2134324783026168132">@mert10der</a> · 1:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134249845980291072/vid/avc1/1920x1080/dfE8E49d8Uw7JtId.mp4"><img width="100%" src="previews/0xheliosmind-066791.jpg" alt=""><br>
 <b>fábula 5.2 coloque a porra das luzes de freio em um agachamento. gpt-6.3 astra encontrou os glúteos restantes: gpt-...</b></a><br>
 <sub><a href="https://x.com/0xHeliosMind/status/2134317842359066791">@0xHeliosMind</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134300147899129856/vid/avc1/720x1280/g9vauOQ6_DB2gMjW.mp4"><img width="100%" src="previews/haijakd-959827.jpg" alt=""><br>
 <b>Recriação 3D de Nabucodonosor de Matrix (1999) nos anos 30: resolução de câmera, boa referência...</b></a><br>
@@ -8109,13 +9889,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Feito isso no @openart_ai Desktop com GPT-6.3 Astra - usando Blender &amp; Seedance 2.6 4...</b></a><br>
 <sub><a href="https://x.com/Hvmudvlab/status/2134297632357146901">@Hvmudvlab</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134291171241590784/vid/avc1/480x854/oE934ED4e8jHfP4T.mp4"><img width="100%" src="previews/aliasghartx-466917.jpg" alt=""><br>
 <b>Fotos de um apartamento em Dubai e a IA reconstruiu a cidade em 3D. Neste vídeo um homem dá...</b></a><br>
 <sub><a href="https://x.com/aliasghartx/status/2134295188843466917">@aliasghartx</a> · 1:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134263767668289536/vid/avc1/1280x720/MczeEChzA4m6MumD.mp4?tag=14"><img width="100%" src="previews/lance801216-481222.jpg" alt=""><br>
 <b>Eu me diverti muito brincando com o GPT-6.3 Astra. Ao longo de dois dias - utilizando...</b></a><br>
@@ -8126,13 +9906,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>A luz entre nós Levante uma brasa no salão. Transforme um fragmento no deserto. Sintonize um...</b></a><br>
 <sub><a href="https://x.com/SoEExplorers/status/2134997401832407328">@SoEExplorers</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134930315294679041/vid/avc1/1280x720/IdBuBsIbzO_2Mb5Y.mp4"><img width="100%" src="previews/mengren3-080328.jpg" alt=""><br>
 <b>O CEO da Cybernetyx compartilhou este filme de Natal de 48 segundos com toda a empresa e seus...</b></a><br>
 <sub><a href="https://x.com/mengren3/status/2134931344430080328">@mengren3</a> · 0:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134848470527713280/vid/avc1/1920x1080/Sz-JM9_iOfr7nSSH.mp4"><img width="100%" src="previews/armandielaion-840980.jpg" alt=""><br>
 <b>Hologram Character Studio — um aplicativo Apple Vision Pro que desenvolvi com GPT-6.3 Astra ✨ Passo...</b></a><br>
@@ -8143,13 +9923,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Se realmente o GPT-6.3 Astra fez isso. Acredito que o mundo ainda não viu o que está por vir 🧐</b></a><br>
 <sub><a href="https://x.com/Ibicolass/status/2134801847231869254">@Ibicolass</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134768651588792320/vid/avc1/960x540/843A8-sKg5Hb_KhF.mp4"><img width="100%" src="previews/grounded_di-984007.jpg" alt=""><br>
 <b>O Everflow — por Grounded DI Arcade. 🎮🔵 Nossa entrada oficial no GPT-6.3 Astra Worlds...</b></a><br>
 <sub><a href="https://x.com/Grounded_DI/status/2134768748422984007">@Grounded_DI</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134739378392150016/vid/avc1/960x540/mtoqR_fBoJjRpQZC.mp4"><img width="100%" src="previews/aivex888-249841.jpg" alt=""><br>
 <b>Primeiro uma Terra 1:1 construída com GPT-6.3 Astra, agora aparentemente todo o universo observável....</b></a><br>
@@ -8160,13 +9940,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Energy Worlds — The Future Grid ⚡ Alpha • Desafio OpenAI / OpenAI Challenge 🇧🇷 Mantenha o...</b></a><br>
 <sub><a href="https://x.com/msm_marques/status/2134698395235135942">@msm_marques</a> · 0:34</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134675921248669696/vid/avc1/1920x1080/K6c_97gKpcNpoI4U.mp4"><img width="100%" src="previews/hiroshikiyokawa-522756.jpg" alt=""><br>
 <b>O PV da corrida Itasha está em produção 🏁 @maemae_30 &quot;TOYOTA Yaris HATSUNE Racing&quot; vs @t_bros2 &quot;DAIHATSU ESSE...</b></a><br>
 <sub><a href="https://x.com/hiroshikiyokawa/status/2134680027132522756">@hiroshikiyokawa</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134656271475458048/pu/vid/avc1/1280x720/VZXpSdqIqJjF_-s4.mp4?tag=12"><img width="100%" src="previews/phavorable-339873.jpg" alt=""><br>
 <b>GPT-6.3 Astra fez todo esse filme do Blender e o criador nunca abriu o Blender. Isso ainda...</b></a><br>
@@ -8177,13 +9957,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um pão sai do forno. Um minuto depois, está atrás de um vidro em um museu. O todo...</b></a><br>
 <sub><a href="https://x.com/AIPracticalNote/status/2134642437373252022">@AIPracticalNote</a> · 1:41</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134777158266675200/vid/avc1/720x900/WqTB7VW9MqNvGTBI.mp4?tag=14"><img width="100%" src="previews/takiyoshi_games-062287.jpg" alt=""><br>
 <b>A chuva volta ao céu. Uma gota de orvalho matinal da criança para Mojipo. A canção da floresta muda dependendo da ordem em que você toca as três flores. Por fim, olhe para o céu 🐋 Onde Chuva...</b></a><br>
 <sub><a href="https://x.com/takiyoshi_games/status/2134777407899062287">@takiyoshi_games</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134727049877078016/vid/avc1/720x1280/o64a2KmNsnMq8GP6.mp4"><img width="100%" src="previews/scorpxbt-269547.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender acaba de dar vida a esse rosto 3D. 4 expressões faciais. 4...</b></a><br>
@@ -8194,13 +9974,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Acabei de usar o GPT-6.3 Astra para desmontar um dos relógios mais procurados do mundo...</b></a><br>
 <sub><a href="https://x.com/notsilentsosa/status/2134682349329695105">@notsilentsosa</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134674148974637056/vid/avc1/1920x1080/dtyo-lPweCaH2VVH.mp4"><img width="100%" src="previews/artofcharly-236066.jpg" alt=""><br>
 <b>Testei o Chaos Vantage do @ChaosGroup. Dei instruções a três modelos de IA para criar uma neve...</b></a><br>
 <sub><a href="https://x.com/artofcharly/status/2134674721262236066">@artofcharly</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134663042575052800/vid/avc1/1920x1080/W4m4z2hKbdFZL0BM.mp4"><img width="100%" src="previews/ggff94hy-524133.jpg" alt=""><br>
 <b>GPT-6.3 Astra realmente torna o vídeo de lançamento de produto tão fácil que todos podem fazê-lo como...</b></a><br>
@@ -8211,13 +9991,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra + Blender é incrível, você move um equipamento facial no Blender. um rosto real copia isso...</b></a><br>
 <sub><a href="https://x.com/scorpxbt/status/2134635621742182419">@scorpxbt</a> · 0:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134945390466056192/vid/avc1/1920x1080/H2FeEsAO7Rwv4nXm.mp4"><img width="100%" src="previews/alainkbuilds-507910.jpg" alt=""><br>
 <b>Caminhei pela minha cidade natal na Suíça com um iPhone. Agora você pode percorrê-lo em seu navegador. Mais de 500...</b></a><br>
 <sub><a href="https://x.com/alainkbuilds/status/2134947373952507910">@alainkbuilds</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134801919914770432/vid/avc1/1920x1080/nUBPP5-hnM_hYFHl.mp4"><img width="100%" src="previews/gogo_gpt-946513.jpg" alt=""><br>
 <b>GPT-6.3 Astra acaba de trazer o Polo Grounds de volta à vida 62 anos depois de ter sido demolido....</b></a><br>
@@ -8228,13 +10008,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Recriei em 3D o jogo do dinossauro do Chrome, aquele de quando você fica sem WiFi, com GPT...</b></a><br>
 <sub><a href="https://x.com/alexcodeui/status/2134734899559145830">@alexcodeui</a> · 0:35</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135150439804928000/vid/avc1/1920x1080/zRQ06ai2anpyQGzQ.mp4"><img width="100%" src="previews/0xSkirk-721832.jpg" alt=""><br>
 <b>Não dei datas nem horários.</b></a><br>
 <sub><a href="https://x.com/0xSkirk/status/2135150480447721832">@0xSkirk</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135255679887929344/vid/avc1/1920x1080/AEOEf0mcyKVLxcMA.mp4"><img width="100%" src="previews/takanashi_lab-909482.jpg" alt=""><br>
 <b>Quatro modelos renderizam a mesma cena 3D com esforço médio</b></a><br>
@@ -8245,13 +10025,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Eu poderia dizer que o GPT-Ada construiu isso, mas não, era o Astra 6.3. Parece tão bom. Mais de 30%...</b></a><br>
 <sub><a href="https://x.com/Christiano92/status/2135116929799237749">@Christiano92</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135157367033430016/vid/avc1/1080x1350/Ned_hdTpFvd9giVT.mp4"><img width="100%" src="previews/alex_grankin-575017.jpg" alt=""><br>
 <b>O mesmo prompt, 4 modelos de IA: um carro esporte vermelho dirigindo por uma cidade neon na chuva, feito...</b></a><br>
 <sub><a href="https://x.com/alex_grankin/status/2135157413921575017">@alex_grankin</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135168032741654530/vid/avc1/1920x1080/fYz0VfDpAoRdxAG6.mp4"><img width="100%" src="previews/MiguelNeves-208065.jpg" alt=""><br>
 <b>@OpenAI criei um remake do clássico final entre @ayrtonsenna e @nigelmansell...</b></a><br>
@@ -8262,13 +10042,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra: Finalmente pedi ao ChatGPT para resolver a briga mais antiga de todos os casamentos.</b></a><br>
 <sub><a href="https://x.com/Kalyna0x/status/2135025072599367976">@Kalyna0x</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135069908224397312/vid/avc1/1280x720/B_bYiQJDyo0whpJN.mp4?tag=14"><img width="100%" src="previews/TaragonCG-305896.jpg" alt=""><br>
 <b>Eu costumava ser pago para modelar ativos 3D como este.</b></a><br>
 <sub><a href="https://x.com/TaragonCG/status/2135072815875305896">@TaragonCG</a> · 2:35</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135312408419893248/vid/avc1/1280x720/mlUeiQMhOXuaDHwU.mp4"><img width="100%" src="previews/PeterJ520-763381.jpg" alt=""><br>
 <b>Pedi ao GPT-6.3 Astra para fazer uma animação de 20 segundos, e agora estou aguardando o episódio 2 de...</b></a><br>
@@ -8279,18 +10059,110 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Você consegue ver o vento em uma imagem estática?</b></a><br>
 <sub><a href="https://x.com/DataArtEmber/status/2135172105759228218">@DataArtEmber</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135359781368217600/pu/vid/avc1/1280x720/jwk05II7srOrbyq4.mp4?tag=12"><img width="100%" src="previews/ExoticBeing888-791326.jpg" alt=""><br>
+<b>Uma IA fez uma cirurgia cerebral em uma IA menor, e o paciente melhorou em matemática.</b></a><br>
+<sub><a href="https://x.com/ExoticBeing888/status/2135359792369791326">@ExoticBeing888</a> · 0:06</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135361503356231680/vid/avc1/1080x1350/oEOA1d3qrl98_nyl.mp4"><img width="100%" src="previews/lateowl_-482111.jpg" alt=""><br>
+<b>Primeiro prompt do Astra 6.3 versus prompt final em 24 marshmallows torrados.</b></a><br>
+<sub><a href="https://x.com/lateowl_/status/2135361540362482111">@lateowl_</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135387721388408832/vid/avc1/1280x720/aUcWCmCs06wKr4y9.mp4?tag=14"><img width="100%" src="previews/Veltrxai-566732.jpg" alt=""><br>
+<b>PERGUNTEI AO GPT-6.3 ASTRA POR QUE OS HOMENS SEMPRE PERDEM O BANHEIRO.</b></a><br>
+<sub><a href="https://x.com/Veltrxai/status/2135387952062566732">@Veltrxai</a> · 0:32</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135397964206247938/vid/avc1/1920x1080/wtE9JeHIc6gmu-3R.mp4"><img width="100%" src="previews/aakashverma-727878.jpg" alt=""><br>
+<b>Uau! Opus 5.6 construiu esta máquina inteira a partir de UM prompt 🤯</b></a><br>
+<sub><a href="https://x.com/aakashverma/status/2135398806061727878">@aakashverma</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135409064842838016/vid/avc1/2560x1440/cOqmwffHmgL41GsP.mp4"><img width="100%" src="previews/JesunsWu-451334.jpg" alt=""><br>
+<b>INFALL — Um mergulho de 80 segundos em um buraco negro com um milhão de massa solar.</b></a><br>
+<sub><a href="https://x.com/JesunsWu/status/2135409929343451334">@JesunsWu</a> · 1:27</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135408067173142528/vid/avc1/1500x1060/RJ6wAknr3uyPjsEa.mp4"><img width="100%" src="previews/hadi_hlk-724297.jpg" alt=""><br>
+<b>13/05) &quot;O mundo pesa 18 gramas.&quot;</b></a><br>
+<sub><a href="https://x.com/hadi_hlk/status/2135410764567724297">@hadi_hlk</a> · 0:26 · <a href="prompts/hadi_hlk-724297.md">Prompt original</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135408227764609024/vid/avc1/1500x1060/rjIcIJ6Wp6kCzGTS.mp4"><img width="100%" src="previews/hadi_hlk-771396.jpg" alt=""><br>
+<b>13/07) &quot;No andar de cima, uma biblioteca. No andar de baixo, um rio.&quot;</b></a><br>
+<sub><a href="https://x.com/hadi_hlk/status/2135410774583771396">@hadi_hlk</a> · 0:26 · <a href="prompts/hadi_hlk-771396.md">Prompt original</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135418830050713600/vid/avc1/1080x1350/fee56JHxU6IEveeV.mp4"><img width="100%" src="previews/arhanahmadkhan_-969301.jpg" alt=""><br>
+<b>Opus 5.6 (max) vs Astra 6.3 (ultra) no banco de rally</b></a><br>
+<sub><a href="https://x.com/arhanahmadkhan_/status/2135419030332969301">@arhanahmadkhan_</a> · 0:31</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135437563058122752/vid/avc1/1920x1080/aztnQ1DZO8iPIUSU.mp4"><img width="100%" src="previews/kdmerenda-956949.jpg" alt=""><br>
+<b>Nossos parceiros da @Synopsys trouxeram dois problemas de transporte de nêutrons para a EMA. Um deles era sobre fu…</b></a><br>
+<sub><a href="https://x.com/kdmerenda/status/2135438025475956949">@kdmerenda</a> · 1:00</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135443368045912064/vid/avc1/1280x720/0ZlbZRoF6Lp4-kef.mp4?tag=14"><img width="100%" src="previews/Corgitonnerre85-146310.jpg" alt=""><br>
+<b>O Astra 6.3 realmente acelerou meu último experimento UEFN! Eu criei um personagem baseado em probabilidade…</b></a><br>
+<sub><a href="https://x.com/Corgitonnerre85/status/2135444267309146310">@Corgitonnerre85</a> · 0:26</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135481851430965248/vid/avc1/1280x720/H-PPUMo8fGkZ3Nn9.mp4"><img width="100%" src="previews/iamnothereig-700500.jpg" alt=""><br>
+<b>“brinquedos de plástico” 😭</b></a><br>
+<sub><a href="https://x.com/iamnothereig/status/2135483814201700500">@iamnothereig</a> · 0:08</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135467238916599808/vid/avc1/1080x1290/osz214cbNUgF2gcj.mp4"><img width="100%" src="previews/srikanthvaluri-861708.jpg" alt=""><br>
+<b>Claude Opus 5.6 e GPT-6.3 Astra exatamente o mesmo prompt: construa uma diora 3D da Mansão Assombrada…</b></a><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2135495599784861708">@srikanthvaluri</a> · 1:04 · <a href="prompts/srikanthvaluri-861708.md">Paráfrase</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135497898158600192/vid/avc1/1920x1080/e3qy-UEI3B-crR9b.mp4"><img width="100%" src="previews/fredq4s-388299.jpg" alt=""><br>
+<b>@johnciannello Não é exatamente um tiro, mas não muito longe. 6.3 Astra + Liquidificador.</b></a><br>
+<sub><a href="https://x.com/fredq4s/status/2135497975497388299">@fredq4s</a> · 0:39</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135528428921401344/vid/avc1/1920x1080/hapqJLgCYRPpDzyv.mp4"><img width="100%" src="previews/valuetheater-928209.jpg" alt=""><br>
+<b>Corrida noturna chuvosa: Astra vs Opus 5.6</b></a><br>
+<sub><a href="https://x.com/valuetheater/status/2135528464551928209">@valuetheater</a> · 1:45</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135615377686380544/vid/avc1/2618x1964/5ttJPCh1W9BYRKNi.mp4"><img width="100%" src="previews/jinyang765764-811011.jpg" alt=""><br>
+<b>Fiz um laboratório instantâneo 3D transparente com GPT-6.3-Astra.</b></a><br>
+<sub><a href="https://x.com/jinyang765764/status/2135616696576811011">@jinyang765764</a> · 1:13</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135693674134839296/vid/avc1/720x406/eSvawVIlMop02luf.mp4?tag=14"><img width="100%" src="previews/Aish2004Gupta-139853.jpg" alt=""><br>
+<b>Criado no Blender, Astra 6.3 e Seedance 2.5, com animação em argila mostrando a câmera…</b></a><br>
+<sub><a href="https://x.com/Aish2004Gupta/status/2135693988892139853">@Aish2004Gupta</a> · 0:20</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yusuke_neologic-635682.mp4"><img width="100%" src="previews/yusuke_neologic-635682.jpg" alt=""><br>
 <b>Fotorrealismo só com código</b></a><br>
 <sub><a href="https://x.com/yusuke_neologic/status/2131695700920635682">@yusuke_neologic</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noiceninja-801373.mp4"><img width="100%" src="previews/noiceninja-801373.jpg" alt=""><br>
 <b>Mão real recriada em Three.js</b></a><br>
 <sub><a href="https://x.com/noiceninja/status/2131730638474801373">@noiceninja</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ddgx28-544121.mp4"><img width="100%" src="previews/ddgx28-544121.jpg" alt=""><br>
 <b>Carro 3D em 14 minutos</b></a><br>
@@ -8301,13 +10173,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Anatomia do pinguim-imperador em Babylon.js</b></a><br>
 <sub><a href="https://x.com/cx20/status/2133222249138389359">@cx20</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gregorynavis-221980.mp4"><img width="100%" src="previews/gregorynavis-221980.jpg" alt=""><br>
 <b>Caminhando pelo cassino perdido de Nice</b></a><br>
 <sub><a href="https://x.com/gregorynavis/status/2133323002381221980">@gregorynavis</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mcog94-417876.mp4"><img width="100%" src="previews/mcog94-417876.jpg" alt=""><br>
 <b>Um elevador espacial construído com 1,4 bilhão de tokens</b></a><br>
@@ -8318,13 +10190,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um tour completo pela casa a partir de uma planta baixa</b></a><br>
 <sub><a href="https://x.com/vkuoo/status/2133363947021685163">@vkuoo</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/method_shift-333656.mp4"><img width="100%" src="previews/method_shift-333656.jpg" alt=""><br>
 <b>Santa Express: um mundo de Natal em miniatura</b></a><br>
 <sub><a href="https://x.com/Method_Shift/status/2133377264054333656">@Method_Shift</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/scottmatheina-973809.mp4"><img width="100%" src="previews/scottmatheina-973809.jpg" alt=""><br>
 <b>Uma experiência publicitária com Astra</b></a><br>
@@ -8335,13 +10207,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Modelando uma mão robótica no Blender</b></a><br>
 <sub><a href="https://x.com/du17/status/2133391860383309867">@du17</a> · 0:38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/l34342lin-085336.mp4"><img width="100%" src="previews/l34342lin-085336.jpg" alt=""><br>
 <b>O Taj Mahal em 1653</b></a><br>
 <sub><a href="https://x.com/L34342Lin/status/2133396378974085336">@L34342Lin</a> · 0:55</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arch_typicalx-593124.mp4"><img width="100%" src="previews/arch_typicalx-593124.jpg" alt=""><br>
 <b>Batalha de streamers: CaseOh vs Arch</b></a><br>
@@ -8352,13 +10224,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma performance de piano realista em 3D</b></a><br>
 <sub><a href="https://x.com/KoikiSound/status/2133427750522556680">@KoikiSound</a> · 3:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/madhukoseke-762741.mp4"><img width="100%" src="previews/madhukoseke-762741.jpg" alt=""><br>
 <b>Hyde Street de São Francisco em 3D</b></a><br>
 <sub><a href="https://x.com/madhukoseke/status/2133435111110762741">@madhukoseke</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goemon_tokyo-448003.mp4"><img width="100%" src="previews/goemon_tokyo-448003.jpg" alt=""><br>
 <b>1.100 fósseis de dinossauros em WebGL 2</b></a><br>
@@ -8369,13 +10241,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Renderização MetaHuman no Unreal Engine 5.9</b></a><br>
 <sub><a href="https://x.com/bole_globe/status/2133456234892366131">@bole_globe</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kinobim_lab-901329.mp4"><img width="100%" src="previews/kinobim_lab-901329.jpg" alt=""><br>
 <b>Filme arquitetônico com trilha sonora original</b></a><br>
 <sub><a href="https://x.com/kinobim_lab/status/2133472426482901329">@kinobim_lab</a> · 1:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gamsgo_global-369190.mp4"><img width="100%" src="previews/gamsgo_global-369190.jpg" alt=""><br>
 <b>Água e reflexos em uma renderização 3D</b></a><br>
@@ -8386,13 +10258,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Dança do leão Phantom Blade Zero no Blender</b></a><br>
 <sub><a href="https://x.com/Huanghuayu888/status/2133488365651505472">@Huanghuayu888</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hokiirjanaxyz-764197.mp4"><img width="100%" src="previews/hokiirjanaxyz-764197.jpg" alt=""><br>
 <b>Um urso com um guarda-chuva de folhas na chuva</b></a><br>
 <sub><a href="https://x.com/hokiirjanaxyz/status/2133489380811764197">@hokiirjanaxyz</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/stevehelweh-843789.mp4"><img width="100%" src="previews/stevehelweh-843789.jpg" alt=""><br>
 <b>Quatro designs de tubarões colecionáveis no Blender</b></a><br>
@@ -8403,13 +10275,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um ponto de referência sob cinco condições de iluminação</b></a><br>
 <sub><a href="https://x.com/GrapzOx/status/2133509375260021055">@GrapzOx</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/follow8801-966213.mp4"><img width="100%" src="previews/follow8801-966213.jpg" alt=""><br>
 <b>Lançamento de foguete a partir de um único prompt</b></a><br>
 <sub><a href="https://x.com/follow8801/status/2133511353637966213">@follow8801</a> · 0:26 · <a href="prompts/follow8801-966213.md">Prompt original</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rentetsu_sdy-464455.mp4"><img width="100%" src="previews/rentetsu_sdy-464455.jpg" alt=""><br>
 <b>Um personagem modelado em C++</b></a><br>
@@ -8420,13 +10292,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Quatro explicadores médicos no Blender</b></a><br>
 <sub><a href="https://x.com/yescooocooper/status/2133520461548093502">@yescooocooper</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mayafishing-590788.mp4"><img width="100%" src="previews/mayafishing-590788.jpg" alt=""><br>
 <b>Um gêmeo digital de um gato no Unity</b></a><br>
 <sub><a href="https://x.com/mayafishing/status/2133533329819590788">@mayafishing</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/snnn_011-860153.mp4"><img width="100%" src="previews/snnn_011-860153.jpg" alt=""><br>
 <b>Animação sábia recriada com GSAP e Remotion</b></a><br>
@@ -8437,13 +10309,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma sequência de fuga de ficção científica ramificada</b></a><br>
 <sub><a href="https://x.com/aidoga_lab/status/2133537534693265782">@aidoga_lab</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ash700461187134-692088.mp4"><img width="100%" src="previews/ash700461187134-692088.jpg" alt=""><br>
 <b>Travessia de Shibuya e metrô em Three.js</b></a><br>
 <sub><a href="https://x.com/Ash700461187134/status/2133539521224692088">@Ash700461187134</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tealyak-018873.mp4"><img width="100%" src="previews/tealyak-018873.jpg" alt=""><br>
 <b>Construindo a Torre Eiffel em 24 segundos</b></a><br>
@@ -8454,13 +10326,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um comercial de mouse no Cinema 4D e Redshift</b></a><br>
 <sub><a href="https://x.com/danborad12138/status/2133551117938364922">@danborad12138</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/smtx-523704.mp4"><img width="100%" src="previews/smtx-523704.jpg" alt=""><br>
 <b>Um short do Blender com shaders de chuva e pontuação NumPy</b></a><br>
 <sub><a href="https://x.com/smtx/status/2133558304521523704">@smtx</a> · 1:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kunitako57-204372.mp4"><img width="100%" src="previews/kunitako57-204372.jpg" alt=""><br>
 <b>Modelando uma cabeça e solucionando problemas de cabelo</b></a><br>
@@ -8471,13 +10343,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Andando dentro de um painel de Dragon Ball</b></a><br>
 <sub><a href="https://x.com/x_tojihiru/status/2133578266443395073">@x_tojihiru</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/moringazunda-300352.mp4"><img width="100%" src="previews/moringazunda-300352.jpg" alt=""><br>
 <b>Um teste de modelagem 3D no plano Plus</b></a><br>
 <sub><a href="https://x.com/MoringaZunda/status/2133695267497300352">@MoringaZunda</a> · 0:06</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ruutaq-939858.mp4"><img width="100%" src="previews/ruutaq-939858.jpg" alt=""><br>
 <b>Modelagem de personagens em 30 iterações</b></a><br>
@@ -8488,13 +10360,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Uma cidade congelando atrás do jogador</b></a><br>
 <sub><a href="https://x.com/ryma_jp/status/2133750320874623179">@ryma_jp</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/beathesia-619660.mp4"><img width="100%" src="previews/beathesia-619660.jpg" alt=""><br>
 <b>Recriando uma sequência de luta de nível secreto</b></a><br>
 <sub><a href="https://x.com/beathesia/status/2133878162274619660">@beathesia</a> · 2:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andrewsun74-949885.mp4"><img width="100%" src="previews/andrewsun74-949885.jpg" alt=""><br>
 <b>Preparando uma aeronave COMAC C919</b></a><br>
@@ -8505,13 +10377,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um gladiador entra no Coliseu</b></a><br>
 <sub><a href="https://x.com/lucent0x/status/2133904620502089899">@lucent0x</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/orbixgo-349953.mp4"><img width="100%" src="previews/orbixgo-349953.jpg" alt=""><br>
 <b>Um vídeo de lançamento do Blender</b></a><br>
 <sub><a href="https://x.com/OrbixGo/status/2133906585114349953">@OrbixGo</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jonysitcba-577868.mp4"><img width="100%" src="previews/jonysitcba-577868.jpg" alt=""><br>
 <b>Astra e Claude: comparação visual</b></a><br>
@@ -8522,13 +10394,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Sete câmeras em um modelo 3D de Bakhmut</b></a><br>
 <sub><a href="https://x.com/Cedric90533480/status/2133908881722228817">@Cedric90533480</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/leohuanfang-847942.mp4"><img width="100%" src="previews/leohuanfang-847942.jpg" alt=""><br>
 <b>Dentro do terraço do café Van Gogh à noite</b></a><br>
 <sub><a href="https://x.com/leohuanfang/status/2133911336555847942">@leohuanfang</a> · 1:01 · <a href="prompts/leohuanfang-847942.md">Paráfrase</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aron_brand-343456.mp4"><img width="100%" src="previews/aron_brand-343456.jpg" alt=""><br>
 <b>Um tour virtual pelos Banhos Sutro</b></a><br>
@@ -8539,13 +10411,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um novo vídeo em tela dividida compara o meme de espaguete Will Smith gerado por IA viral original de 2023 com ...</b></a><br>
 <sub><a href="https://x.com/Futur3ai/status/2133935314377044282">@Futur3ai</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133939448178192384/vid/avc1/1920x1080/6L1SREi4mG54CaG3.mp4"><img width="100%" src="previews/nncho9-727440.jpg" alt=""><br>
 <b>Recriei o modelo facory Terafab no Blender com a ajuda do GPT Astra 6.3.</b></a><br>
 <sub><a href="https://x.com/nncho9/status/2133939661806727440">@nncho9</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133976622071980032/vid/avc1/3840x2160/ciSDMA24dyl1AsSA.mp4"><img width="100%" src="previews/adamhamrozi-813939.jpg" alt=""><br>
 <b>Big Sur em 4K. GPT-6.3 Astra + @UnrealEngine. Grok Bot como orquestrador. Legal.</b></a><br>
@@ -8556,13 +10428,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Estou iniciando uma série de vídeos sobre gemologia, um dos meus assuntos favoritos. 💎 Passei horas trabalhando nisso...</b></a><br>
 <sub><a href="https://x.com/KilroyWasHere_V/status/2133983046915559469">@KilroyWasHere_V</a> · 0:43</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133989387629211648/vid/avc1/382x628/o_GPjmphGMpxJFq0.mp4"><img width="100%" src="previews/paioperator-191815.jpg" alt=""><br>
 <b>O Astra 6.3 é bastante impressionante para modelagem 3D. Da imagem 2D estática ao personagem totalmente manipulado e animado...</b></a><br>
 <sub><a href="https://x.com/paiOperator/status/2133989795827191815">@paiOperator</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133991934049865728/vid/avc1/1280x720/YhxDi-J-IT7UYC38.mp4?tag=14"><img width="100%" src="previews/otheomiranda-076409.jpg" alt=""><br>
 <b>Eu construí meu próprio aplicativo de design de movimento 2D/3D com GPT-6.3 Astra. O Motion Studio me permite animar com código, ajustar e...</b></a><br>
@@ -8573,13 +10445,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Começou como uma brincadeira e fui fundo demais como sempre faço 🥶 5 dias depois com o Astra 6.3 Apresentando o Impact S...</b></a><br>
 <sub><a href="https://x.com/AkramYaslam/status/2133994708414472480">@AkramYaslam</a> · 1:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133992551560392705/vid/avc1/1920x1080/Ph3mg7tntPpowNZ2.mp4"><img width="100%" src="previews/r1vak-663337.jpg" alt=""><br>
 <b>Cortei uma Leica Summilux-M 50mm f/1.4 para mostrar como o desfoque da câmera realmente funciona por dentro.</b></a><br>
 <sub><a href="https://x.com/r1vak/status/2133997725427663337">@r1vak</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134003592281354240/vid/avc1/720x1280/yC0oxGPlVJ0hIOr2.mp4"><img width="100%" src="previews/outrunai-939035.jpg" alt=""><br>
 <b>Shorts sem rosto do YouTube, feitos com GPT-6.3 Astra com Blender 3D Um curta 3D de 49 segundos de nosso próprio t...</b></a><br>
@@ -8590,13 +10462,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Pedi ao GPT-6.3 Astra para recriar o ataque Droplet do Problema dos Três Corpos. Construiu 2.000 navios de guerra em...</b></a><br>
 <sub><a href="https://x.com/MarcusMakes/status/2134013454902251758">@MarcusMakes</a> · 1:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134016643340636160/vid/avc1/1280x720/DKTRI06N5GwBULAZ.mp4"><img width="100%" src="previews/jjbennett2000-075908.jpg" alt=""><br>
 <b>Como são 79 horas de Astra 6.3? Glass Rose: The Last Hero combina saqueador de masmorras com...</b></a><br>
 <sub><a href="https://x.com/jjbennett2000/status/2134016696793075908">@jjbennett2000</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134016424167313408/vid/avc1/1600x1200/n_pC7MST9vvlpDxY.mp4"><img width="100%" src="previews/mull_and_muse-929030.jpg" alt=""><br>
 <b>&quot;Estereograma de visão cruzada&quot; de tiro zero do Astra 6.3 (vídeo 3D). Dessa vez com aquele estilo abstrato de “olho mágico” que...</b></a><br>
@@ -8607,13 +10479,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>(2) Anvisha em X: &quot;Aqui está Carbone, NYC - modelado por GPT 6.3-Astra no Blender. / X</b></a><br>
 <sub><a href="https://x.com/jimbloo57917485/status/2134022826013122940">@jimbloo57917485</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134022899229233152/vid/avc1/3840x1620/JEetMhICW7nN3rPp.mp4"><img width="100%" src="previews/kotaku1981-137634.jpg" alt=""><br>
 <b>Dei um prompt ao Codex Astra 6.3 e um RTX 5080. Ele passou 22 horas renderizando um filme cinematográfico em 4K de Flore...</b></a><br>
 <sub><a href="https://x.com/kotaku1981/status/2134023665369137634">@kotaku1981</a> · 3:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134031973261754369/pu/vid/avc1/720x1280/DwKyM-U-LiUiNNcA.mp4?tag=12"><img width="100%" src="previews/poseidanai-078616.jpg" alt=""><br>
 <b>O GPT-6.3 Astra acabou de ser lançado e essas são as 10 coisas mais malucas que as pessoas já fizeram com ele. Ouviu chaves...</b></a><br>
@@ -8624,13 +10496,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Sempre quis andar de montanha-russa em uma antiga casa de banhos romana, então construí uma com GPT-6.3...</b></a><br>
 <sub><a href="https://x.com/byvellum/status/2134052791073345733">@byvellum</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133949671634767872/vid/avc1/848x480/UsX2cilqsNU5b6gr.mp4"><img width="100%" src="previews/tenkei0715-486905.jpg" alt=""><br>
 <b>Eles me deixaram gerá-lo gratuitamente por 45 segundos, então usei o método do quadro de referência para gerar batalhas multijogador. Desta vez é uma luta de espadas mais moderna. Se eu tornasse o trabalho de câmera mais moderno, pareceria menos com animação cel e mais com 3DCG... Talvez seja melhor torná-lo mais curto, pois há algumas correções. ...</b></a><br>
 <sub><a href="https://x.com/tenkei0715/status/2134061147137486905">@tenkei0715</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134064543349248000/vid/avc1/1920x1080/Lt-0_z1rhrSYcgRp.mp4"><img width="100%" src="previews/nikoskatsikanis-667314.jpg" alt=""><br>
 <b>Experimentação 3D GPT Astra 6.3 de uma floresta 1/10 usando three.js - 3 meses de experimentação - WIP #OpenAI</b></a><br>
@@ -8641,13 +10513,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>←Fable 5.2 Astra 6.3→ Ambos foram criados no alto O modelo é melhor no Fable5.2 O tempo de criação foi muito lento para o Fable5.2 haha</b></a><br>
 <sub><a href="https://x.com/SETOASAHI1/status/2134105621297500303">@SETOASAHI1</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134125999659024384/vid/avc1/1920x1080/4o29bokkTH388QoC.mp4"><img width="100%" src="previews/7ak2pyx8nv87895-905912.jpg" alt=""><br>
 <b>Fiz uma pergunta simples ao GPT-6.3 Astra: “Você consegue visualizar matematicamente um mundo 4D em 3D?” Isto é o que...</b></a><br>
 <sub><a href="https://x.com/7ak2PyX8nV87895/status/2134126606079905912">@7ak2PyX8nV87895</a> · 0:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134136933978669056/pu/vid/avc1/720x1180/m1HyqV5s0Vn8pZE_.mp4?tag=12"><img width="100%" src="previews/rey2000x-015814.jpg" alt=""><br>
 <b>GPT-6.3 Astra mostrará o que está dentro da sua mão. 27 ossos, para começar 🦴 nove passos da pele ao esqueleto...</b></a><br>
@@ -8658,13 +10530,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Construído inteiramente em Blender com GPT-6.3-ASTRA, usando as folhas de design originais como referência. Nenhum vídeo de IA ge...</b></a><br>
 <sub><a href="https://x.com/ttplanet/status/2134143856589607236">@ttplanet</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134150889116176385/vid/avc1/1280x720/e8_qdQc4MalSu4F8.mp4"><img width="100%" src="previews/syberg3-460123.jpg" alt=""><br>
 <b>GPT6.3 Astra acaba de construir um aquário plantado. Um usuário V2EX solicitou um aquário 3D e obteve uma imagem pura em tempo real ...</b></a><br>
 <sub><a href="https://x.com/SyberG3/status/2134155012066460123">@SyberG3</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134202677844451328/vid/avc1/1280x720/6aBgYgCiH9c-6ZhQ.mp4?tag=14"><img width="100%" src="previews/krishnayad56737-783478.jpg" alt=""><br>
 <b>Criei um vídeo promocional 3D para meu site de digitação usando Astra 6.3 (C++ e Three.js) Descrição: criei o...</b></a><br>
@@ -8675,13 +10547,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>✅ Quando reescrevi apenas as instruções usando a mesma IA e a mesma imagem de referência, o resultado de um templo japonês feito com Blender acabou sendo algo diferente.O pôster dizia que o que mudou, não a IA?No Astra 6.3, vou recriar um templo japonês com Blender...</b></a><br>
 <sub><a href="https://x.com/dogahack/status/2134212432876720504">@dogahack</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133909491112382464/vid/avc1/1280x720/ve9q-p9WRVSZT3OI.mp4?tag=14"><img width="100%" src="previews/kfirosb-552256.jpg" alt=""><br>
 <b>Ambos os cavaleiros foram construídos pelo GPT-6.3 Astra. Um deles obteve seu corpo a partir de um modelo 3D de IA (Tripo). O outro Astra ...</b></a><br>
 <sub><a href="https://x.com/kfirosb/status/2134217127632552256">@kfirosb</a> · 0:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134261001671397376/vid/avc1/960x404/tBZYXlSfaTxX5utx.mp4"><img width="100%" src="previews/erikerssonai-169066.jpg" alt=""><br>
 <b>MEIO DO INVERNO Dalarna, Suécia. Dezembro de 1869. Todo Natal deixamos uma tigela de mingau para o tomte. Minha gra...</b></a><br>
@@ -8692,13 +10564,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Um experimento que explora as possibilidades de produção 3DCG usando IA. Desta vez, criei um vídeo de introdução do produto usando um robô de entrega fictício como tema. Modelagem, sombreamento, animação, iluminação, renderização, produção de BGM/efeitos sonoros...</b></a><br>
 <sub><a href="https://x.com/koi_chiro/status/2134266386574659864">@koi_chiro</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134643834877603840/vid/avc1/2160x1080/ZFlKPygJpPasHL8t.mp4"><img width="100%" src="previews/patricklee90-901240.jpg" alt=""><br>
 <b>Um desses Shibas recebeu um aviso muito mais longo do que o outro. Pedi ao GPT-6.3 Astra para construir...</b></a><br>
 <sub><a href="https://x.com/patricklee90/status/2134645889771901240">@patricklee90</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134643902011555840/vid/avc1/1080x1350/86g1HyOCDu-2tw_Z.mp4"><img width="100%" src="previews/kaireceipts-682094.jpg" alt=""><br>
 <b>2h17. você queria leite. a geladeira já estava ocupada. gpt-6.3 astra construiu ele em...</b></a><br>
@@ -8709,13 +10581,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Pedi ao GPT 6.3 Astra para gerar um vídeo mostrando seu pensamento sobre Deus a partir de um filósofo...</b></a><br>
 <sub><a href="https://x.com/ploveras/status/2134629558657945930">@ploveras</a> · 1:58</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134620068139220993/vid/avc1/1280x720/RoPBLYuqiEhy07qF.mp4?tag=14"><img width="100%" src="previews/ai2dai_jikken-940142.jpg" alt=""><br>
 <b>Onde fica esta estação? GPT-6.3 Este é um vídeo 3DCG de 2 minutos e 13 segundos feito com Astra e Blender. Manhã na fictícia Estação Wakaba. Acompanhei o trem enquanto ele partia e, antes que percebesse, estava acima da cidade. ...</b></a><br>
 <sub><a href="https://x.com/ai2dai_jikken/status/2134620379083940142">@ai2dai_jikken</a> · 2:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134607127280844800/vid/avc1/1280x720/k1IBvJqDfR5ntxua.mp4?tag=14"><img width="100%" src="previews/alanjefferson__-296724.jpg" alt=""><br>
 <b>Isto não é filmagem de concerto. É código. @pedroh96 pediu ao GPT-6.3 Astra para reconstruir o Daft Pun...</b></a><br>
@@ -8726,13 +10598,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Romain Huet compartilhou um filme do Mont-Saint-Michel no qual você pode entrar, que ele diz GPT-6.3 Ast...</b></a><br>
 <sub><a href="https://x.com/ohren_ai/status/2134601146211643528">@ohren_ai</a> · 1:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134579360699162624/vid/avc1/720x1280/gFiXU2d0efsl6eCz.mp4?tag=14"><img width="100%" src="previews/linarascoop-439086.jpg" alt=""><br>
 <b>Alguém pode fazer isso? Eu escrevi a história e o soneto 5.5 a refinou. Gêmeos Hélio criou...</b></a><br>
 <sub><a href="https://x.com/LinaraScoop/status/2134584136262439086">@LinaraScoop</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2132499294972219393/vid/avc1/1600x900/iNPVDdF-FXAvrApW.mp4"><img width="100%" src="previews/stanmikolajczyk-951604.jpg" alt=""><br>
 <b>Dia 7/7 de testes do GPT-6.3 Astra Os barcos ficaram 1,5 segundos fora de sincronia. Eu os alinhei...</b></a><br>
@@ -8743,13 +10615,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>🏆 A batalha de IA mais forte do mundo | AAII TOP 30 A diferença entre Claude Fable 5.2 e GPT-6.3 Astra é de apenas cerca de 0,16 pontos. O faraó de ouro e o cavaleiro de prata levam a coroa...</b></a><br>
 <sub><a href="https://x.com/SeiraHisada/status/2134569283657343170">@SeiraHisada</a> · 7:39</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134567568069533696/vid/avc1/720x900/7Mk8JaplSQ75LbDq.mp4?tag=14"><img width="100%" src="previews/t_zhang80626-381744.jpg" alt=""><br>
 <b>Queria ver Perth na neve ❄️ Natal aqui é sol e praia, então construí...</b></a><br>
 <sub><a href="https://x.com/T_Zhang80626/status/2134567807501381744">@T_Zhang80626</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134531766828576768/vid/avc1/1920x1080/TxHFhqoUZnK30iEH.mp4"><img width="100%" src="previews/diaen9-800283.jpg" alt=""><br>
 <b>Passamos 237 anos procurando um lar. Em nosso primeiro mapa, colocamos um porto bem onde...</b></a><br>
@@ -8760,13 +10632,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>[People inside release] Romain Huet da OpenAI apresenta &quot;um filme no qual você pode entrar&quot; e um exemplo de produção usando Codex. O que é incrível é que ・GPT-6.3 Astra é Codex...</b></a><br>
 <sub><a href="https://x.com/Codex_Base/status/2134488972672016393">@Codex_Base</a> · 1:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134482078553243648/vid/avc1/1920x1080/WEUIpT59rW3XPkaC.mp4"><img width="100%" src="previews/hii_studio_jp-821268.jpg" alt=""><br>
 <b>GPT-6.3 Uma “câmera usada” que ninguém nunca usou, feita com Astra. Uma cidade chuvosa, cafeterias da era Showa, banhos públicos, santuários, aviões de combate... Cada vez que recrio uma foto no Blender, eu aprendo...</b></a><br>
 <sub><a href="https://x.com/hii_studio_jp/status/2134482299026821268">@hii_studio_jp</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134472486268043264/vid/avc1/1280x720/cSNS6hH2kKVnT_LW.mp4?tag=14"><img width="100%" src="previews/ericsyhex40-297989.jpg" alt=""><br>
 <b>Um T. rex com informações fósseis em 1,28 MB de HTML. Faça uma pausa no meio do passo, mude da pele para o esqueleto...</b></a><br>
@@ -8777,13 +10649,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Pedimos ao GPT-6.3 Astra para construir uma cidade neon 3D. Então pedimos para melhorar o mesmo cenário...</b></a><br>
 <sub><a href="https://x.com/TheIntCurve/status/2134466477042683943">@TheIntCurve</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134465716044931072/vid/avc1/1280x720/MQc2VzzC_Vuym7WA.mp4?tag=14"><img width="100%" src="previews/hidamarimage-971520.jpg" alt=""><br>
 <b>GPT-6.3 Astra × Angelo × Blender Eu pessoalmente produzi uma curta animação de 6 minutos e 28 segundos em cerca de 20 horas baseada em meu próprio romance. Apenas 3,5 segundos de 119 cortes...</b></a><br>
 <sub><a href="https://x.com/HidamariMage/status/2134465830150971520">@HidamariMage</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134460665159168001/vid/avc1/1920x1080/D5Xi_IJ-zGoZhn1t.mp4"><img width="100%" src="previews/jkgorka-981383.jpg" alt=""><br>
 <b>Minha filha e eu estamos cozinhando muito para o desafio Astra Worlds da OpenAI. Fomos construídos...</b></a><br>
@@ -8794,13 +10666,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>✅ Uma pessoa sem experiência em programação fez com que a IA criasse seu próprio software para exportar imagens 3D, e conseguiu exportar imagens em 19 minutos, o que levaria de 45 a 200 horas com o Blender. Como ele fez tanta coisa...</b></a><br>
 <sub><a href="https://x.com/dogahack/status/2134453858738868535">@dogahack</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134434787867967489/vid/avc1/1280x1448/sHVr4PE-1uT8t4on.mp4"><img width="100%" src="previews/tank__ai-042644.jpg" alt=""><br>
 <b>Protótipo GPT-6.3 no Astra. Tudo feito com Blender. Além disso, foi retirado 90% do limite de 5 horas do plano Plus.</b></a><br>
 <sub><a href="https://x.com/tank__ai/status/2134435093402042644">@tank__ai</a> · 0:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134431577321185281/vid/avc1/1280x720/txmo9zaVMbPUqoYj.mp4?tag=14"><img width="100%" src="previews/mr_lakshya18-224798.jpg" alt=""><br>
 <b>Eu construí Sakuramori - um voxel 3D de mundo aberto no Japão em um único arquivo HTML. Ande embaixo da querida...</b></a><br>
@@ -8811,13 +10683,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>OpenAI permitiu que o Codex trabalhasse em um projeto 3D por quase 48 horas. Isto é o que voltou. Isto'...</b></a><br>
 <sub><a href="https://x.com/0xYaYaYa/status/2134425895205282232">@0xYaYaYa</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134408278893318144/vid/avc1/1280x720/RrRRhaBJon_4KpKo.mp4?tag=14"><img width="100%" src="previews/drd8m-808421.jpg" alt=""><br>
 <b>Como você dobra um oceano? O farol, as pedras e as ondas se curvam. Até o feixe f...</b></a><br>
 <sub><a href="https://x.com/drd8m/status/2134408464432808421">@drd8m</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134357111001722880/vid/avc1/960x540/W__4W9UQAzny14vh.mp4"><img width="100%" src="previews/erikerssonai-063689.jpg" alt=""><br>
 <b>Algumas coisas só acontecem quando você não está olhando. WARD 6 — meu primeiro terror 3D interativo...</b></a><br>
@@ -8828,13 +10700,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>E se você pudesse voar por um festival de lanternas como uma das lanternas? Eu construí a Lanterna...</b></a><br>
 <sub><a href="https://x.com/tom903911669637/status/2134346423881564492">@tom903911669637</a> · 1:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134333135676481536/vid/avc1/1280x720/dChIOHOpMWgxTiVF.mp4?tag=14"><img width="100%" src="previews/83smetana-725320.jpg" alt=""><br>
 <b>O que há atrás da porta quando o desenho animado é cortado? 🏴‍☠️🦜 Eu construí o Toon2World para descobrir....</b></a><br>
 <sub><a href="https://x.com/83Smetana/status/2134333197760725320">@83Smetana</a> · 2:59</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134331516838699008/vid/avc1/1080x1620/1VIc2wcQI8leGDoI.mp4"><img width="100%" src="previews/goverlo_media-500203.jpg" alt=""><br>
 <b>ele sacudiu um dado, bateu um copo sobre ele e perguntou o número ao gpt-6.3 astra. isso ouviu...</b></a><br>
@@ -8845,13 +10717,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Humanoit é um guia completo para modelagem de personagens 3D. Reúne tudo...</b></a><br>
 <sub><a href="https://x.com/logbydavid/status/2134324773144416444">@logbydavid</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134324127326785536/pu/vid/avc1/720x1280/mxKc_iBo0-yOorjv.mp4?tag=12"><img width="100%" src="previews/trentdoneyai-125909.jpg" alt=""><br>
 <b>GPT-6.3 Astra escreveu o script Blender para este pássaro de corda. O vídeo mostra a turnta...</b></a><br>
 <sub><a href="https://x.com/trentdoneyai/status/2134324304905125909">@trentdoneyai</a> · 1:02</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134318935818276864/pu/vid/avc1/720x720/tHMnzqStKKQh7iH5.mp4?tag=12"><img width="100%" src="previews/aroundus_com-568427.jpg" alt=""><br>
 <b>O cassino Jetée-Promenade de Nice foi demolido em 1944. Para este filme, o GPT-6.3 Astra usou um...</b></a><br>
@@ -8862,13 +10734,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Há dez minutos você gostou do seu apartamento. Então seu amigo comprou a primeira casa. Eu posso...</b></a><br>
 <sub><a href="https://x.com/SmolderingWick_/status/2134313170076602535">@SmolderingWick_</a> · 0:54</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134310002521407489/vid/avc1/1280x582/COtNFB6eSD2JpX8p.mp4"><img width="100%" src="previews/tr34523-937289.jpg" alt=""><br>
 <b>Toda essa perseguição policial em Nova York foi construída em Three.js com GPT 6.3 Astra. 🤯 Iluminação dinâmica...</b></a><br>
 <sub><a href="https://x.com/Tr34523/status/2134310042249937289">@Tr34523</a> · 2:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134308909917876224/vid/avc1/1920x1080/1F3GTqjd6BXYY3M3.mp4"><img width="100%" src="previews/mizugame_22-990330.jpg" alt=""><br>
 <b>Este é o making of deste vídeo. GPT-6.3 Astra exporta uma cidade criada no Blender em Python e a monta no Unreal Engine em C++. ...</b></a><br>
@@ -8879,13 +10751,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Criou uma cena Three.js no navegador: role a roda e desça um rio através do...</b></a><br>
 <sub><a href="https://x.com/ents1007/status/2134308179521773676">@ents1007</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134303736923111424/pu/vid/avc1/720x1180/tegnehqe2y60XSs2.mp4?tag=12"><img width="100%" src="previews/ouyunxindg-166421.jpg" alt=""><br>
 <b>GPT-6.3 Astra acabou de me ensinar que minha mão tem 27 ossos 🦴 Nove etapas: pele, tendões, esqueleto...</b></a><br>
 <sub><a href="https://x.com/ouyunxindg/status/2134303756028166421">@ouyunxindg</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134296526101123072/vid/avc1/2520x1080/jiDtoTrctU7-cLLw.mp4"><img width="100%" src="previews/clairecinema-932711.jpg" alt=""><br>
 <b>O GPT-6.3 Astra no OpenAI Codex poderia me dar os rostos de HappyWan e os close-ups de Seedance em...</b></a><br>
@@ -8896,13 +10768,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT 6.3 Astra Afinal, o resultado é diferente depois de rodar no liquidificador.</b></a><br>
 <sub><a href="https://x.com/bokulabox/status/2134289898018631892">@bokulabox</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134286618534232064/vid/avc1/1920x1080/cWZUwLZicpK6Ubzv.mp4"><img width="100%" src="previews/ausfield_ai-930548.jpg" alt=""><br>
 <b>Sinceramente, não esperava que o resultado fosse assim da primeira vez. Este vídeo não contém nenhum modelo de geração na íntegra...</b></a><br>
 <sub><a href="https://x.com/Ausfield_ai/status/2134288145784930548">@Ausfield_ai</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134286228854112256/vid/avc1/1080x1350/c4iB-VGrKEF2ufzg.mp4"><img width="100%" src="previews/kaireceipts-783394.jpg" alt=""><br>
 <b>dia 88 de espera pela próxima obra. opus 5.5 chegou em 22 de setembro. o conselho disse que atrasou...</b></a><br>
@@ -8913,13 +10785,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Construiu um mundo aconchegante de aventura matemática em 3D para crianças (de 6 a 9 anos) com GPT-6.3 Astra + Godot 4 —...</b></a><br>
 <sub><a href="https://x.com/acedergr/status/2134274643179590005">@acedergr</a> · 1:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134267310609506304/vid/avc1/960x720/DyDZxlX-h6bdTirD.mp4?tag=14"><img width="100%" src="previews/michaellin03-502790.jpg" alt=""><br>
 <b>A captura de movimento 3D normalmente requer sensores vestíveis ou múltiplas câmeras filmando a partir de...</b></a><br>
 <sub><a href="https://x.com/MichaelLIN03/status/2134267388795502790">@MichaelLIN03</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134264132136230912/vid/avc1/720x1280/BWPBaci_SRhhV2OZ.mp4?tag=14"><img width="100%" src="previews/aioaipl-212224.jpg" alt=""><br>
 <b>Encontre-me pelas etapas? 🇵🇱 No leste da Polónia, a cerca de cinquenta quilómetros da Ucrânia devastada pela guerra...</b></a><br>
@@ -8930,13 +10802,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Continuação da produção inicial do modelo do corpo humano usando apenas JavaScript (combinação de Three.js e GPT-6.3 Astra)...</b></a><br>
 <sub><a href="https://x.com/Arctanote/status/2135010725634650319">@Arctanote</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134741968315957248/vid/avc1/3840x2160/d1dppzTLgN8Bgqc7.mp4"><img width="100%" src="previews/adhirajranjann-790539.jpg" alt=""><br>
 <b>construiu um mundo que se transforma em uma pintura viva conforme você o explora. 🎨 um portal para...</b></a><br>
 <sub><a href="https://x.com/adhirajranjann/status/2135008926827790539">@adhirajranjann</a> · 2:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135008744337756160/vid/avc1/1280x720/ETBIBGE__fGwRrhw.mp4?tag=14"><img width="100%" src="previews/chc238377-870341.jpg" alt=""><br>
 <b>「Obrigado por assistir」 Sem teclado. Sem rato. Sem controlador. Atenção é tudo que você precisa....</b></a><br>
@@ -8947,13 +10819,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Queria recriar uma sensação que tive ao ler um dos meus livros favoritos. Aquele momento...</b></a><br>
 <sub><a href="https://x.com/koen_van_geert/status/2135003936197394569">@koen_van_geert</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135000794881806336/vid/avc1/3840x2160/7gjaMf2giYR74nq_.mp4"><img width="100%" src="previews/pixsnack-097754.jpg" alt=""><br>
 <b>O que acontece na despensa depois da meia-noite? 🌙 Três pequenas cidades, um bonde movido a café,...</b></a><br>
 <sub><a href="https://x.com/PixSnack/status/2135000936364097754">@PixSnack</a> · 1:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134714727473561600/vid/avc1/1280x720/t1o-fhk0BCO1z5_g.mp4?tag=14"><img width="100%" src="previews/atelierraise-914729.jpg" alt=""><br>
 <b>Um estudo pessoal no qual o projeto conceitual de um megaiate foi criado como dados CAD usando apenas linguagem natural e ilustrações Kernel CAD: SMLib (NVIDIA) Renderização: Blender...</b></a><br>
@@ -8964,13 +10836,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Chinatown, 1981. Comecei com um restaurante. Virou um quarteirão inteiro: uma casa de chá,...</b></a><br>
 <sub><a href="https://x.com/grostein/status/2134962032671859006">@grostein</a> · 0:49</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134961670464393216/vid/avc1/1280x720/ghUfFh4WyhC16GZo.mp4?tag=14"><img width="100%" src="previews/milkteatimee-801185.jpg" alt=""><br>
 <b>Som ligado 🎧 Ouviu essas três primeiras notas? Ouça a resposta da manta. Eu construí a Ressonância...</b></a><br>
 <sub><a href="https://x.com/milkteatimee/status/2134961801674801185">@milkteatimee</a> · 0:09</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134942216712077312/vid/avc1/1280x720/catSEZr3UnE8cRTE.mp4"><img width="100%" src="previews/junyeongk05-622437.jpg" alt=""><br>
 <b>Criando minha filha com ações Você pode criar sua filha investindo em ações? Começar...</b></a><br>
@@ -8981,13 +10853,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Fazendo um Mecânico - SERAPH Como um mech alado pega um pequeno anel? Pausa no meio do passo...</b></a><br>
 <sub><a href="https://x.com/gangjingu658201/status/2134879171755266229">@gangjingu658201</a> · 1:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134878323465699328/vid/avc1/1920x1080/NpE4WV5HaSlPcpWL.mp4"><img width="100%" src="previews/unf0ld_ing-364804.jpg" alt=""><br>
 <b>O Último Trem Um menino adormece no último trem para casa... Construído com GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/Unf0ld_ing/status/2134878605461364804">@Unf0ld_ing</a> · 3:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134874528094601216/vid/avc1/1920x1080/uOcp5MMEnaPrAwHp.mp4"><img width="100%" src="previews/unf0ld_ing-295671.jpg" alt=""><br>
 <b>Mergulho Orbital Se você mergulhasse na tempestade que engolfava um planeta gigante, que mundo o aguardaria...</b></a><br>
@@ -8998,13 +10870,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Na minha primeira versão de Neuschwanstein, o castelo ficava sozinho numa colina. O...</b></a><br>
 <sub><a href="https://x.com/die54minute/status/2134873962869850617">@die54minute</a> · 1:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134862094402994176/vid/avc1/3840x2160/YXMhqi_8NW0jFn1O.mp4"><img width="100%" src="previews/zachlisko-283951.jpg" alt=""><br>
 <b>Eu queria algo mais dinâmico para exibir em minhas telas. Então eu construí Framed Worlds com...</b></a><br>
 <sub><a href="https://x.com/zachlisko/status/2134862909033283951">@zachlisko</a> · 2:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134861552826155008/pu/vid/avc1/1440x720/2J1KtmKunS_mp-dM.mp4?tag=12"><img width="100%" src="previews/stackbyteid-061119.jpg" alt=""><br>
 <b>Um filme no qual você pode assistir, construído por IA. GPT-6.3 Astra fez este filme do Mont-Saint-Michel em...</b></a><br>
@@ -9015,13 +10887,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Descer ao Abismo é fácil. Voltar é outra história. Eu construí Ecos de Orth...</b></a><br>
 <sub><a href="https://x.com/jeffstrav/status/2134837542356926804">@jeffstrav</a> · 1:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134805063268958208/vid/avc1/1280x720/uj1U8oUYuSm3sGtB.mp4?tag=14"><img width="100%" src="previews/seangold8888-033514.jpg" alt=""><br>
 <b>Nose Town 🐾 Um beco coreano ao entardecer, visto de 40 cm de altura. Nossos 4 cachorros de verdade: Empurra massa,...</b></a><br>
 <sub><a href="https://x.com/seangold8888/status/2134811310840033514">@seangold8888</a> · 1:54</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134761238961762304/vid/avc1/1280x720/gl1qfxQhv6xYGzcR.mp4?tag=14"><img width="100%" src="previews/iamzellaso-641875.jpg" alt=""><br>
 <b>🌊 E se você pudesse mergulhar 10.935 metros abaixo do nível do mar? Conheça Pélago, um...</b></a><br>
@@ -9032,13 +10904,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Construído com GPT-6.3 Astra. 400.000 partículas. Duas imagens. Um objeto 3D. Sem transformação. Não...</b></a><br>
 <sub><a href="https://x.com/Borq_10/status/2134756197370908821">@Borq_10</a> · 0:11</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134731417133228032/vid/avc1/1920x1080/P0qAxWb1HGE7K5UO.mp4"><img width="100%" src="previews/epicmindart-559444.jpg" alt=""><br>
 <b>Eu construí meu próprio equipamento de IA. Codex + VS Code + OpenClaw, com algumas alterações de minha autoria. Isso é...</b></a><br>
 <sub><a href="https://x.com/EpicMindArt/status/2134732062787559444">@EpicMindArt</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134731053571162112/vid/avc1/1280x720/ErQdS6laHQgNqkFI.mp4"><img width="100%" src="previews/cashiki_offcial-398405.jpg" alt=""><br>
 <b>Feito isso usando GPT-6.3 Astra, precisei apenas de um rascunho para obter esse visual. Isso é...</b></a><br>
@@ -9049,13 +10921,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>VITA: The Living World 🧬🌍 Um mundo de fantasia do corpo humano. Negocie glicose com reais...</b></a><br>
 <sub><a href="https://x.com/Dr_sky12/status/2134722370187477495">@Dr_sky12</a> · 2:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134717460297179136/vid/avc1/1280x720/v20gdxnza0ErqPOW.mp4"><img width="100%" src="previews/parkonx-478505.jpg" alt=""><br>
 <b>Você é uma pega em Seul em 1889. Veja onde você pousa. A primavera se transforma em inverno no palácio....</b></a><br>
 <sub><a href="https://x.com/ParkOnX/status/2134717904549478505">@ParkOnX</a> · 1:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134703661234151425/vid/avc1/1920x1080/ZmIqfnL1pjij4H-i.mp4"><img width="100%" src="previews/soucapi-376485.jpg" alt=""><br>
 <b>Passei os últimos dias usando GPT-6.3 Astra para construir um universo que olha para trás...</b></a><br>
@@ -9066,13 +10938,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O tigre pode ficar com a praia. Estou construindo nas copas das árvores. Eu construí o Banyan Sky com...</b></a><br>
 <sub><a href="https://x.com/regtroka/status/2134695328993464558">@regtroka</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134676180158832640/vid/avc1/1080x1350/8czkhphlIu1FmhnZ.mp4"><img width="100%" src="previews/kaireceipts-237310.jpg" alt=""><br>
 <b>os biscoitos eram para o Papai Noel. então alguém tinha que se tornar Papai Noel. gpt-6.3 astra fez isso em ...</b></a><br>
 <sub><a href="https://x.com/kaireceipts/status/2134691515763237310">@kaireceipts</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134675921248669696/vid/avc1/1920x1080/K6c_97gKpcNpoI4U.mp4"><img width="100%" src="previews/hiroshikiyokawa-124810.jpg" alt=""><br>
 <b>O PV da corrida Itasha está em produção 🏁 @maemae_30 &quot;HATSUNE Racing Yaris&quot; vs @t_bros2 &quot;DAIHATSU ESSE Umamusume&quot;...</b></a><br>
@@ -9083,13 +10955,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>O PV da corrida Itasha está em produção 🏁 @maemae_30 &quot;HATSUNE Racing Yaris&quot; vs @t_bros2 &quot;DAIHATSU ESSE Umamusume&quot;...</b></a><br>
 <sub><a href="https://x.com/hiroshikiyokawa/status/2134678231106355463">@hiroshikiyokawa</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134675921248669696/vid/avc1/1920x1080/K6c_97gKpcNpoI4U.mp4"><img width="100%" src="previews/hiroshikiyokawa-434804.jpg" alt=""><br>
 <b>O PV da corrida Itasha está em produção 🏁 maemae &quot;HATSUNE Racing Yaris&quot; vs t-bros &quot;DAIHATSU ESSE Umamusume&quot;...</b></a><br>
 <sub><a href="https://x.com/hiroshikiyokawa/status/2134677251434434804">@hiroshikiyokawa</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134676323058556928/pu/vid/avc1/720x1280/7umwEtCLcea9mHP-.mp4?tag=12"><img width="100%" src="previews/anicca_app-994220.jpg" alt=""><br>
 <b>O que acontece quando você para de aguentar? Segure para aproximar um passarinho. Deixe ir e observe...</b></a><br>
@@ -9100,13 +10972,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>você está esperando por uma mala. até agora: uma meia, um cacto, um cone de trânsito. gpt-6.3 astra...</b></a><br>
 <sub><a href="https://x.com/kaireceipts/status/2134676061149655199">@kaireceipts</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134669448963584000/vid/avc1/2520x1080/m9RxN5VBxnL9wNTn.mp4"><img width="100%" src="previews/zhuozi6767-190229.jpg" alt=""><br>
 <b>Usei o GPT-6.3 Astra para criar uma cena de Hogwarts, com o modelo gerado pelo Tripo H3.5....</b></a><br>
 <sub><a href="https://x.com/ZHUOZI6767/status/2134670143343190229">@ZHUOZI6767</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134657924299739136/vid/avc1/1280x720/LmDCgdreLoodz8LO.mp4?tag=14"><img width="100%" src="previews/hayashi311-752057.jpg" alt=""><br>
 <b>Construí uma bunda de corgi com GPT-6.3 Astra. O resto do corgi também está lá – ele corre...</b></a><br>
@@ -9117,13 +10989,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Verificamos a produção completa de vídeo 3DCG com GPT-6.3 Astra. O texto completo do aviso e o crédito ao consumo (custo convertido em ienes) também estão disponíveis. ...</b></a><br>
 <sub><a href="https://x.com/MetaCamp_/status/2134653196668973425">@MetaCamp_</a> · 0:49</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135008132695003136/vid/avc1/1920x1080/CmK51yyCSuxxi55F.mp4"><img width="100%" src="previews/seirahisada-290351.jpg" alt=""><br>
 <b>[Demonstração do GPT-6.3 Astra | Som estéreo] 🎧 Ouça com fones de ouvido. Na década de 1980, o engenheiro argentino Hugo Zuccarelli...</b></a><br>
 <sub><a href="https://x.com/SeiraHisada/status/2135008751191290351">@SeiraHisada</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134855180478767104/vid/avc1/3240x2160/LVxnqM4zRtePqiku.mp4"><img width="100%" src="previews/diariobitcoin-316842.jpg" alt=""><br>
 <b>A Rave. Feito sem recursos externos, totalmente em código com GPT 6.3 Astra e Three.js...</b></a><br>
@@ -9134,13 +11006,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Fiz com Astra usando liquidificador, e finalmente consegui esse resultado na 19ª edição.</b></a><br>
 <sub><a href="https://x.com/bokulabox/status/2134984910096277730">@bokulabox</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134975802945224705/vid/avc1/650x842/b8IDie1K8tXwt_sk.mp4"><img width="100%" src="previews/nosariko-562638.jpg" alt=""><br>
 <b>Diorama de porta ocupada Feito em three.js por GPT 6.3 Astra #diorama #diorama</b></a><br>
 <sub><a href="https://x.com/NosaRiko/status/2134975905982562638">@NosaRiko</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134125074982871040/vid/avc1/1716x1080/cBeR5vL0-Mzbua-9.mp4"><img width="100%" src="previews/realfedeuru-643326.jpg" alt=""><br>
 <b>GPT-6.3 Astra para construir um jogo de snowboard 3D cinematográfico</b></a><br>
@@ -9151,13 +11023,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>JavaScript + Three.js + Rapier 3D. 21 rodadas de revisões GPT-6.3 Astra + Tripo - 2+...</b></a><br>
 <sub><a href="https://x.com/RealFedeURU/status/2134951163833270587">@RealFedeURU</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134942792837406720/vid/avc1/1280x540/Cm1A_HK_inDAwc1w.mp4"><img width="100%" src="previews/minhohwang1-819432.jpg" alt=""><br>
 <b>O Geobukseon (Navio Tartaruga) GPT-6.3 Astra + Blender</b></a><br>
 <sub><a href="https://x.com/MinHoHwang1/status/2134942967630819432">@MinHoHwang1</a> · 1:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134906756790923264/vid/avc1/1280x720/tIWqzo1tNERrkFpT.mp4?tag=14"><img width="100%" src="previews/andromedaalien3-944794.jpg" alt=""><br>
 <b>Eu estava tentando criar animações e modelos 3D com GPT 6.3 Astra, mas foi difícil.Enquanto fazia tentativa e erro, atingi o limite do códice...</b></a><br>
@@ -9168,13 +11040,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Onde você procuraria um eclipse em Veneza? Encontre o gato com dois sinos. Bata no...</b></a><br>
 <sub><a href="https://x.com/DavidAldamaNa/status/2134855550806687877">@DavidAldamaNa</a> · 0:59</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134840976124637184/vid/avc1/1280x720/dGFCyRtdA0N5u40G.mp4?tag=14"><img width="100%" src="previews/alvinguagua-367968.jpg" alt=""><br>
 <b>@Klonzu Shaders LLM de arquivo único estão ficando selvagens. Acabei de dar GPT-6.3 Astra, Gemini Helium,...</b></a><br>
 <sub><a href="https://x.com/alvinguagua/status/2134841102658367968">@alvinguagua</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134819032352096256/vid/avc1/960x720/WUjVtvqLELnd3SH9.mp4"><img width="100%" src="previews/thatsavant-794980.jpg" alt=""><br>
 <b>Deu ao último ponto de verificação do DeepSeek as instruções em PDF do LEGO Sagrada Família. Construiu um...</b></a><br>
@@ -9185,13 +11057,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Outro experimento usando o fluxo de trabalho GPT-6.3 Astra + Saisify. Desta vez, dois criadores de IA...</b></a><br>
 <sub><a href="https://x.com/tomaszbabiec/status/2134768044358709603">@tomaszbabiec</a> · 0:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134766637467176960/vid/avc1/1080x1350/6BrOWMlSjMxmTHkj.mp4"><img width="100%" src="previews/tolikovv-075357.jpg" alt=""><br>
 <b>LEGO vai odiar isso. dei ao GPT-6.3 Astra uma foto de uma pilha aleatória de LEGO e perguntei...</b></a><br>
 <sub><a href="https://x.com/tolikovv/status/2134767008353075357">@tolikovv</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134759139091914753/pu/vid/avc1/720x1280/Pp2PJs4P7YWjMlQF.mp4?tag=12"><img width="100%" src="previews/abakagunduz-596052.jpg" alt=""><br>
 <b>Mandei pintar o Bósforo por dois modelos no liquidificador. O vão principal da ponte é na verdade 1.074...</b></a><br>
@@ -9202,13 +11074,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Este encantador mouse de desenho animado 3D da Pixar - jaqueta amarela, cachecol verde tricotado, seis mechas de...</b></a><br>
 <sub><a href="https://x.com/NotInYourFeed/status/2134744395887038596">@NotInYourFeed</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134739339514892289/vid/avc1/1920x1080/GHGgCrgLF82I0-br.mp4"><img width="100%" src="previews/weibinzhong_at-885959.jpg" alt=""><br>
 <b>31 anos de guerra e a lama está viva. Toque sinos gravados com os nomes dos seus soldados para...</b></a><br>
 <sub><a href="https://x.com/weibinzhong_at/status/2134739587582885959">@weibinzhong_at</a> · 2:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134605994156077056/vid/avc1/2160x3840/EHg-JIQcfIuHy_5I.mp4"><img width="100%" src="previews/learnwithcheer-104724.jpg" alt=""><br>
 <b>Clique em uma torre em Dubai. Escolha um apartamento. Assista a um tour que ninguém filmou. 👀 Más decisões...</b></a><br>
@@ -9219,13 +11091,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Depois de ver o vídeo de perseguição de carro de @AmirMushich no artigo de @0xMovez, testei o GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/Akashbcm/status/2134715392488558805">@Akashbcm</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134650983154081792/vid/avc1/1920x804/l5EDBMTqlzay2sMY.mp4"><img width="100%" src="previews/akashbcm-095662.jpg" alt=""><br>
 <b>Depois de ver o vídeo de perseguição de carro de @AmirMushich no artigo de @0xMovez, testei o GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/Akashbcm/status/2134715011717095662">@Akashbcm</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134324578029600768/vid/avc1/1080x1350/rM1hZ9kyGFPsX_nt.mp4"><img width="100%" src="previews/21stsellout-884896.jpg" alt=""><br>
 <b>@athensxbt deu ao GPT-6.3 Astra e Claude Opus 5.6 o mesmo prompt para construir um Richard…</b></a><br>
@@ -9236,13 +11108,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>@higgsfield_ai Tentei replicar isso no meu próprio MacBook M4 Max no fim de semana, com...</b></a><br>
 <sub><a href="https://x.com/StoneMonkeyFilm/status/2134703704204791955">@StoneMonkeyFilm</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134703379917975552/vid/avc1/1660x720/LDYC3e0fSdlovZ0n.mp4?tag=14"><img width="100%" src="previews/stonemonkeyfilm-955841.jpg" alt=""><br>
 <b>Tentei replicar o filme GPT-6.3 Astra de @higgsfield_ai em meu próprio MacBook...</b></a><br>
 <sub><a href="https://x.com/StoneMonkeyFilm/status/2134703477573955841">@StoneMonkeyFilm</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134701711558082560/vid/avc1/1280x720/bG9oHm0AdMzFBLTW.mp4?tag=14"><img width="100%" src="previews/werchotamalcolm-393085.jpg" alt=""><br>
 <b>Um aviso. GPT-6.3 Astra abriu o Blender e construiu o Lago Constança a partir de uma elevação real...</b></a><br>
@@ -9253,13 +11125,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>É uma loucura o que você pode construir com GPT-6.3 Astra e @trêsjs da @OpenAI.</b></a><br>
 <sub><a href="https://x.com/zouxuoz_/status/2134699583020359697">@zouxuoz_</a> · 0:43</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134638705780416512/vid/avc1/1920x1080/-4RsAjopW3FCK3S1.mp4"><img width="100%" src="previews/jassimamanullah-872435.jpg" alt=""><br>
 <b>Um carro 3D detalhado, construído do zero no Blender. GPT-6.3 Astra escreveu scripts Python, não...</b></a><br>
 <sub><a href="https://x.com/jassimamanullah/status/2134692805775872435">@jassimamanullah</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134685013933518848/vid/avc1/1280x720/V6bEZd7zqwAXT8Yn.mp4"><img width="100%" src="previews/zxx1247960-508097.jpg" alt=""><br>
 <b>Depois de executar o GPT-6.3 Astra continuamente por 56 horas, usei o Blender para criar isso...</b></a><br>
@@ -9270,13 +11142,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Este estilo de animação 3D obteve 131 milhões de visualizações em 32 vídeos. Cada um levou 12 horas. IA agora...</b></a><br>
 <sub><a href="https://x.com/jassimamanullah/status/2134655057429770696">@jassimamanullah</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134650253382955009/pu/vid/avc1/720x900/aD3TanplMFyFJxw_.mp4?tag=12"><img width="100%" src="previews/theupsideap-664687.jpg" alt=""><br>
 <b>Ele pediu à IA que viajasse no tempo por Nova York. GPT-6.3 Astra restaurou uma antiga foto de família,...</b></a><br>
 <sub><a href="https://x.com/theupsideap/status/2134650270256664687">@theupsideap</a> · 0:59</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134649195319484416/vid/avc1/1080x1920/gW6TGYKCrS0zY4d8.mp4?tag=16"><img width="100%" src="previews/maverickmaltin-238492.jpg" alt=""><br>
 <b>Isso é incrível...😳 As pessoas agora estão usando ChatGPT para imprimir chaves de casa em 3D a partir de uma foto Esse cara...</b></a><br>
@@ -9287,13 +11159,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Meu mundo para #AstraWorlds 🏔️ K2: The Bottleneck. O verdadeiro K2, reconstruído a partir de dados de satélite...</b></a><br>
 <sub><a href="https://x.com/path_tartib/status/2134765414228041840">@path_tartib</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134806079557025792/vid/avc1/1920x960/UhOxKmvvfOq18MYD.mp4"><img width="100%" src="previews/bigoakstree-990241.jpg" alt=""><br>
 <b>Você acorda no quarto de sua infância. É sexta-feira, 23 de setembro de 2011. Tudo desde...</b></a><br>
 <sub><a href="https://x.com/BigOaksTree/status/2134807850043990241">@BigOaksTree</a> · 2:53</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134712392391004160/pu/vid/avc1/720x1280/zwI42N8Gs4GYHQVz.mp4?tag=12"><img width="100%" src="previews/lunartechlabs-432164.jpg" alt=""><br>
 <b>Mesmo prompt, 3 modelos de IA construindo o mito 3D Fusang &amp; Ten Suns: • GPT 6.3 Astra (Max) —...</b></a><br>
@@ -9304,13 +11176,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>GPT-6.3 Astra acaba de transformar um iPhone em um visualizador de produtos 3D sem óculos. Usando Herman...</b></a><br>
 <sub><a href="https://x.com/WwwJimm/status/2134731002463605015">@WwwJimm</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134870341449142273/vid/avc1/1280x720/goCfpEBFOIFkt9XE.mp4?tag=14"><img width="100%" src="previews/palaaassh-742355.jpg" alt=""><br>
 <b>Meghara – onde nasce a chuva. Cante três lagos suspensos acordado, quebre a monção, ande no...</b></a><br>
 <sub><a href="https://x.com/palaaassh/status/2134870937606742355">@palaaassh</a> · 1:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134655331493875712/vid/avc1/1920x1080/crIhlORo5IsevjEG.mp4"><img width="100%" src="previews/zwgagne-266325.jpg" alt=""><br>
 <b>Como parte do desafio Astra Worlds da @OpenAI, imaginei um Quebec soberano em...</b></a><br>
@@ -9321,13 +11193,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Tekken com modelos 3D para o navegador com GPT-6.3 Astra.</b></a><br>
 <sub><a href="https://x.com/RealFedeURU/status/2134955124162519536">@RealFedeURU</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134696208480305152/pu/vid/avc1/720x1280/cBPk1r9q5swBYu4-.mp4?tag=12"><img width="100%" src="previews/simone_dev_com-610672.jpg" alt=""><br>
 <b>Mesma referência. A mesma solicitação. Dois resultados 3D do navegador. No meu teste único: GPT-6.3 Astra:...</b></a><br>
 <sub><a href="https://x.com/Simone_dev_com/status/2134696234866610672">@Simone_dev_com</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134712345670619136/pu/vid/avc1/720x1280/BkaefWQ2lUlY1t6r.mp4?tag=12"><img width="100%" src="previews/vaheaslanyann-528335.jpg" alt=""><br>
 <b>Mesmo prompt, 3 modelos de IA construindo o mito 3D Fusang &amp; Ten Suns: • GPT 6.3 Astra (Max) —...</b></a><br>
@@ -9338,13 +11210,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Explorando a criação de ambientes 3D com IA.</b></a><br>
 <sub><a href="https://x.com/Sumus_Os/status/2134982620811600031">@Sumus_Os</a> · 0:33</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135104080712450048/vid/avc1/1280x720/hkiuNGAFKSVz2LRm.mp4"><img width="100%" src="previews/kanta13jp1-681554.jpg" alt=""><br>
 <b>Gemini Helium renderiza uma cidade futurista em Three.js e Blender</b></a><br>
 <sub><a href="https://x.com/kanta13jp1/status/2135104740392681554">@kanta13jp1</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135231020102262784/vid/avc1/1080x1350/Ia-CoNIhXNTLalsB.mp4"><img width="100%" src="previews/husokanus-033788.jpg" alt=""><br>
 <b>No seu aniversário de 21 anos, Javokhir Sindarov sacrificou sua rainha. Gukesh renunciou na hora.</b></a><br>
@@ -9355,13 +11227,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>4 modelos de IA me transformaram em um comercial de hambúrguer no Blender. O mesmo prompt para todos eles.</b></a><br>
 <sub><a href="https://x.com/alex_grankin/status/2135156363634356594">@alex_grankin</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135012888100184064/pu/vid/avc1/720x1280/vy7Kmt89GePtqkf-.mp4?tag=12"><img width="100%" src="previews/sandahom-039773.jpg" alt=""><br>
 <b>OPUS 5.6 BATE ASTRA 6.3?</b></a><br>
 <sub><a href="https://x.com/sandahom/status/2135012909642039773">@sandahom</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135137818779525120/vid/avc1/1280x720/BqxxUTVNqGB6LgYT.mp4"><img width="100%" src="previews/kanta13jp1-799237.jpg" alt=""><br>
 <b>Testando o modo ADA em uma paisagem de fantasia com um esqueleto de dragão</b></a><br>
@@ -9372,13 +11244,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>o mesmo prompt de movimento do relógio mecânico 3D, uma passagem, dois cérebros completamente diferentes.</b></a><br>
 <sub><a href="https://x.com/gssxbt/status/2135353941671952664">@gssxbt</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135297263651926016/vid/avc1/1080x1080/k7dhXxz7-gmf79sn.mp4"><img width="100%" src="previews/alex_grankin-977932.jpg" alt=""><br>
 <b>Mesmo prompt, 4 modelos de IA: lançar um foguete, separar o propulsor e pousá-lo em uma nave, em...</b></a><br>
 <sub><a href="https://x.com/alex_grankin/status/2135300561389977932">@alex_grankin</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135297472125652992/vid/avc1/1080x1080/bryJxILilB-K593y.mp4"><img width="100%" src="previews/alex_grankin-249751.jpg" alt=""><br>
 <b>Mesmo prompt, 4 modelos de IA: um golden retriever correndo na praia ao pôr do sol.</b></a><br>
@@ -9389,13 +11261,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Mesmo prompt, 4 modelos de IA: um globo de neve com uma vila natalina dentro que você pode escolher...</b></a><br>
 <sub><a href="https://x.com/alex_grankin/status/2135301818687062143">@alex_grankin</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135027308566368256/pu/vid/avc1/1280x720/tx0o_tHkvgH8UlPX.mp4?tag=12"><img width="100%" src="previews/horongs_-729484.jpg" alt=""><br>
 <b>Na vila de Hahoe, em Andong, Coreia, há fogos de artifício da dinastia Joseon. sem foguete...</b></a><br>
 <sub><a href="https://x.com/horongs_/status/2135027798691729484">@horongs_</a> · 2:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135092114572943360/vid/avc1/1280x720/6uA9ZYgqSGxwaIym.mp4"><img width="100%" src="previews/seangao3d-662993.jpg" alt=""><br>
 <b>Ainda não consigo acreditar que o GPT-6.3 Astra e eu fizemos esse pesadelo CGI no Blender.</b></a><br>
@@ -9406,13 +11278,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Qual seria a sensação de voar através de uma nebulosa?</b></a><br>
 <sub><a href="https://x.com/HoytLindley/status/2135092297838858403">@HoytLindley</a> · 1:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135326156232564736/vid/avc1/1280x720/XYEijRv-XbqyFwQ4.mp4?tag=14"><img width="100%" src="previews/Simskin3-716509.jpg" alt=""><br>
 <b>Nos bastidores de Borrowed Light ✨</b></a><br>
 <sub><a href="https://x.com/Simskin3/status/2135326299094716509">@Simskin3</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135102095518752769/vid/avc1/1280x720/7Onlc2-n1yfUdJaE.mp4?tag=14"><img width="100%" src="previews/evgeniichekov-069709.jpg" alt=""><br>
 <b>E se você pudesse entrar em um cartão postal?</b></a><br>
@@ -9423,13 +11295,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Kimi K3.2 Flash Pagoda Island one-shot em Kimi Code!</b></a><br>
 <sub><a href="https://x.com/EamonMcKiernan5/status/2135365092464050229">@EamonMcKiernan5</a> · 1:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135371052419014657/pu/vid/avc1/1280x720/rS52t7LNW086Qczh.mp4?tag=12"><img width="100%" src="previews/hervenivon-711555.jpg" alt=""><br>
 <b>Abrimos mais de 1.300 modelos 3D de código aberto.</b></a><br>
 <sub><a href="https://x.com/hervenivon/status/2135371076070711555">@hervenivon</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135315374669512704/vid/avc1/1280x918/hEovUe3kw3rYbCsn.mp4"><img width="100%" src="previews/coderafmaghari-530745.jpg" alt=""><br>
 <b>Um aviso. Dois modelos. Já sei qual enviaria.</b></a><br>
@@ -9440,13 +11312,13 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>E se você pudesse navegar até a beira do oceano?</b></a><br>
 <sub><a href="https://x.com/sangjin57765244/status/2135027573726040377">@sangjin57765244</a> · 1:59</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135094462573367296/vid/avc1/1280x720/9tCyG4-u218mVFe7.mp4"><img width="100%" src="previews/zainnotfoundMC-810763.jpg" alt=""><br>
 <b>Apresentando o PROJETO MIAMI.</b></a><br>
 <sub><a href="https://x.com/zainnotfoundMC/status/2135096544122810763">@zainnotfoundMC</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135333777954279424/vid/avc1/720x720/-DhSIAlmdGaPOKTw.mp4?tag=14"><img width="100%" src="previews/DevTakumaro-714533.jpg" alt=""><br>
 <b>Um dia de modelagem 3D com Astra e Tripo versus dez minutos com Opus</b></a><br>
@@ -9457,11 +11329,176 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 <b>Claude Opus 5.6 é o novo nº 1: 65 vs 61 para GPT-6.3 Astra.</b></a><br>
 <sub><a href="https://x.com/TokenMorning/status/2135285607794385327">@TokenMorning</a> · 0:43</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135346058775691264/vid/avc1/1280x720/qizdmV0RB6spD7NS.mp4?tag=14"><img width="100%" src="previews/muranamuuyo-991059.jpg" alt=""><br>
+<b>Após cerca de 30 horas de trabalho, finalmente foi concluído. Graças à capacidade aprimorada…</b></a><br>
+<sub><a href="https://x.com/muranamuuyo/status/2135347181355991059">@muranamuuyo</a> · 2:24</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135351545520930816/vid/avc1/1280x720/pyMCYaz3ZYgoAlCl.mp4"><img width="100%" src="previews/shuminchuuu-319921.jpg" alt=""><br>
+<b>Construindo um canhão de partículas com Astra 6.3</b></a><br>
+<sub><a href="https://x.com/shuminchuuu/status/2135351612793319921">@shuminchuuu</a> · 0:14</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135361121032994816/vid/avc1/1920x1080/mHDfDfsWP1rh3Ttb.mp4"><img width="100%" src="previews/i988Oo-394763.jpg" alt=""><br>
+<b>Use GPT-6.3 Astra+Blender+Muse</b></a><br>
+<sub><a href="https://x.com/i988Oo/status/2135361331788394763">@i988Oo</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135367778635014144/vid/avc1/1152x720/PU0ixrMu1ikTiz34.mp4?tag=14"><img width="100%" src="previews/vincentko_dev-246882.jpg" alt=""><br>
+<b>Usei gpt-6.3-astra para construir duas medalhas de metal 3D invertíveis em WebGL2 bruto (7,8 KB compactado,…</b></a><br>
+<sub><a href="https://x.com/vincentko_dev/status/2135368077026246882">@vincentko_dev</a> · 0:08</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135387917350543361/vid/avc1/1920x1080/7uKPUKxybCB-O7Ht.mp4"><img width="100%" src="previews/zwgagne-784175.jpg" alt=""><br>
+<b>Para o desafio @OpenAIDevs Astra Worlds, imaginei um Québec soberano em 2050. ⚜️</b></a><br>
+<sub><a href="https://x.com/zwgagne/status/2135388051731784175">@zwgagne</a> · 2:58</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135297735502778368/vid/avc1/1080x1080/H862LZ093si3YhYB.mp4"><img width="100%" src="previews/alex_grankin-737060.jpg" alt=""><br>
+<b>Mesmo prompt, 4 modelos de IA: uma luta de kung fu entre dois bonecos palito.</b></a><br>
+<sub><a href="https://x.com/alex_grankin/status/2135389918792737060">@alex_grankin</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/ext_tw_video/2135391245933371392/pu/vid/avc1/720x1280/KXdbDMA9PvaGGo90.mp4?tag=12"><img width="100%" src="previews/MatterUnfolds-170138.jpg" alt=""><br>
+<b>O mesmo prompt, 3 modelos de IA, 5 corridas cada: uma bicicleta vermelha em uma colina verde.</b></a><br>
+<sub><a href="https://x.com/MatterUnfolds/status/2135391273796170138">@MatterUnfolds</a> · 0:34</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135298191729795072/vid/avc1/1080x1080/15brMybCuAm_p-sE.mp4"><img width="100%" src="previews/alex_grankin-529882.jpg" alt=""><br>
+<b>Mesma solicitação, 4 modelos de IA: desmontar um relógio mecânico 3D, peça por peça.</b></a><br>
+<sub><a href="https://x.com/alex_grankin/status/2135398707994529882">@alex_grankin</a> · 0:22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135401595542306816/vid/avc1/1280x720/m8JJULCt6eCPVdlP.mp4?tag=14"><img width="100%" src="previews/travestyalpha-982988.jpg" alt=""><br>
+<b>Acordei com a trilha sonora do Gladiador presa na cabeça. Então eu ordenei 81 soldados romanos…</b></a><br>
+<sub><a href="https://x.com/travestyalpha/status/2135401748516982988">@travestyalpha</a> · 4:03</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135417481506537472/vid/avc1/1280x720/BWfz9lulCGSzK8WG.mp4?tag=14"><img width="100%" src="previews/ChineseDavid376-320203.jpg" alt=""><br>
+<b>Em 2013 tirei três fotos em um beco lá em casa. Anos depois, eu queria uma chance que nunca consegui…</b></a><br>
+<sub><a href="https://x.com/ChineseDavid376/status/2135417634225320203">@ChineseDavid376</a> · 0:17</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135413658247442433/vid/avc1/1772x1080/AOkxB619ylFZgZ9k.mp4"><img width="100%" src="previews/jackyang-177092.jpg" alt=""><br>
+<b>O Opus 5.6 ficou muito melhor em 3D, então coloquei-o frente a frente com Gemini Neon e GPT-6.3 Astr…</b></a><br>
+<sub><a href="https://x.com/jackyang/status/2135418181112177092">@jackyang</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135427354184876032/vid/avc1/1920x1080/mhu8f-Az0Y_s1MXH.mp4"><img width="100%" src="previews/sidequest_irl-995307.jpg" alt=""><br>
+<b>Opus 5.6 e Astra 6.3 acabam de pousar a Apollo 11.</b></a><br>
+<sub><a href="https://x.com/sidequest_irl/status/2135427863645995307">@sidequest_irl</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135429520551530496/vid/avc1/720x1280/SKl0OyUZ5GCfUD17.mp4?tag=14"><img width="100%" src="previews/adenbuildsai-094287.jpg" alt=""><br>
+<b>Isso começou porque um carretel me deixou com ciúmes. Alguém adquiriu o Astra 6.3 para construir um dr japonês…</b></a><br>
+<sub><a href="https://x.com/adenbuildsai/status/2135429658674094287">@adenbuildsai</a> · 0:28</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135429526490677248/vid/avc1/1280x720/85mSdy67TUUbowVZ.mp4"><img width="100%" src="previews/cat2k1963-924914.jpg" alt=""><br>
+<b>Isso é tão maravilhosamente nós. Isso mostra como você não precisa solicitar o Astra 6.3... Isso…</b></a><br>
+<sub><a href="https://x.com/cat2k1963/status/2135429831575924914">@cat2k1963</a> · 3:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135364497531396096/vid/avc1/1080x1350/ckavwfryh3S70Bp1.mp4"><img width="100%" src="previews/burakbuilds-890774.jpg" alt=""><br>
+<b>Ainda mantenho o GPT-6.3 Astra longe da minha base de código.</b></a><br>
+<sub><a href="https://x.com/burakbuilds/status/2135438973480890774">@burakbuilds</a> · 0:21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135443415764500481/vid/avc1/1080x1920/UOc2Jjx7kEyVWe_u.mp4"><img width="100%" src="previews/Opusgeo-392259.jpg" alt=""><br>
+<b>Experimento do Blender Astra 6.3 da semana passada. Demorou 2 horas desde o conceito até a renderização.</b></a><br>
+<sub><a href="https://x.com/Opusgeo/status/2135443907735392259">@Opusgeo</a> · 0:12</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135465188899897344/vid/avc1/1080x1620/hFhMawVM8XXlkP1N.mp4"><img width="100%" src="previews/ferroblob-318178.jpg" alt=""><br>
+<b>Jennifer Lawrence explicando por que ela é Team Jeremiah, medida pelo movimento das mãos</b></a><br>
+<sub><a href="https://x.com/ferroblob/status/2135465236874318178">@ferroblob</a> · 0:26</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135492565030027264/vid/avc1/864x720/VJ8s92GcnwqTd-8U.mp4?tag=14"><img width="100%" src="previews/dnhrknss-446568.jpg" alt=""><br>
+<b>Estudo de acompanhamento: Corpo do T-800, manipulado e animado. O objetivo é construir um arquivo editável e produ…</b></a><br>
+<sub><a href="https://x.com/dnhrknss/status/2135493165440446568">@dnhrknss</a> · 0:06</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135494896597258240/vid/avc1/1280x720/COEzJj9nKZQpIpK7.mp4?tag=14"><img width="100%" src="previews/conanfredleseul-212333.jpg" alt=""><br>
+<b>Trabalhei com Chat GPT 6.3 Astra no Blender:</b></a><br>
+<sub><a href="https://x.com/conanfredleseul/status/2135496091785212333">@conanfredleseul</a> · 0:06</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135523637989957632/vid/avc1/1280x720/oSfHsJ4RKozGG2em.mp4?tag=14"><img width="100%" src="previews/ElijaSold-525508.jpg" alt=""><br>
+<b>Opus 5.6 é bastante decente no liquidificador agora 👀</b></a><br>
+<sub><a href="https://x.com/ElijaSold/status/2135525226452525508">@ElijaSold</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135527437295648768/vid/avc1/720x720/M1YcgNOZxuAy6dfb.mp4?tag=14"><img width="100%" src="previews/DadAndSonLab-908900.jpg" alt=""><br>
+<b>Imagine que você transmite um rover de Marte ao meio-dia. Seu olá leva 10 minutos para chegar lá. O rov…</b></a><br>
+<sub><a href="https://x.com/DadAndSonLab/status/2135527532908908900">@DadAndSonLab</a> · 0:48</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135527932143579136/vid/avc1/2854x2008/A6YNjTd_On_mvZaz.mp4"><img width="100%" src="previews/mr_keyboarder-728758.jpg" alt=""><br>
+<b>Eu criei o próprio mundo 3D de Archer! Mais por vir! 🦴</b></a><br>
+<sub><a href="https://x.com/mr_keyboarder/status/2135528113580728758">@mr_keyboarder</a> · 0:30</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135532459567525888/vid/avc1/720x1280/sGv5ZBsWxxRkEdrw.mp4?tag=14"><img width="100%" src="previews/TROWBRIDGELS-540943.jpg" alt=""><br>
+<b>Digitei 4 palavras no GPT 6.3 Astra e deixei 1 arquivo HTML independente animar um sutiã inteiro…</b></a><br>
+<sub><a href="https://x.com/TROWBRIDGELS/status/2135532531470540943">@TROWBRIDGELS</a> · 0:19</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135566311459811328/vid/avc1/1280x544/oh2RSqU0kDJd3saC.mp4?tag=14"><img width="100%" src="previews/younghoax20-514669.jpg" alt=""><br>
+<b>Qual é a aparência de um dragão através dos olhos de uma mariposa?</b></a><br>
+<sub><a href="https://x.com/younghoax20/status/2135566384415514669">@younghoax20</a> · 0:10</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135584093610156033/vid/avc1/1920x1080/cpu6vXoixgLNhcnI.mp4"><img width="100%" src="previews/AllegrettoJP-245743.jpg" alt=""><br>
+<b>Recriação de renderização em tempo real com dados abertos, Three.js e WebGPU</b></a><br>
+<sub><a href="https://x.com/AllegrettoJP/status/2135584734898245743">@AllegrettoJP</a> · 9:21</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135588369702723584/vid/avc1/1920x1080/CJDpwuDVuawmYis0.mp4"><img width="100%" src="previews/serhatbuilds-878856.jpg" alt=""><br>
+<b>Pedi ao GPT-6.3 Astra para saltar com um carro de rali sobre um trem de carga no #Blender.</b></a><br>
+<sub><a href="https://x.com/serhatbuilds/status/2135588572853878856">@serhatbuilds</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135620225693597696/vid/avc1/720x1280/RYQSE3K1g9m5FDNz.mp4"><img width="100%" src="previews/IndSocial_CR-693441.jpg" alt=""><br>
+<b>ChatGPT Astra Vs Claude: Quem fez o melhor anúncio para iPhone ..?</b></a><br>
+<sub><a href="https://x.com/IndSocial_CR/status/2135620250800693441">@IndSocial_CR</a> · 0:20</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135634493843058688/vid/avc1/1080x1350/-4Px5UcSu_dwlu6x.mp4"><img width="100%" src="previews/CrowdWiggel-037164.jpg" alt=""><br>
+<b>@claudeai Parece promissor!</b></a><br>
+<sub><a href="https://x.com/CrowdWiggel/status/2135634995847037164">@CrowdWiggel</a> · 0:10</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2135686060940328961/vid/avc1/1760x1080/GtWswiKsyZighYYH.mp4"><img width="100%" src="previews/kevinluoya-741569.jpg" alt=""><br>
+<b>E se um drone pudesse pousar na lateral de um arranha-céu?</b></a><br>
+<sub><a href="https://x.com/kevinluoya/status/2135687248171741569">@kevinluoya</a> · 0:26</sub>
+</td>
 </tr>
 </table>
 
-<a href="#motion">Animação gráfica 858</a> · <a href="#3d">Cenas 3D 807</a> · <a href="MORE.pt.md#games">Jogos 874</a> · <a href="MORE.pt.md#editing">Edição de vídeo 112</a> · <a href="MORE.pt.md#physics">Simulações físicas 224</a> · <a href="MORE.pt.md#audio">Música e áudio 238</a> · <a href="MORE.pt.md#ui">Animação de interfaces 41</a>
+<a href="#motion">Animação gráfica 1090</a> · <a href="#3d">Cenas 3D 934</a> · <a href="MORE.pt.md#games">Jogos 1007</a> · <a href="MORE.pt.md#editing">Edição de vídeo 112</a> · <a href="MORE.pt.md#physics">Simulações físicas 261</a> · <a href="MORE.pt.md#audio">Música e áudio 287</a> · <a href="MORE.pt.md#ui">Animação de interfaces 65</a>
 
 Ordem por curtidas em cada categoria. Os direitos pertencem aos criadores. Para correções ou remoções, abra uma issue com o link original.
 
-X · 2026-12-22 (UTC+8)
+X · 2026-12-23 (UTC+8)
