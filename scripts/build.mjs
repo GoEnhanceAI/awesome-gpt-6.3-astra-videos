@@ -42,12 +42,12 @@ const locales = languages.map(code => {
   return { ...t, file: code === 'en' ? 'README.md' : `README.${code}.md` };
 });
 
-function switcher(prefix = '', page = 0) {
+function switcher(prefix = '', page = 'README') {
   return locales.map(t => link(prefix + pageFile(t, page), t.name)).join(' · ');
 }
 
 function pageFile(t, page) {
-  return page === 0 ? t.file : t.file.replace('README', 'MORE');
+  return t.file.replace('README', page);
 }
 
 const truncated = v => v.prompt_partial && v.prompt_note === 'The post text cuts off before the prompt ends.';
@@ -108,7 +108,7 @@ function card(v, t) {
 }
 
 // Split at a category boundary to keep each localized gallery below GitHub's 1 MiB limit.
-const pageFor = index => index < 2 ? 0 : 1;
+const pageFor = index => ['README', 'SCENES'][index] ?? 'MORE';
 function writeGallery(t, page) {
   const { original, paraphrased } = data.prompt_source_counts;
   const nav = groups.map(([key, id], index) => {
@@ -141,6 +141,5 @@ function writeGallery(t, page) {
 }
 
 for (const t of locales) {
-  writeGallery(t, 0);
-  writeGallery(t, 1);
+  for (const page of new Set(groups.map((_, index) => pageFor(index)))) writeGallery(t, page);
 }
