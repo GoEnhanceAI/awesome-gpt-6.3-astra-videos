@@ -108,7 +108,7 @@ function card(v, t) {
 }
 
 // Split at a category boundary to keep each localized gallery below GitHub's 1 MiB limit.
-const pageFor = index => ['README', 'SCENES'][index] ?? 'MORE';
+const pageFor = index => ['README', 'SCENES', 'GAMES'][index] ?? 'MORE';
 function writeGallery(t, page) {
   const { original, paraphrased } = data.prompt_source_counts;
   const nav = groups.map(([key, id], index) => {
