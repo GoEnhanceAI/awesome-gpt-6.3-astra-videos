@@ -1,6 +1,6 @@
 <div align="center">
 <h1>GPT-6.3 Astra 영상 모음</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-6302-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-6349-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-122-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-41-b45309">
 <p><a href="SCENES.md">English</a> · <a href="SCENES.es.md">Español</a> · <a href="SCENES.pt.md">Português</a> · <a href="SCENES.ja.md">日本語</a> · <a href="SCENES.ko.md">한국어</a> · <a href="SCENES.de.md">Deutsch</a> · <a href="SCENES.fr.md">Français</a> · <a href="SCENES.it.md">Italiano</a> · <a href="SCENES.tr.md">Türkçe</a> · <a href="SCENES.ru.md">Русский</a> · <a href="SCENES.zh-CN.md">简体中文</a> · <a href="SCENES.zh-TW.md">繁體中文</a></p>
@@ -9,11 +9,11 @@
 
 GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작성자 이름을 누르면 X 게시물이 열립니다. 요약은 프롬프트 원문이 아닙니다.
 
-<a href="README.ko.md#motion">모션 그래픽 1982</a> · <a href="#3d">3D 장면 1577</a> · <a href="GAMES.ko.md#games">게임 1637</a> · <a href="MORE.ko.md#editing">영상 편집 118</a> · <a href="MORE.ko.md#physics">물리 시뮬레이션 379</a> · <a href="MORE.ko.md#audio">음악과 오디오 504</a> · <a href="MORE.ko.md#ui">UI 애니메이션 105</a>
+<a href="README.ko.md#motion">모션 그래픽 2000</a> · <a href="#3d">3D 장면 1594</a> · <a href="GAMES.ko.md#games">게임 1647</a> · <a href="MORE.ko.md#editing">영상 편집 118</a> · <a href="MORE.ko.md#physics">물리 시뮬레이션 379</a> · <a href="MORE.ko.md#audio">음악과 오디오 506</a> · <a href="MORE.ko.md#ui">UI 애니메이션 105</a>
 
 <a id="3d"></a>
 
-## 3D 장면 (1577)
+## 3D 장면 (1594)
 
 <table>
 <tr>
@@ -113,12 +113,17 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <sub><a href="https://x.com/dkundel/status/2131537806073684464">@dkundel</a> · 0:40 · <a href="prompts/dkundel-684464.md">프롬프트 원문</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137320609445199872/vid/avc1/1080x1080/Xeo3y6ymhMA_MpgS.mp4"><img width="100%" src="previews/Vtuber7144-996686.jpg" alt=""><br>
+<b>Finished 3D character model made with Astra 6.3 and Blender</b></a><br>
+<sub><a href="https://x.com/Vtuber7144/status/2137321491888996686">@Vtuber7144</a> · 0:21</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0chob-712981.mp4"><img width="100%" src="previews/0chob-712981.jpg" alt=""><br>
 <b>크리스마스의 빨간 슈퍼카와 Opus 5.6 비교</b></a><br>
 <sub><a href="https://x.com/0chob/status/2130723847787712981">@0chob</a> · 0:20 · <a href="prompts/0chob-712981.md">프롬프트 원문</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137167866268991489/vid/avc1/1920x1080/OZbOzzGk7v_87Ejz.mp4"><img width="100%" src="previews/grankovsky-661380.jpg" alt=""><br>
 <b>How long does it take Astra 6.3 (extra high) to recreate a character in unreal metahuman?</b></a><br>
@@ -129,13 +134,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Blender 모델링 실험</b></a><br>
 <sub><a href="https://x.com/amidaSawaguchi/status/2133590226287333747">@amidaSawaguchi</a> · 0:49</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134754780031373312/vid/avc1/1280x720/KYjBRoWnPnpeNC4E.mp4"><img width="100%" src="previews/klonzu-122666.jpg" alt=""><br>
 <b>GPT-6.3 Astra는 비가 내리는 숲의 강에서 한 번 다이빙하고 한 번에 [1시간 14분] 동안 이 작업을 수행했습니다.</b></a><br>
 <sub><a href="https://x.com/Klonzu/status/2134755185885122666">@Klonzu</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/miso_bits-016056.mp4"><img width="100%" src="previews/miso_bits-016056.jpg" alt=""><br>
 <b>고조 vs 성진우 in 시부야</b></a><br>
@@ -146,13 +151,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT 6.3 Astra는 참고하면 짐승입니다. 그래서 얼마나 충실한지 궁금해졌는데...</b></a><br>
 <sub><a href="https://x.com/linaqruf_/status/2135057154386399664">@linaqruf_</a> · 2:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nemumusitocha-445485.mp4"><img width="100%" src="previews/nemumusitocha-445485.jpg" alt=""><br>
 <b>밤의 성 렌더링 테스트</b></a><br>
 <sub><a href="https://x.com/nemumusitocha/status/2131504258235445485">@nemumusitocha</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/thtbee_-051797.mp4"><img width="100%" src="previews/thtbee_-051797.jpg" alt=""><br>
 <b>Three.js로 만든 몽환적인 장면</b></a><br>
@@ -163,13 +168,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Muse로 움직이는 Live2D 캐릭터를 만드는 순서 정리(건전 동영상판)</b></a><br>
 <sub><a href="https://x.com/NJ7kPtkvrFc9T6s/status/2134146936546767204">@NJ7kPtkvrFc9T6s</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135365324799131648/vid/avc1/1920x1080/DG94JpDdcLZQzIwO.mp4"><img width="100%" src="previews/nicdunz-437338.jpg" alt=""><br>
 <b>나는 6.3 astra 끈기에게 이것을 3D 걷기 가능한 것으로 재현하기 위해 밤새 9시간 동안 일하라고 말했습니다…</b></a><br>
 <sub><a href="https://x.com/nicdunz/status/2135365672230437338">@nicdunz</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135872635963834368/vid/avc1/1000x1450/0Wd_Zwhyc48lFMTD.mp4"><img width="100%" src="previews/jayhickey-172211.jpg" alt=""><br>
 <b>Used GPT Astra to build the Home Assistant app I always wanted for our wall-mounted iPad.</b></a><br>
@@ -180,13 +185,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Strata: 쿼크에서 우주까지</b></a><br>
 <sub><a href="https://x.com/Dimillian/status/2131474675746083104">@Dimillian</a> · 1:06</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134402131842981888/vid/avc1/1080x1920/KIh4Yns71McLpiWT.mp4"><img width="100%" src="previews/whothefukboris-176212.jpg" alt=""><br>
 <b>기계가 내부에서 어떻게 작동하는지 보여주는 것만으로도 11억 건의 조회수를 얻을 수 있습니다. 내가 만든 V8 애니메이션은...</b></a><br>
 <sub><a href="https://x.com/whothefukboris/status/2134405204267176212">@whothefukboris</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pvncher-622405.mp4"><img width="100%" src="previews/pvncher-622405.jpg" alt=""><br>
 <b>3D 단편 애니메이션</b></a><br>
@@ -197,13 +202,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>저는 omp에서 GPT-6.3 Astra를 사용하여 Three.js에서 Blender + Unreal 데모를 다시 빌드했습니다. 이제 당신의 BR에서 재생할 수 있습니다 ...</b></a><br>
 <sub><a href="https://x.com/Linus_K_AI/status/2134047048433365369">@Linus_K_AI</a> · 0:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134003335728418816/vid/avc1/1920x1080/TNG_nyqSMfi1rbFx.mp4"><img width="100%" src="previews/hamidoai1-151386.jpg" alt=""><br>
 <b>GPT 6.3 아스트라가 지금 무섭게 움직이고 있습니다. 저는 이를 대화형 3D Spotify Camp Nou 메인 입구를 만드는 데 사용했습니다.</b></a><br>
 <sub><a href="https://x.com/HamidoAI1/status/2134003564964151386">@HamidoAI1</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134102527067246592/vid/avc1/3840x1920/IljAF9NmKmg2Wq8D.mp4"><img width="100%" src="previews/romainhuet-526898.jpg" alt=""><br>
 <b>나는 프랑스 몽생미셸 근처에서 자랐습니다. 저는 Codex에서 GPT-6.3 Astra가 구축한 인터랙티브 기능에 놀랐습니다.</b></a><br>
@@ -214,13 +219,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>This might be the closest we’ve come to GTA-style character movement in the browser</b></a><br>
 <sub><a href="https://x.com/jakeackerm/status/2135751702104211835">@jakeackerm</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/notjazii-460956.mp4"><img width="100%" src="previews/notjazii-460956.jpg" alt=""><br>
 <b>Three.js 우주 정거장 비행</b></a><br>
 <sub><a href="https://x.com/notjazii/status/2131508389771460956">@notjazii</a> · 1:30 · <a href="prompts/notjazii-460956.md">작성자 요약</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136505547255930881/vid/avc1/1920x1080/GR1oGEH5IywC6aaL.mp4"><img width="100%" src="previews/peps_rp-901403.jpg" alt=""><br>
 <b>CAM programming is already solved if you give AI access to the right environment</b></a><br>
@@ -231,13 +236,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3 just sculpted this dragon from 2 pictures and it’s f*cking unreal</b></a><br>
 <sub><a href="https://x.com/zuvexxx/status/2136523601436373133">@zuvexxx</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135376857386119168/vid/avc1/1920x1080/ZOsaKtDK6HlMqOoF.mp4"><img width="100%" src="previews/EZheng66099-224628.jpg" alt=""><br>
 <b>GPT-6.3 Astra로 구축된 전체 애니메이션 장면을 오픈소스로 제공합니다.</b></a><br>
 <sub><a href="https://x.com/EZheng66099/status/2135376971337224628">@EZheng66099</a> · 0:46</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134672728166969344/vid/avc1/1920x1080/7nFSP_UIUpAXobro.mp4"><img width="100%" src="previews/av1theking-068566.jpg" alt=""><br>
 <b>GPT-6.3 Astra를 사용하여 브라우저용 3D 모델로 철권을 구축했습니다. 진이나 폴로 플레이하세요.</b></a><br>
@@ -248,13 +253,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>브라우저에서 36km의 천체 도시를 건설하는 데 약 13억 개의 토큰을 사용했습니다.</b></a><br>
 <sub><a href="https://x.com/gofelixpy/status/2135377346257633730">@gofelixpy</a> · 0:31</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134738367875031040/vid/avc1/1920x1080/AXhq_16TmeTjGa2u.mp4"><img width="100%" src="previews/dorianxxbt-891926.jpg" alt=""><br>
 <b>GPT-6.3 Astra + 3D 가우스 스플래팅 + iPhone Duo AR. 텍스트에서 실시간 3D 홀로그램...</b></a><br>
 <sub><a href="https://x.com/Dorianxxbt/status/2134738450477891926">@Dorianxxbt</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134308970945040384/vid/avc1/1920x810/lVlGmsCdcPKOfWUM.mp4"><img width="100%" src="previews/29meat_ai-226697.jpg" alt=""><br>
 <b>위험하다! GPT-6.3 Astra × Anthropic의 Rattle에서 독자적인 영상 렌더링 엔진을 만들어 보았다 !! ■ Blender 미사용 · C ++도 쓰기</b></a><br>
@@ -265,13 +270,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Hagrid tapped this wall 25 years ago. Two AIs just opened it better than the movie.</b></a><br>
 <sub><a href="https://x.com/YamiOnAi/status/2136484440435999135">@YamiOnAi</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/van_ynwa-833750.mp4"><img width="100%" src="previews/van_ynwa-833750.jpg" alt=""><br>
 <b>가이힌마쿠하리역 3D 산책</b></a><br>
 <sub><a href="https://x.com/VAN_YNWA/status/2132653415058833750">@VAN_YNWA</a> · 1:57</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134197811692675072/vid/avc1/2560x1440/agBbqYEagv5gWvYv.mp4"><img width="100%" src="previews/kevin_t_ngo-874927.jpg" alt=""><br>
 <b>저는 키프레임에 나노 바나나 3을 사용하고 모션에 뮤즈 비디오 2를 사용하여 fal에서 5개의 공격 애니메이션의 프로토타입을 제작했습니다.</b></a><br>
@@ -282,13 +287,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>StableRonaldo는 ChatGPT Astra 6.3을 사용하여 완전한 3D 모드를 만든 후 완전히 충격을 받았습니다.</b></a><br>
 <sub><a href="https://x.com/ilySalt/status/2135171951937401155">@ilySalt</a> · 1:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137242086072102912/vid/avc1/2160x2430/S8YqXEO7rl07iWzb.mp4"><img width="100%" src="previews/semichenkko-764743.jpg" alt=""><br>
 <b>stop making astra 6.3 look like roblox</b></a><br>
 <sub><a href="https://x.com/semichenkko/status/2137242231924764743">@semichenkko</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133994767256096768/vid/avc1/716x806/sd3TnlB9QzQWyinm.mp4"><img width="100%" src="previews/0xgoldtooth-281430.jpg" alt=""><br>
 <b>이런 젠장! ASTRA 6.3 + 블렌더 + HAPPY WAN이 무엇을 할 수 있는지 살펴보세요. 젠슨 황, 샘 알트만, 다리오 아모데이...</b></a><br>
@@ -299,13 +304,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>얼마 전에 X에서 이걸 본 적이 있는데, 만드는 방법을 설명하는 사람이 아무도 없었어요. 그래서 결심했어요! 우리를...</b></a><br>
 <sub><a href="https://x.com/pradeepXkapoor/status/2135257487913910450">@pradeepXkapoor</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133927012431753216/vid/avc1/1920x1080/4I2rPY6KH1ssxrOB.mp4"><img width="100%" src="previews/keshan_07-961199.jpg" alt=""><br>
 <b>Astra 6.3을 사용하여 스리랑카 캔디의 ​​3D 버전을 만들었습니다. 🇱instagram 거리를 걷고, 캔디 호수 위를 날고, 탐험하고...</b></a><br>
 <sub><a href="https://x.com/keshan_07/status/2133927588682961199">@keshan_07</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-560344.mp4"><img width="100%" src="previews/higgsfield_ai-560344.jpg" alt=""><br>
 <b>블렌더 와이어프레임부터 렌더링까지</b></a><br>
@@ -316,13 +321,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>나는 당신이 걸어갈 때마다 스스로 다시 칠해지는 세상을 만들었습니다. 🎨 아티스트의 포털...</b></a><br>
 <sub><a href="https://x.com/alexyz/status/2134761963599360244">@alexyz</a> · 2:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/meghanaagnur-969231.mp4"><img width="100%" src="previews/meghanaagnur-969231.jpg" alt=""><br>
 <b>3D로 재현한 사원</b></a><br>
 <sub><a href="https://x.com/meghanaagnur/status/2132364231676969231">@meghanaagnur</a> · 1:06</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/tweet_video/HaPkFFdWEAAz7NR.mp4"><img width="100%" src="previews/miu21590-619629.jpg" alt=""><br>
 <b>1/ How the setup works:</b></a><br>
@@ -333,13 +338,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Aetheria City는 GPT‐6.3 Astra로 만들어졌습니다.</b></a><br>
 <sub><a href="https://x.com/mhdfaran/status/2135047492748321150">@mhdfaran</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137236762548183040/vid/avc1/1108x720/wNrPlGuU5-wMBLKl.mp4?tag=14"><img width="100%" src="previews/arorakt-677263.jpg" alt=""><br>
 <b>astra 6.3 found my wife's great-grandfather's partition claim from the early 1950s. then…</b></a><br>
 <sub><a href="https://x.com/arorakt/status/2137241640716677263">@arorakt</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135772091462930432/vid/avc1/1920x1080/n3hyVCrfUuT8T4TO.mp4"><img width="100%" src="previews/carverfomo-960020.jpg" alt=""><br>
 <b>mechanical engineers are about to get replaced faster than coders</b></a><br>
@@ -350,13 +355,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra가 만든 도시 전체</b></a><br>
 <sub><a href="https://x.com/higgsfield_ai/status/2131537082774700214">@higgsfield_ai</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134733925746462720/vid/avc1/1440x810/ig-YZZKBXXmzn5W8.mp4"><img width="100%" src="previews/igmarinelli-705647.jpg" alt=""><br>
 <b>아내는 왜 식료품점에서 그렇게 오래 걸리냐고 물었고, 그래서 더 빨리 걷는 대신, 나는...</b></a><br>
 <sub><a href="https://x.com/igmarinelli/status/2134733994331705647">@igmarinelli</a> · 0:39</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136172711214764033/vid/avc1/1920x1080/gO6oEKGlIgeW6vss.mp4"><img width="100%" src="previews/dogacan-135808.jpg" alt=""><br>
 <b>Doe Episode 1</b></a><br>
@@ -367,13 +372,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Three.js 도쿄 승강장 산책</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2132508769573638157">@rewind02</a> · 0:20 · <a href="prompts/rewind02-638157.md">작성자 요약</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aigeboku-611876.mp4"><img width="100%" src="previews/aigeboku-611876.jpg" alt=""><br>
 <b>30분 만에 완성한 블렌더 장면</b></a><br>
 <sub><a href="https://x.com/aigeboku/status/2131544224730611876">@aigeboku</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134310491673554944/vid/avc1/1920x1080/DjIKIDaeFn0Gtpwh.mp4"><img width="100%" src="previews/rewind02-907206.jpg" alt=""><br>
 <b>gpt-6.3 astra + 블렌더 + 언리얼 엔진으로 걷고 운전할 수 있는 사이버펑크 도시를 건설하세요.....</b></a><br>
@@ -384,13 +389,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>아니 ... 이미 괜찮아요 ... 이번에는 게이쵸 5 년 우에다 성을 세웠습니다 사나다가 시대의 우에다 성을 성시 마다 Blender로 재현 GPT-6.3 ...</b></a><br>
 <sub><a href="https://x.com/DeepMorito/status/2134953523699974403">@DeepMorito</a> · 1:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135181811953061888/vid/avc1/1920x1080/OLw6cr87M0fH9TYp.mp4"><img width="100%" src="previews/HamidoAI1-199081.jpg" alt=""><br>
 <b>개발 5일. 30분 안에 완료됩니다.</b></a><br>
 <sub><a href="https://x.com/HamidoAI1/status/2135181975854199081">@HamidoAI1</a> · 0:39</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136550093947895809/vid/avc1/1920x1080/dYYVqCAMFSNycyb6.mp4"><img width="100%" src="previews/HamidoAI1-222418.jpg" alt=""><br>
 <b>I used GPT 6.3 Astra to build a fully walkable 3D law office.</b></a><br>
@@ -401,13 +406,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>픽셀 층으로 만든 포르쉐 930</b></a><br>
 <sub><a href="https://x.com/dwhitedesign/status/2131530777359700018">@dwhitedesign</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136523037617070080/vid/avc1/1920x1080/9V2oFoRs6wHgiX1N.mp4"><img width="100%" src="previews/Bhavani_00007-062867.jpg" alt=""><br>
 <b>GPT-6.3 Astra built these three beautiful 3D scenes using Three.js.</b></a><br>
 <sub><a href="https://x.com/Bhavani_00007/status/2136524155248062867">@Bhavani_00007</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136507493870186496/vid/avc1/1920x1080/8TaQjzztde9nqRpD.mp4"><img width="100%" src="previews/0xMovez-840489.jpg" alt=""><br>
 <b>Holy f*ck, GPT Ada + OpenAI sound...</b></a><br>
@@ -418,13 +423,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>좋습니다. 실험적으로 Blender를 한 번도 열지 않고 Blender에서 만들었습니다. 모든 것이 와...</b></a><br>
 <sub><a href="https://x.com/ydmdv/status/2134625732886471142">@ydmdv</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/dimillian-516190.mp4"><img width="100%" src="previews/dimillian-516190.jpg" alt=""><br>
 <b>Afterlight: WebGPU의 쇼핑몰</b></a><br>
 <sub><a href="https://x.com/Dimillian/status/2133449711801516190">@Dimillian</a> · 0:59</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sankakuten91256-455063.mp4"><img width="100%" src="previews/sankakuten91256-455063.jpg" alt=""><br>
 <b>블렌더 오브젝트 2,294개로 만든 일본 골목</b></a><br>
@@ -435,13 +440,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>How i used astra 6.3 + fal to make a short film in Blender</b></a><br>
 <sub><a href="https://x.com/kevin_t_ngo/status/2136163290271351289">@kevin_t_ngo</a> · 3:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136281446646198272/vid/avc1/1920x1080/3t3B7tuZA6XVZPYl.mp4"><img width="100%" src="previews/korodesign-552852.jpg" alt=""><br>
 <b>Google GNM 3D face model demo</b></a><br>
 <sub><a href="https://x.com/korodesign/status/2136281650212552852">@korodesign</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133943060010553344/vid/avc1/1920x1080/YcdwEeuESK_i7ll-.mp4"><img width="100%" src="previews/whothefukboris-672063.jpg" alt=""><br>
 <b>이 애니메이션 스타일은 YouTube에서 정말 멋질 것입니다. gpt 6.3 astra와 블렌더 무료 스킬 파일을 사용하여 제작되었습니다...</b></a><br>
@@ -452,13 +457,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Used my $10 pocket flashlight to control 3D light on this scene with Astra 6.3</b></a><br>
 <sub><a href="https://x.com/AmirMushich/status/2136602431362576801">@AmirMushich</a> · 0:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/Stefan_3D_AI-698654.mp4"><img width="100%" src="previews/Stefan_3D_AI-698654.jpg" alt=""><br>
 <b>이미지 한 장으로 블렌더에서 재현한 붉은 용</b></a><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2132044261692698654">@Stefan_3D_AI</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135493126034685952/vid/avc1/3840x2160/j9ZrJE7rGQW_emwP.mp4"><img width="100%" src="previews/tkisrage-520634.jpg" alt=""><br>
 <b>편집 벤치마크: 정신분열병 아방가르드 줌머 편집을 동등한 수준으로 만든 최초의 모델…</b></a><br>
@@ -469,13 +474,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>holy f*ck, GPT Astra 6.3 is about to replace 3D-studios</b></a><br>
 <sub><a href="https://x.com/0xMovez/status/2135801890231439586">@0xMovez</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135848279791345664/vid/avc1/1800x1200/HmdRdNjxvovyzdbO.mp4"><img width="100%" src="previews/kingermayank-858626.jpg" alt=""><br>
 <b>put windshield wipers on my laptop so i can cry directly onto the screen.</b></a><br>
 <sub><a href="https://x.com/kingermayank/status/2137216945845858626">@kingermayank</a> · 0:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135353339969781760/vid/avc1/1600x900/cYH09eLnjXSPZ_8l.mp4"><img width="100%" src="previews/jumperz-219079.jpg" alt=""><br>
 <b>Astra 6.3 높음 대 Opus 5.6 높음</b></a><br>
@@ -486,13 +491,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>오늘의 AI 대결: GPT-6.3 Astra vs Claude Opus 5.6</b></a><br>
 <sub><a href="https://x.com/keydol123/status/2135122663966486929">@keydol123</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135067954891153408/vid/avc1/2560x1440/ojMBrEOqvkOEf9h5.mp4"><img width="100%" src="previews/SamGCoder-789087.jpg" alt=""><br>
 <b>여기에서 보고 있는 거의 모든 단계에는 AI가 포함됩니다.</b></a><br>
 <sub><a href="https://x.com/SamGCoder/status/2135070057411789087">@SamGCoder</a> · 3:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135879126888103936/vid/avc1/1080x1920/RsdHl_G8CGvQJfMa.mp4"><img width="100%" src="previews/julianleiss-457573.jpg" alt=""><br>
 <b>last experiment of the year.</b></a><br>
@@ -503,13 +508,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>세 모델의 Wheel 설경 비교</b></a><br>
 <sub><a href="https://x.com/EnvolDev/status/2132513253599437277">@EnvolDev</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134661815506464768/vid/avc1/1920x1080/RItj2nI0M-UGRCtU.mp4"><img width="100%" src="previews/argofowl-278899.jpg" alt=""><br>
 <b>나는 gpt 6.3 astra에게 처음부터 사이보그로 변신하는 감자를 애니메이션으로 만들어달라고 요청했습니다.</b></a><br>
 <sub><a href="https://x.com/argofowl/status/2134662060160278899">@argofowl</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136120464946626561/vid/avc1/3840x2160/dTH0vH2uwd3c-jiV.mp4"><img width="100%" src="previews/reach_vb-700497.jpg" alt=""><br>
 <b>We have liftoff. Sound on! 🚀</b></a><br>
@@ -520,13 +525,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Esto no es un modelo de video, es Opus 5.6 + Astra 6.3 + Blender + three.js</b></a><br>
 <sub><a href="https://x.com/rafagandiab2b/status/2136594465167188156">@rafagandiab2b</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133991064436379648/vid/avc1/1920x1080/VwK1CwhyQXSi-sjR.mp4"><img width="100%" src="previews/arm4x-243366.jpg" alt=""><br>
 <b>초기 컨셉으로 Muse 2 on fal을 사용하여 Soulslike 해적 보스를 위한 이 사용자 지정 공격을 만든 방법은 다음과 같습니다.</b></a><br>
 <sub><a href="https://x.com/Arm4x/status/2133991271727243366">@Arm4x</a> · 0:46</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/higgsfield_ai-076718.mp4"><img width="100%" src="previews/higgsfield_ai-076718.jpg" alt=""><br>
 <b>코드로 만든 3D 조명과 반사</b></a><br>
@@ -537,13 +542,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>저는 Astra 6.3을 사용하여 매우 상세한 캐릭터와 몬스터를 리깅하기 시작했습니다. 나는 내가 만든 시스템을 개선해 왔다.</b></a><br>
 <sub><a href="https://x.com/MengTo/status/2133991809546346559">@MengTo</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134627836392587265/vid/avc1/720x1280/qU7m9dkTuZKKLb77.mp4"><img width="100%" src="previews/0xgoldtooth-104384.jpg" alt=""><br>
 <b>이런 젠장. GPT-6.3 Astra는 방금 Blender Eevee에서 실시간 나일론 R&amp;D를 구축했습니다. 인터랙티브...</b></a><br>
 <sub><a href="https://x.com/0xGoldTooth/status/2134628140555104384">@0xGoldTooth</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/norio-609654.mp4"><img width="100%" src="previews/norio-609654.jpg" alt=""><br>
 <b>색다른 Three.js 장면</b></a><br>
@@ -554,13 +559,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>블렌더 시네마틱 렌더링</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2131727221823877584">@rewind02</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135401460976463872/vid/avc1/1080x1440/D9cch6frxNPk7VMr.mp4"><img width="100%" src="previews/Bhavani_00007-095607.jpg" alt=""><br>
 <b>Kimi K3.2 플래시 대 GPT-6.3 Astra</b></a><br>
 <sub><a href="https://x.com/Bhavani_00007/status/2135409145214095607">@Bhavani_00007</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136054542160527360/vid/avc1/2160x2912/P_D_0o2jUUK8rqlo.mp4"><img width="100%" src="previews/maxt3chno-987188.jpg" alt=""><br>
 <b>Did Google quietly route Neon to Neon 2 in Antigravity??</b></a><br>
@@ -571,13 +576,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Not Kling. Not Seedance.</b></a><br>
 <sub><a href="https://x.com/bossonlytalk/status/2136540879523631120">@bossonlytalk</a> · 2:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/nagi_aiwatch-060765.mp4"><img width="100%" src="previews/nagi_aiwatch-060765.jpg" alt=""><br>
 <b>블렌더 파이썬으로 만든 스미레</b></a><br>
 <sub><a href="https://x.com/nagi_aiwatch/status/2132449523977060765">@nagi_aiwatch</a> · 0:12 · <a href="prompts/nagi_aiwatch-060765.md">작성자 요약</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136123140849688576/vid/avc1/1920x1080/-qHa9LOm0sLcaj8O.mp4"><img width="100%" src="previews/rewind02-587797.jpg" alt=""><br>
 <b>stylised seaside station in japan with gpt-6.3 astra + blender + unreal engine..</b></a><br>
@@ -588,18 +593,25 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>해안 마을로 비교한 Astra 6.2와 6.3</b></a><br>
 <sub><a href="https://x.com/Intelligence_ai/status/2131484300965220860">@Intelligence_ai</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137312038929997824/vid/avc1/3840x2160/EpUG2C0bnu1yiSsT.mp4"><img width="100%" src="previews/SammmAing-857529.jpg" alt=""><br>
+<b>I gave Astra 6.3 a flat floor plan and 80 hours.</b></a><br>
+<sub><a href="https://x.com/SammmAing/status/2137313801598857529">@SammmAing</a> · 1:14</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134551194358231040/vid/avc1/1920x1080/KYapXg6gHR2yURip.mp4"><img width="100%" src="previews/chaolabs_ai-156453.jpg" alt=""><br>
 <b>【오차노미즈역의 3·4번선 홈을 3D로 재현🐈】 현지에서 촬영한 약 70장의 사진을 바탕으로, Claude와 Codex(GPT-6.3 Astra)로 제작했습니다!</b></a><br>
 <sub><a href="https://x.com/chaolabs_AI/status/2134551223110156453">@chaolabs_AI</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/IMAX_cinema-280497.mp4"><img width="100%" src="previews/IMAX_cinema-280497.jpg" alt=""><br>
 <b>IMAX 상영관 가상 투어</b></a><br>
 <sub><a href="https://x.com/IMAX_cinema/status/2131909783947280497">@IMAX_cinema</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134427091513004032/vid/avc1/1068x1920/D3nB3nyzIDi_nBMC.mp4"><img width="100%" src="previews/imsanzida-397568.jpg" alt=""><br>
 <b>Blender는 이번에 AI를 완전히 새로운 수준으로 끌어올렸습니다. 45개의 GPT-6.3 Astra 에이전트가...</b></a><br>
@@ -610,13 +622,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>turned this argument into video</b></a><br>
 <sub><a href="https://x.com/oxtochi/status/2136051570701725908">@oxtochi</a> · 2:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135709624498036737/vid/avc1/1920x1080/P1rmNrlaMpKrFKVb.mp4"><img width="100%" src="previews/zynexsol-862215.jpg" alt=""><br>
 <b>GPT-6.3 Astra may have just solved SpaceX's hardest Starship landing problem.</b></a><br>
 <sub><a href="https://x.com/zynexsol/status/2135709715652862215">@zynexsol</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_masaou-828499.mp4"><img width="100%" src="previews/ai_masaou-828499.jpg" alt=""><br>
 <b>한 번에 만든 블렌더 장면</b></a><br>
@@ -627,13 +639,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT 6.3 Astra x Three.js가 스페인 대 아르헨티나 결승전을 완수했습니다. 적극적인 개발에 24시간이 걸렸습니다.</b></a><br>
 <sub><a href="https://x.com/mindblown_ai/status/2133954944185385054">@mindblown_ai</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134215931568287744/vid/avc1/3862x2160/kH_9mghWTYbEgkrN.mp4"><img width="100%" src="previews/chengzilhy-813602.jpg" alt=""><br>
 <b>Gengar 대 Snorlax: 애니메이션 전투</b></a><br>
 <sub><a href="https://x.com/Chengzilhy/status/2134216881980813602">@Chengzilhy</a> · 0:52 · <a href="prompts/chengzilhy-813602.md">프롬프트 원문</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136059938489454592/vid/avc1/480x854/fB14Z9in_gZ3fjXW.mp4"><img width="100%" src="previews/eta1ia-335655.jpg" alt=""><br>
 <b>Rigged 3D character made with Tripo, GPT-6.3 Astra and Nano Banana</b></a><br>
@@ -644,13 +656,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Japanese cyberpunk street made with GPT 6.3 Astra</b></a><br>
 <sub><a href="https://x.com/notjazii/status/2135769830024245738">@notjazii</a> · 0:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136302013189144576/vid/avc1/1920x1080/BK4gM_xtf1C4e-A9.mp4"><img width="100%" src="previews/Korivash-147540.jpg" alt=""><br>
 <b>BLACKVANE. Five heroes. Giant bosses. No download, it runs right in your browser on PC an…</b></a><br>
 <sub><a href="https://x.com/Korivash/status/2136302371328147540">@Korivash</a> · 2:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/KanaWorks_AI-772865.mp4"><img width="100%" src="previews/KanaWorks_AI-772865.jpg" alt=""><br>
 <b>WebGPU로 만든 털 100만 가닥의 고양이</b></a><br>
@@ -661,13 +673,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>고래상어와 물고기 1,455마리가 있는 Godot 수족관</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2131960036964565228">@KanaWorks_AI</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136815634474303488/vid/avc1/1280x720/WhYq71JgVoEGqAG1.mp4"><img width="100%" src="previews/Octoberry-781986.jpg" alt=""><br>
 <b>Blender scene generated from scratch in about five hours, nearly 5 million triangles</b></a><br>
 <sub><a href="https://x.com/Octoberry/status/2136816462081781986">@Octoberry</a> · 5:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/SahilPanhotra-492583.mp4"><img width="100%" src="previews/SahilPanhotra-492583.jpg" alt=""><br>
 <b>1인칭 자전거 여행으로 Gemini와 비교</b></a><br>
@@ -678,13 +690,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-Ada is an insane model but we have Opus 5.6 and Astra 6.3, at least for now.</b></a><br>
 <sub><a href="https://x.com/RezAIT00/status/2135854389134860356">@RezAIT00</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/8ap-407707.mp4"><img width="100%" src="previews/8ap-407707.jpg" alt=""><br>
 <b>푸네 문화유산 여행</b></a><br>
 <sub><a href="https://x.com/8ap/status/2132793093657407707">@8ap</a> · 1:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134672838191673344/vid/avc1/1920x1080/7io4y7zgLS_FA8tt.mp4"><img width="100%" src="previews/hamidoai1-612625.jpg" alt=""><br>
 <b>저는 GPT 6.3 Astra를 사용하여 햇볕이 잘 드는 대화형 3D 산티아고 베르나베우 정문을 만들었습니다.</b></a><br>
@@ -695,13 +707,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>이것은 절대적인 머리 긁는 것입니다. gpt-6.3-astra에서는 새로운 것을 만들기 시작하지 않았습니다...</b></a><br>
 <sub><a href="https://x.com/NahuiGPT/status/2134691735766696175">@NahuiGPT</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133957149403328512/vid/avc1/1600x1080/4FknunDbDV6Vcp4E.mp4"><img width="100%" src="previews/shmopixbzn-230979.jpg" alt=""><br>
 <b>왜 모두가 여전히 Three.js에서 자고 있나요? 방금 Blender를 2005년 화면 보호기처럼 보이게 만들었습니다. One Weapon, o...</b></a><br>
 <sub><a href="https://x.com/shmopixbzn/status/2133957859482230979">@shmopixbzn</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136158248986169344/vid/avc1/2940x1668/pfuKf1Xq2ex3x2z_.mp4"><img width="100%" src="previews/PlayVantageGame-665662.jpg" alt=""><br>
 <b>VANTAGE just received its biggest update yet, built around player feedback.</b></a><br>
@@ -712,13 +724,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Atlas에서는 지구상 어느 곳에서나 날고, 걷고, 운전하고, 자전거를 탈 수 있습니다. 🌎 이번 업데이트에는 진심을 담았습니다. 너무해...</b></a><br>
 <sub><a href="https://x.com/talkaboutdesign/status/2134098704290255011">@talkaboutdesign</a> · 2:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arata_fukoe-124089.mp4"><img width="100%" src="previews/arata_fukoe-124089.jpg" alt=""><br>
 <b>블렌더로 편집한 4DGS</b></a><br>
 <sub><a href="https://x.com/Arata_Fukoe/status/2132220663373124089">@Arata_Fukoe</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136460430159880192/vid/avc1/2160x1920/AyjkEBvGHCxYYtNi.mp4"><img width="100%" src="previews/pradeepXkapoor-263361.jpg" alt=""><br>
 <b>I used Opus 5.6 and GPT 6.3 Astra together to recreate an AI generated video in blender (…</b></a><br>
@@ -729,13 +741,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Fable 5.2 라우팅 대 Astra 6.3 왼쪽은 Fable 라우팅, 오른쪽은 Astra 6.3입니다. Three.js 모두. 모든 프레임은 코드입니다. ...</b></a><br>
 <sub><a href="https://x.com/SnooptyX/status/2133938492904480860">@SnooptyX</a> · 0:58</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/tweet_video/HaSsdfvW8AAz8vj.mp4"><img width="100%" src="previews/a_idume-453362.jpg" alt=""><br>
 <b>Had lots of fun building the illustration system for Sentry Robotics. 🤘🏽</b></a><br>
 <sub><a href="https://x.com/a_idume/status/2136026899025453362">@a_idume</a> · GIF</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134802761560580096/vid/avc1/1280x720/K5R5yPvcuuXFsClS.mp4?tag=14"><img width="100%" src="previews/dgrreen-100490.jpg" alt=""><br>
 <b>역사 속을 거닐 수 있다면 어떨까요? GPT-6.3 Astra로 3D Kansas City를 구축했는데...</b></a><br>
@@ -746,13 +758,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>the most insane video ever</b></a><br>
 <sub><a href="https://x.com/Kairovth/status/2135792154341445884">@Kairovth</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pichikyo-976205.mp4"><img width="100%" src="previews/pichikyo-976205.jpg" alt=""><br>
 <b>새에게 먹이를 주는 VRChat 산장</b></a><br>
 <sub><a href="https://x.com/pichikyo/status/2133142189047976205">@pichikyo</a> · 0:51</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135724353178284032/vid/avc1/1920x1080/PgfRAuSZQCNxEX8r.mp4"><img width="100%" src="previews/yohirakun-128905.jpg" alt=""><br>
 <b>This is quality when humans, multiple ai models, 3d software all come together.</b></a><br>
@@ -763,13 +775,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D character base model refined from Astra's work</b></a><br>
 <sub><a href="https://x.com/zenmai_lab555/status/2135859131332604395">@zenmai_lab555</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134695590214909952/vid/avc1/720x1280/S2l5sA9YB8_wv5W1.mp4?tag=16"><img width="100%" src="previews/laurgrowth-865586.jpg" alt=""><br>
 <b>이제 Blender를 열지 않고도 이와 같이 완전히 자동화된 히스토리 채널을 실행할 수 있습니다...</b></a><br>
 <sub><a href="https://x.com/laurgrowth/status/2134695619419865586">@laurgrowth</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135292700161400832/vid/avc1/576x1024/2liJ52rTaLCBqsPw.mp4"><img width="100%" src="previews/ShawnCT_-440017.jpg" alt=""><br>
 <b>부동산 마케팅이 중단되었습니다.</b></a><br>
@@ -780,13 +792,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT 6.3 Astra + Opus 5.6 can create the most INCREDIBLE worlds.</b></a><br>
 <sub><a href="https://x.com/RezAIT00/status/2136809254468440576">@RezAIT00</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jamesmalsawm-032435.mp4"><img width="100%" src="previews/jamesmalsawm-032435.jpg" alt=""><br>
 <b>사무라이 결투로 Opus 5.5와 비교</b></a><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2132317153068032435">@JamesMalsawm</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iryhacodex-824087.mp4"><img width="100%" src="previews/iryhacodex-824087.jpg" alt=""><br>
 <b>섬과 바닷속 세계로 Opus 5.6과 비교</b></a><br>
@@ -797,13 +809,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>스시 요리사가 3D 캐릭터 모델링을 탐구합니다.</b></a><br>
 <sub><a href="https://x.com/tetumemo/status/2133566646929539278">@tetumemo</a> · 1:04</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136844088460656640/vid/avc1/1080x1080/i0JMEuTcyMKjpIhz.mp4"><img width="100%" src="previews/reach_vb-338708.jpg" alt=""><br>
 <b>Tiny 3D browser museum of club-mate bottles built from photos</b></a><br>
 <sub><a href="https://x.com/reach_vb/status/2136844148653338708">@reach_vb</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134737894686552064/pu/vid/avc1/1280x720/_SuQY04n8Rhs79Kx.mp4?tag=12"><img width="100%" src="previews/superalesha-417160.jpg" alt=""><br>
 <b>Panelki, 그러나 궤도로 만드십시오. GPT-6.3 Astra(@OpenAIDevs)가 소련 스타일로 코딩했습니다...</b></a><br>
@@ -814,13 +826,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>astra 6.3 will soon predict the future of everything. today it's roulette</b></a><br>
 <sub><a href="https://x.com/onca1nmaker/status/2136518784794210519">@onca1nmaker</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sarischerika-835980.mp4"><img width="100%" src="previews/sarischerika-835980.jpg" alt=""><br>
 <b>단편 애니메이션 천사들의 사과 대소동</b></a><br>
 <sub><a href="https://x.com/sarischerika/status/2132481893660835980">@sarischerika</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136510773107302401/vid/avc1/1800x1800/C1juzrwh2jzOuS92.mp4"><img width="100%" src="previews/vamonke-875928.jpg" alt=""><br>
 <b>GPT astra 6.3 spent 2 days recreating my coffee footage in Blender.</b></a><br>
@@ -831,13 +843,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>랑카의 라나부미부터 카시의 거리까지... 🏹 소행성이 충돌하면 세상은 어떻게 뒤집어지나요...</b></a><br>
 <sub><a href="https://x.com/i_trust_bitcoin/status/2134834213736321405">@i_trust_bitcoin</a> · 1:53</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136503222554464256/vid/avc1/1080x1350/zd5Phqr23TYhY3Mt.mp4"><img width="100%" src="previews/0xKapri-791751.jpg" alt=""><br>
 <b>Robotics learning demo built with GPT-6.3 Astra</b></a><br>
 <sub><a href="https://x.com/0xKapri/status/2136503400560791751">@0xKapri</a> · 0:29</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135781602814763009/vid/avc1/1920x1080/yI0wtQFX0h99flzY.mp4"><img width="100%" src="previews/BLCNYY-967908.jpg" alt=""><br>
 <b>“Still Here” by GPT-6.3 Astra</b></a><br>
@@ -848,13 +860,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>별들이 돌아온 밤: 어린 고래를 풀어주다</b></a><br>
 <sub><a href="https://x.com/tsukuyomi2021/status/2133192924007641258">@tsukuyomi2021</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133930703637389312/vid/avc1/1920x1080/QN3FjW434SOPjR0t.mp4"><img width="100%" src="previews/gofelixpy-711477.jpg" alt=""><br>
 <b>하나의 컨셉 이미지를 통해 WebGPU로 북대서양 등대를 구축했습니다. 나는 GPT-6.3 Astra 연구 Afterlight를 받았습니다...</b></a><br>
 <sub><a href="https://x.com/gofelixpy/status/2133934620483711477">@gofelixpy</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136568863621791745/vid/avc1/1280x720/uEEy2t1EQk2GRMjp.mp4?tag=14"><img width="100%" src="previews/hridyaagrawal-973942.jpg" alt=""><br>
 <b>i recreated the best part of avengers doomsday with astra 6.3 persistent in blender</b></a><br>
@@ -865,13 +877,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>그래서 GPT-Astra 6.3을 사용하여 GPT-Ada 벤치마크를 다시 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/javpixel_art/status/2135343865217310848">@javpixel_art</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134984970162565120/vid/avc1/1920x1080/Zvs9Zn3v0c2ekMNy.mp4"><img width="100%" src="previews/rewind02-051959.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender + Unreal Engine이 필요한 모든 것입니다.</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2134985128913051959">@rewind02</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134377739360653312/vid/avc1/1920x1080/EbZGYgoGqY1_O28i.mp4"><img width="100%" src="previews/safinazelhadry-549219.jpg" alt=""><br>
 <b>...분명히 2000년 전으로 돌아가야 했어요 😂 고향은 어떤 모습일지 늘 궁금했어요...</b></a><br>
@@ -882,13 +894,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>ChatGPT Astra 6.3, 언리얼 엔진 5, ​​Topaz가 이것을 가능하게 만들었습니다!!! 스키장 POV☃️</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2133925249531981958">@MuralistRNow</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136478701814771713/vid/avc1/1920x1080/OzcNgrprsD1xYg4s.mp4"><img width="100%" src="previews/sarischerika-907938.jpg" alt=""><br>
 <b>3D Christmas animation 'The Strawberry Return Gift' in Blender and Unreal Engine 5</b></a><br>
 <sub><a href="https://x.com/sarischerika/status/2136479013329907938">@sarischerika</a> · 0:52</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136529395388928000/vid/avc1/1080x1350/y5G1mixpTb3oB6eO.mp4"><img width="100%" src="previews/RezAIT00-103677.jpg" alt=""><br>
 <b>GPT 6.3 Astra for the sounds + Opus 5.6 for the 3D</b></a><br>
@@ -899,13 +911,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Second mech built from concept art and two 3D models, still standing crooked</b></a><br>
 <sub><a href="https://x.com/N1n3VASthR33H/status/2137024347038781484">@N1n3VASthR33H</a> · 3:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134949299029221377/vid/avc1/2560x1440/gTO8mon8VvnWy3K2.mp4"><img width="100%" src="previews/chibikuro_qnq-420450.jpg" alt=""><br>
 <b>Live 2D 실증 실험 「티비티쨩을 Live 2D로 해보자」 실황 「Battle of 세키가하라!」...</b></a><br>
 <sub><a href="https://x.com/CHIBIKURO_QnQ/status/2134949645969420450">@CHIBIKURO_QnQ</a> · 0:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134105832233287680/vid/avc1/1920x1080/t99v4z-sxuzhdokU.mp4"><img width="100%" src="previews/aieaiillust-847729.jpg" alt=""><br>
 <b>GPT-6.3 Astra로 만드는 로보 게 제작기 미션 중에 수수께끼의 기체와의 조우 컷 씬</b></a><br>
@@ -916,13 +928,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I'm sure people hate seeing this in their feed, but I can't resist: it's so much fun to b…</b></a><br>
 <sub><a href="https://x.com/EgorBo/status/2135771327592124890">@EgorBo</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134374246591905792/vid/avc1/1920x1080/JB411dwq0PfTdy9c.mp4"><img width="100%" src="previews/pradeepxkapoor-141628.jpg" alt=""><br>
 <b>이전에는 어떤 애니메이션 비디오에서도 이 정도 수준의 디테일을 본 적이 없을 것입니다. 진짜야 에에...</b></a><br>
 <sub><a href="https://x.com/pradeepXkapoor/status/2134374777490141628">@pradeepXkapoor</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136496138949693440/vid/avc1/1920x2160/xApqJVs2nEdhgMR_.mp4"><img width="100%" src="previews/0htrynix-351838.jpg" alt=""><br>
 <b>AI can’t do anime. Say it again. It still won’t be true.</b></a><br>
@@ -933,13 +945,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Codex에서 GPT 6.3 Astra Perpersist를 사용하여 하나의 참조 이미지를 3D 코브로 전환했습니다.</b></a><br>
 <sub><a href="https://x.com/givros/status/2135476473565724899">@givros</a> · 0:39</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135431428053872640/vid/avc1/1920x1080/-wulaEppLgHzio32.mp4?tag=16"><img width="100%" src="previews/embodianalysis-351645.jpg" alt=""><br>
 <b>우리는 기계를 만드는 기계로부터 얼마나 멀리 떨어져 있나요?</b></a><br>
 <sub><a href="https://x.com/embodianalysis/status/2135431457011351645">@embodianalysis</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135812340603916289/vid/avc1/2560x1440/NJHwvbCLZy94I9RF.mp4"><img width="100%" src="previews/Dipper_pol-313745.jpg" alt=""><br>
 <b>i built my own 3D studio with GPT-6.3 Astra + Blender + Higgsfield GPU (FULL GUIDE)</b></a><br>
@@ -950,13 +962,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra를 사용한 모션 캡처의 검증 사례. 수십 시간에 걸쳐 손가락 끝의 섬세한 움직임까지 추적 재현했다는 것. 이렇게되면 반대로 신경이 쓰이는 것은 무엇이 아직 재현 할 수 있습니다 ...</b></a><br>
 <sub><a href="https://x.com/taziku_co/status/2134430224914006112">@taziku_co</a> · 4:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134987741901266944/vid/avc1/1440x1620/8MvXGWlONXHWLHlw.mp4"><img width="100%" src="previews/pr0mptcat-431577.jpg" alt=""><br>
 <b>차이가 이렇게 클 줄은 몰랐습니다.</b></a><br>
 <sub><a href="https://x.com/pr0mptcat/status/2134993897470431577">@pr0mptcat</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135809015133380608/vid/avc1/1200x600/XzgvEc8Mju92C1_Z.mp4"><img width="100%" src="previews/yangshuai1227-446075.jpg" alt=""><br>
 <b>Has 𝗢𝗽𝘂𝘀 𝟱.𝟲 / 𝗚𝗣𝗧-𝟲.𝟯 𝗔𝘀𝘁𝗿𝗮 completely solved 𝗥𝗼𝗯𝗼𝗖𝗵𝗮-𝟰𝟬?</b></a><br>
@@ -967,13 +979,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>삽화를 블렌더 3D 애니메이션으로</b></a><br>
 <sub><a href="https://x.com/akakuma0219/status/2131667015366828162">@akakuma0219</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135459813177896961/vid/avc1/1920x1080/hhqcwp1G3YX0HQKp.mp4"><img width="100%" src="previews/djirdehh-430820.jpg" alt=""><br>
 <b>2186년 토론토의 Yonge &amp; Dundas는 어떤 모습일까요?</b></a><br>
 <sub><a href="https://x.com/djirdehh/status/2135460668849430820">@djirdehh</a> · 2:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135462645620760576/vid/avc1/1080x800/57NYDxSGbmOwQ0X-.mp4"><img width="100%" src="previews/0xGoldTooth-788846.jpg" alt=""><br>
 <b>어머나. GPT-6.3 Astra는 30초짜리 방 비디오를 100% 실제 3D 공간으로 만들었습니다.</b></a><br>
@@ -984,13 +996,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Kinabo 3D animation system co-developed with Astra 6.3</b></a><br>
 <sub><a href="https://x.com/spiral_666_life/status/2136409409194717481">@spiral_666_life</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136430618158505984/vid/avc1/1920x1080/S1RyYjBijahvvqWl.mp4"><img width="100%" src="previews/notjazii-934840.jpg" alt=""><br>
 <b>Astra 6.3 is just too good</b></a><br>
 <sub><a href="https://x.com/notjazii/status/2136434291227934840">@notjazii</a> · 0:56</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137156231252914176/vid/avc1/1920x1080/fFvFIsnig5Xfu1UR.mp4"><img width="100%" src="previews/nolarth-548241.jpg" alt=""><br>
 <b>BMC EFE şimdi ücretsiz olarak itch io'da yayında, link bio'da.</b></a><br>
@@ -1001,13 +1013,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3 + Blender + Franco Colapinto 데이터 세트 = 이 비디오</b></a><br>
 <sub><a href="https://x.com/javicerodriguez/status/2135532253161922992">@javicerodriguez</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134125364779864064/vid/avc1/796x720/cmU28KmeXvwi1DdB.mp4?tag=14"><img width="100%" src="previews/al303576-449678.jpg" alt=""><br>
 <b>Astra 6.3에는 BX3D 웹 페이지에 대한 링크와 프롬프트만 필요하며, 바로 실행 준비가 된 ROM을 전달했습니다.</b></a><br>
 <sub><a href="https://x.com/al303576/status/2134126386256449678">@al303576</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135151892108025857/vid/avc1/1920x2160/DxMavm2GsBal2U-l.mp4"><img width="100%" src="previews/aryanshipsstuff-050340.jpg" alt=""><br>
 <b>나는 GPT-6.3 Astra와 Opus 5.6에 똑같은 메시지를 표시했습니다. 꽃병을 깨뜨린 다음 g로 고치세요...</b></a><br>
@@ -1018,13 +1030,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>세 모델이 만든 철교 위 열차</b></a><br>
 <sub><a href="https://x.com/EnvolDev/status/2132183269882105881">@EnvolDev</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133912615998935040/vid/avc1/1920x1080/Awhg1vTzRUh5Z7c7.mp4"><img width="100%" src="previews/zer0point_eth-332729.jpg" alt=""><br>
 <b>GPT 6.3 Astra는 이 전술 권총과 내부 메커니즘을 완전히 Blender 내에서 모델링했습니다.</b></a><br>
 <sub><a href="https://x.com/zer0point_eth/status/2133930119970332729">@zer0point_eth</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/densemodel-379365.mp4"><img width="100%" src="previews/densemodel-379365.jpg" alt=""><br>
 <b>사실적인 3D 환경 구축</b></a><br>
@@ -1035,13 +1047,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>OpenAI는 Astra 6.3에 무엇을 공급합니까? Astra 6.3과 Opus 5.6(라우팅)에 동일한 3D 주행씬을 제작해달라고 요청했는데...</b></a><br>
 <sub><a href="https://x.com/pr0mptcat/status/2134047352273109467">@pr0mptcat</a> · 0:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135292400444870656/vid/avc1/1920x1080/jICTG8S2U42PMm8z.mp4"><img width="100%" src="previews/htomine-884416.jpg" alt=""><br>
 <b>지도와 항공사진을 활용해 걸어갈 수 있는 3D 미사키구치역</b></a><br>
 <sub><a href="https://x.com/htomine/status/2135294432492884416">@htomine</a> · 1:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/envoldev-716019.mp4"><img width="100%" src="previews/envoldev-716019.jpg" alt=""><br>
 <b>아스트라 vs 페이블 vs 오푸스: 자유의 여신상</b></a><br>
@@ -1052,13 +1064,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>More GT500 cars and a TV-style spectator mode (Opus 5.6 + GPT 6.3 Astra + Unity)</b></a><br>
 <sub><a href="https://x.com/v9k2r_/status/2136160436060123244">@v9k2r_</a> · 2:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135258664101404672/vid/avc1/1920x1080/JbPTzgi6u6vmMpTZ.mp4"><img width="100%" src="previews/heistruthX-220071.jpg" alt=""><br>
 <b>gpt 6.3 아스트라(높음). vs opus 5.6 (high)은 동일한 프롬프트에서 작동했습니다.</b></a><br>
 <sub><a href="https://x.com/heistruthX/status/2135258829378220071">@heistruthX</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135402034782507008/vid/avc1/1920x2160/qgga--3itMDMIPUg.mp4"><img width="100%" src="previews/haowil-873264.jpg" alt=""><br>
 <b>SpaceX가 Super Heavy를 젓가락으로 잡는 모습은 아직도 제 마음을 설레게 합니다.</b></a><br>
@@ -1069,12 +1081,17 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>직장에서 모델과 도구를 테스트할 때 가장 좋은 점 중 하나는 재미있는 데모와 개인 설정을 구축하는 것입니다.</b></a><br>
 <sub><a href="https://x.com/0xmts/status/2135500475059593281">@0xmts</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136509814414905344/vid/avc1/1920x1080/FIRbcmpPNPnsOQfg.mp4"><img width="100%" src="previews/nolarth-738857.jpg" alt=""><br>
 <b>Realistic BMC Kirpi II armored vehicle model made with GPT 6.3 Astra</b></a><br>
 <sub><a href="https://x.com/nolarth/status/2136510728588738857">@nolarth</a> · 0:32</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137322519971414016/vid/avc1/1200x1200/OMjUXyOjZ6eDMkbw.mp4"><img width="100%" src="previews/sidequest_irl-548848.jpg" alt=""><br>
+<b>Smart or cheating?</b></a><br>
+<sub><a href="https://x.com/sidequest_irl/status/2137322837853548848">@sidequest_irl</a> · 0:19</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134227367539204096/vid/avc1/1920x1080/64wbBh5Bzv1D55be.mp4"><img width="100%" src="previews/rovex404-158074.jpg" alt=""><br>
@@ -1524,12 +1541,17 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <sub><a href="https://x.com/0chob/status/2136492646415606003">@0chob</a> · 0:14</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137312320694956032/vid/avc1/1830x1284/4dMJ9xDe0TRJiboD.mp4"><img width="100%" src="previews/chazza-132015.jpg" alt=""><br>
+<b>GPT 6.3 Astra is fkn cracked! Just gave it a video of my home office and it's created a T…</b></a><br>
+<sub><a href="https://x.com/chazza/status/2137312417940132015">@chazza</a> · 0:21</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134354480724410368/vid/avc1/1080x1350/r4OsClxzYzGj7MD8.mp4"><img width="100%" src="previews/0xclodex-349983.jpg" alt=""><br>
 <b>귀하의 메시지가 GPT-6.3 Astra를 너프하고 있습니다. 기계식 시계를 HY로 부숴달라고 부탁했는데...</b></a><br>
 <sub><a href="https://x.com/0xClodex/status/2134355054660349983">@0xClodex</a> · 0:12 · <a href="prompts/0xclodex-349983.md">프롬프트 원문</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135154609433755648/vid/avc1/1200x1350/dSSSN8QjVzB8a2aB.mp4"><img width="100%" src="previews/sunset_evm-377282.jpg" alt=""><br>
 <b>클로드 Opus 5.6 대 GPT-6.3 Astra 🙌</b></a><br>
@@ -1540,13 +1562,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>어제의 토네이도 이후 나는 모두가 조용하고 멋진 섬에 살 자격이 있다고 생각했습니다.</b></a><br>
 <sub><a href="https://x.com/PENGYWAN/status/2135374849375895563">@PENGYWAN</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136447842956800000/vid/avc1/1920x804/0HR7pmAE1xmxa6MC.mp4"><img width="100%" src="previews/RezAIT00-360629.jpg" alt=""><br>
 <b>Opus 5.6 + Astra 6.3 together can create photorealistic scenes straight out of a movie.</b></a><br>
 <sub><a href="https://x.com/RezAIT00/status/2136448775367360629">@RezAIT00</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136521164180865025/vid/avc1/1280x720/zjg_dmBdO08yv42L.mp4?tag=14"><img width="100%" src="previews/trainrobotsfast-841683.jpg" alt=""><br>
 <b>Santa has a sleigh. Opus 5.6 and Astra 6.3 have a quadruped.</b></a><br>
@@ -1557,13 +1579,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>사진 한 장으로 블렌더에서 재현한 GTA 6 제이슨</b></a><br>
 <sub><a href="https://x.com/rewind02/status/2132097248649531664">@rewind02</a> · 0:24 · <a href="prompts/rewind02-531664.md">작성자 요약</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133971647728103424/vid/avc1/1920x1080/ouoxgUwdeK6sXvfq.mp4"><img width="100%" src="previews/lumitri_x-924075.jpg" alt=""><br>
 <b>아니요. 빌어먹을. 방법. gpt-6.3 astra는 점토로 두 명의 애니메이션 소녀를 만든 다음 서로 상호 작용하도록 했습니다. 2000발이 넘네요...</b></a><br>
 <sub><a href="https://x.com/Lumitri_x/status/2133971831228924075">@Lumitri_x</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134903401549078528/vid/avc1/1920x1080/KMYnpvsEgNfrIf4v.mp4"><img width="100%" src="previews/rahmanbarik-284040.jpg" alt=""><br>
 <b>GPT-6.3 Astra는 눈 덮인 서울 골목 전체를 Three.js로 구축했습니다. 브라우저에서 실시간 3D...</b></a><br>
@@ -1574,18 +1596,25 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>나는 잡을 것을 찾아 구조 보트를 골랐습니다.</b></a><br>
 <sub><a href="https://x.com/velix_xbt/status/2135299965354406373">@velix_xbt</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136913638195642368/vid/avc1/1080x1920/fDWiK8MgL_7DT30t.mp4"><img width="100%" src="previews/fuckscales-736858.jpg" alt=""><br>
 <b>Faceless channel videos made with GPT-6.3 Astra and Blender</b></a><br>
 <sub><a href="https://x.com/fuckscales/status/2136913720328736858">@fuckscales</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137318948425072640/vid/avc1/512x908/CR-RAsYSrIvUVyki.mp4"><img width="100%" src="previews/danikkk_wqs-796513.jpg" alt=""><br>
+<b>What the f*ck did GPT-6.3 Astra just build, and why did TikTok say we'd only understand i…</b></a><br>
+<sub><a href="https://x.com/danikkk_wqs/status/2137319098593796513">@danikkk_wqs</a> · 0:14</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134231790957056000/vid/avc1/1440x1620/Uy7akb2Up0JLK0SD.mp4"><img width="100%" src="previews/pr0mptcat-129749.jpg" alt=""><br>
 <b>Claude는 여전히 프리미엄을 받을 가치가 있나요? 아스트라 6.3과 오퍼스 5.6(라우팅)에 동일한 일본식 주행을 만들어 달라고 요청했는데...</b></a><br>
 <sub><a href="https://x.com/pr0mptcat/status/2134231870246129749">@pr0mptcat</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134621913666252800/vid/avc1/1920x1080/B0peZoKiVwNJw6At.mp4"><img width="100%" src="previews/rewind02-293160.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Three.js RDR2 스타일 랜드스케이프</b></a><br>
@@ -1596,13 +1625,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Fully articulated robot modeled in Blender with 6.3 Astra</b></a><br>
 <sub><a href="https://x.com/nayuengin/status/2136386466901098918">@nayuengin</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136837861685223424/vid/avc1/1920x1080/6HNvnIwdxCQ9d3Je.mp4"><img width="100%" src="previews/itsfazley-052122.jpg" alt=""><br>
 <b>Vertigo: procedural mountain bike descent through a city folded into the sky</b></a><br>
 <sub><a href="https://x.com/itsfazley/status/2137061934445052122">@itsfazley</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137217571447341057/vid/avc1/720x1280/52Uz5dDqp1_QS-5r.mp4"><img width="100%" src="previews/ch1dor11-988694.jpg" alt=""><br>
 <b>Two models, same brief: a dream house by a mountain lake.</b></a><br>
@@ -1613,13 +1642,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>목소리와 동작이 있는 3D 캐릭터</b></a><br>
 <sub><a href="https://x.com/kawai_design/status/2132467748999753964">@kawai_design</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134288637550530560/vid/avc1/1920x1080/VUWEDX3L0Hm5-nid.mp4"><img width="100%" src="previews/gofelixpy-601357.jpg" alt=""><br>
 <b>역사상 가장 무거운 항공기가 이제 브라우저를 통해 비행하고 있습니다. An-225 Mriya가 꼬리에 있습니다.</b></a><br>
 <sub><a href="https://x.com/gofelixpy/status/2134293084091601357">@gofelixpy</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134941156504961024/vid/avc1/1920x1080/sC3fBX0tvP3YjBw7.mp4"><img width="100%" src="previews/zynexsol-373480.jpg" alt=""><br>
 <b>GPT-6.3 Astra는 이제 하나의 프롬프트에서 전체 맞춤 주택을 디자인할 수 있습니다. 280㎡를 주었는데...</b></a><br>
@@ -1630,13 +1659,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-Ada quality with GPT-6.3 Astra + Kling 4.5 + Blender?</b></a><br>
 <sub><a href="https://x.com/Dipper_pol/status/2136483201996472441">@Dipper_pol</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gamemangaanime-120865.mp4"><img width="100%" src="previews/gamemangaanime-120865.jpg" alt=""><br>
 <b>Sculta의 30,000개 다각형 모델</b></a><br>
 <sub><a href="https://x.com/gamemangaanime/status/2133587652591120865">@gamemangaanime</a> · 1:34</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134309768529424384/vid/avc1/1920x1080/_bhiI5CbrhlI_qf7.mp4"><img width="100%" src="previews/bynia_m-326202.jpg" alt=""><br>
 <b>제가 가장 좋아하는 시리즈 중 두 번째는 운동 테크닉을 분석한 후 바로 스프레드입니다...</b></a><br>
@@ -1647,13 +1676,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 아스트라는 나에게 세상의 종말을 보여주었다. 지구를 블랙홀에 빠뜨려달라고 부탁했는데...</b></a><br>
 <sub><a href="https://x.com/RDX_arXS/status/2134670353108521333">@RDX_arXS</a> · 0:38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135814829612875776/vid/avc1/1920x1080/jjIJszm30rzk9AFU.mp4"><img width="100%" src="previews/diamai_-559883.jpg" alt=""><br>
 <b>GPT-6.3 Astra just caught two people falling in love. It clocked the looks they were tryi…</b></a><br>
 <sub><a href="https://x.com/diamai_/status/2135814941919559883">@diamai_</a> · 1:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136137674704527361/vid/avc1/1920x1080/6FikmxW5hvr4jUhq.mp4"><img width="100%" src="previews/BenjaminDEKR-759479.jpg" alt=""><br>
 <b>Merry Christmas everyone! 🎄</b></a><br>
@@ -1664,13 +1693,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D 원숭이로 Opus 5.6과 비교</b></a><br>
 <sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">@IryhaCodex</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/iancr-506046.mp4"><img width="100%" src="previews/iancr-506046.jpg" alt=""><br>
 <b>I Got It Made: 오디오 및 비디오 실험</b></a><br>
 <sub><a href="https://x.com/iancr/status/2133305489035506046">@iancr</a> · 3:35</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/guojiax3_dev-086820.mp4"><img width="100%" src="previews/guojiax3_dev-086820.jpg" alt=""><br>
 <b>걷기 좋은 일본의 쇼핑 거리</b></a><br>
@@ -1681,13 +1710,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Tripo를 이용한 3D 캐릭터 디자인</b></a><br>
 <sub><a href="https://x.com/posi_posi8/status/2133713929889296663">@posi_posi8</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133246896659415040/vid/avc1/1080x1216/MzPDO4WglDTX7ESe.mp4"><img width="100%" src="previews/dogahack-459711.jpg" alt=""><br>
 <b>✅ 98만 3천 폴리곤의 3D 캐릭터를, Claude Opus 5.5와 GPT-6.3 Astra가 Blender로 10파트로 나누어 재조립했다 이겼다는 것은?</b></a><br>
 <sub><a href="https://x.com/dogahack/status/2134091866232459711">@dogahack</a> · 0:33</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135015433527083008/vid/avc1/1280x720/K84WRjUqBX_ugMRh.mp4"><img width="100%" src="previews/kamepee_7-369455.jpg" alt=""><br>
 <b>거북이의 3D 오픈 월드 음악 투어</b></a><br>
@@ -1698,13 +1727,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>뼈 27개로 움직이는 손 해부 모형</b></a><br>
 <sub><a href="https://x.com/thegreatest_sv/status/2132093428347404408">@thegreatest_sv</a> · 0:25 · <a href="prompts/thegreatest_sv-404408.md">작성자 요약</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/derrickcchoi-821239.mp4"><img width="100%" src="previews/derrickcchoi-821239.jpg" alt=""><br>
 <b>드론 영상으로 재현한 금문교</b></a><br>
 <sub><a href="https://x.com/derrickcchoi/status/2132461460676821239">@derrickcchoi</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133936304740237313/vid/avc1/3840x2160/YsV8n3UDZ4TcN3yF.mp4"><img width="100%" src="previews/meshyai-908170.jpg" alt=""><br>
 <b>듄: 3부가 나왔습니다. 사막에도 GPT-6.3 아스트라를 보냈습니다. 🏜️ Blen으로 제작 및 렌더링된 한 장면...</b></a><br>
@@ -1715,13 +1744,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>두 명의 AI 거인에게 상자 안에 싱가포르를 건설하도록 도전했습니다 🇸🇬📦 🟢 GPT-6.3 Astra (왼쪽) 🟠 Claude Opus 5.5 (R...</b></a><br>
 <sub><a href="https://x.com/vincechan06/status/2134087296580567249">@vincechan06</a> · 0:52</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134815222476996608/vid/avc1/1920x1080/0CMhWURDLh3htw1w.mp4"><img width="100%" src="previews/xcomputernet-403613.jpg" alt=""><br>
 <b>GPT-6.3 Astra로 24시간 만에 제작 전체 OPEN WORLD는 서기 320년 고대 로마를 배경으로 합니다. 🏛️...</b></a><br>
 <sub><a href="https://x.com/xComputerNet/status/2134815671783403613">@xComputerNet</a> · 3:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135163362711375872/vid/avc1/1920x1080/yP2Fqb-GRBwyLVGM.mp4"><img width="100%" src="previews/simtaxomax-490430.jpg" alt=""><br>
 <b>내가 Protect Magikarp를 만든 방법! 🐠</b></a><br>
@@ -1732,13 +1761,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>same prompt. two models.</b></a><br>
 <sub><a href="https://x.com/73lV_/status/2136348720476090738">@73lV_</a> · 0:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136505485050146816/vid/avc1/1080x1456/eBmXDlOKQRGVv2AD.mp4"><img width="100%" src="previews/maxt3chno-064106.jpg" alt=""><br>
 <b>Did Grinch Altman steal Tibo's reset button??</b></a><br>
 <sub><a href="https://x.com/maxt3chno/status/2136507988383064106">@maxt3chno</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hemi3ai-310635.mp4"><img width="100%" src="previews/hemi3ai-310635.jpg" alt=""><br>
 <b>비 그친 뒤의 시오노미야역</b></a><br>
@@ -1749,13 +1778,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>이건 정말 미친 짓이야. GPT-6.3 Astra vs Seedance 2.6 vs Fable 5.2 vs Gemini Helium: 샘...</b></a><br>
 <sub><a href="https://x.com/0xmurasame/status/2134632187349565872">@0xmurasame</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134339007291248640/vid/avc1/1056x1920/Jsh0b__YNEjdyD1_.mp4"><img width="100%" src="previews/is_r05-403657.jpg" alt=""><br>
 <b>어쨌든, 싸움이었다 ... yo ... @ dycwjb5992363 님의 일련의 게시물을보고, 어라, 이것 Astra + Blender만으로 인형 모델 할 수 있을까 ...?와 GPT-6.3 Astr ...</b></a><br>
 <sub><a href="https://x.com/is_r05/status/2134342568494403657">@is_r05</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135081041325088768/vid/avc1/1600x2000/A2ZZDS2-15gHcvD3.mp4"><img width="100%" src="previews/N1n3VASthR33H-835783.jpg" alt=""><br>
 <b>모든 딸기는 진열대에 닿기 전에 세심하게 제작됩니다.</b></a><br>
@@ -1766,13 +1795,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D 생성 비교: Opus 5.6 vs Astra 6.3</b></a><br>
 <sub><a href="https://x.com/shota7180/status/2135664206582026328">@shota7180</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137239319660101633/vid/avc1/1080x1344/rr4q0LyrKGkvEiXf.mp4"><img width="100%" src="previews/mrzzaro-725280.jpg" alt=""><br>
 <b>this is f*cking unreal - 12 GitHub repos turn GPT-6.3 Astra into a mechanical engineering…</b></a><br>
 <sub><a href="https://x.com/mrzzaro/status/2137240029042725280">@mrzzaro</a> · 1:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yzr_koba-307863.mp4"><img width="100%" src="previews/yzr_koba-307863.jpg" alt=""><br>
 <b>스스로 사실감을 높이는 Three.js 3D 지도</b></a><br>
@@ -1783,13 +1812,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra와 Opus로 문명을 건설하세요</b></a><br>
 <sub><a href="https://x.com/Haruk9an/status/2133294247839207583">@Haruk9an</a> · 0:27</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/egebese-555487.mp4"><img width="100%" src="previews/egebese-555487.jpg" alt=""><br>
 <b>fal MCP를 사용한 언리얼 및 블렌더</b></a><br>
 <sub><a href="https://x.com/egebese/status/2133535018563555487">@egebese</a> · 1:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133926101231575040/vid/avc1/2560x1440/hNmb1J_PYx_zuucj.mp4"><img width="100%" src="previews/haruk9an-351215.jpg" alt=""><br>
 <b>불가능한 세계를 통과하는 실시간 3D 여행인 &quot;INFINITE TRAIN&quot;에 오신 것을 환영합니다. 조용한 아침의 ...</b></a><br>
@@ -1800,13 +1829,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>나의 일요일 오후 프로젝트: 3D 세계로서의 할 일 목록. 내 작업의 각 부분은 ...</b></a><br>
 <sub><a href="https://x.com/Karim_RC/status/2134754083814924549">@Karim_RC</a> · 0:11</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/realEstateTrent-132587.mp4"><img width="100%" src="previews/realEstateTrent-132587.jpg" alt=""><br>
 <b>찰리 멍거 사무실 투어</b></a><br>
 <sub><a href="https://x.com/realEstateTrent/status/2131938811169132587">@realEstateTrent</a> · 0:30 · <a href="prompts/realEstateTrent-132587.md">작성자 요약</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/flowith-106100.mp4"><img width="100%" src="previews/flowith-106100.jpg" alt=""><br>
 <b>타이타닉 잔해에서 마지막 밤까지</b></a><br>
@@ -1817,13 +1846,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>24시간 만에 만든 4K 3D 세계</b></a><br>
 <sub><a href="https://x.com/b1rkh0ff/status/2132683631714058669">@b1rkh0ff</a> · 2:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alfincodes-913433.mp4"><img width="100%" src="previews/alfincodes-913433.jpg" alt=""><br>
 <b>브라우저로 걷는 비 오는 밤의 오사카</b></a><br>
 <sub><a href="https://x.com/AlfinCodes/status/2133184252644913433">@AlfinCodes</a> · 0:46</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/agim_asf-566547.mp4"><img width="100%" src="previews/agim_asf-566547.jpg" alt=""><br>
 <b>언리얼 엔진의 지구 규모 행성 생성기</b></a><br>
@@ -1834,13 +1863,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>키메라 블러드 데몬 아트: 브라운 노트(소리는 Chimera로 제작, Kling 4.5 +...로 제작)</b></a><br>
 <sub><a href="https://x.com/bradmillscan/status/2134340031510687916">@bradmillscan</a> · 2:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134252593677279232/vid/avc1/1920x2160/8uq3BgE22wCTo0Cg.mp4"><img width="100%" src="previews/defidoll001-341549.jpg" alt=""><br>
 <b>이건 존나 미쳤어. GPT-6.3 Astra + Blender, 어느 쪽이 맞는지 정말 모르겠습니다...</b></a><br>
 <sub><a href="https://x.com/DefiDoll001/status/2134252688183341549">@DefiDoll001</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135129088419405824/vid/avc1/1280x720/l7XAtwRWxPVDE27G.mp4"><img width="100%" src="previews/EZheng66099-495555.jpg" alt=""><br>
 <b>애니메이션 장면을 만들기 위해 GPT-6.3 Astra를 사용했습니다.🧵</b></a><br>
@@ -1851,13 +1880,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>rip to everyone running astra 6.3 on low. opus 5.6 just cooked for 19 minutes</b></a><br>
 <sub><a href="https://x.com/lumenxbt/status/2136195711939092897">@lumenxbt</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136228199654670336/vid/avc1/1080x1350/-QBarsdqg0m4mfUj.mp4"><img width="100%" src="previews/0xClodex-706387.jpg" alt=""><br>
 <b>holy f*ck… my voice note to GPT Astra 6.3 was basically</b></a><br>
 <sub><a href="https://x.com/0xClodex/status/2136230314443706387">@0xClodex</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2136641900543438848/pu/vid/avc1/1920x1080/0UQriyNW29QMTFk0.mp4?tag=14"><img width="100%" src="previews/superalesha-338819.jpg" alt=""><br>
 <b>I got tired of regular 3D maps, so I made a paper folding map puzzle with Three.js! Made…</b></a><br>
@@ -1868,13 +1897,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D model of a real place in northern Ishigaki Island, free to move around</b></a><br>
 <sub><a href="https://x.com/hm0429/status/2136990757160673658">@hm0429</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/diegocabezas01-757455.mp4"><img width="100%" src="previews/diegocabezas01-757455.jpg" alt=""><br>
 <b>Three.js의 중세 포위 공격</b></a><br>
 <sub><a href="https://x.com/diegocabezas01/status/2133910652737757455">@diegocabezas01</a> · 4:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134635270825705472/vid/avc1/1080x1350/shFeyc6JSYHyE3Po.mp4"><img width="100%" src="previews/lunarresearcher-453954.jpg" alt=""><br>
 <b>엿먹어라, GPT-6.3으로 영화 같은 3D 영화를 제작하기 위한 전체 프롬프트 시스템을 유출하고 있어...</b></a><br>
@@ -1885,13 +1914,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Kling 4.5에서 생성한 동영상을 바탕으로 GPT-6.3 Astra만으로 3D 모션을 재구축. 상당히 모양이 되어 왔다. 좀 더 닦으면 실용 수준일지도 🐰</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2134938562206581088">@KanaWorks_AI</a> · 0:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135357752872685569/vid/avc1/1200x1600/0YoGs4ZMESB9gqiL.mp4"><img width="100%" src="previews/Bhavani_00007-673967.jpg" alt=""><br>
 <b>Three.js에서 Opus 5.6, Sonnet 5.6, Kimi K3.2 Flash, 6.3 Astra 로켓 발사 프롬프트를 제공했습니다.</b></a><br>
 <sub><a href="https://x.com/Bhavani_00007/status/2135359578791673967">@Bhavani_00007</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whizz_xd-643338.mp4"><img width="100%" src="previews/whizz_xd-643338.jpg" alt=""><br>
 <b>세 시간 만에 만든 3D 세계</b></a><br>
@@ -1902,13 +1931,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Tripo와 블렌더로 만든 비단잉어 왕궁</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2132790257821118718">@KanaWorks_AI</a> · 0:30 · <a href="prompts/kanaworks_ai-118718.md">작성자 요약</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134877408507666432/vid/avc1/1920x1080/l-8gWppaWRgg3nj9.mp4"><img width="100%" src="previews/kanaworks_ai-180708.jpg" alt=""><br>
 <b>Three.js에서 브라우저에 3D 공간을 구축하고 GLSL로 셰이더를 작성. 빛이나 그림자, 수면의 표현을 GPU로 실시간으로 계산하고 있습니다. ...</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2134877541425180708">@KanaWorks_AI</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135046040617185280/vid/avc1/2134x1440/TDmWWWKfjNxmmldz.mp4"><img width="100%" src="previews/Rovex404-898496.jpg" alt=""><br>
 <b>브라우저 게임의 경우 오른쪽에 있는 Doctor Doom 모델을 선택하겠습니다.</b></a><br>
@@ -1919,13 +1948,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>이 Blender 파일을 50분 더 빨리 얻으려면 추가로 48센트를 지불하겠습니다.</b></a><br>
 <sub><a href="https://x.com/kaizo_xyz/status/2135300033000136972">@kaizo_xyz</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135311695816077314/vid/avc1/720x810/v03uetLOQ8_b03OI.mp4"><img width="100%" src="previews/velix_xbt-867027.jpg" alt=""><br>
 <b>카메라가 유리를 통과하는 순간 나는 선택을 바꿨다.</b></a><br>
 <sub><a href="https://x.com/velix_xbt/status/2135311812291867027">@velix_xbt</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135263264439238656/vid/avc1/1080x1350/Qm6JPPCzG-zeGDwB.mp4"><img width="100%" src="previews/manxlab-423612.jpg" alt=""><br>
 <b>이러한 AI 모델 중 하나는 다른 모델보다 비용이 5배 더 비쌉니다.</b></a><br>
@@ -1936,13 +1965,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>OpenAI’s mountaineering demo blew me away, so I decided to recreate it with GPT-6.3 Astra…</b></a><br>
 <sub><a href="https://x.com/chingswy/status/2137065628171121019">@chingswy</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shota7180-943453.mp4"><img width="100%" src="previews/shota7180-943453.jpg" alt=""><br>
 <b>금빛 실로 이은 일본의 사계절</b></a><br>
 <sub><a href="https://x.com/shota7180/status/2132430416866943453">@shota7180</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137242438020300800/vid/avc1/1920x1080/eEZtHbqvTah4jxPJ.mp4"><img width="100%" src="previews/mesutfelat-420881.jpg" alt=""><br>
 <b>Motoru yok dediler.</b></a><br>
@@ -1953,13 +1982,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>바다가 보이는 가우스 표시가 있는 런던</b></a><br>
 <sub><a href="https://x.com/xbh_artist/status/2133450435352735943">@xbh_artist</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sibucho_labo-167214.mp4"><img width="100%" src="previews/sibucho_labo-167214.jpg" alt=""><br>
 <b>Blender의 전투 선반</b></a><br>
 <sub><a href="https://x.com/sibucho_labo/status/2133854783824167214">@sibucho_labo</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134092621261721600/vid/avc1/1728x1080/YytXb4MbNf_ErbjY.mp4"><img width="100%" src="previews/sym1001-427015.jpg" alt=""><br>
 <b>GPT 6.3 Astra는 정말 미쳤어요! 자동차 비디오를 제공하고 블렌더를 사용하여 완전히 재현했습니다.</b></a><br>
@@ -1970,13 +1999,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>지금 보는 것은 동영상이 아닙니다. 이 움직이는 니트 머플러는 GPT-6.3 Astra에 쓴 코드입니다. ...</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2134925655943037109">@KanaWorks_AI</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135082436757438464/vid/avc1/1280x720/1kzXSBlkY1vIgFO0.mp4"><img width="100%" src="previews/neeraj7105-840418.jpg" alt=""><br>
 <b>GPT-6.3 Astra + 3D AI를 사용하여 Unreal Engine 5로 재구축된 포켓몬 타운.</b></a><br>
 <sub><a href="https://x.com/neeraj7105/status/2135082553891840418">@neeraj7105</a> · 2:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136798024886083584/vid/avc1/1080x1216/VUlqzq3Eo-rPL5cB.mp4"><img width="100%" src="previews/lynoronchain-963470.jpg" alt=""><br>
 <b>same prompt, two AI video models 🐍</b></a><br>
@@ -1987,13 +2016,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Titanic event rebuilt in interactive 3D, showing every deck and room</b></a><br>
 <sub><a href="https://x.com/diegocabezas01/status/2137171136198910327">@diegocabezas01</a> · 1:52</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/superalesha-573447.mp4"><img width="100%" src="previews/superalesha-573447.jpg" alt=""><br>
 <b>랩터 3 엔진 단면 광고</b></a><br>
 <sub><a href="https://x.com/superalesha/status/2131936067129573447">@superalesha</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/n1njacodex-603616.mp4"><img width="100%" src="previews/n1njacodex-603616.jpg" alt=""><br>
 <b>젤리섬 일본 정원으로 Opus 5.5와 비교</b></a><br>
@@ -2004,13 +2033,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>24분 만에 Three.js를 모바일 WebXR로 이식</b></a><br>
 <sub><a href="https://x.com/yasei_no_otoko/status/2132763534199304204">@yasei_no_otoko</a> · 2:41</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134629346573000704/vid/avc1/1080x1920/Y6QjL_M_yzydBOUq.mp4"><img width="100%" src="previews/maron_vtuber-926681.jpg" alt=""><br>
 <b>GPT6.3 Astra에게 배경 모델과 그림자·갓 레이·파티클을 만들어 준 🌟 세계관마다 쇼트 동영상의 배경 만드는 시대가 왔다👀</b></a><br>
 <sub><a href="https://x.com/Maron_Vtuber/status/2134630029304926681">@Maron_Vtuber</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134971348510187520/vid/avc1/1080x1080/arf3cIUYJeu_q0rb.mp4"><img width="100%" src="previews/0xmurasame-022380.jpg" alt=""><br>
 <b>이건 정말 미친 짓이야. DeepSeek V4.1 Flash vs GPT-6.3 Astra vs Gemini 4 Neon: 동일...</b></a><br>
@@ -2021,13 +2050,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>진시황제의 미완성 아팡궁 재건</b></a><br>
 <sub><a href="https://x.com/shiozukemann/status/2135300170388738215">@shiozukemann</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135375264452395009/pu/vid/avc1/720x1280/PaWxkbeWworKBKSL.mp4?tag=12"><img width="100%" src="previews/sandradavi46914-220971.jpg" alt=""><br>
 <b>Astra 6.3 및 Meshy 7.5를 사용하여 Three.js에서 영화 같은 3D 공상과학 FPS를 구축했습니다. 🚀 8개 이미지 → 8개…</b></a><br>
 <sub><a href="https://x.com/sandradavi46914/status/2135375306995220971">@sandradavi46914</a> · 1:01</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135486714294534144/vid/avc1/1080x1920/toGjtRqHRO9xIz3m.mp4"><img width="100%" src="previews/sanc_cash-973668.jpg" alt=""><br>
 <b>GPT-6.3을 사용한 3D 공간 재구성을 통해 마라도나의 1986년 &quot;신의 손&quot; 목표를 실행했습니다…</b></a><br>
@@ -2038,13 +2067,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Uh, holy shiiiit. Turns out with enough tokens Astra 6.3 can TAKE YOU INSIDE TV SHOWS.</b></a><br>
 <sub><a href="https://x.com/alexmmmmichael/status/2135804209039802825">@alexmmmmichael</a> · 0:59</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136242580132139008/vid/avc1/1920x1080/QkrAK2h4G06S-p4Y.mp4"><img width="100%" src="previews/dandotdev_-527307.jpg" alt=""><br>
 <b>The chess scene in Harry Potter was always my favorite. I had this exact set as a kid and…</b></a><br>
 <sub><a href="https://x.com/dandotdev_/status/2136243938776527307">@dandotdev_</a> · 0:33</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136373587552731136/vid/avc1/1920x1080/TouSNoSNiZdPucT3.mp4"><img width="100%" src="previews/soraaoi138882-114743.jpg" alt=""><br>
 <b>3D Osaka Castle with free camera, seasons and time of day</b></a><br>
@@ -2055,13 +2084,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra helped me turn a random 720p video of the White House into a 360° 3D model.</b></a><br>
 <sub><a href="https://x.com/0xhustlerok/status/2136574523654676498">@0xhustlerok</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136767179160948736/vid/avc1/1920x1080/56DxSZ_LEH2fqC3n.mp4"><img width="100%" src="previews/ravisparikh-654652.jpg" alt=""><br>
 <b>The future of graphics will combine the best aspects of diffusion models and renderers.</b></a><br>
 <sub><a href="https://x.com/ravisparikh/status/2136768460667654652">@ravisparikh</a> · 0:37</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136921004186206208/vid/avc1/1080x1450/j87KmBeVu4LQCXJI.mp4"><img width="100%" src="previews/FemmeDraconia-695464.jpg" alt=""><br>
 <b>Astra 6.3 + Blender + Seedance 2.5 = Precise animation transfer, down to the smallest fac…</b></a><br>
@@ -2072,13 +2101,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Cycles로 렌더링한 bpy 장면</b></a><br>
 <sub><a href="https://x.com/soichi1208tenko/status/2132461864038900203">@soichi1208tenko</a> · 4:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/shuminchuuu-405220.mp4"><img width="100%" src="previews/shuminchuuu-405220.jpg" alt=""><br>
 <b>눈 내리는 아키하바라</b></a><br>
 <sub><a href="https://x.com/shuminchuuu/status/2132077473110405220">@shuminchuuu</a> · 1:09</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134631145849675776/vid/avc1/1920x1080/jfOVag9RWrMl8JOj.mp4"><img width="100%" src="previews/muralistrnow-484758.jpg" alt=""><br>
 <b>GPT-6.3 Astra가 이 세계 디스크를 만들었어요!!️ 순수 Threejs로 41분 만에 만들었어요🔥 어떻게...</b></a><br>
@@ -2089,13 +2118,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>이 Codex 설정에서는 저장소 20개 중 3개부터 시작하겠습니다.</b></a><br>
 <sub><a href="https://x.com/velix_xbt/status/2135031555697635638">@velix_xbt</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135124505576316928/vid/avc1/720x800/cTkzvrbB6fSghQFA.mp4"><img width="100%" src="previews/subhoo420-006298.jpg" alt=""><br>
 <b>Opus 5.6은 6분 이내에 $0.92의 비용으로 불을 뿜는 3D 드래곤을 제작했습니다. Opus 5.5는 2달러를 지출했습니다...</b></a><br>
 <sub><a href="https://x.com/subhoo420/status/2135124544210006298">@subhoo420</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135096544307167232/vid/avc1/1920x1080/sF9bLooqzJF2Sxez.mp4"><img width="100%" src="previews/tom_krikorian-507675.jpg" alt=""><br>
 <b>나는 항상 안도 다다오의 건축을 좋아했습니다.</b></a><br>
@@ -2106,13 +2135,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>제니는 사교 파티에서 살아남았습니다! 대학 시절 나로 플레이하면서 살아남아 보세요...</b></a><br>
 <sub><a href="https://x.com/xujennyc/status/2135249064426078284">@xujennyc</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135749521556512768/pu/vid/avc1/1280x720/BDXk2xIF08iEcNHi.mp4?tag=12"><img width="100%" src="previews/runmothai-229188.jpg" alt=""><br>
 <b>GPT 6.3 Astra wrote this film, every line of its code, in two answers. That cost 35 cents…</b></a><br>
 <sub><a href="https://x.com/runmothai/status/2135749553345229188">@runmothai</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135748270739935232/vid/avc1/720x1280/zWXjoYoRL1FapZh9.mp4"><img width="100%" src="previews/munirj4-595026.jpg" alt=""><br>
 <b>Recreated Palani Murugan Temple in 3D using GPT-6.3 Astra in one shot 🦚</b></a><br>
@@ -2123,13 +2152,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>You could work for 15 MILLION YEARS, spend absolutely nothing and still be poorer than El…</b></a><br>
 <sub><a href="https://x.com/RDX_arXS/status/2136163953164034270">@RDX_arXS</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136175833131749376/vid/avc1/1200x1350/kUmIZtUWQpsjCe_j.mp4"><img width="100%" src="previews/0xJeyx-829143.jpg" alt=""><br>
 <b>I showed Claude what Astra 6.3 built. it took that personally</b></a><br>
 <sub><a href="https://x.com/0xJeyx/status/2136177100918829143">@0xJeyx</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136812847590187008/vid/avc1/1920x1080/fidP8Q5l1uQiqokq.mp4"><img width="100%" src="previews/fromnolan0-098464.jpg" alt=""><br>
 <b>astra + @threejs one shot prompt for the fremen experience</b></a><br>
@@ -2140,13 +2169,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I gave ChatGPT 6.3 Astra a single prompt to show me how a mosquito sees the world.</b></a><br>
 <sub><a href="https://x.com/lynoronchain/status/2137145538831097893">@lynoronchain</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137278459407634432/vid/avc1/1280x1444/cN7FwCU81b-pF7dn.mp4"><img width="100%" src="previews/0x_Taylor-972050.jpg" alt=""><br>
 <b>i asked two AIs to build the hogwarts express from harry potter in pure blender code. one…</b></a><br>
 <sub><a href="https://x.com/0x_Taylor/status/2137279197680972050">@0x_Taylor</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/noclipepe-024738.mp4"><img width="100%" src="previews/noclipepe-024738.jpg" alt=""><br>
 <b>자전거 타는 펠리컨의 썰매</b></a><br>
@@ -2157,13 +2186,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Codex(GPT 6.3 Astra)로, 우리 고양이를 3D로 재현해 걸을 때까지의 제작 과정을 정리해 보았습니다 🐈 고집 너무, 더 이상 실수 찾기 레벨의 수정도 많이 있습니다</b></a><br>
 <sub><a href="https://x.com/wataru_ai_work/status/2134160553056821327">@wataru_ai_work</a> · 1:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134581156725112832/vid/avc1/720x1280/V6wm60akN-ZOv3Jw.mp4"><img width="100%" src="previews/xbtnuar-490384.jpg" alt=""><br>
 <b>Gege는 Gojo를 반으로 자릅니다. 나는 그를 Blender로 다시 데려왔고, halo에는 gpt-6.3 astra + Blen이 포함되어 있습니다...</b></a><br>
 <sub><a href="https://x.com/xbtnuar/status/2134581334324490384">@xbtnuar</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134715363636002817/vid/avc1/3840x2160/pXSYtikvifKXrfnG.mp4"><img width="100%" src="previews/shapelayer-660484.jpg" alt=""><br>
 <b>여기 제가 Blender + After Effects + GPT-6.3 Astra로 만든 전체 프로모션이 있습니다.</b></a><br>
@@ -2174,13 +2203,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>기계가 내부에서 어떻게 작동하는지 보여주는 것만으로도 11억 건의 조회수를 얻을 수 있습니다. 제가 V8 애니메이션을 만들었어요...</b></a><br>
 <sub><a href="https://x.com/HeyThani/status/2134719294013366409">@HeyThani</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135245408507224066/vid/avc1/720x720/kFx9PxAc7yU3MKum.mp4?tag=14"><img width="100%" src="previews/merkourios_-035579.jpg" alt=""><br>
 <b>Blender에서 Muv-Luv 대안의 Fort-Class 베타 애니메이션 만들기</b></a><br>
 <sub><a href="https://x.com/merkourios_/status/2135248942246035579">@merkourios_</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135370826362888192/vid/avc1/1280x720/nvxPkuA9dtBmLVBq.mp4"><img width="100%" src="previews/Spectromachina-851273.jpg" alt=""><br>
 <b>로그 에이전트인 DEVLOG는 아마도 경고로서 로봇에 멍한 눈을 추가했습니다. 비주얼 좀…</b></a><br>
@@ -2191,13 +2220,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>사람들은 이와 같은 라이브 무대 영상을 위해 100,000달러를 지불합니다.</b></a><br>
 <sub><a href="https://x.com/sanc_cash/status/2135387654845833568">@sanc_cash</a> · 0:37</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135479938899726336/vid/avc1/2560x1440/yZIeSGKKhDbrM2z0.mp4"><img width="100%" src="previews/pr0mptcat-186549.jpg" alt=""><br>
 <b>캄프 누의 팬 수는 96,589명입니다. 그리고 AI는 그들 중 한 명이 어디에 앉았는지 알아냈습니다.</b></a><br>
 <sub><a href="https://x.com/pr0mptcat/status/2135484764996186549">@pr0mptcat</a> · 0:36</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135685870573494272/vid/avc1/1280x1080/jbLgd2IN8LPKdLOv.mp4"><img width="100%" src="previews/SumusGame-642529.jpg" alt=""><br>
 <b>우리는 런던을 깃털까지 모델링했습니다. 🪶</b></a><br>
@@ -2208,13 +2237,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Polish Christmas- that’s how Astra 6.3 sees us 🤡</b></a><br>
 <sub><a href="https://x.com/artur_wala/status/2136071049011699820">@artur_wala</a> · 1:30 · <a href="prompts/artur_wala-699820.md">프롬프트 원문</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136155978139586560/vid/avc1/2940x1666/t1DGIqHI_g9dL4Ux.mp4"><img width="100%" src="previews/mindblown_ai-286376.jpg" alt=""><br>
 <b>GPT 6.3 Astra x Three.js just made it snow in Las Vegas</b></a><br>
 <sub><a href="https://x.com/mindblown_ai/status/2136156583688286376">@mindblown_ai</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136729171162435584/vid/avc1/1280x720/WoyFKsHf0uAIO-ce.mp4?tag=14"><img width="100%" src="previews/eyaadh-996036.jpg" alt=""><br>
 <b>While everyone are experimenting with virtual tours, here’s my rough take on it; built us…</b></a><br>
@@ -2224,6 +2253,11 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <a href="https://video.twimg.com/amplify_video/2136954601823703040/vid/avc1/1440x1468/QtjvmmmjOx_Ijr43.mp4"><img width="100%" src="previews/0xCodder-470406.jpg" alt=""><br>
 <b>your shitty prompts are turning astra 6.3 into a ps1 graphics engine</b></a><br>
 <sub><a href="https://x.com/0xCodder/status/2136954695113470406">@0xCodder</a> · 0:28</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137316978486398976/vid/avc1/2560x1440/r8bn1vR0LqrNgkSb.mp4"><img width="100%" src="previews/Dipper_pol-308254.jpg" alt=""><br>
+<b>what the f*ck did OpenAI put in GPT-6.3 Astra... i built this whole space rescue in Blend…</b></a><br>
+<sub><a href="https://x.com/Dipper_pol/status/2137317275988308254">@Dipper_pol</a> · 0:15</sub>
 </td>
 </tr>
 <tr>
@@ -3372,17 +3406,22 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <sub><a href="https://x.com/Toshi_nyaruo_AI/status/2137054510015217936">@Toshi_nyaruo_AI</a> · 0:13</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137222516347392001/vid/avc1/1080x1920/9bYBQUpxhuQyam_T.mp4"><img width="100%" src="previews/srikanthvaluri-412830.jpg" alt=""><br>
+<b>3D vintage film projector. Same prompt. All three frontier models side by side:</b></a><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2137315086637412830">@srikanthvaluri</a> · 0:16</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/LeeLinAI123-747748.mp4"><img width="100%" src="previews/LeeLinAI123-747748.jpg" alt=""><br>
 <b>3D로 재현한 보스턴</b></a><br>
 <sub><a href="https://x.com/LeeLinAI123/status/2131941704743747748">@LeeLinAI123</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/majidmanzarpour-452278.mp4"><img width="100%" src="previews/majidmanzarpour-452278.jpg" alt=""><br>
 <b>솔라펑크 세계의 스팀펑크 양봉가</b></a><br>
 <sub><a href="https://x.com/majidmanzarpour/status/2131928116293452278">@majidmanzarpour</a> · 1:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mizugame_22-888407.mp4"><img width="100%" src="previews/mizugame_22-888407.jpg" alt=""><br>
 <b>블렌더로 복원한 1987년 구룡성채</b></a><br>
@@ -3393,13 +3432,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>인터스텔라 장면 재현</b></a><br>
 <sub><a href="https://x.com/eter_inquirer/status/2131924794555990179">@eter_inquirer</a> · 0:21 · <a href="prompts/eter_inquirer-990179.md">작성자 요약</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/w1379_-558759.mp4"><img width="100%" src="previews/w1379_-558759.jpg" alt=""><br>
 <b>블렌더에서 매그니토 역을 맡은 이안 맥켈런</b></a><br>
 <sub><a href="https://x.com/w1379_/status/2133388597793558759">@w1379_</a> · 1:03</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/akionionio-511663.mp4"><img width="100%" src="previews/akionionio-511663.jpg" alt=""><br>
 <b>도쿄돔 크기의 경기장 설계</b></a><br>
@@ -3410,13 +3449,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>베니스 곤돌라 탑승: Astra 6.3 대 6.2</b></a><br>
 <sub><a href="https://x.com/happycapyai/status/2133510767135641951">@happycapyai</a> · 0:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134015131495342080/vid/avc1/1080x1920/NtYYlNumYWyEfMh3.mp4"><img width="100%" src="previews/noirconseil-860313.jpg" alt=""><br>
 <b>클로드 대 GPT-6.3 Astra +Blender. 같은 프롬프트. 모든 코드. Astra 팬 여러분, 이것을 설명해주세요. Astra의 코드가 충돌했습니다 ...</b></a><br>
 <sub><a href="https://x.com/NoirConseil/status/2134016399915860313">@NoirConseil</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134045595421839360/vid/avc1/1920x1200/LGkpCJBjp9cVsXTx.mp4"><img width="100%" src="previews/isabellasyan-764285.jpg" alt=""><br>
 <b>오늘 우리는 @ProductHunt GPT를 위한 3D 중국 음식 검색 및 AI 메뉴 가이드인 C-Food(@CFoodApp)를 출시했습니다.</b></a><br>
@@ -3427,13 +3466,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>스튜디오 전체가 이 Mashle 전투인 A-1 Pictures를 작업하여 손으로 그렸습니다. GPT-6.3 아스트라가 통과했다...</b></a><br>
 <sub><a href="https://x.com/Flinzu/status/2134056499257233604">@Flinzu</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134106436242161664/vid/avc1/1280x1280/-4LA3ZUmI3Gla1lU.mp4"><img width="100%" src="previews/artiv3rse-101866.jpg" alt=""><br>
 <b>저는 GPT Astra 6.3에 고대 랜드마크와 도시의 3D 복셀 디오라마를 생성해 달라고 요청했습니다. 결과는 굉장하네요....</b></a><br>
 <sub><a href="https://x.com/ARTiV3RSE/status/2134113141932101866">@ARTiV3RSE</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134545838357749760/vid/avc1/1280x720/hG2ybI-rKvS0gLYH.mp4"><img width="100%" src="previews/enyuan_3a-418275.jpg" alt=""><br>
 <b>촬영 후에 카메라를 움직일 수 있다면 어떨까요? 🙌 GPT-6.3 Astra를 사용해 재구성했는데...</b></a><br>
@@ -3444,13 +3483,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT 6.3 Astra는 외부 자산 없이 모두 블렌더에서 20분 만에 이 총을 만들었습니다. 그리고 이건...</b></a><br>
 <sub><a href="https://x.com/exitcode0dev/status/2134482349006156016">@exitcode0dev</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135004721349791744/vid/avc1/886x720/ezuXJSkt4hrDkQ8o.mp4"><img width="100%" src="previews/zer0point_eth-069493.jpg" alt=""><br>
 <b>GPT 6.3 Astra는 Codex를 사용하여 단일 이미지에서 직접 조작된 3D 아바타를 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/zer0point_eth/status/2135004863738069493">@zer0point_eth</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134669448963584000/vid/avc1/2520x1080/m9RxN5VBxnL9wNTn.mp4"><img width="100%" src="previews/zhuozi6767-795696.jpg" alt=""><br>
 <b>Tripo H3.5에서 생성된 모델을 사용하여 GPT-6.3 Astra를 사용하여 호그와트 장면을 만들었습니다....</b></a><br>
@@ -3461,13 +3500,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>영화 제작자들은 빌어 먹을 요리되었습니다. GPT-6.3 Astra와 Blender는 이번...</b></a><br>
 <sub><a href="https://x.com/21stRobotics/status/2134763274264563759">@21stRobotics</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134658048346279936/vid/avc1/1920x1080/CBpP8E9_hK9w4CXr.mp4"><img width="100%" src="previews/ice_n_game-860627.jpg" alt=""><br>
 <b>GPT-6.3 Astra +를 사용하여 Unreal Engine 보스전 프로토타입을 브라우저에 포팅했습니다.</b></a><br>
 <sub><a href="https://x.com/ice_n_game/status/2134658081493860627">@ice_n_game</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135150154344968192/vid/avc1/1920x1080/wUF7nqseQrk_fPpb.mp4"><img width="100%" src="previews/ippei00011-441613.jpg" alt=""><br>
 <b>Opus 5.6을 사용하여 CNP의 Gold Mitama를 3D로 재구성</b></a><br>
@@ -3478,13 +3517,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3을 사용하여 Unity의 도시 건설 도구에 등각 카메라를 추가했습니다.</b></a><br>
 <sub><a href="https://x.com/nikitaships/status/2135150008513057273">@nikitaships</a> · 0:35</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135352046002053120/vid/avc1/1920x1080/guhOrfKuN4SfqQZ0.mp4"><img width="100%" src="previews/patricklee90-655755.jpg" alt=""><br>
 <b>시바 두 마리가 해변 역을 방문합니다.</b></a><br>
 <sub><a href="https://x.com/patricklee90/status/2135352118869655755">@patricklee90</a> · 0:27</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135697016835411968/vid/avc1/3840x2160/KEwBXKQswSmc4EDH.mp4"><img width="100%" src="previews/Csavenables-935697.jpg" alt=""><br>
 <b>나는 건축 디자인을 표현하는 다른 방식을 실험하고 싶었습니다. 어쩌면…</b></a><br>
@@ -3495,13 +3534,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>a free ai just built a stronger bridge than claude opus 5.5.</b></a><br>
 <sub><a href="https://x.com/low_perplexity/status/2135810555994665381">@low_perplexity</a> · 0:47</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135791037318860800/vid/avc1/720x900/JlKfF33ch0vUmKQk.mp4"><img width="100%" src="previews/ZaaZu___-772449.jpg" alt=""><br>
 <b>Opus 5.6 vs GPT Astra 6.3</b></a><br>
 <sub><a href="https://x.com/ZaaZu___/status/2135791068960772449">@ZaaZu___</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136164480606228481/vid/avc1/1080x1920/h4AAs0bD9idwXiCK.mp4"><img width="100%" src="previews/0xChickie-047383.jpg" alt=""><br>
 <b>4 hours later and here's the first demo 🐥</b></a><br>
@@ -3512,13 +3551,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra built this Christmas street in 3D.</b></a><br>
 <sub><a href="https://x.com/PixVerse/status/2136447162716492271">@PixVerse</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136457311455686656/vid/avc1/1080x1920/WbYMMVFH8T0TAXDM.mp4"><img width="100%" src="previews/harukana_ai-690217.jpg" alt=""><br>
 <b>Christmas mini music video featuring Santa Tsumugi</b></a><br>
 <sub><a href="https://x.com/harukana_ai/status/2136457657611690217">@harukana_ai</a> · 0:56</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136471654167629824/vid/avc1/1920x1080/bwx7nW0hdZJ1HmFf.mp4"><img width="100%" src="previews/kawai_design-315822.jpg" alt=""><br>
 <b>Character design guideline movie made with GPT-6.3 Astra and Blender</b></a><br>
@@ -3529,13 +3568,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>wtf, a vinyl needle just turned into a black hole</b></a><br>
 <sub><a href="https://x.com/SamgreyAi/status/2136564000162804009">@SamgreyAi</a> · 0:36</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136570006179590144/vid/avc1/1080x1920/73Myu4sjkjK4vM3P.mp4"><img width="100%" src="previews/NoirConseil-117475.jpg" alt=""><br>
 <b>claude opus 5.6 vs gpt-6.3 astra: i asked both to build santa's gift factory in blender w…</b></a><br>
 <sub><a href="https://x.com/NoirConseil/status/2136570057539117475">@NoirConseil</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136605775069884416/vid/avc1/1280x720/dAsHksJMYfRtXzSX.mp4"><img width="100%" src="previews/billysaas-664619.jpg" alt=""><br>
 <b>I gave  GPT 6.3 Astra a &quot;circuit&quot; I drew on a piece of paper with my daughter's crayons,…</b></a><br>
@@ -3546,13 +3585,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>In a bookshop, I open a book somewhere in the middle and see if a page makes me stay.</b></a><br>
 <sub><a href="https://x.com/Fortexfreddie/status/2136800389013836158">@Fortexfreddie</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136876162521628672/vid/avc1/1920x1080/-vKrWNevalGl3nSI.mp4"><img width="100%" src="previews/shouchan099-485380.jpg" alt=""><br>
 <b>2026 recap video made with pure code, no After Effects or video model</b></a><br>
 <sub><a href="https://x.com/shouchan099/status/2136878618756485380">@shouchan099</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137162347324026880/vid/avc1/576x1024/3h5tvG6YgybUfcYx.mp4"><img width="100%" src="previews/knyzee11-560615.jpg" alt=""><br>
 <b>TWO AIs GOT A HYENA TO CRAWL OUT FROM UNDER A PALACE CARPET AND I CAN'T PICK A WINNER</b></a><br>
@@ -3563,18 +3602,25 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>if GPT-6.3 Astra can do this from one photo, i'm calling my mom for every picture of my o…</b></a><br>
 <sub><a href="https://x.com/SpikeCalls/status/2137216164304736759">@SpikeCalls</a> · 0:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137287931865767936/vid/avc1/1280x720/SECegNFlPEtUYkdQ.mp4"><img width="100%" src="previews/culvey-672496.jpg" alt=""><br>
 <b>Here's a sample vid of a scene I'm building in Blender. There's so much going on in this…</b></a><br>
 <sub><a href="https://x.com/culvey/status/2137287954808672496">@culvey</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137295707287453696/vid/avc1/1920x1080/nuQe1AynmC_IGihL.mp4"><img width="100%" src="previews/lumenxbt-362620.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender + Unreal Engine</b></a><br>
 <sub><a href="https://x.com/lumenxbt/status/2137296008644362620">@lumenxbt</a> · 0:17</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137306006715588608/vid/avc1/1200x1246/2zSapu3MZumCXYA3.mp4"><img width="100%" src="previews/artificialgent-389849.jpg" alt=""><br>
+<b>Did Astra 6.3 just buck off Opus 5.6?</b></a><br>
+<sub><a href="https://x.com/artificialgent/status/2137309978310389849">@artificialgent</a> · 0:13</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/icarusz01-362515.mp4"><img width="100%" src="previews/icarusz01-362515.jpg" alt=""><br>
 <b>10km 산악 비행 영상과 게임</b></a><br>
@@ -3585,13 +3631,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>크리스마스 마을</b></a><br>
 <sub><a href="https://x.com/Nikoru2024/status/2131941934998630816">@Nikoru2024</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/BilalGreyrat-013282.mp4"><img width="100%" src="previews/BilalGreyrat-013282.jpg" alt=""><br>
 <b>3D 편의점</b></a><br>
 <sub><a href="https://x.com/BilalGreyrat/status/2131936997858013282">@BilalGreyrat</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/oden_ai_ai-697280.mp4"><img width="100%" src="previews/oden_ai_ai-697280.jpg" alt=""><br>
 <b>빨간색과 검은색 공포: 금붕어가 뒤를 돌아본다</b></a><br>
@@ -3602,13 +3648,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>블렌더의 마일스 모랄레스</b></a><br>
 <sub><a href="https://x.com/MerciType/status/2133318244282814782">@MerciType</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/masamunecode-230436.mp4"><img width="100%" src="previews/masamunecode-230436.jpg" alt=""><br>
 <b>54번 꼬인 풍선 전갈</b></a><br>
 <sub><a href="https://x.com/masamunecode/status/2133361277972230436">@masamunecode</a> · 0:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/alby13-034730.mp4"><img width="100%" src="previews/alby13-034730.jpg" alt=""><br>
 <b>Shadow Walk: 모던한 닌자 보컬</b></a><br>
@@ -3619,13 +3665,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Kling 4.5의 기사와 악마</b></a><br>
 <sub><a href="https://x.com/Dorianxxbt/status/2133491446703378908">@Dorianxxbt</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/0xcortexl-813887.mp4"><img width="100%" src="previews/0xcortexl-813887.jpg" alt=""><br>
 <b>시간이 멈추는 세상</b></a><br>
 <sub><a href="https://x.com/0xCortexl/status/2133895029919813887">@0xCortexl</a> · 0:48 · <a href="prompts/0xcortexl-813887.md">프롬프트 원문</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134102527067246592/vid/avc1/3840x1920/IljAF9NmKmg2Wq8D.mp4"><img width="100%" src="previews/justniks_-987421.jpg" alt=""><br>
 <b>이 영화에 들어갈 수 있습니다. gpt 6.3 astra는 이 영화를 코덱스로 제작했습니다.</b></a><br>
@@ -3636,13 +3682,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 ASTRA가 방금 출시되었으며 출시 비디오 자체는 전체 모델에 의해 제작되었습니다...</b></a><br>
 <sub><a href="https://x.com/knyzee11/status/2134298555011526739">@knyzee11</a> · 2:05</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134032640206417920/vid/avc1/1080x1920/XeIWnncitZtzne_s.mp4"><img width="100%" src="previews/promptuniverse7-647558.jpg" alt=""><br>
 <b>GPT-6.3 Astra는 모바일 웹 경험을 한 단계 더 발전시켰습니다. 🤯 허먼 밀러 3D 모...</b></a><br>
 <sub><a href="https://x.com/PromptUniverse7/status/2134261521152647558">@PromptUniverse7</a> · 0:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134997680527204352/vid/avc1/1280x720/S1DwOfBzAqJjz6b3.mp4?tag=14"><img width="100%" src="previews/yoshi_visuals-245539.jpg" alt=""><br>
 <b>안녕하세요. 100% 코드의 애니메이션을 만들어 보았습니다. GPT-6.3 Astra × Three.js (WebGPU)로 제작. 립란의 URL로부터 브라우저로 카메라도 돌릴 수 있습니다↓</b></a><br>
@@ -3653,13 +3699,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>노아의 방주에 이어 두 번째 이야기가 이어집니다. 창세기 1장. 창조. 오랫동안 나는...</b></a><br>
 <sub><a href="https://x.com/XRXLukePark/status/2134851002893541501">@XRXLukePark</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134802804531499008/vid/avc1/1080x1920/pVSfzVb6NWdu3E_1.mp4"><img width="100%" src="previews/horisticsp-577472.jpg" alt=""><br>
 <b>스스로 장식한 겨울 마을에 들어가서 걸을 수 있는 스노우 돔을 만들었습니다. ❄️ Build a winter village, light it up, then step inside....</b></a><br>
 <sub><a href="https://x.com/HoristicSP/status/2134803221625577472">@HoristicSP</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135096894703407104/vid/avc1/3840x2160/jYfB43lWudQhN7qe.mp4"><img width="100%" src="previews/SolidniyAI-679577.jpg" alt=""><br>
 <b>저는 GPT 6.3 Astra에게 단 한 번의 연속 촬영으로 수백만 년의 진화를 재현해 달라고 요청했습니다.</b></a><br>
@@ -3670,13 +3716,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>저는 Claude Opus 5.6과 GPT‐6.3 Astra에 동일한 Blender 프롬프트를 제공했습니다. 아스트라는 왜 그렇게 게으른가?</b></a><br>
 <sub><a href="https://x.com/HugoPrigent3/status/2135190954504081669">@HugoPrigent3</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135326283123048448/vid/avc1/720x544/4dBKX6RHC2QFbXfE.mp4"><img width="100%" src="previews/Amzoombo-257355.jpg" alt=""><br>
 <b>천둥 통로의 추가 영상..</b></a><br>
 <sub><a href="https://x.com/Amzoombo/status/2135326333207257355">@Amzoombo</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135016108075655169/vid/avc1/1080x1350/Z8KgfN8hlFhwMfjl.mp4"><img width="100%" src="previews/aixnul-915188.jpg" alt=""><br>
 <b>GPT-6.3 Astra는 열쇠를 돌릴 때 자물쇠 내부에서 일어나는 일을 보여주는 3D 애니메이션을 만들었습니다.</b></a><br>
@@ -3687,13 +3733,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>동일한 프롬프트, 이제 Astra 6.3</b></a><br>
 <sub><a href="https://x.com/davit__yan/status/2135419471615631712">@davit__yan</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135648777352740866/vid/avc1/1080x1080/MA7_QRZ7TbW6xXGL.mp4"><img width="100%" src="previews/AnimatesYukiFan-302715.jpg" alt=""><br>
 <b>Yuki 3D 팬 프로젝트: 리깅 및 웨이트 페인팅</b></a><br>
 <sub><a href="https://x.com/AnimatesYukiFan/status/2135648971599302715">@AnimatesYukiFan</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136039028604411904/vid/avc1/1080x1350/8cIOfuIzLhZRWnxB.mp4"><img width="100%" src="previews/OxEnsooo-500195.jpg" alt=""><br>
 <b>someone parked this taxi on Broadway and never came back.</b></a><br>
@@ -3704,13 +3750,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Which AI model is actually good at 3D animation?</b></a><br>
 <sub><a href="https://x.com/One2xDatalab/status/2136003410604212243">@One2xDatalab</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135810260325609473/vid/avc1/1280x720/A0pRM-4oMlXHJAhf.mp4"><img width="100%" src="previews/GipsTV-025594.jpg" alt=""><br>
 <b>🚨 ASTRA 6.3 JUST TURNED A REGULAR PHONE CAMERA INTO AN AI CAR SCANNER.</b></a><br>
 <sub><a href="https://x.com/GipsTV/status/2135810347135025594">@GipsTV</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135760199868637184/vid/avc1/1920x1080/HPDONNkDXoX3bcpG.mp4"><img width="100%" src="previews/lukaloehr-984737.jpg" alt=""><br>
 <b>Gave GPT-6.3 Astra in Persistent Mode an RTX 6000 and Blender to build a 60s short film w…</b></a><br>
@@ -3721,13 +3767,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Game built in Unreal Engine 5 with City Sample and GPT-6.3 Astra in a few hours</b></a><br>
 <sub><a href="https://x.com/simaan_mahran/status/2136439807987384756">@simaan_mahran</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136509596600766464/vid/avc1/1920x1080/zjpZwPbudf89fAvQ.mp4"><img width="100%" src="previews/fuserstudio-945684.jpg" alt=""><br>
 <b>We built a little metaverse that populated itself over the course of our end-of-year part…</b></a><br>
 <sub><a href="https://x.com/fuserstudio/status/2136511505608945684">@fuserstudio</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136634966687821824/vid/avc1/960x480/ZR03qVXzIxW35xEi.mp4"><img width="100%" src="previews/lookupcatnip-663294.jpg" alt=""><br>
 <b>Vigil for all Saints.</b></a><br>
@@ -3738,25 +3784,35 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Two Gauls and two Romans built in Blender with custom clothing and rigs</b></a><br>
 <sub><a href="https://x.com/givros/status/2137093904339964170">@givros</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137185169941385216/vid/avc1/1080x1920/8Qf4KHcq8_Wf5wpe.mp4"><img width="100%" src="previews/YamiOnAi-608536.jpg" alt=""><br>
 <b>Hogwarts sent Harry hundreds of letters. The movie just let them fall on the floor.</b></a><br>
 <sub><a href="https://x.com/YamiOnAi/status/2137211905483608536">@YamiOnAi</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137239922129899520/vid/avc1/1920x2160/7yhCMapfbGi6H8Ta.mp4"><img width="100%" src="previews/filicroval-635876.jpg" alt=""><br>
 <b>astra 6.3 recreated the arcane wild rune scene from scratch using only python and shaders</b></a><br>
 <sub><a href="https://x.com/filicroval/status/2137239997929635876">@filicroval</a> · 0:58</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137296451063406592/vid/avc1/1920x1080/7oNARNzVOuzXCB2R.mp4"><img width="100%" src="previews/DownstreamWire-754613.jpg" alt=""><br>
+<b>Nice perspective. Same air. Different filters. 👀Watch what gets through MERV 8, 11 and 13.</b></a><br>
+<sub><a href="https://x.com/DownstreamWire/status/2137301291256754613">@DownstreamWire</a> · 0:15</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137309812450787328/vid/avc1/1080x1920/fpC7Vsg_YIKEvjJ0.mp4"><img width="100%" src="previews/knyzee11-284870.jpg" alt=""><br>
+<b>ONE LAMBORGHINI COST $4.64 AND THE OTHER COST $13.51</b></a><br>
+<sub><a href="https://x.com/knyzee11/status/2137309881170284870">@knyzee11</a> · 0:18</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/AIloveU3333333-516431.mp4"><img width="100%" src="previews/AIloveU3333333-516431.jpg" alt=""><br>
 <b>Codex Cloud와 블렌더 브이로그</b></a><br>
 <sub><a href="https://x.com/AIloveU3333333/status/2131951741973516431">@AIloveU3333333</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aakkshhayy-642677.mp4"><img width="100%" src="previews/aakkshhayy-642677.jpg" alt=""><br>
 <b>Three.js 두드사가르 폭포</b></a><br>
@@ -3767,13 +3823,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>블렌더 자동차 추격전</b></a><br>
 <sub><a href="https://x.com/combatsheep/status/2131923294215643177">@combatsheep</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sessionhouse-979578.mp4"><img width="100%" src="previews/sessionhouse-979578.jpg" alt=""><br>
 <b>도쿄 스카이트리에서 가구라자카로 가는 비행기</b></a><br>
 <sub><a href="https://x.com/sessionhouse/status/2133201279551979578">@sessionhouse</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tareqistyping-828371.mp4"><img width="100%" src="previews/tareqistyping-828371.jpg" alt=""><br>
 <b>2007년 아이폰 기조연설에 참석한 자리</b></a><br>
@@ -3784,13 +3840,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>20분 안에 3D 토요타 수프라를 만나보세요</b></a><br>
 <sub><a href="https://x.com/0xkaiai/status/2133354571774808130">@0xkaiai</a> · 0:46</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/sammmaing-943197.mp4"><img width="100%" src="previews/sammmaing-943197.jpg" alt=""><br>
 <b>와인 라벨을 지나 포도원으로</b></a><br>
 <sub><a href="https://x.com/SammmAing/status/2133449245545943197">@SammmAing</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hone_sns-733521.mp4"><img width="100%" src="previews/hone_sns-733521.jpg" alt=""><br>
 <b>After Effects의 3D 입자 효과</b></a><br>
@@ -3801,13 +3857,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>전쟁 망치에서 영감을 받은 경기장인 Sanctum IX를 건설했습니다. 15분 만에 GPT 6.3 Astra를 사용하면 일반 HTML 5 캔버스와...</b></a><br>
 <sub><a href="https://x.com/wisdom_ikoi/status/2133956102211399718">@wisdom_ikoi</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134084089301114880/vid/avc1/1920x1080/krgxbgafqb5wneRK.mp4"><img width="100%" src="previews/hayashimon1-995173.jpg" alt=""><br>
 <b>「야마노구치 버스 정류장」에서, 조금 비가 내려 가지 않겠습니까. GPT-6.3 Astra로 만든 월드를 이번 이벤트에 맞춰 Three.js에서 재조정했습니다. 토탄 지붕을 두드리는 비오는 소리와 논에 빛나는 빛. 소리를 켜고 ...</b></a><br>
 <sub><a href="https://x.com/hayashimon1/status/2134084950806995173">@hayashimon1</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134110555569115136/vid/avc1/1440x1440/2chetBrhrvp95rRn.mp4"><img width="100%" src="previews/ftnext-070772.jpg" alt=""><br>
 <b>GPT-6.3 Astra Persistent에게 미리시 타그라비아 스튜디오의 에밀리 짱 이미지를 1장만 건네주고, Plus 플랜으로 5시간 프레임을 2회(주 틀을 반) 사용해 추구시킨 Blender의 에밀리 짱 모델 ...</b></a><br>
@@ -3818,13 +3874,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3 + Unreal Engine 및 최대 8시간의 병렬 작업 명확하게 말하면 자동차 모델은 Ast에서 만든 것이 아닙니다.</b></a><br>
 <sub><a href="https://x.com/KronenbergEth/status/2134258955354353922">@KronenbergEth</a> · 3:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134268138313183232/vid/avc1/1080x1620/gvaSsNhi2qnB8sQX.mp4"><img width="100%" src="previews/drfuturo_-527637.jpg" alt=""><br>
 <b>미래가 너무 오래 걸렸어요. 그래서 GPT 6.3 Astra를 사용하여 Blender에서 렌더링했습니다.</b></a><br>
 <sub><a href="https://x.com/DrFuturo_/status/2134268189584527637">@DrFuturo_</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134577921302069248/vid/avc1/1330x830/VsDlm5rPywkjrYe5.mp4"><img width="100%" src="previews/itsfazley-262393.jpg" alt=""><br>
 <b>Mikan을 만나보세요 🍊🏀 귀엽고 작은 절차형 로봇으로 시작되었습니다. 어떻게든 가르쳐주게 됐지...</b></a><br>
@@ -3835,13 +3891,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra는 둘 다 만들었습니다😶‍🌫️😱 왼쪽은 블렌더를 사용하고 오른쪽은 threejs를 사용합니다 🤯 B...</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134574538868584836">@MuralistRNow</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134367178186960896/vid/avc1/2048x2560/j7OJ6e8hwBHNxQ9C.mp4"><img width="100%" src="previews/muralistrnow-786371.jpg" alt=""><br>
 <b>GPT-6.3 Astra vs Opus 5.5!!️ ChatGPT Astra가 여기서 확실한 선두를 달리고 있습니다. 디테일하고 컬러풀한 느낌을 주었습니다.</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134563201970786371">@MuralistRNow</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134519707814572032/vid/avc1/1920x1080/8Gnfi4QCsx07Sukz.mp4"><img width="100%" src="previews/ice_n_game-008326.jpg" alt=""><br>
 <b>액체 금속으로 만든 거대한 늑대와 싸우는 FPS를 만들어 보았다. GPT-6.3 Astra × Three.js × WebGPU × TSL × Tripo AI 222장의 장갑이 한 장 없이...</b></a><br>
@@ -3852,13 +3908,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>난징의 17세 소년이 Kling 4.5 및 GPT-6.3 Astra를 사용하여 TMNT 전투 장면을 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/0xmirel/status/2135000313232806089">@0xmirel</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134668908368109568/vid/avc1/1080x1080/0hGMrHy_q9soR2Oh.mp4"><img width="100%" src="previews/ten1o_x-450624.jpg" alt=""><br>
 <b>gpt-6.3으로 만든 크리스마스를 맞아 푹신한 꿈의 작은 3D 세계를 만들 생각입니다...</b></a><br>
 <sub><a href="https://x.com/Ten1o_X/status/2134669904754450624">@Ten1o_X</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134917238985465856/vid/avc1/1920x1080/JCagWk3BPV0mKLDd.mp4"><img width="100%" src="previews/augrclk-048917.jpg" alt=""><br>
 <b>GPT-6.3 아스트라가 진짜 미쳤어요 :D 자석키보드를 모아봤습니다. 82개의 열쇠. 720 평방. 없음...</b></a><br>
@@ -3869,13 +3925,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Three.js와 GPT Ast를 사용하여 브라우저에서 #LEO 자동차 추격전의 실시간 사전 시각화를 구축했습니다.</b></a><br>
 <sub><a href="https://x.com/senthilnayagam/status/2135382053487038475">@senthilnayagam</a> · 2:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135413685262954503/vid/avc1/1280x720/QVqP1guj1Egg7u67.mp4"><img width="100%" src="previews/wtfdivyanshh-805626.jpg" alt=""><br>
 <b>ChatGPT 6.3 Astra, Three.js 및 Blender를 사용하여 가상 3D 타지마할을 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/wtfdivyanshh/status/2135413753126805626">@wtfdivyanshh</a> · 1:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135446577758265344/vid/avc1/3840x2160/vvYeYmlJpKz68p_w.mp4"><img width="100%" src="previews/RealChrisSean-675317.jpg" alt=""><br>
 <b>몇 달 전에 @coreylweathers와의 인터뷰를 녹음했습니다. 아쉽게도 저는 그러지 못했습니다...</b></a><br>
@@ -3886,13 +3942,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Shuten Doji — 보스 등장 및 VFX 분석</b></a><br>
 <sub><a href="https://x.com/IceCooola/status/2135453803059257427">@IceCooola</a> · 0:36</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135394216843038721/vid/avc1/1920x1080/uLqZmjGivik44SDH.mp4"><img width="100%" src="previews/Rahmanbarik-742379.jpg" alt=""><br>
 <b>아스트라 6.3 오푸스 5.6 우화 5.2</b></a><br>
 <sub><a href="https://x.com/Rahmanbarik/status/2135472947682742379">@Rahmanbarik</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135634598390534145/vid/avc1/848x412/bYT3AhrgydxhgzI3.mp4"><img width="100%" src="previews/wam_ai_tech-752599.jpg" alt=""><br>
 <b>Astra 6.3 담화에는 목욕 휴식이 필요합니다</b></a><br>
@@ -3903,13 +3959,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>How closely can AI recreate a cinematic scene?</b></a><br>
 <sub><a href="https://x.com/RunningHub_ai/status/2136047599295864933">@RunningHub_ai</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135886548562583552/vid/avc1/1080x1920/J6efwuqiQKDyeOf-.mp4"><img width="100%" src="previews/AIandDesign-764760.jpg" alt=""><br>
 <b>The Machine Age - Episode 4: The Missing Rung.</b></a><br>
 <sub><a href="https://x.com/AIandDesign/status/2135886942474764760">@AIandDesign</a> · 2:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135879206294732801/vid/avc1/1080x1350/Dh8m2iIf4hexYmha.mp4"><img width="100%" src="previews/Flikore-928465.jpg" alt=""><br>
 <b>Two AI's got the same rally stage. One made a horror movie. The other made a postcard.</b></a><br>
@@ -3920,13 +3976,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Christmas snow globe built in three.js with ChatGPT 6.3 Astra</b></a><br>
 <sub><a href="https://x.com/nek0n0tem0/status/2136084627635011596">@nek0n0tem0</a> · 0:55</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136097816888135680/vid/avc1/1080x1920/hiRJWu35CR9nL7Q1.mp4"><img width="100%" src="previews/kinomoto_kirin-244777.jpg" alt=""><br>
 <b>A video editor directs AI through 17 revisions of a character live video</b></a><br>
 <sub><a href="https://x.com/kinomoto_kirin/status/2136097850434244777">@kinomoto_kirin</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136287840699117568/vid/avc1/1920x1080/at8oH8RKvQGttBhd.mp4"><img width="100%" src="previews/SeiraHisada-822941.jpg" alt=""><br>
 <b>Comedy video: Mom's memory</b></a><br>
@@ -3937,13 +3993,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Claude Opus 5.6 spent 70 minutes wishing you a Merry Christmas. 🎄</b></a><br>
 <sub><a href="https://x.com/AI_Video_Arena/status/2136304173943583194">@AI_Video_Arena</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136378459337506818/vid/avc1/1920x1080/Wa0Go03bvAJwer5o.mp4"><img width="100%" src="previews/wendy7756-935233.jpg" alt=""><br>
 <b>This is what GPT-6.3 Astra can do with Blender.</b></a><br>
 <sub><a href="https://x.com/wendy7756/status/2136378556485935233">@wendy7756</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136448128605970432/vid/avc1/1280x720/n0Z_u1mQYN2r-KJI.mp4?tag=14"><img width="100%" src="previews/yoshi_visuals-190228.jpg" alt=""><br>
 <b>Code-only 3D character and diorama with Blender and three.js</b></a><br>
@@ -3954,13 +4010,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Created using blender mcp + gpt 6.3 astra + polyhaven assets</b></a><br>
 <sub><a href="https://x.com/abhxy03/status/2136461175365959917">@abhxy03</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136462726876606464/vid/avc1/1920x1080/XoCmbOB-bjom5cSr.mp4"><img width="100%" src="previews/NodePrint-320121.jpg" alt=""><br>
 <b>I ASKED GPT-6.3 ASTRA TO RECREATE 6 MONTHS OF THE PANDEMIC IN EUROPE IN 25 SECONDS.</b></a><br>
 <sub><a href="https://x.com/NodePrint/status/2136462816341320121">@NodePrint</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136683663790063616/vid/avc1/504x560/6y4o3xRu6W-bUKvI.mp4?tag=14"><img width="100%" src="previews/uglyrobot-900391.jpg" alt=""><br>
 <b>Got a multicolor 3D printer for Christmas, so of course my first project is a little Docs…</b></a><br>
@@ -3971,13 +4027,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Video made with Opus 5.6 and Blender, sound added by GPT Astra</b></a><br>
 <sub><a href="https://x.com/nuunnuunnuunnu/status/2136707729553338609">@nuunnuunnuunnu</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137102631747383296/vid/avc1/1080x1350/sPk4iFd5FbeoSn_V.mp4"><img width="100%" src="previews/AIDispatchLab-781387.jpg" alt=""><br>
 <b>Snape character in Three.js compared between Opus 5.6 and GPT-6.3 Astra</b></a><br>
 <sub><a href="https://x.com/AIDispatchLab/status/2137102704329781387">@AIDispatchLab</a> · 0:16 · <a href="prompts/AIDispatchLab-781387.md">프롬프트 원문</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136849120409034752/vid/avc1/1920x1080/_1XPMvh15tn69Eu1.mp4"><img width="100%" src="previews/0xBakeer-079770.jpg" alt=""><br>
 <b>What if a football match inside the reflection of a beer glass suddenly became real? 🍺⚽️</b></a><br>
@@ -3988,13 +4044,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Cozy Japanese hill town at night by three models, with lanterns, steam and a train</b></a><br>
 <sub><a href="https://x.com/rabiaXtech/status/2136913661210059100">@rabiaXtech</a> · 1:02</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136888358769246208/vid/avc1/720x900/t1OA8opsIYXTiFTx.mp4?tag=14"><img width="100%" src="previews/ThomasSuen6-586004.jpg" alt=""><br>
 <b>Opus 5.6 and Astra 6.3 are basically 3D printers, but for images and video.</b></a><br>
 <sub><a href="https://x.com/ThomasSuen6/status/2136888539627586004">@ThomasSuen6</a> · 0:46</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136866506050785280/vid/avc1/2160x2700/H6Pc-bgoZNcVz2Ql.mp4"><img width="100%" src="previews/onca1nmaker-101284.jpg" alt=""><br>
 <b>Roulette call of 11 black while the ball was still flying, on a 3D wheel rebuild</b></a><br>
@@ -4005,13 +4061,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Kaiju movie made from 3D models, compared between Astra and Opus 5.6</b></a><br>
 <sub><a href="https://x.com/StelsRay2/status/2137091721670652016">@StelsRay2</a> · 5:46</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136843787611537408/vid/avc1/1920x1472/v70HMuixlLuaXhrH.mp4"><img width="100%" src="previews/bslizzle8552-113933.jpg" alt=""><br>
 <b>Full Blender render run with cleaned-up shadows and debris</b></a><br>
 <sub><a href="https://x.com/bslizzle8552/status/2136843840229113933">@bslizzle8552</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136831399575597056/vid/avc1/1080x1350/5dY--eF2JZfYJBEf.mp4?tag=16"><img width="100%" src="previews/thenameisMufasa-841142.jpg" alt=""><br>
 <b>Opus 5.6 vs Astra 6.3</b></a><br>
@@ -4022,13 +4078,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Blender를 사용하여 3D로 구현한 나루토의 세계</b></a><br>
 <sub><a href="https://x.com/katenavi/status/2133436158118113529">@katenavi</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/learnwithcheer-083941.mp4"><img width="100%" src="previews/learnwithcheer-083941.jpg" alt=""><br>
 <b>얼굴 표정을 블렌더 메시에 일치시키기</b></a><br>
 <sub><a href="https://x.com/learnwithcheer/status/2133463958489083941">@learnwithcheer</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/abyzonn-153304.mp4"><img width="100%" src="previews/abyzonn-153304.jpg" alt=""><br>
 <b>포르쉐 타이칸 상용 컨셉</b></a><br>
@@ -4039,13 +4095,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>C++로 렌더링된 3D 장면</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2133902600181575683">@MuralistRNow</a> · 0:54</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133927267940376576/vid/avc1/1280x720/APgnlW8HqchexJd-.mp4?tag=14"><img width="100%" src="previews/wesleydeaguayo2-267226.jpg" alt=""><br>
 <b>#armymen #3d #blender #gpt #astra 6.3의 도움으로 만든 애니메이션 테스트</b></a><br>
 <sub><a href="https://x.com/Wesleydeaguayo2/status/2133927577442267226">@Wesleydeaguayo2</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133939602557632512/vid/avc1/1920x900/6BCVKSCgcQQW7NhO.mp4"><img width="100%" src="previews/nazzzrobayo-183348.jpg" alt=""><br>
 <b>저는 3D 챌린지에서 GPT-6.3 Astra와 Claude Opus 5.5를 테스트했습니다. 동일한 다이라인과 동일한 프롬프트 ☁ 여기 있습니다...</b></a><br>
@@ -4056,13 +4112,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>저는 Blender와 Astra 6.3, 그리고 GNM과 같은 로컬 모델을 사용하여 꽤 많은 작업을 수행했습니다.</b></a><br>
 <sub><a href="https://x.com/doug_tarr/status/2133944341723021443">@doug_tarr</a> · 0:04</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133949139444760576/vid/avc1/3840x2160/0PR2AbJzSfLPePgP.mp4"><img width="100%" src="previews/shaurya7999-962328.jpg" alt=""><br>
 <b>GPT Astra 6.3이 이것을 만들었습니다 ☠️ 황혼의 비 오는 일본 여름 축제, 떠다니는 등불, 빛나는 보트...</b></a><br>
 <sub><a href="https://x.com/shaurya7999/status/2133949568655962328">@shaurya7999</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134014988805165056/vid/avc1/1920x1080/s2fwP1ndBxhoaQUD.mp4"><img width="100%" src="previews/tarkadaniel-533868.jpg" alt=""><br>
 <b>이 영상의 모든 것은 코드입니다. 물보라도(소리 켜짐). 클로드가 현장을 구축했습니다. GPT-6.3 아스트라가 해냈다...</b></a><br>
@@ -4073,13 +4129,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT Astra 6.3 및 ThreeJS를 사용하여 비밀 프로젝트를 위한 모듈식 캐릭터 파이프라인을 만들었습니다. 아직도 많습니다...</b></a><br>
 <sub><a href="https://x.com/kurorosage/status/2134044234533457977">@kurorosage</a> · 3:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134054286673993728/vid/avc1/1280x720/Od4sizEEX9rz6pyS.mp4"><img width="100%" src="previews/inacentaur-928296.jpg" alt=""><br>
 <b>좋아, 마침내 글로브 극장을 부활시키고 사이드 스테이션에 더 나은 SL을 아무렇지도 않게 만들고 있습니다...</b></a><br>
 <sub><a href="https://x.com/InaCentaur/status/2134054327576928296">@InaCentaur</a> · 0:55</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134142333931356160/vid/avc1/1440x1200/aJA9cjzk1CsTScu6.mp4"><img width="100%" src="previews/yosun-477702.jpg" alt=""><br>
 <b>Encore #LetsGlowSF - 저는 GPT-6.3 Astra가 SF를 구축하고 멋진 프로젝션 시뮬레이션을 하도록 설득했습니다...거의...</b></a><br>
@@ -4090,13 +4146,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra 및 Blender를 사용하여 단 7분 만에 이 3D 환경을 구축했습니다!</b></a><br>
 <sub><a href="https://x.com/TheElzenitho/status/2134235470116655362">@TheElzenitho</a> · 0:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134237657618096128/vid/avc1/1080x1350/ogB5JCgD_8eVV3MU.mp4"><img width="100%" src="previews/promptixai-122322.jpg" alt=""><br>
 <b>네오는 Alt+Tab을 누릅니다. GPT-6.3 아스트라는 이미 오픈되어 있습니다. A의 10초 컷에서 제가 염두에 두었던 장면이 바로 이것이었습니다...</b></a><br>
 <sub><a href="https://x.com/promptixAI/status/2134241096293122322">@promptixAI</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134253648720830464/vid/avc1/1920x1080/SCBXpqrwssbHBRSi.mp4"><img width="100%" src="previews/zickoxcool-881557.jpg" alt=""><br>
 <b>Codex Ascendant 쇼케이스 🙌 처음부터 C++/Metal로 만든 엔진. Blender, Swift 및 SwiftUI. 그럴 수 없었어...</b></a><br>
@@ -4107,13 +4163,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>60년 전 불타버린 이곳은 GPT-6.3 Astra가 블렌드에서 샌프란시스코의 Sutro Baths를 되살렸습니다...</b></a><br>
 <sub><a href="https://x.com/aimorebou/status/2134260680018600253">@aimorebou</a> · 0:35</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134271824561082368/vid/avc1/1920x800/wsQK_5ZuNInQrW9Y.mp4"><img width="100%" src="previews/intuitmachine-882399.jpg" alt=""><br>
 <b>인공 지능과 자연의 어리석음에 관한 영화(Astra 6.3에서 상상한 대본과 이미지)</b></a><br>
 <sub><a href="https://x.com/IntuitMachine/status/2134272474707882399">@IntuitMachine</a> · 1:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134532665810501632/vid/avc1/1920x1080/_gI7E7L3Xi__sczP.mp4"><img width="100%" src="previews/asagilf-707269.jpg" alt=""><br>
 <b>비가 오르는 식물원의 폐허를 테마로 UnrealEngine에서 동영상을 보았습니다. GPT 6.3 Astra × UE #UnrealEngine</b></a><br>
@@ -4124,13 +4180,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 아스트라로 만든 아무도 사용한 적이 없는 &quot;쓰여진 카메라&quot;. 비의 거리, 쇼와의 다방, 목욕탕, 신사, 전투기.... Blender로 사진을 재현 할 때마다 얻은 지식 ...</b></a><br>
 <sub><a href="https://x.com/hii_studio_jp/status/2134482643618349255">@hii_studio_jp</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134480968346124288/vid/avc1/1276x720/NMbAKCCl8gyPwA5W.mp4"><img width="100%" src="previews/thuctinh_01-607084.jpg" alt=""><br>
 <b>누군가 GPT-6.3 Astra를 8시간 연속으로 작동시켜서 1:1 크기의 지구를 만들었습니다...</b></a><br>
 <sub><a href="https://x.com/thuctinh_01/status/2134481045311607084">@thuctinh_01</a> · 2:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134468794378772480/vid/avc1/1280x720/D38Ng4khbjHkPDCO.mp4?tag=14"><img width="100%" src="previews/panta0427007-553179.jpg" alt=""><br>
 <b>Claude Code씨와 GPT-6.3 Astra씨의 3D모델링이 생겼다! 30분 정도지만 만족합니다☺️</b></a><br>
@@ -4141,13 +4197,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>젠장, GPT-6.3 Astra는 순수한 사운드와 비디오를 통해 카드를 읽는 것뿐입니다. 아무도 없어...</b></a><br>
 <sub><a href="https://x.com/Groldin/status/2134404529298800968">@Groldin</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134352212037881856/vid/avc1/1080x1920/dWaxf9KDqj07YQGd.mp4"><img width="100%" src="previews/notsilentsosa-441266.jpg" alt=""><br>
 <b>빌어먹을, 마리나는 실제로 내가 그녀의 크루즈 선박 컨셉과 응용 프로그램을 채택한 것에 관심이 있을 수도 있습니다.</b></a><br>
 <sub><a href="https://x.com/notsilentsosa/status/2134352242740441266">@notsilentsosa</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134975700151193601/vid/avc1/1280x720/KmwI9RRU-DPRjYPE.mp4?tag=14"><img width="100%" src="previews/makoto3_apple-768296.jpg" alt=""><br>
 <b>나의 잡담 지시로 Astra가 30시간 이상 계속 일한 작품이 생긴 것 같다 곳곳 다르다고 하는 부분도 있지만, 마음대로 만들고 이것은 대단하다... GPT-6.3 Astra와...</b></a><br>
@@ -4158,13 +4214,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>「Tripo로 만드는 캐릭터 PV 「가샤도쿠로의 소녀💀」」 Tripo를 사용하기 시작해 약 2개월. 설마, 이만큼 단기간으로 여기까지의 영상을 만들 수 있게 된다고는 ...!...</b></a><br>
 <sub><a href="https://x.com/hone_sns/status/2134859507251695925">@hone_sns</a> · 1:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134952736181653504/vid/avc1/1920x1080/ltGMKsElOGLTD7Nc.mp4"><img width="100%" src="previews/ohmygameai-569259.jpg" alt=""><br>
 <b>레지던트 이블의 R.P.D. GPT-6.3을 사용하여 Blender에서 풀 3D 장면으로 재구성된 메인 홀...</b></a><br>
 <sub><a href="https://x.com/ohmygameai/status/2134952876900569259">@ohmygameai</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134919077949014016/vid/avc1/1080x1080/TvRjyf8UmOQ8Rb7I.mp4"><img width="100%" src="previews/hitotsumekuro-133671.jpg" alt=""><br>
 <b>여러가지 쪽을 들고 있으므로 코소트와 투고. 3D 생성 AI(Tripo나 Meshy 등)를 사용하지 않고 2D 4면도에서 100%...</b></a><br>
@@ -4175,13 +4231,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>건축가 &amp; 인테리어를 위한 스케치 → CAD → 3D 워크플로를 구축하기 위해 GPT 6.3 Astra를 사용했습니다...</b></a><br>
 <sub><a href="https://x.com/JasonSongPeng/status/2134842996138840168">@JasonSongPeng</a> · 0:34</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134689521379729408/vid/avc1/1280x720/xqbNeb5MAIiZ_Ixd.mp4"><img width="100%" src="previews/gipstv-573912.jpg" alt=""><br>
 <b>이 AI는 아직은 불가능해 보이는 일을 했습니다.🤯🚨 • 프롬프트 하나. •GPT-6.3 아스트라...</b></a><br>
 <sub><a href="https://x.com/GipsTV/status/2134689729941573912">@GipsTV</a> · 0:43</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134688296953663489/vid/avc1/1200x1364/R8QPiU5ZJBbHxHGH.mp4"><img width="100%" src="previews/exitcode0dev-571199.jpg" alt=""><br>
 <b>Gpt 6.3 아스트라는 미쳤어요. Capy/swarms 영상을 30분만에 완벽하게 재현했는데...</b></a><br>
@@ -4192,13 +4248,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>앗, 실수로 사운드 1:1로 재현해서 오픈소스로 공개했습니다! 이것은 ...에서 이루어졌습니다.</b></a><br>
 <sub><a href="https://x.com/exitcode0dev/status/2134683371389489322">@exitcode0dev</a> · 0:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134902161826054144/vid/avc1/1080x1350/ituJ-cJojTUhhyV_.mp4"><img width="100%" src="previews/zanea229-345353.jpg" alt=""><br>
 <b>GPT-6.3 Astra가 24장의 여행 사진으로 무엇을 할 수 있는지 확인해 보세요. 여행을 바꾸기 위해 Codex를 사용했습니다.</b></a><br>
 <sub><a href="https://x.com/zanea229/status/2134906825292345353">@zanea229</a> · 0:42</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134681303996153856/vid/avc1/1920x1080/1CPjzRR7tu20JbI9.mp4"><img width="100%" src="previews/victalk6886-868685.jpg" alt=""><br>
 <b>꽃피는 구름안식처 나비들은 집으로 가는 지름길을 알고 있습니다. 물 속으로 들어갑니다. 그들을 따라가세요...</b></a><br>
@@ -4209,13 +4265,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3은 여전히 ​​드로잉 장면의 왕이며 그 어떤 것도 이에 근접할 수 없습니다.</b></a><br>
 <sub><a href="https://x.com/hadi_hlk/status/2135143386139312264">@hadi_hlk</a> · 0:20 · <a href="prompts/hadi_hlk-312264.md">프롬프트 원문</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135237048395337728/vid/avc1/1280x720/NaZkaWY_sZQ9ZPYg.mp4"><img width="100%" src="previews/kanta13jp1-159490.jpg" alt=""><br>
 <b>Opus 대 Astra: Three.js의 북극광 아래 눈 덮인 성</b></a><br>
 <sub><a href="https://x.com/kanta13jp1/status/2135237156260159490">@kanta13jp1</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135023189432356864/vid/avc1/720x1280/T_0aXbhFy44d7cK0.mp4?tag=14"><img width="100%" src="previews/Simskin3-635771.jpg" alt=""><br>
 <b>즉각적인 챌린지 #003 ✨</b></a><br>
@@ -4226,13 +4282,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>더 많은 🦊 렌더링을 만듭니다.</b></a><br>
 <sub><a href="https://x.com/Ten1o_X/status/2135025157169369150">@Ten1o_X</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135352173672501248/vid/avc1/1920x1080/FuFJH7q0WC9o7Vw6.mp4"><img width="100%" src="previews/Buildwahab-276190.jpg" alt=""><br>
 <b>종이가 살아날 수 있다면 어떨까요?</b></a><br>
 <sub><a href="https://x.com/Buildwahab/status/2135352227489276190">@Buildwahab</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135073167106613248/vid/avc1/1280x720/R9-GnPZ0EVEIOAar.mp4?tag=14"><img width="100%" src="previews/HollowsWoodsman-027808.jpg" alt=""><br>
 <b>놀 수 있는 그림책을 만들었어요.</b></a><br>
@@ -4243,13 +4299,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>gpt-6.3 astra는 믹서기로 꼬리에 580,000개의 털을 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/Ten1o_X/status/2135043921386606644">@Ten1o_X</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134784257814134784/vid/avc1/1620x1080/suwdtK8dDlIOiw4I.mp4"><img width="100%" src="previews/mizugame_22-483354.jpg" alt=""><br>
 <b>한 장의 사진으로 3D로 재구성된 1969년 임무 통제실</b></a><br>
 <sub><a href="https://x.com/mizugame_22/status/2135352150272483354">@mizugame_22</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135578333094219776/vid/avc1/1920x1080/EViKlGZtUMNAu4hE.mp4"><img width="100%" src="previews/hone_sns-500427.jpg" alt=""><br>
 <b>&quot;월식 이야기&quot; 스마트폰 애니메이션 샘플</b></a><br>
@@ -4260,13 +4316,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>약 4시간 만에 Codex 및 Blender로 구축된 비디오 자산</b></a><br>
 <sub><a href="https://x.com/DropImpactBEATZ/status/2135634284107256289">@DropImpactBEATZ</a> · 0:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135660781404602369/vid/avc1/1080x1920/4GOENw97IxFpgI45.mp4"><img width="100%" src="previews/ryunakai-510426.jpg" alt=""><br>
 <b>제설기 3D 모델 설명 영상</b></a><br>
 <sub><a href="https://x.com/ryunakai/status/2135662065226510426">@ryunakai</a> · 1:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136057077542125568/vid/avc1/1280x720/zWhJ-DIJ5VaVBmL4.mp4"><img width="100%" src="previews/Rohit_115-027776.jpg" alt=""><br>
 <b>Astra 6.3 xhigh a video on Singularity</b></a><br>
@@ -4277,13 +4333,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I turned one image into a fairground with five rides you can try in your browser.</b></a><br>
 <sub><a href="https://x.com/givros/status/2135847787501891887">@givros</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135791295616692224/vid/avc1/1080x1440/oHQpLvRrnkPgGlUD.mp4"><img width="100%" src="previews/NainaC5-712774.jpg" alt=""><br>
 <b>Unbelievable!</b></a><br>
 <sub><a href="https://x.com/NainaC5/status/2135791554048712774">@NainaC5</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136054391371374592/vid/avc1/720x1280/zmapHltX_W7Z0LmY.mp4?tag=14"><img width="100%" src="previews/ikura_no_oyaji-836983.jpg" alt=""><br>
 <b>Stylized piece made with Codex Astra</b></a><br>
@@ -4294,13 +4350,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Recreating AI-video hair motion in Blender with original character Yura</b></a><br>
 <sub><a href="https://x.com/hii_studio_jp/status/2135854209522385110">@hii_studio_jp</a> · 0:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136274758920491008/vid/avc1/3840x2160/hqtBZnCuH_v0JqQK.mp4"><img width="100%" src="previews/veraxlab-659534.jpg" alt=""><br>
 <b>GPT-6.3 Astra may have just identified the exact moment Jake Paul stopped being a boxer.</b></a><br>
 <sub><a href="https://x.com/veraxlab/status/2136275306482659534">@veraxlab</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136335056180510721/vid/avc1/1440x1360/gSXoKrPpAkREhox1.mp4"><img width="100%" src="previews/neco1751662-363411.jpg" alt=""><br>
 <b>3D previz to anime animation test</b></a><br>
@@ -4311,13 +4367,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>In my Christmas village, you can ride the train, then walk into the workshop and build a…</b></a><br>
 <sub><a href="https://x.com/givros/status/2136373615108985333">@givros</a> · 5:02</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136411434833625088/vid/avc1/1920x1080/kC2W6EDPgPOwwcwJ.mp4"><img width="100%" src="previews/pritopian-930175.jpg" alt=""><br>
 <b>Made a Christmas movie for my daughter with Astra + new SFX feature. Truly floored!!. Wit…</b></a><br>
 <sub><a href="https://x.com/pritopian/status/2136411663267930175">@pritopian</a> · 3:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136529825695199232/vid/avc1/1280x720/kcIwA0FgTW7XBSdF.mp4"><img width="100%" src="previews/Kashmirccq-930669.jpg" alt=""><br>
 <b>I gave my MiG-31 a little more attention today. 😅</b></a><br>
@@ -4328,13 +4384,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>What if you could take a sneaker apart before buying it?</b></a><br>
 <sub><a href="https://x.com/serthhp/status/2136531731301724411">@serthhp</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136537969028915200/vid/avc1/1920x1080/givf2gpApweMSCzc.mp4"><img width="100%" src="previews/idle_mode_sw-261720.jpg" alt=""><br>
 <b>Shibuya 199X</b></a><br>
 <sub><a href="https://x.com/idle_mode_sw/status/2136539033736261720">@idle_mode_sw</a> · 1:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136554021154689024/vid/avc1/1144x720/jrJBNQ2ZBE1AgIqf.mp4?tag=14"><img width="100%" src="previews/Designbyshiva-617818.jpg" alt=""><br>
 <b>built my dream house.</b></a><br>
@@ -4345,13 +4401,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT 6.3 Astra is incredible! Built a 1:1 3D Bavarian ski resort (Oberjoch) in pure C++ /…</b></a><br>
 <sub><a href="https://x.com/MaxPfeifferAI/status/2136576180719698328">@MaxPfeifferAI</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136587959973433344/vid/avc1/3840x2160/bMRE4cAGFcnhenQG.mp4"><img width="100%" src="previews/diegoarias941-671874.jpg" alt=""><br>
 <b>WIP reconstruction of Jangan from Silkroad Online in threejs using Opus 5.6 and Astra 6.3</b></a><br>
 <sub><a href="https://x.com/diegoarias941/status/2136588814969671874">@diegoarias941</a> · 0:38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136595571494563840/vid/avc1/1920x1080/7xTPAvETs8uvALCD.mp4"><img width="100%" src="previews/adamgrag-646689.jpg" alt=""><br>
 <b>YOUR &quot;ROLEX&quot; TICKS ONCE A SECOND? YOU PROBABLY BOUGHT IT OFF A TABLE LIKE THIS. 5 CHECKS…</b></a><br>
@@ -4362,13 +4418,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>ice giant #blender #UnrealEngine #astra</b></a><br>
 <sub><a href="https://x.com/themmahawk/status/2136620070126416136">@themmahawk</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136806075970080768/vid/avc1/1920x1080/Sj2oREbQe7GAmdlD.mp4"><img width="100%" src="previews/mindrrowx-050122.jpg" alt=""><br>
 <b>Astra 6.3 vs Opus 5.6 🎲</b></a><br>
 <sub><a href="https://x.com/mindrrowx/status/2136806111970050122">@mindrrowx</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136814763074322432/vid/avc1/1280x720/6cpBZWNEFyojn_9-.mp4?tag=14"><img width="100%" src="previews/yoshi_visuals-076369.jpg" alt=""><br>
 <b>100% code mascot toy: a mochi ghost that makes sounds</b></a><br>
@@ -4379,13 +4435,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Four models predict what happens in a bodycam clip of a raccoon invasion</b></a><br>
 <sub><a href="https://x.com/pparik__/status/2136917668250931608">@pparik__</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137109838085914625/vid/avc1/2160x3840/WI13Kz4aISutBAxS.mp4"><img width="100%" src="previews/BubbleBrain-149383.jpg" alt=""><br>
 <b>Made with GPT-6.3 Astra Persistent mode.</b></a><br>
 <sub><a href="https://x.com/BubbleBrain/status/2137117099311149383">@BubbleBrain</a> · 0:31</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136833693310214144/vid/avc1/1080x1920/cTCr1CngBUipXCv4.mp4"><img width="100%" src="previews/Kashmirccq-985643.jpg" alt=""><br>
 <b>Animated takeoff of the KAAN aircraft, made with Blender and Astra</b></a><br>
@@ -4396,13 +4452,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Miniature made entirely from code with Blender and Three.js</b></a><br>
 <sub><a href="https://x.com/yoshi_visuals/status/2137173885141586112">@yoshi_visuals</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2136892379760099330/pu/vid/avc1/1920x1080/Y8CDfi-Oc0NDRHsy.mp4?tag=14"><img width="100%" src="previews/ayenwhyay-819833.jpg" alt=""><br>
 <b>Corrective Feeding: four swallows in 14 seconds, with anatomy restored</b></a><br>
 <sub><a href="https://x.com/ayenwhyay/status/2136892401599819833">@ayenwhyay</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136993008763711488/vid/avc1/1920x1080/MQRDlPm0XTgQyd4j.mp4"><img width="100%" src="previews/snowflaksociety-768950.jpg" alt=""><br>
 <b>I asked ChatGPT Astra High to reimagine #IkariWarriors on #NES with modern #UnrealEngine…</b></a><br>
@@ -4413,13 +4469,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Thanks to @thsottiaux for the quota resets. Finally committing to the projects I only hal…</b></a><br>
 <sub><a href="https://x.com/rereflux/status/2136951221374357838">@rereflux</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137121555142606849/vid/avc1/1920x1080/DpVNdOmwRd8s3hov.mp4"><img width="100%" src="previews/junaiddshaukat-514054.jpg" alt=""><br>
 <b>I told GPT Astra 6.3 to build a Call of Duty-style combat scene.</b></a><br>
 <sub><a href="https://x.com/junaiddshaukat/status/2137207991556514054">@junaiddshaukat</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137230828698574848/vid/avc1/1080x1920/CCNbso1xpRLo8wnA.mp4"><img width="100%" src="previews/jw_sec-297986.jpg" alt=""><br>
 <b>I’ve wanted to redesign my garden. So I did the normal thing and had Astra 6.3 make an ac…</b></a><br>
@@ -4430,13 +4486,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>flat maps of the past .. so i turned earth into 96,000 particles of sand. all code, no vi…</b></a><br>
 <sub><a href="https://x.com/DownstreamWire/status/2137291711638356395">@DownstreamWire</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/romangenai-693125.mp4"><img width="100%" src="previews/romangenai-693125.jpg" alt=""><br>
 <b>MAPPA에서 영감을 받은 애니메이션 싸움</b></a><br>
 <sub><a href="https://x.com/RomanGenAI/status/2133294934811693125">@RomanGenAI</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/upgradeamerican-658524.mp4"><img width="100%" src="previews/upgradeamerican-658524.jpg" alt=""><br>
 <b>Cybertruck과 함께하는 미래의 비전</b></a><br>
@@ -4447,13 +4503,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>독립적인 머리카락과 의상 색상의 움직임</b></a><br>
 <sub><a href="https://x.com/nagarekawa_/status/2133818770141651168">@nagarekawa_</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hiiragikuyouai-225562.mp4"><img width="100%" src="previews/hiiragikuyouai-225562.jpg" alt=""><br>
 <b>3일간의 일본어 3D 모델링</b></a><br>
 <sub><a href="https://x.com/HiiragiKuyouAI/status/2133884936604225562">@HiiragiKuyouAI</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133952253434200064/vid/avc1/1080x1080/oVkV-BxGtTFPLeNU.mp4"><img width="100%" src="previews/thechriscooper-106219.jpg" alt=""><br>
 <b>우리는 Astra 6.3을 사용하여 사내 사전 시각화 및 AI 기능을 위한 캐릭터 생성 파이프라인을 재구축하고 있습니다.</b></a><br>
@@ -4464,13 +4520,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3은 영화의 가장 상징적인 공상과학 장면 중 하나를 4K로 재현했습니다. 인터스텔라를 멀리서 본다고 상상해 보세요...</b></a><br>
 <sub><a href="https://x.com/Chandan_blaster/status/2134003035961786664">@Chandan_blaster</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134023872110292992/vid/avc1/2560x1440/Lb9b4ycmP484Vq8Y.mp4"><img width="100%" src="previews/dev_sebb-501497.jpg" alt=""><br>
 <b>사람들이 어떻게 그렇게 잘 유도했는지 모르겠습니다. 이 작업은 시간이 좀 걸렸고 예상했던 것과 다릅니다. 아무튼 이건...</b></a><br>
 <sub><a href="https://x.com/dev_sebb/status/2134024447258501497">@dev_sebb</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134012879720546304/vid/avc1/720x1280/pPfwBC8alqJnhOI4.mp4?tag=14"><img width="100%" src="previews/seagetch-828875.jpg" alt=""><br>
 <b>Astra 6.3의 3D 모델 챌린지, 3D 아마추어가 보통 정면도 → 3면도 → 16면도 → 열심히 4 캐릭터 병행으로 3 일 정도. Persistent 없음. 움직임과 흔들림과 표정의 리깅은 30분만에 이것... 아니-... 음, 상업 쿠오...</b></a><br>
@@ -4481,13 +4537,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>로보 파쿠르를 만나보세요! 빠르게 진행되는 3D 모험에서 자석 점프, 벽 달리기, 치명적인 함정을 마스터하세요. 혹시...</b></a><br>
 <sub><a href="https://x.com/hamidctgfahim/status/2134166197528911877">@hamidctgfahim</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134188426639687680/vid/avc1/1920x1080/KLVWru2xdYe4DrBq.mp4"><img width="100%" src="previews/kotaku1981-702509.jpg" alt=""><br>
 <b>사진 1장 → 사실적인 야마노테선 장면. Codex Astra 6.3을 통해 Blender로 렌더링되었습니다. #코덱스 #블렌더3D #...</b></a><br>
 <sub><a href="https://x.com/kotaku1981/status/2134188864239702509">@kotaku1981</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133856334357622784/vid/avc1/2384x2160/IUXqHLBC-mUeiXbJ.mp4"><img width="100%" src="previews/simply_rohan_-159216.jpg" alt=""><br>
 <b>이것은 언리얼 엔진이 아닙니다. 이는 Codex의 Three.js, WebGPU 및 GPT-6.3 Astra Ultra로 구축되었습니다.</b></a><br>
@@ -4498,13 +4554,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>@second_bassoon은 Muse Video 2가 미세한 표현을 통해 무엇을 할 수 있는지 보여주었습니다. tw를 넣으면 어떻게 되나요?</b></a><br>
 <sub><a href="https://x.com/falcothebard/status/2134270237725934016">@falcothebard</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2132078782475329536/vid/avc1/1920x1080/XnlMgn0Rn5JDcl65.mp4"><img width="100%" src="previews/itsfazley-536846.jpg" alt=""><br>
 <b>Astra 6.3 + Three.js는 이스탄불을 아케이드 차선으로 만듭니다.</b></a><br>
 <sub><a href="https://x.com/itsfazley/status/2134272549739536846">@itsfazley</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134620647607410688/vid/avc1/3840x2160/_wRw-DRpPxIQVghD.mp4"><img width="100%" src="previews/teddyaisi-044773.jpg" alt=""><br>
 <b>GPT-6.3 Astra로 언리얼 엔진 5.9를 처음 사용해봅니다. 나는 레트로퓨처리즘 세계를 좋아한다.</b></a><br>
@@ -4515,13 +4571,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>할리우드는 걱정해야 한다. GPT-6.3 Astra와 Blender는 이렇게 현실감 넘치는 인간의 시각 효과를 만들어냅니다.</b></a><br>
 <sub><a href="https://x.com/21stRobotics/status/2134627375505674456">@21stRobotics</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133166422398566401/vid/avc1/1920x1080/mGfasLKzZyiPprQf.mp4"><img width="100%" src="previews/tetumemo-171668.jpg" alt=""><br>
 <b>📝디자인까지 맡기면 다사야 할 로보가 영화급 배틀을 시작한 Hirokazu Yokohara씨가 GPT-6.3 Astra에 더 만들어 낸 Blender 장면 '...</b></a><br>
 <sub><a href="https://x.com/tetumemo/status/2134582091279171668">@tetumemo</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134555977726709760/vid/avc1/1080x1226/FzJdksLh6HhRs8pQ.mp4?tag=16"><img width="100%" src="previews/visionsurge-512156.jpg" alt=""><br>
 <b>GPT-6.3 Astra는 방금 인터스텔라의 상징적인 블랙홀 장면을 4K로 재현했습니다.</b></a><br>
@@ -4532,13 +4588,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>조회수 3600만회!!! 🤯 GPT-6.3 Astra가 방금 3D 편집을 미친 것처럼 보이게 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/HarshXRao/status/2134453732230283574">@HarshXRao</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134440097621987328/vid/avc1/1440x1360/4MwleYl30W6R-Pug.mp4"><img width="100%" src="previews/maoku-394352.jpg" alt=""><br>
 <b>GPT-6.2 Astra 때에 만든 옷걸이의 구조를 GPT-6.3 Astra에 업데이트 페이셜은 Suu의 프로젝트를 참조시켜 업데이트 입도 판상에서 간이...</b></a><br>
 <sub><a href="https://x.com/Maoku/status/2134444128809394352">@Maoku</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134032640206417920/vid/avc1/1080x1920/XeIWnncitZtzne_s.mp4"><img width="100%" src="previews/mceccaranii-177207.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Herman Miller 3D 모델 + 시선 추적. 모바일 Safari에서 완전히 실행 중...</b></a><br>
@@ -4549,13 +4605,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra를 사용하여 @remix에 Egg Dash 🥚를 구축했습니다. 새로운 3D 그래픽.</b></a><br>
 <sub><a href="https://x.com/SaboSulaimanMu1/status/2134354465906126890">@SaboSulaimanMu1</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134297441763561473/vid/avc1/1080x1920/1k4-44eJn7jKzoVP.mp4"><img width="100%" src="previews/noirconseil-907886.jpg" alt=""><br>
 <b>Claude vs GPT-6.3 Astra +Blender Astra 팬, 수냉은 어디에 있나요? C를 달라고 했는데...</b></a><br>
 <sub><a href="https://x.com/NoirConseil/status/2134297485073907886">@NoirConseil</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134974900263948288/vid/avc1/2560x1600/mXc584hLIsGuKI0f.mp4"><img width="100%" src="previews/korodesign-773693.jpg" alt=""><br>
 <b>【스마트폰으로 촬영한 커피를 GPT-6.3 Astra+ 자작의 묘화 엔진으로 코드만으로 3DCG 모델링 해 보았다】...</b></a><br>
@@ -4566,13 +4622,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra와 함께, 셀 애니메이션 제작으로 얻은 「감정 표현」의 노하우를 Blender의 캐릭터에 넣어 보았습니다. ...</b></a><br>
 <sub><a href="https://x.com/hii_studio_jp/status/2134767045052932152">@hii_studio_jp</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134739216731119616/vid/avc1/1080x1350/6Kj2G8bRPnbzHt1Q.mp4"><img width="100%" src="previews/kaireceipts-917551.jpg" alt=""><br>
 <b>아직 일요일이에요. 월요일은 이미 들어가려고 하고 있습니다. gpt-6.3 astra가 이것을 내장했습니다...</b></a><br>
 <sub><a href="https://x.com/kaireceipts/status/2134740809060917551">@kaireceipts</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134673126730735617/vid/avc1/1920x1080/bnZrkJz1LlCBrSjv.mp4"><img width="100%" src="previews/lakshonline-499546.jpg" alt=""><br>
 <b>스리파다 스리발라바 · 빛의 순례 나는 GPT-6.3 아스트라로 세계를 건설했는데...</b></a><br>
@@ -4583,13 +4639,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>바퀴에는 모서리가 있습니다. 우리는 그것을 지켰습니다. 부딪힐 때마다 강아지의 귀가 날아갑니다. 나는 As를 만들었습니다 ...</b></a><br>
 <sub><a href="https://x.com/BinXu92413261/status/2134648752745173126">@BinXu92413261</a> · 2:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135007869401444352/vid/avc1/1080x1350/lLr8SPT6kSPv8Det.mp4"><img width="100%" src="previews/masamunecode-110260.jpg" alt=""><br>
 <b>팬데믹 기간 동안 누군가 재채기를 해서 방 전체가 조용해졌던 것을 기억하시나요? 내가 물었다...</b></a><br>
 <sub><a href="https://x.com/masamunecode/status/2135008225523110260">@masamunecode</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134648342718423041/vid/avc1/1080x1080/cXmsGPB-WflJwFQ_.mp4"><img width="100%" src="previews/is_r05-912198.jpg" alt=""><br>
 <b>@paseriINU GPT-6.3 Astra 초고 + Blender만 20분만에 얼굴만이지만 이런 느낌입니다</b></a><br>
@@ -4600,13 +4656,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT 6.3 Astra를 사용하면 애플리케이션 없이 iPhone의 Safari 내에서 시선 추적 및 3D 모델링이 작동합니다 🙌 🧊...</b></a><br>
 <sub><a href="https://x.com/BasetaTube/status/2134935908839194675">@BasetaTube</a> · 0:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134680949182828544/vid/avc1/1280x720/KYIvnnB-O12WA6jU.mp4?tag=14"><img width="100%" src="previews/elionabreak-819482.jpg" alt=""><br>
 <b>GPT-6.3 ASTRA는 세계가 실제로 어떻게 끝날지 보여주었습니다. 7.6 빨리감기 해달라고 했는데...</b></a><br>
 <sub><a href="https://x.com/elionabreak/status/2134681081223819482">@elionabreak</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135133341942792192/vid/avc1/1304x720/qMQ0cnfntElDF60e.mp4?tag=14"><img width="100%" src="previews/AbemelechM-117818.jpg" alt=""><br>
 <b>Opus 5.6에 3D 애니메이션 캐릭터 생성을 요청했습니다</b></a><br>
@@ -4617,13 +4673,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D 비디오를 제작할 때 Claude 구독 할당량 중 일부를 저장하려면...</b></a><br>
 <sub><a href="https://x.com/seergioo_gil/status/2135170958512001112">@seergioo_gil</a> · 0:04</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135255976869568512/vid/avc1/1280x720/yRw44cP15qJMdp_3.mp4"><img width="100%" src="previews/RustyOnLife-173528.jpg" alt=""><br>
 <b>무엇이 더 나아질까요?</b></a><br>
 <sub><a href="https://x.com/RustyOnLife/status/2135256477594173528">@RustyOnLife</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135357416497635328/vid/avc1/1080x1920/9Cuq2QQDMSn3uMns.mp4"><img width="100%" src="previews/AIMNM_-936574.jpg" alt=""><br>
 <b>카메라가 없습니다. 제로 3D 소프트웨어. 그냥 순수한 코드입니다.</b></a><br>
@@ -4634,13 +4690,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>소네트 5.6 대 Astra 6.3 🙌</b></a><br>
 <sub><a href="https://x.com/sshayahmet/status/2135357540578013423">@sshayahmet</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135430093476691968/vid/avc1/1080x1920/3PS4VNZyMui9p4ql.mp4"><img width="100%" src="previews/AIandDesign-509808.jpg" alt=""><br>
 <b>기계 시대 - 에피소드 3: 거짓 권위.</b></a><br>
 <sub><a href="https://x.com/AIandDesign/status/2135430576509509808">@AIandDesign</a> · 2:42</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135433070367088640/vid/avc1/1920x1080/iUWpXVk8nSvKffOY.mp4"><img width="100%" src="previews/DylanBishopX-129628.jpg" alt=""><br>
 <b>6.3 지속 모드의 Astra는 몰입감을 위해 정말 멋진 파도 충돌 애니메이션을 만들었습니다…</b></a><br>
@@ -4651,13 +4707,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>나는 이전 MiG-31 모델을 Astra 6.3에 제공하고 세부 사항을 더욱 강화하도록 요청했습니다.…</b></a><br>
 <sub><a href="https://x.com/Kashmirccq/status/2135469202517745831">@Kashmirccq</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135499572805816320/vid/avc1/1280x720/45Md1QMasDQt44rB.mp4"><img width="100%" src="previews/Ben_gaya_-985454.jpg" alt=""><br>
 <b>같은 프롬프트. 두 가지 다른 모델.</b></a><br>
 <sub><a href="https://x.com/Ben_gaya_/status/2135499633589985454">@Ben_gaya_</a> · 0:43</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135711129305567233/vid/avc1/1794x1288/ZAYGkdUJZxNfL4NT.mp4"><img width="100%" src="previews/hana_diversity-738393.jpg" alt=""><br>
 <b>3D 별자리의 깊이를 다듬기</b></a><br>
@@ -4668,13 +4724,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>클로드 오푸스 5.6 대 GPT 아스트라. 같은 프롬프트. 같은 PC. 🙌</b></a><br>
 <sub><a href="https://x.com/cleovancac/status/2135729510863745382">@cleovancac</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136027636921200641/vid/avc1/1920x1080/Xf3gGmQzDbXVXBbG.mp4"><img width="100%" src="previews/TimTsuiAI-870196.jpg" alt=""><br>
 <b>GPT-6.3 Astra + OpenAI’s new sound model + Blender 🔊</b></a><br>
 <sub><a href="https://x.com/TimTsuiAI/status/2136054277302870196">@TimTsuiAI</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136039554708582400/vid/avc1/1920x1080/2rTM5GninGDkXHoH.mp4"><img width="100%" src="previews/Shat_o0-789661.jpg" alt=""><br>
 <b>one prompt in GPT-6.3 ASTRA + Blender. a half-asleep green ogre on a wet curb outside a f…</b></a><br>
@@ -4685,13 +4741,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>🎄 NVIDIA PROMISED US A CHRISTMAS GIFT. IT JUST RECREATED THE MOON LANDING.</b></a><br>
 <sub><a href="https://x.com/Ldataengineer/status/2135928624154906899">@Ldataengineer</a> · 3:52</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135883565619441664/vid/avc1/1080x1350/rTdbKQqbd-GUnwmZ.mp4"><img width="100%" src="previews/Abyzonn-542705.jpg" alt=""><br>
 <b>ChatGPT-6.3 Astra vs Claude Opus 5.6</b></a><br>
 <sub><a href="https://x.com/Abyzonn/status/2135883651816542705">@Abyzonn</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135875727975120896/vid/avc1/1080x1920/PBtguqEuXd1UC2bC.mp4"><img width="100%" src="previews/Elix22M-153623.jpg" alt=""><br>
 <b>Claude opus 5.6 burning 70 minutes while gpt-6.3 astra finishes in ~15 is either the bigg…</b></a><br>
@@ -4702,13 +4758,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra. 24 hours. 1.5 billion tokens. 3,056 frames. 127 seconds. Archigram’s Walki…</b></a><br>
 <sub><a href="https://x.com/Zhirun_ZR/status/2135852900333003117">@Zhirun_ZR</a> · 2:07</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135812043382915072/vid/avc1/2160x2438/TBkQTkAZAMSTsbPl.mp4"><img width="100%" src="previews/GenneriX-477886.jpg" alt=""><br>
 <b>GPT-6.3 Astra charged me 142x more for the same f*cking swamp. worth every cent</b></a><br>
 <sub><a href="https://x.com/GenneriX/status/2135814111313477886">@GenneriX</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135795004715278336/vid/avc1/1280x720/AdWLM8c-4WbK56dn.mp4?tag=14"><img width="100%" src="previews/Rohit_115-891327.jpg" alt=""><br>
 <b>Astra 6.3 cooked so hard that this model is just unbelivable and i made this on xhigh eff…</b></a><br>
@@ -4719,13 +4775,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>AI might save your next vacation in Thailand. 🇹🇭</b></a><br>
 <sub><a href="https://x.com/SkynetDa1ly/status/2135793343041077673">@SkynetDa1ly</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135789584659210242/vid/avc1/1280x720/b9zPZCVHzo7Kf5lg.mp4"><img width="100%" src="previews/carldraper-559122.jpg" alt=""><br>
 <b>Astra-6.3 keeps amazing me. An asset for my Unreal project. Thanks, @gokayfem, for the id…</b></a><br>
 <sub><a href="https://x.com/carldraper/status/2135789606809559122">@carldraper</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135656091103141888/vid/avc1/1920x1080/VsrIKhnNXSK4yEnN.mp4"><img width="100%" src="previews/sougata_x-160592.jpg" alt=""><br>
 <b>Built a fight scene with 6.3 Astra, basic figures and movements. No assets at all, just c…</b></a><br>
@@ -4736,13 +4792,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>What if World of Warcraft had UE5-level visuals and ran entirely in your browser?</b></a><br>
 <sub><a href="https://x.com/coder_chao/status/2135730286117961919">@coder_chao</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135148114872782848/vid/avc1/1920x1080/K37DW8z9L_vtKqRc.mp4"><img width="100%" src="previews/ethanplusai-539734.jpg" alt=""><br>
 <b>Just published the Blender skill I’ve been working using that lets smaller models build i…</b></a><br>
 <sub><a href="https://x.com/ethanplusai/status/2135730270502539734">@ethanplusai</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136057806038220800/vid/avc1/1920x1080/DKSp7O6qq3ZFFV_v.mp4"><img width="100%" src="previews/Ryuki_Yano-443375.jpg" alt=""><br>
 <b>3D stereo video made with a depth-estimation converter built with Astra and Opus</b></a><br>
@@ -4753,13 +4809,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Without access to GPT-ADA, we used GPT-6.3 Astra MAX, procedural 3D rendering and an eval…</b></a><br>
 <sub><a href="https://x.com/ejackyao/status/2136073510963515758">@ejackyao</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136243900511604736/vid/avc1/1280x720/rEZiUx9K8H5z_t8Z.mp4?tag=14"><img width="100%" src="previews/RajVarsani404-426549.jpg" alt=""><br>
 <b>been experimenting with opus 5.6 and gpt-6.3</b></a><br>
 <sub><a href="https://x.com/RajVarsani404/status/2136243948423426549">@RajVarsani404</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136451466147872768/vid/avc1/1280x720/mAanRg1WwZVEMkgl.mp4?tag=14"><img width="100%" src="previews/syochan3371-477363.jpg" alt=""><br>
 <b>Morning study session promo video with Astra-generated music and voice</b></a><br>
@@ -4770,13 +4826,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>From concept art to hero model in 2 hours. Here is exactly what @tripoai  actually did in…</b></a><br>
 <sub><a href="https://x.com/N1n3VASthR33H/status/2136481038876790932">@N1n3VASthR33H</a> · 1:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136603487303581696/vid/avc1/1012x950/Z8psTGLTvTnStF_H.mp4"><img width="100%" src="previews/kennyisfine-419206.jpg" alt=""><br>
 <b>3D hide-and-seek game from a one-line prompt</b></a><br>
 <sub><a href="https://x.com/kennyisfine/status/2136603726391419206">@kennyisfine</a> · 0:18 · <a href="prompts/kennyisfine-419206.md">프롬프트 원문</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136657647747174400/vid/avc1/3840x2160/XcJxfEWImRYIE3mG.mp4"><img width="100%" src="previews/grovenx-318381.jpg" alt=""><br>
 <b>I ASKED GPT-6.3 ASTRA TO BUILD A BIONIC EYE FROM SCRATCH.</b></a><br>
@@ -4787,13 +4843,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I thought the hardest part would be recreating the gunfire. Turns out it was getting the…</b></a><br>
 <sub><a href="https://x.com/Kashmirccq/status/2136770904130515027">@Kashmirccq</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136797748833976320/vid/avc1/720x1280/aUBES3yIugG3KH-Z.mp4?tag=14"><img width="100%" src="previews/gajamarudesu-957288.jpg" alt=""><br>
 <b>First attempt at 3D production with GPT Astra</b></a><br>
 <sub><a href="https://x.com/gajamarudesu/status/2136799441780957288">@gajamarudesu</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137031428152102913/vid/avc1/1440x1440/YU1draPaKdGMc3QK.mp4"><img width="100%" src="previews/justianbuilds-105676.jpg" alt=""><br>
 <b>GPT-6.3 Astra handles 3D landscapes and rigid props fine, but realistic human eyes and ha…</b></a><br>
@@ -4804,13 +4860,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Three AIs build Izumo Taisha with the Blood language and Bloodshot</b></a><br>
 <sub><a href="https://x.com/kagulos/status/2137115141611090065">@kagulos</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136957856180207617/vid/avc1/1080x1350/4WQ8rt6kSqibZrI0.mp4"><img width="100%" src="previews/ZapTink-386491.jpg" alt=""><br>
 <b>GPT-6.3 Astra just made a luxury watch commercial.</b></a><br>
 <sub><a href="https://x.com/ZapTink/status/2136958118995386491">@ZapTink</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136839922371747841/vid/avc1/1920x1080/QhdnIDsxmGzMh4Aw.mp4"><img width="100%" src="previews/FoxOnTheRunTr-425366.jpg" alt=""><br>
 <b>I'm a Solo Founder No. 3: Christmas Vacation, made with Three.js and Astra</b></a><br>
@@ -4821,13 +4877,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Tool that creates anime-style hair with code</b></a><br>
 <sub><a href="https://x.com/luta_ai/status/2137176093065122297">@luta_ai</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137136661385592833/vid/avc1/3840x2160/UMXKNJpVwCIB_UzW.mp4"><img width="100%" src="previews/samarabalb-325701.jpg" alt=""><br>
 <b>Monarch caterpillar eats a leaf whose missing pieces form a blue butterfly</b></a><br>
 <sub><a href="https://x.com/samarabalb/status/2137138413451325701">@samarabalb</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136965958560272384/vid/avc1/1080x1080/dFrSnpL1u97U7rNq.mp4"><img width="100%" src="previews/heyburakx-503659.jpg" alt=""><br>
 <b>Four campfires made in code with Python, C++, Three.js and Blender</b></a><br>
@@ -4838,13 +4894,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I asked GPT-6.3 Astra to build an interactive 3D fashion runway.</b></a><br>
 <sub><a href="https://x.com/Buildwahab/status/2137164097258918328">@Buildwahab</a> · 1:29</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137154380319404032/vid/avc1/900x720/ZzGMBBoJY_F1on2z.mp4?tag=14"><img width="100%" src="previews/arianpg-335196.jpg" alt=""><br>
 <b>3D avatar made with Opus 5.6, then fixed up by Astra</b></a><br>
 <sub><a href="https://x.com/arianpg/status/2137155266953335196">@arianpg</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137110011721760768/vid/avc1/2160x3840/03Xz-ts7q1mYsVhV.mp4"><img width="100%" src="previews/sccly2026ai-575780.jpg" alt=""><br>
 <b>Chongqing 2097: 36-second short film built in Blender</b></a><br>
@@ -4855,13 +4911,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>𝗢𝗽𝘂𝘀 𝟱.𝟲 𝗮𝗻𝗱 𝗚𝗣𝗧-𝟲.𝟯 𝗔𝘀𝘁𝗿𝗮 𝗴𝗿𝗲𝘄 𝗳𝗼𝘂𝗿 𝗰𝗵𝗿𝗶𝘀𝘁𝗺𝗮𝘀 𝘁𝗿𝗲𝗲𝘀 𝗮𝗻𝗱 𝗼𝗻𝗲 𝗼𝗳 𝘁𝗵𝗲𝗺 𝗹𝗼𝗼𝗸𝘀 𝗹𝗶𝗸𝗲 𝘀𝗵*𝘁</b></a><br>
 <sub><a href="https://x.com/AIMind_Ai/status/2137177108304511145">@AIMind_Ai</a> · 0:30 · <a href="prompts/AIMind_Ai-511145.md">프롬프트 원문</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137163549604564992/vid/avc1/1080x1350/gwW2b3GqYLSagVsu.mp4"><img width="100%" src="previews/neotdal-479224.jpg" alt=""><br>
 <b>Claude took almost 7x longer than GPT to escape a black hole.</b></a><br>
 <sub><a href="https://x.com/neotdal/status/2137163740210479224">@neotdal</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137134969482809344/vid/avc1/1920x1080/OxMJj3G2cyF7jnYE.mp4"><img width="100%" src="previews/QZTTT3-938942.jpg" alt=""><br>
 <b>Most people think this ink-to-sand film came from a video model. I didn't even open Blend…</b></a><br>
@@ -4872,13 +4928,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I’m building Ferry Valet, a first-person parking puzzle on a ferry</b></a><br>
 <sub><a href="https://x.com/givros/status/2137181138724761696">@givros</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137200926029131777/vid/avc1/3840x2160/ZxdQz1C8DJxt7vay.mp4"><img width="100%" src="previews/DucHaiten-900272.jpg" alt=""><br>
 <b>video 4K chậu hoa sen, làm hoàn toàn bằng code, GPT 6.3 astra, mức độ chi tiết của model…</b></a><br>
 <sub><a href="https://x.com/DucHaiten/status/2137202130775900272">@DucHaiten</a> · 2:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137265475717332992/vid/avc1/1920x1080/bnWyH6ZHvOI5buEX.mp4"><img width="100%" src="previews/tyyleai-028736.jpg" alt=""><br>
 <b>i also remade super mario 64 and added hatsune miku</b></a><br>
@@ -4889,18 +4945,25 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I gave Astra 6.3 my earlier, simpler particle viewer, Neon Lab, as a reference and said,…</b></a><br>
 <sub><a href="https://x.com/S1lentIntensity/status/2137296382734041269">@S1lentIntensity</a> · 0:36</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137313286194360321/vid/avc1/1280x720/uHmNSRyxTLVssmOv.mp4?tag=14"><img width="100%" src="previews/JillJohnso72172-945452.jpg" alt=""><br>
+<b>Real-time digital twin of the Old St. Louis Courthouse in the Arch National Park powered…</b></a><br>
+<sub><a href="https://x.com/JillJohnso72172/status/2137319158018945452">@JillJohnso72172</a> · 2:00</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/adambavosa-992827.mp4"><img width="100%" src="previews/adambavosa-992827.jpg" alt=""><br>
 <b>Blender의 꿈의 거실</b></a><br>
 <sub><a href="https://x.com/adambavosa/status/2133310942519992827">@adambavosa</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/whisperbk-152555.mp4"><img width="100%" src="previews/whisperbk-152555.jpg" alt=""><br>
 <b>홋카이도에서 오키나와까지 43초</b></a><br>
 <sub><a href="https://x.com/WhisperBK/status/2133386025670152555">@WhisperBK</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jbeers73824-739876.mp4"><img width="100%" src="previews/jbeers73824-739876.jpg" alt=""><br>
 <b>3D 모델링부터 오리지널 사운드 디자인까지</b></a><br>
@@ -4911,13 +4974,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>중력이 역전되는 3D 전투</b></a><br>
 <sub><a href="https://x.com/Suzacque/status/2133536929081876487">@Suzacque</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ai_shacho_ceo-935063.mp4"><img width="100%" src="previews/ai_shacho_ceo-935063.jpg" alt=""><br>
 <b>Tripo를 사용하여 가상 비서 애니메이션 만들기</b></a><br>
 <sub><a href="https://x.com/ai_shacho_ceo/status/2133543658523935063">@ai_shacho_ceo</a> · 0:29</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/builtbyakhil-865934.mp4"><img width="100%" src="previews/builtbyakhil-865934.jpg" alt=""><br>
 <b>Blender 렌더링 및 제작 가이드</b></a><br>
@@ -4928,13 +4991,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Blender의 정원사 캐릭터</b></a><br>
 <sub><a href="https://x.com/rokumen_saikoro/status/2133590708447797399">@rokumen_saikoro</a> · 0:04</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ruutaq-567158.mp4"><img width="100%" src="previews/ruutaq-567158.jpg" alt=""><br>
 <b>반복적인 3D 캐릭터 모델 비교</b></a><br>
 <sub><a href="https://x.com/ruutaq/status/2133796602955567158">@ruutaq</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pandachique-652061.mp4"><img width="100%" src="previews/pandachique-652061.jpg" alt=""><br>
 <b>반복되는 별과 깜박이는 문자</b></a><br>
@@ -4945,13 +5008,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>One Prompt Challenge #002 🎯 Astra 6.3에 다시 한번 완전한 창작의 자유를 주었습니다. 이번에 주제는 PDC였는데...</b></a><br>
 <sub><a href="https://x.com/Simskin3/status/2133973074752192708">@Simskin3</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2133973427530719232/pu/vid/avc1/1280x720/k0alOlL3jl3t2o1A.mp4?tag=12"><img width="100%" src="previews/n8steeeele-375326.jpg" alt=""><br>
 <b>GPT-6.3 Astra를 사용하여 Blender에서 텍스처를 얼마나 멀리 푸시할 수 있는지에 깊은 인상을 받았습니다. 전체 장면이 실행됩니다 ...</b></a><br>
 <sub><a href="https://x.com/n8steeeele/status/2133973447512375326">@n8steeeele</a> · 0:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134066850699124736/vid/avc1/1920x1080/CjugX_UytuouT6wn.mp4"><img width="100%" src="previews/gomigomisute-467897.jpg" alt=""><br>
 <b>1999년의 개인 홈페이지, 걸을 수 있게 해 보았다 w 파란 링크는 밟으면 보라색으로. 게시판에 「누루포」라고 쓰면...... 그리고, 거리에서 「&gt;_」를 발견하면 3회 말을 걸어 봐. 『스토리코 홈페이지 3D』 GPT-6.3 A...</b></a><br>
@@ -4962,13 +5025,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>한 스튜디오는 스틸 사진을 주택을 둘러보는 비디오로 전환했습니다. 157,000명이 시청했습니다. GPT-...</b></a><br>
 <sub><a href="https://x.com/creatorslop/status/2134067227921895928">@creatorslop</a> · 1:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134109751378411520/vid/avc1/1080x1236/URyWWvlgPlRadETw.mp4"><img width="100%" src="previews/opener_ai-809601.jpg" alt=""><br>
 <b>Astra 6.3에서 제가 거의 2년 전에 만든 비디오의 스토리를 재현하게 했습니다. 나란히 있는 걸 보니 정말 이상하네요...</b></a><br>
 <sub><a href="https://x.com/opener_ai/status/2134111044255809601">@opener_ai</a> · 1:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134232470426157056/vid/avc1/1280x640/woN7tOIcxM0evNO4.mp4"><img width="100%" src="previews/frs0n_-078208.jpg" alt=""><br>
 <b>GPT-6.3 Astra는 Blender에서 단 2시간 만에 이 3D 장면을 완성했습니다. 결과를 나에게 건네줬을 때 나는 진심이었다...</b></a><br>
@@ -4979,13 +5042,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>6세 아들이 Astra 6.3에 완벽한 디렉션을 실시해 2분 초과의 「뭔가 멋진 드래곤이 대단한 빔 내고 싸우는 녀석」의 동영상이 생겼다!!</b></a><br>
 <sub><a href="https://x.com/nokonoko_1203/status/2134264130509185273">@nokonoko_1203</a> · 2:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134629064824762368/vid/avc1/1080x1350/KOAQnmIaB21QDd2s.mp4"><img width="100%" src="previews/yongongx-357927.jpg" alt=""><br>
 <b>GPT-6.3 Astra가 오랫동안 간과해 온 사무실의 엔지니어링 어려움을 마침내 해명했을 수 있습니다. 의자의 높이를 조절하는 순간에 방귀를 하면 폭발로 날아갈까? 43초의 3...</b></a><br>
 <sub><a href="https://x.com/Yongongx/status/2134629274074357927">@Yongongx</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134572409072300032/vid/avc1/1204x1596/5sZTcFO3vIMplPio.mp4"><img width="100%" src="previews/arctanote-987248.jpg" alt=""><br>
 <b>인체 모델을 JavaScript만으로 스크래치 제작할 수 있을 것 같다(Three.js, GPT-6.3 Astra의 조합)</b></a><br>
@@ -4996,13 +5059,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>귀하의 국가에서는 이것을 일시중지하세요. AI가 제대로 알아냈나요? 프롬프트: T를 사용한 3D 영화 세계 지도...</b></a><br>
 <sub><a href="https://x.com/ursdheera/status/2134571806749294797">@ursdheera</a> · 2:00 · <a href="prompts/ursdheera-294797.md">프롬프트 원문</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134424605549076480/vid/avc1/1080x1350/2KyhQEKTIj2zI4YF.mp4"><img width="100%" src="previews/iceydivey-813223.jpg" alt=""><br>
 <b>토큰은 아케이드에서 구입한 것이었고 거기에서도 너무 빨리 떨어졌습니다...</b></a><br>
 <sub><a href="https://x.com/Iceydivey/status/2134551122144813223">@Iceydivey</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134308970945040384/vid/avc1/1920x810/lVlGmsCdcPKOfWUM.mp4"><img width="100%" src="previews/adhirajranjann-094281.jpg" alt=""><br>
 <b>누군가 GPT-6.3 Astra와 Anthropic을 사용하여 자체 비디오 렌더링 엔진을 구축했습니다.</b></a><br>
@@ -5013,13 +5076,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>그동안 gpt6로 작업했던 캐릭터 크리에이터에서 만든 드워프들과의 컷신....</b></a><br>
 <sub><a href="https://x.com/themmahawk/status/2134529083266744400">@themmahawk</a> · 3:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134436462871617536/vid/avc1/720x720/isb4jU-GYcKIUw1H.mp4?tag=14"><img width="100%" src="previews/nmomoremon-873575.jpg" alt=""><br>
 <b>동영상 프롬프트 생각하면서 GPT-6.3 Astra에 Tripo 사용해 3D모델 만들어~라고 부탁하고 있었던 것이 완성되어 왔다 아직 개량 필요하다고 생각하지만 몇 시간으로 여기까지 할 수 있는 것...</b></a><br>
 <sub><a href="https://x.com/nmomoremon/status/2134438258423873575">@nmomoremon</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134416227003252736/vid/avc1/1280x720/Bflq5stDNqfwnikL.mp4"><img width="100%" src="previews/vfxdesk-819767.jpg" alt=""><br>
 <b>GPT-6.3 Astra가 실사 합성을 약 23시간으로 짜는 실험, 공정을 41초로 ・Blender로 펜 세워를 만들어 움직였다</b></a><br>
@@ -5030,13 +5093,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 아스트라가 이제 3D를 지배하고 있습니다!!!!! 한밤의 폭풍우를 뚫고 어선이 해안으로 들어왔습니다.</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134415985641672861">@MuralistRNow</a> · 1:05</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134365511458689024/vid/avc1/1280x720/5-eGEEv5OW0w6oRi.mp4"><img width="100%" src="previews/0xorvex-943477.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender는 빌어먹을 비현실적입니다. 이것은 영상이 아닙니다. 모든 프레임은 3D 렌더링입니다.</b></a><br>
 <sub><a href="https://x.com/0xOrvex/status/2134365548414943477">@0xOrvex</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134316438827716608/vid/avc1/1080x1350/5wD7id99kyJBuNAx.mp4"><img width="100%" src="previews/kaireceipts-362234.jpg" alt=""><br>
 <b>한 명의 작은 남자, 하나의 깨끗한 길, 약 4초의 자부심. 그때 누군가가 글로를 집어들고...</b></a><br>
@@ -5047,13 +5110,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>어느 지역의 일정 연령층 이상에 찔리는 동영상을 GPT-6.3 Astra에게 Blender로 만들어 주었습니다</b></a><br>
 <sub><a href="https://x.com/amidaSawaguchi/status/2134312612922073514">@amidaSawaguchi</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135004360208007168/vid/avc1/1080x720/kD6hgno0y6gkivtt.mp4"><img width="100%" src="previews/kako_nozomimaru-849914.jpg" alt=""><br>
 <b>변덕스러운 프렌지 × 프렌치 광신자 = 프렌치 프렌지 🐾 더미 밑에 묻힌...</b></a><br>
 <sub><a href="https://x.com/Kako_Nozomimaru/status/2135004405451849914">@Kako_Nozomimaru</a> · 1:03</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134998791283761152/vid/avc1/960x1280/8nbAGd-Odw_51R5S.mp4"><img width="100%" src="previews/hii_studio_jp-563909.jpg" alt=""><br>
 <b>GPT-6.3 Astra와 Blender로 만든 미니어처의 소녀가, 걸을 수 있게 되었습니다☺️ 오늘 아침은 12종류의 감정을 표현해 주었습니다만, 이번은 전신의 움직임에 도전. ...</b></a><br>
@@ -5064,13 +5127,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>저는 Codex에게 코드만 사용하여 세상을 만들어 달라고 요청했습니다. 36분 후, 이게 뭐야?</b></a><br>
 <sub><a href="https://x.com/Shraunak1422/status/2134971577146212757">@Shraunak1422</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134958974717796352/vid/avc1/1920x1080/7zhu73VOgXioMaIx.mp4"><img width="100%" src="previews/agamemnyan-755590.jpg" alt=""><br>
 <b>구름 위의 사원. 착륙할 곳이 없는 폭포. GPT‐6.3 Astra로 제작되었습니다....</b></a><br>
 <sub><a href="https://x.com/Agamemnyan/status/2134959401412755590">@Agamemnyan</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134893499548102656/vid/avc1/1920x1080/MhP2iZffl7pilVCB.mp4"><img width="100%" src="previews/nagi_aiwatch-014139.jpg" alt=""><br>
 <b>지붕 위를 날고 있던 전체 길이 130m의 페리, 식당의 테이블에 놓으면 약 39cm나 넨. ...</b></a><br>
@@ -5081,13 +5144,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra와 Opus 5.5는 Unreal 엔진 5.9와 blender😱🤯에서 이 놀라운 비주얼을 만들었습니다...</b></a><br>
 <sub><a href="https://x.com/MuralistRNow/status/2134834992656027702">@MuralistRNow</a> · 1:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134775460835774464/vid/avc1/1920x1080/YS4wSK2t8wWtrTtQ.mp4"><img width="100%" src="previews/burconsult-811725.jpg" alt=""><br>
 <b>브라우저 탭에 딱 맞는 크리스마스 선물을 만들었어요. 🎁 하트 그로브에서 당신은...</b></a><br>
 <sub><a href="https://x.com/burconsult/status/2134780709176811725">@burconsult</a> · 1:04</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134771062667698176/vid/avc1/1920x1080/h9bjhTkSRbQty3sC.mp4"><img width="100%" src="previews/armandielaion-863132.jpg" alt=""><br>
 <b>내 Astra 세계에 오신 것을 환영합니다 ✨ GPT-6.3으로 구축됨 Astra: 전환할 수 있는 3D 세계...</b></a><br>
@@ -5098,13 +5161,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D 클레이 프리비즈(GPT-6.3 Astra에서 제작)에서 Meta의 새로운 Muse Video 2 원샷을 테스트했습니다.</b></a><br>
 <sub><a href="https://x.com/dhavall15/status/2134676449437040729">@dhavall15</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134674686693068800/vid/avc1/1280x884/njDuqYoxFp0fXTBf.mp4"><img width="100%" src="previews/combatsheep-979798.jpg" alt=""><br>
 <b>GPT-6.3 Astra가 만든 개의 3D 모델을 동작 확인하기 위해 OpenCode에서 Go의 Muse Ember 1.1을 사용하여 도글런을 만들었다. ...</b></a><br>
 <sub><a href="https://x.com/combatsheep/status/2134674806150979798">@combatsheep</a> · 0:42</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134962987526230016/pu/vid/avc1/1106x720/LMItWuC2Ni8Ng_fr.mp4?tag=12"><img width="100%" src="previews/atsu_mada-288196.jpg" alt=""><br>
 <b>【토끼와 소녀 × Astra 6.3・HappyWan・Seedance 2.6 놀이 시리즈】✈️ AI에 건네주는 프리비즈, 어디까지 만들어 넣는다? 1 상세 프리비즈편...</b></a><br>
@@ -5115,13 +5178,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>🔧CG 단편 프로토타입 : 연대강의 오츠카이 · 저녁 시원한 기도 Blender와 Codex (GPT-6.3 Astra)에서 작성. ...</b></a><br>
 <sub><a href="https://x.com/tank__ai/status/2134952716350922783">@tank__ai</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134928270806142976/vid/avc1/1080x1920/1kbZtn0ebTNSoa-P.mp4"><img width="100%" src="previews/alexvoica-944731.jpg" alt=""><br>
 <b>AI가 비디오에서 전체 건물을 3D로 재현하도록 하려면 어떻게 해야 합니까? 분명히...</b></a><br>
 <sub><a href="https://x.com/alexvoica/status/2134929743484944731">@alexvoica</a> · 0:37</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134595103444316160/vid/avc1/1080x1620/plSRejm8AP1mpA-b.mp4"><img width="100%" src="previews/0xcortexl-111319.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender 눈으로 뒤덮인 거대한 고리가 도시 위의 구름 속에서 회전하며...</b></a><br>
@@ -5132,13 +5195,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT 6.3 Astra vs Claude Opus 5.5, 어느 것이 더 좋다고 생각하시나요? 이번에는 강력한 인공지능 두 명이...</b></a><br>
 <sub><a href="https://x.com/yapaydanzeka/status/2134727414412448157">@yapaydanzeka</a> · 0:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134688344659365888/vid/avc1/1080x1920/jPrq9uoSuejyK_Or.mp4"><img width="100%" src="previews/zmeuid-917903.jpg" alt=""><br>
 <b>이런 젠장. GPT-6.3 Astra는 방금 Blender Eevee에서 실시간 나일론 R&amp;D를 구축했습니다. 눈물, 스트레칭...</b></a><br>
 <sub><a href="https://x.com/zmeuid/status/2134688406990917903">@zmeuid</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134667470686310400/vid/avc1/1920x1080/Bi52Uq_z16_KzvdQ.mp4"><img width="100%" src="previews/x64gurke-137700.jpg" alt=""><br>
 <b>GPT-6.3 아스트라는 미친듯이 좋다. 나는 지난 며칠 동안 그것을 사용하여 대규모 오버를 만들었습니다.</b></a><br>
@@ -5149,13 +5212,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra + 3D AI를 사용하여 언리얼 엔진 5로 재구축된 포켓몬 타운</b></a><br>
 <sub><a href="https://x.com/KronenbergEth/status/2134983402575290653">@KronenbergEth</a> · 2:43</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134738367875031040/vid/avc1/1920x1080/AXhq_16TmeTjGa2u.mp4"><img width="100%" src="previews/tzoooost-117757.jpg" alt=""><br>
 <b>GPT-6.3 Astra + 3D 가우시안 스플래팅 + 아이폰 듀오 AR. 텍스트 프롬프트로 만든 실시간 3D 홀로그램을 휴대폰 카메라로 방 안에 투영한다....</b></a><br>
 <sub><a href="https://x.com/TzoooosT/status/2134973234697117757">@TzoooosT</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135336982972657664/vid/avc1/1080x1440/SIZaISI9rvwaSe6S.mp4"><img width="100%" src="previews/nemorexyz-363564.jpg" alt=""><br>
 <b>클로드 오푸스 5.6 대 GPT-6.3 아스트라. 같은 메시지: 일출의 구름 사이를 날아다니는 고래...</b></a><br>
@@ -5166,13 +5229,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>opus 5.6과 gpt 6.3 astra에 동일한 프롬프트를 제공했습니다.</b></a><br>
 <sub><a href="https://x.com/majdiflow/status/2135132031864422463">@majdiflow</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135057062359101440/vid/avc1/1280x720/V0WT_cEpcfT435x-.mp4"><img width="100%" src="previews/aaacat666-097932.jpg" alt=""><br>
 <b>🐉 작은 새끼부터 강력한 용까지.</b></a><br>
 <sub><a href="https://x.com/aaacat666/status/2135057860858097932">@aaacat666</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135215839855194114/vid/avc1/1920x900/hByVLuq_44W1UH6A.mp4"><img width="100%" src="previews/hone_sns-375224.jpg" alt=""><br>
 <b>Astra를 사용하여 Blender에서 Orochi를 분리하고 애니메이션화하기</b></a><br>
@@ -5183,13 +5246,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Blender에서 Opus 5.6으로 모델링한 Ferrari 296 GTB.</b></a><br>
 <sub><a href="https://x.com/Tim_LB/status/2135359117979992444">@Tim_LB</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135023868855099393/vid/avc1/1920x1080/Xeg3n3M59zx9RNfx.mp4"><img width="100%" src="previews/VassilioAI-297422.jpg" alt=""><br>
 <b>모션 디자이너들은 완전 익혔어.</b></a><br>
 <sub><a href="https://x.com/VassilioAI/status/2135024154122297422">@VassilioAI</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135031364835475456/vid/avc1/1080x1350/477GFWd_A9i8N9Dq.mp4"><img width="100%" src="previews/0xVibeDino-148257.jpg" alt=""><br>
 <b>이 드론은 존재하지 않습니다. 127개의 부품이 모두 그렇습니다. 내 GPT-6.3 Astra + Blende의 04과...</b></a><br>
@@ -5200,13 +5263,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>- Astra 캐릭터에 한 가지 수정을 허용했기 때문에 Opus가 전체에서 일부 머리 충돌을 수정하도록 했습니다…</b></a><br>
 <sub><a href="https://x.com/wizardbrainz/status/2135381474279141748">@wizardbrainz</a> · 1:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135297789273796608/vid/avc1/1080x1080/EO8oolq0A_kS0CKh.mp4"><img width="100%" src="previews/alex_grankin-643698.jpg" alt=""><br>
 <b>동일한 프롬프트, 4개의 AI 모델: 폭우가 내리는 밤의 뉴욕 거리를 3D로 보여줍니다.</b></a><br>
 <sub><a href="https://x.com/alex_grankin/status/2135391158335643698">@alex_grankin</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135380461245648896/vid/avc1/1920x1192/Sfx_J633sEyCDewT.mp4"><img width="100%" src="previews/kaireceipts-062148.jpg" alt=""><br>
 <b>같은 고양이 브리프, 두 가지 모델.</b></a><br>
@@ -5217,13 +5280,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>항공사는 Wi-Fi에 19.99달러를 원했습니다. 나는 거절하고 비행 내내 계속 코딩을 했습니다. 오프라인.…</b></a><br>
 <sub><a href="https://x.com/0xAI42exe/status/2135437714388406571">@0xAI42exe</a> · 1:37</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135437389959192578/vid/avc1/1440x544/W4hqGwjG6pqriCeO.mp4?tag=14"><img width="100%" src="previews/hidepicchu-602330.jpg" alt=""><br>
 <b>병렬: Astra 6.3 및 Opus 5.6으로 구축된 작업</b></a><br>
 <sub><a href="https://x.com/hidepicchu/status/2135438074880602330">@hidepicchu</a> · 1:47</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135440093796278272/vid/avc1/1920x1080/HcHXewdEZsABHATc.mp4"><img width="100%" src="previews/zecepti0n-639657.jpg" alt=""><br>
 <b>브라우저에서 바로 블랙홀로 날아갈 수 있습니다.</b></a><br>
@@ -5234,13 +5297,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>아무도 이 고양이들을 손으로 모델링하지 않았습니다. Claude Opus 5.6 및 GPT-6.3 Astra는 이를 코드로 작성했습니다.</b></a><br>
 <sub><a href="https://x.com/wade1on/status/2135443956192145577">@wade1on</a> · 0:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135649761223213056/vid/avc1/2880x2160/fKTRog7GDZ1TzyAg.mp4"><img width="100%" src="previews/kalviaAI-170837.jpg" alt=""><br>
 <b>우리는 blender x Kalvia MCP + Astra 6.3을 사용하여 이 원샷 루프 페인트 스케치를 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/kalviaAI/status/2135649839732170837">@kalviaAI</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136087251436105728/vid/avc1/1908x906/fhV5ZX-h_wKf9wEI.mp4"><img width="100%" src="previews/miso_bits-654953.jpg" alt=""><br>
 <b>This might be the most beautiful AI anime scene I've ever seen</b></a><br>
@@ -5251,13 +5314,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra is getting dangerously good at VFX.</b></a><br>
 <sub><a href="https://x.com/mitrovitalii/status/2136031922396754270">@mitrovitalii</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136007379153993728/vid/avc1/3840x2160/ANeJ2XbJS_agIYak.mp4"><img width="100%" src="previews/virtual_amir-088334.jpg" alt=""><br>
 <b>3d modeling by AI is production ready. And we got there maybe 2 years faster than I had t…</b></a><br>
 <sub><a href="https://x.com/virtual_amir/status/2136007602379088334">@virtual_amir</a> · 0:47</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135929900511207424/vid/avc1/2420x1022/arEAJbEqQScncDGh.mp4"><img width="100%" src="previews/ChanningWa69sj-702944.jpg" alt=""><br>
 <b>Not a single frame dropped! AI pure code controlled Blender to render 4K Avengers 5! Afte…</b></a><br>
@@ -5268,13 +5331,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>i made this insane video without having blender installed.</b></a><br>
 <sub><a href="https://x.com/marcofbessa/status/2135874325718724668">@marcofbessa</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135853151248932864/vid/avc1/1920x1080/HyCFHiD_1KRJdT78.mp4"><img width="100%" src="previews/Dan_LI_Vibes-995520.jpg" alt=""><br>
 <b>I gave GPT-6.3 Astra three hours inside T3 Code to turn @theo and @davis7 into paper knig…</b></a><br>
 <sub><a href="https://x.com/Dan_LI_Vibes/status/2135853248711995520">@Dan_LI_Vibes</a> · 2:02</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135809672451919872/vid/avc1/1920x1080/f-qcKRZ4vhcOWsT6.mp4"><img width="100%" src="previews/SmileOfflineHQ-268199.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Blender animation breakdown.</b></a><br>
@@ -5285,13 +5348,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I gave three AI models the same landlord story and asked each one to animate what its rob…</b></a><br>
 <sub><a href="https://x.com/1_omar_ramo/status/2135801505739329547">@1_omar_ramo</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135778492922920960/vid/avc1/1920x2160/-5RvTVMIp_o5Umto.mp4"><img width="100%" src="previews/bladevsworld-770131.jpg" alt=""><br>
 <b>i gave Opus 5.6 and Astra 6.3 ONE prompt and both built an entire planet Earth. real cont…</b></a><br>
 <sub><a href="https://x.com/bladevsworld/status/2135780445895770131">@bladevsworld</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135741184156819456/vid/avc1/1920x1080/Fc--tSMUqBubBRCz.mp4"><img width="100%" src="previews/theforthcanvas-648767.jpg" alt=""><br>
 <b>Astra 6.3 is so good at blender! It built this Googie diner in 20 mins. The creativity en…</b></a><br>
@@ -5302,13 +5365,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I asked GPT-6.3 Astra to recreate the iPhone 18 Pro in 3D, using Apple’s official explode…</b></a><br>
 <sub><a href="https://x.com/Saanu_ai/status/2135728308381982843">@Saanu_ai</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135709351515955200/pu/vid/avc1/720x1280/jPunkSqW9Tui_mln.mp4?tag=12"><img width="100%" src="previews/BagHoldPremium-459412.jpg" alt=""><br>
 <b>Same prompt. Two AI models. One mountain.</b></a><br>
 <sub><a href="https://x.com/BagHoldPremium/status/2135709368213459412">@BagHoldPremium</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136114157674012673/vid/avc1/1080x1350/A9Y-FSaT1PStAtJv.mp4"><img width="100%" src="previews/karakabakov_-191964.jpg" alt=""><br>
 <b>why did the chicken cross the road?</b></a><br>
@@ -5319,13 +5382,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>i don't know what other people get out of these models, so i ran a bare experiment of my…</b></a><br>
 <sub><a href="https://x.com/maxdanilovdsgn/status/2136145665541669339">@maxdanilovdsgn</a> · 0:16 · <a href="prompts/maxdanilovdsgn-669339.md">프롬프트 원문</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136149027364184065/vid/avc1/1440x1080/5CFYWSUIqW7A0hVp.mp4"><img width="100%" src="previews/Dan_LI_Vibes-481736.jpg" alt=""><br>
 <b>I had GPT-6.3 Astra and Claude Opus 5.6 team up as wingmen in T3 Code to remake an 84-sec…</b></a><br>
 <sub><a href="https://x.com/Dan_LI_Vibes/status/2136149123040481736">@Dan_LI_Vibes</a> · 1:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136096890047586305/vid/avc1/1280x720/C95YObUgAN8jLDmD.mp4?tag=14"><img width="100%" src="previews/SharmaAni236-790359.jpg" alt=""><br>
 <b>Merry Christmas, everyone! 🎄</b></a><br>
@@ -5336,13 +5399,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Saw this  S400 firing video and thought, why not try to recreate it with Astra 6.3 and Bl…</b></a><br>
 <sub><a href="https://x.com/Kashmirccq/status/2136176529495543940">@Kashmirccq</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135637375326081024/vid/avc1/1920x1080/Ta_SCl0U09lnmvRq.mp4"><img width="100%" src="previews/kurono_ai_ura-292921.jpg" alt=""><br>
 <b>Blender reconstruction of how the Great Pyramid was built</b></a><br>
 <sub><a href="https://x.com/kurono_ai_ura/status/2136295896715292921">@kurono_ai_ura</a> · 1:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136423893573181441/vid/avc1/1920x1080/Q-CTXoG4ZGyKStCq.mp4"><img width="100%" src="previews/demonegoo-406739.jpg" alt=""><br>
 <b>I used Opus 5.5 / 5.6 &amp;amp; Astra 6.3 and made DEMONIC WIZARD.</b></a><br>
@@ -5353,13 +5416,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Late-night laundromat scene in Blender built with a BlenderMCP starter kit</b></a><br>
 <sub><a href="https://x.com/hone_sns/status/2136434401672376509">@hone_sns</a> · 0:05</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136434319229132800/vid/avc1/1280x720/q_0FQEf0kl4mA4mN.mp4"><img width="100%" src="previews/Economist9527-519081.jpg" alt=""><br>
 <b>Merry Christmas!🎄</b></a><br>
 <sub><a href="https://x.com/Economist9527/status/2136435335995519081">@Economist9527</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135008294221574144/vid/avc1/1600x900/zveRzM0Rp4hTVdrf.mp4"><img width="100%" src="previews/drelzo-545297.jpg" alt=""><br>
 <b>GPT-6.3 Astra flagged Jensen Huang's answer under oath as a lie</b></a><br>
@@ -5370,13 +5433,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>RIP to everyone running OPUS 5.6 on xhigh. ASTRA 6.3 JUST COOKED IN15 minutes</b></a><br>
 <sub><a href="https://x.com/John1cs2/status/2136469365612495285">@John1cs2</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136503993870520322/vid/avc1/1080x1920/ed8gOK1ldR8no_Lf.mp4"><img width="100%" src="previews/thecodedose-793612.jpg" alt=""><br>
 <b>5 months, 11 days apart 🫣</b></a><br>
 <sub><a href="https://x.com/thecodedose/status/2136504883792793612">@thecodedose</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136519868984045569/vid/avc1/720x810/g9_yp7K_p-ClvPon.mp4?tag=14"><img width="100%" src="previews/harsh_936-195395.jpg" alt=""><br>
 <b>Opus 5.6 vs GPT-6.3 Astra 🌊</b></a><br>
@@ -5387,13 +5450,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>@aimikoda Blender + Astra</b></a><br>
 <sub><a href="https://x.com/Velisariy/status/2136536779104616614">@Velisariy</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136575700505419776/vid/avc1/1080x2316/j-ceOzxMHOizpK6T.mp4"><img width="100%" src="previews/kazur71507359-425511.jpg" alt=""><br>
 <b>Photorealistic avatar made with Astra 6.3</b></a><br>
 <sub><a href="https://x.com/kazur71507359/status/2136575874405425511">@kazur71507359</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136577491300978688/vid/avc1/1280x720/uM7VKZqcDslUYY1i.mp4?tag=14"><img width="100%" src="previews/fayhecode-599016.jpg" alt=""><br>
 <b>I just made a famous Final Fantasy IV cutscene in Unity and GPT Astra. What do you think…</b></a><br>
@@ -5404,13 +5467,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT6.3 Astra × Claude Opus 5.6 × Blender</b></a><br>
 <sub><a href="https://x.com/kemityoung/status/2136638391974600739">@kemityoung</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136703607642738688/vid/avc1/1920x1080/iuwrTFOS-BlAbQ4W.mp4"><img width="100%" src="previews/ethanrhill-355082.jpg" alt=""><br>
 <b>I recreated Diplo's house with AI. It was my first time using Unreal Engine.</b></a><br>
 <sub><a href="https://x.com/ethanrhill/status/2136704356070355082">@ethanrhill</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136711464480129024/vid/avc1/1920x1080/S9GA3Qka4Odb26Bu.mp4"><img width="100%" src="previews/FreshContrast-317126.jpg" alt=""><br>
 <b>Well, here it is. Not Half-Life 3.</b></a><br>
@@ -5421,13 +5484,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>64KB demoscene music video made with Astra and Opus 5.6</b></a><br>
 <sub><a href="https://x.com/00oichan/status/2136784335265235432">@00oichan</a> · 1:58</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136865881531744256/vid/avc1/1080x1920/dozaVx9QQyAvXdso.mp4"><img width="100%" src="previews/AIandDesign-582291.jpg" alt=""><br>
 <b>The Machine Age, Episode 5: The Last Panel, rendered in Blender</b></a><br>
 <sub><a href="https://x.com/AIandDesign/status/2136866319274582291">@AIandDesign</a> · 2:33</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137014741012783105/vid/avc1/1800x1440/Ubw1rpCTvOpdp1ln.mp4"><img width="100%" src="previews/grovenx-818029.jpg" alt=""><br>
 <b>I ASKED GPT-6.3 ASTRA TO BUILD AN ENTIRE CITY IN SPACE.</b></a><br>
@@ -5438,13 +5501,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>ChronoRush Paris-by-night map with a jump through the Eiffel Tower</b></a><br>
 <sub><a href="https://x.com/ChronoRushFR/status/2136818434675794171">@ChronoRushFR</a> · 0:51</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136895998412877824/vid/avc1/1920x1080/pzsriXGrsJS9_l91.mp4"><img width="100%" src="previews/kemityoung-220790.jpg" alt=""><br>
 <b>Work began in 1056. Yingxian Pagoda survived 200+ shell hits in 1926.</b></a><br>
 <sub><a href="https://x.com/kemityoung/status/2136896357982220790">@kemityoung</a> · 1:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136859094032035840/vid/avc1/1920x1080/hebe5F-4_mD_MQxr.mp4"><img width="100%" src="previews/Justadotabs-375121.jpg" alt=""><br>
 <b>The Last Light: 3D short about a lonely lighthouse robot in a frozen world</b></a><br>
@@ -5455,13 +5518,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>If you know what a draw call is, this one's for you: a 2.5-minute animated film that weig…</b></a><br>
 <sub><a href="https://x.com/linchenghu3/status/2136811323501752379">@linchenghu3</a> · GIF</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137125974458376192/vid/avc1/1280x720/sxjnsJojOSJWmLKW.mp4"><img width="100%" src="previews/onchainchaoss-707150.jpg" alt=""><br>
 <b>I used GPT- 6.3 Astra to recreate what growing up in Japan in the 90s felt like. No video…</b></a><br>
 <sub><a href="https://x.com/onchainchaoss/status/2137126313240707150">@onchainchaoss</a> · 1:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137176670532419584/vid/avc1/1080x1350/JeiVNDzCLWU4vpNA.mp4"><img width="100%" src="previews/kotolovartur-842392.jpg" alt=""><br>
 <b>I'm about to piss off half of AI Twitter.</b></a><br>
@@ -5472,13 +5535,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I created this using GPT 6.3 Astra</b></a><br>
 <sub><a href="https://x.com/Rohit_115/status/2137204573949546813">@Rohit_115</a> · 2:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137219963689570304/vid/avc1/1920x1080/z7B9JUtKZdCIo2T9.mp4"><img width="100%" src="previews/memorable_time9-184150.jpg" alt=""><br>
 <b>I asked Astra 6.3 it to build a Star Wars-inspired trench run.</b></a><br>
 <sub><a href="https://x.com/memorable_time9/status/2137220693725184150">@memorable_time9</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137250771372490752/vid/avc1/1080x1920/PbkDHr-g9eR-h3NB.mp4"><img width="100%" src="previews/sshayahmet-436483.jpg" alt=""><br>
 <b>GPT-6.3 Astra finished in 1h 18m. Claude Opus 5.6 took 3h 31m. And honestly, I still pref…</b></a><br>
@@ -5489,12 +5552,17 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Alps light to dark mode toggle!</b></a><br>
 <sub><a href="https://x.com/lvlwiz/status/2137268236756328469">@lvlwiz</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137287937205370880/vid/avc1/976x720/3abIGQVngBWxHRuL.mp4?tag=14"><img width="100%" src="previews/0xnihilism-764441.jpg" alt=""><br>
 <b>Something i've been experimenting with @threejs lately: JakSim, a miniature recreation of…</b></a><br>
 <sub><a href="https://x.com/0xnihilism/status/2137288141635764441">@0xnihilism</a> · 2:22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137301061639565312/vid/avc1/1440x1080/B57bXgnBwLbBaF13.mp4"><img width="100%" src="previews/DownstreamWire-216669.jpg" alt=""><br>
+<b>What if switching to dark mode triggered a solar eclipse? 🌎🌑</b></a><br>
+<sub><a href="https://x.com/DownstreamWire/status/2137301229726216669">@DownstreamWire</a> · 0:08</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mocchimocchi991-196116.mp4"><img width="100%" src="previews/mocchimocchi991-196116.jpg" alt=""><br>
@@ -6529,6 +6597,28 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137299343363428352/vid/avc1/1920x804/FXsp6tzMAbdX4w1w.mp4"><img width="100%" src="previews/Hemi3AI-663481.jpg" alt=""><br>
+<b>GPT-6.3 Astra × @threejs × WebGPU × TSL x Blender</b></a><br>
+<sub><a href="https://x.com/Hemi3AI/status/2137299470358663481">@Hemi3AI</a> · 0:03</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137313945815805952/vid/avc1/720x1280/UB0jCBq51czSinXR.mp4"><img width="100%" src="previews/Myrvexo-194267.jpg" alt=""><br>
+<b>Three AI models. One prompt. Code a realistic walking horse from scratch.</b></a><br>
+<sub><a href="https://x.com/Myrvexo/status/2137313995581194267">@Myrvexo</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137313573663555584/vid/avc1/1600x720/La1ecEphL-aTBLiI.mp4"><img width="100%" src="previews/Golfrrr69-613771.jpg" alt=""><br>
+<b>NACHBILD — Omega Seamaster De Ville. Astra 6.3 in persistent mode made this in Blender an…</b></a><br>
+<sub><a href="https://x.com/Golfrrr69/status/2137314307209613771">@Golfrrr69</a> · 0:27</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137079024962949120/vid/avc1/1920x1080/CvHR3Yyynpck9cF5.mp4"><img width="100%" src="previews/hive_echo-545919.jpg" alt=""><br>
+<b>Parallax II: Watchmaker</b></a><br>
+<sub><a href="https://x.com/hive_echo/status/2137317601428545919">@hive_echo</a> · 0:25</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yusuke_neologic-635682.mp4"><img width="100%" src="previews/yusuke_neologic-635682.jpg" alt=""><br>
 <b>코드만으로 그린 실사풍 장면</b></a><br>
 <sub><a href="https://x.com/yusuke_neologic/status/2131695700920635682">@yusuke_neologic</a> · 1:00</sub>
@@ -6538,13 +6628,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>실제 손을 재현한 Three.js 모델</b></a><br>
 <sub><a href="https://x.com/noiceninja/status/2131730638474801373">@noiceninja</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ddgx28-544121.mp4"><img width="100%" src="previews/ddgx28-544121.jpg" alt=""><br>
 <b>14분 만에 만든 3D 자동차</b></a><br>
 <sub><a href="https://x.com/DDGX28/status/2131519452709544121">@DDGX28</a> · 1:01</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/cx20-389359.mp4"><img width="100%" src="previews/cx20-389359.jpg" alt=""><br>
 <b>Babylon.js의 황제펭귄 해부학</b></a><br>
@@ -6555,13 +6645,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>잃어버린 니스 카지노를 걷다</b></a><br>
 <sub><a href="https://x.com/gregorynavis/status/2133323002381221980">@gregorynavis</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mcog94-417876.mp4"><img width="100%" src="previews/mcog94-417876.jpg" alt=""><br>
 <b>14억개의 토큰으로 만든 우주엘리베이터</b></a><br>
 <sub><a href="https://x.com/Mcog94/status/2133359542855417876">@Mcog94</a> · 0:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/vkuoo-685163.mp4"><img width="100%" src="previews/vkuoo-685163.jpg" alt=""><br>
 <b>평면도를 통한 전체 홈 투어</b></a><br>
@@ -6572,13 +6662,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>산타 익스프레스: 미니어처 크리스마스 세계</b></a><br>
 <sub><a href="https://x.com/Method_Shift/status/2133377264054333656">@Method_Shift</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/scottmatheina-973809.mp4"><img width="100%" src="previews/scottmatheina-973809.jpg" alt=""><br>
 <b>Astra를 이용한 광고 실험</b></a><br>
 <sub><a href="https://x.com/ScottMatheina/status/2133389102921973809">@ScottMatheina</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/du17-309867.mp4"><img width="100%" src="previews/du17-309867.jpg" alt=""><br>
 <b>블렌더에서 로봇 손 모델링</b></a><br>
@@ -6589,13 +6679,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>1653년의 타지마할</b></a><br>
 <sub><a href="https://x.com/L34342Lin/status/2133396378974085336">@L34342Lin</a> · 0:55</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/arch_typicalx-593124.mp4"><img width="100%" src="previews/arch_typicalx-593124.jpg" alt=""><br>
 <b>스트리머 전투: CaseOh vs Arch</b></a><br>
 <sub><a href="https://x.com/Arch_Typicalx/status/2133411324453593124">@Arch_Typicalx</a> · 0:56</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/koikisound-556680.mp4"><img width="100%" src="previews/koikisound-556680.jpg" alt=""><br>
 <b>3D로 구현되는 실감나는 피아노 연주</b></a><br>
@@ -6606,13 +6696,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D로 보는 샌프란시스코의 하이드 스트리트</b></a><br>
 <sub><a href="https://x.com/madhukoseke/status/2133435111110762741">@madhukoseke</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goemon_tokyo-448003.mp4"><img width="100%" src="previews/goemon_tokyo-448003.jpg" alt=""><br>
 <b>WebGL 2의 1,100개 공룡 화석</b></a><br>
 <sub><a href="https://x.com/Goemon_Tokyo/status/2133449944602448003">@Goemon_Tokyo</a> · 1:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/bole_globe-366131.mp4"><img width="100%" src="previews/bole_globe-366131.jpg" alt=""><br>
 <b>언리얼 엔진 5.9의 MetaHuman 렌더링</b></a><br>
@@ -6623,13 +6713,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>오리지널 스코어가 포함된 건축 영화</b></a><br>
 <sub><a href="https://x.com/kinobim_lab/status/2133472426482901329">@kinobim_lab</a> · 1:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/gamsgo_global-369190.mp4"><img width="100%" src="previews/gamsgo_global-369190.jpg" alt=""><br>
 <b>3D 렌더링의 물과 반사</b></a><br>
 <sub><a href="https://x.com/GamsGo_Global/status/2133483061333369190">@GamsGo_Global</a> · 0:33</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/huanghuayu888-505472.mp4"><img width="100%" src="previews/huanghuayu888-505472.jpg" alt=""><br>
 <b>팬텀 블레이드 제로 블렌더의 사자춤</b></a><br>
@@ -6640,13 +6730,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>비 속에서 나뭇잎 우산을 쓴 곰</b></a><br>
 <sub><a href="https://x.com/hokiirjanaxyz/status/2133489380811764197">@hokiirjanaxyz</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/stevehelweh-843789.mp4"><img width="100%" src="previews/stevehelweh-843789.jpg" alt=""><br>
 <b>Blender에서 수집 가능한 상어 디자인 4개</b></a><br>
 <sub><a href="https://x.com/SteveHelweh/status/2133506388466843789">@SteveHelweh</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/grapzox-021055.mp4"><img width="100%" src="previews/grapzox-021055.jpg" alt=""><br>
 <b>5가지 조명 조건에서 하나의 랜드마크</b></a><br>
@@ -6657,13 +6747,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>단일 프롬프트로 로켓 발사</b></a><br>
 <sub><a href="https://x.com/follow8801/status/2133511353637966213">@follow8801</a> · 0:26 · <a href="prompts/follow8801-966213.md">프롬프트 원문</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/rentetsu_sdy-464455.mp4"><img width="100%" src="previews/rentetsu_sdy-464455.jpg" alt=""><br>
 <b>C++로 모델링된 캐릭터</b></a><br>
 <sub><a href="https://x.com/rentetsu_sdy/status/2133519488012464455">@rentetsu_sdy</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/yescooocooper-093502.mp4"><img width="100%" src="previews/yescooocooper-093502.jpg" alt=""><br>
 <b>Blender의 4명의 의료 설명자</b></a><br>
@@ -6674,13 +6764,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Unity의 고양이 디지털 트윈</b></a><br>
 <sub><a href="https://x.com/mayafishing/status/2133533329819590788">@mayafishing</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/snnn_011-860153.mp4"><img width="100%" src="previews/snnn_011-860153.jpg" alt=""><br>
 <b>GSAP와 Remotion으로 재탄생한 현명한 애니메이션</b></a><br>
 <sub><a href="https://x.com/snnn_011/status/2133533423033860153">@snnn_011</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aidoga_lab-265782.mp4"><img width="100%" src="previews/aidoga_lab-265782.jpg" alt=""><br>
 <b>분기 공상 과학 탈출 시퀀스</b></a><br>
@@ -6691,13 +6781,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Three.js의 시부야 교차로 및 지하철</b></a><br>
 <sub><a href="https://x.com/Ash700461187134/status/2133539521224692088">@Ash700461187134</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/tealyak-018873.mp4"><img width="100%" src="previews/tealyak-018873.jpg" alt=""><br>
 <b>24초 안에 에펠탑 건설</b></a><br>
 <sub><a href="https://x.com/tealyak/status/2133549577127018873">@tealyak</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/danborad12138-364922.mp4"><img width="100%" src="previews/danborad12138-364922.jpg" alt=""><br>
 <b>Cinema 4D와 Redshift의 마우스 광고</b></a><br>
@@ -6708,13 +6798,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Rain Shader와 NumPy 점수가 포함된 Blender 단편</b></a><br>
 <sub><a href="https://x.com/smtx/status/2133558304521523704">@smtx</a> · 1:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/kunitako57-204372.mp4"><img width="100%" src="previews/kunitako57-204372.jpg" alt=""><br>
 <b>머리 모델링 및 머리카락 문제 해결</b></a><br>
 <sub><a href="https://x.com/kunitako57/status/2133576677448204372">@kunitako57</a> · 0:51</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/x_tojihiru-395073.mp4"><img width="100%" src="previews/x_tojihiru-395073.jpg" alt=""><br>
 <b>드래곤 볼 패널 내부 산책</b></a><br>
@@ -6725,13 +6815,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Plus 플랜에 대한 3D 모델링 테스트</b></a><br>
 <sub><a href="https://x.com/MoringaZunda/status/2133695267497300352">@MoringaZunda</a> · 0:06</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ruutaq-939858.mp4"><img width="100%" src="previews/ruutaq-939858.jpg" alt=""><br>
 <b>30번의 반복을 통한 캐릭터 모델링</b></a><br>
 <sub><a href="https://x.com/ruutaq/status/2133713702490939858">@ruutaq</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ryma_jp-623179.mp4"><img width="100%" src="previews/ryma_jp-623179.jpg" alt=""><br>
 <b>플레이어 뒤에 얼어붙은 도시</b></a><br>
@@ -6742,13 +6832,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>비밀 레벨 전투 시퀀스 재현</b></a><br>
 <sub><a href="https://x.com/beathesia/status/2133878162274619660">@beathesia</a> · 2:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andrewsun74-949885.mp4"><img width="100%" src="previews/andrewsun74-949885.jpg" alt=""><br>
 <b>COMAC C919 항공기 조작</b></a><br>
 <sub><a href="https://x.com/andrewsun74/status/2133892126991949885">@andrewsun74</a> · 0:47</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/lucent0x-089899.mp4"><img width="100%" src="previews/lucent0x-089899.jpg" alt=""><br>
 <b>검투사가 콜로세움에 입장하다</b></a><br>
@@ -6759,13 +6849,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Blender 출시 비디오</b></a><br>
 <sub><a href="https://x.com/OrbixGo/status/2133906585114349953">@OrbixGo</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jonysitcba-577868.mp4"><img width="100%" src="previews/jonysitcba-577868.jpg" alt=""><br>
 <b>Astra와 Claude: 시각적 비교</b></a><br>
 <sub><a href="https://x.com/jonysitcba/status/2133906704320577868">@jonysitcba</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/cedric90533480-228817.mp4"><img width="100%" src="previews/cedric90533480-228817.jpg" alt=""><br>
 <b>Bakhmut의 3D 모델에 포함된 7개의 카메라</b></a><br>
@@ -6776,13 +6866,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>밤의 반 고흐의 카페 테라스 내부</b></a><br>
 <sub><a href="https://x.com/leohuanfang/status/2133911336555847942">@leohuanfang</a> · 1:01 · <a href="prompts/leohuanfang-847942.md">작성자 요약</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/aron_brand-343456.mp4"><img width="100%" src="previews/aron_brand-343456.jpg" alt=""><br>
 <b>Sutro Baths의 가상 투어</b></a><br>
 <sub><a href="https://x.com/aron_brand/status/2133912085029343456">@aron_brand</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133931469408239616/vid/avc1/720x900/fomqcG_HG50qWISR.mp4?tag=14"><img width="100%" src="previews/futur3ai-044282.jpg" alt=""><br>
 <b>새로운 분할 화면 영상은 2023년 AI가 생성한 원본 바이러스성 윌 스미스 스파게티 밈을 다음과 비교합니다.</b></a><br>
@@ -6793,13 +6883,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT Astra 6.3의 도움으로 Blender에서 Terafab facory 모델을 재현했습니다.</b></a><br>
 <sub><a href="https://x.com/nncho9/status/2133939661806727440">@nncho9</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133976622071980032/vid/avc1/3840x2160/ciSDMA24dyl1AsSA.mp4"><img width="100%" src="previews/adamhamrozi-813939.jpg" alt=""><br>
 <b>4K로 즐기는 빅서. GPT-6.3 Astra + @UnrealEngine. 오케스트레이터로서의 Grok Bot. 시원한.</b></a><br>
 <sub><a href="https://x.com/adamhamrozi/status/2133976939622813939">@adamhamrozi</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133983005995626496/vid/avc1/1080x1350/nY7ZTOb-cf_CNrkH.mp4"><img width="100%" src="previews/kilroywashere_v-559469.jpg" alt=""><br>
 <b>제가 가장 좋아하는 주제 중 하나인 보석학에 관한 비디오 시리즈를 시작하려고 합니다. 💎 나는 이 일을 하면서 몇 시간을 보냈습니다...</b></a><br>
@@ -6810,13 +6900,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3은 3D 모델링에 매우 인상적입니다. 정적 2D 이미지부터 완벽하게 조작된 애니메이션 캐릭터까지...</b></a><br>
 <sub><a href="https://x.com/paiOperator/status/2133989795827191815">@paiOperator</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133991934049865728/vid/avc1/1280x720/YhxDi-J-IT7UYC38.mp4?tag=14"><img width="100%" src="previews/otheomiranda-076409.jpg" alt=""><br>
 <b>GPT-6.3 Astra를 사용하여 나만의 2D/3D 모션 디자인 앱을 만들었습니다. Motion Studio를 사용하면 코드로 애니메이션을 만들고...</b></a><br>
 <sub><a href="https://x.com/oTheomiranda/status/2133992400444076409">@oTheomiranda</a> · 1:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133992691684044800/vid/avc1/1920x1080/3unWQCSiL-3lAXe9.mp4"><img width="100%" src="previews/akramyaslam-472480.jpg" alt=""><br>
 <b>농담으로 시작해서 늘 그렇듯 너무 깊게 들어갔습니다 🥶 5일 후 Astra 6.3 Impact S를 소개합니다...</b></a><br>
@@ -6827,13 +6917,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>나는 카메라 블러가 실제로 어떻게 작동하는지 보여주기 위해 Leica Summilux-M 50mm f/1.4를 열었습니다.</b></a><br>
 <sub><a href="https://x.com/r1vak/status/2133997725427663337">@r1vak</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134003592281354240/vid/avc1/720x1280/yC0oxGPlVJ0hIOr2.mp4"><img width="100%" src="previews/outrunai-939035.jpg" alt=""><br>
 <b>GPT-6.3 Astra와 Blender 3D로 제작된 얼굴 없는 YouTube Shorts 자체 내부 팀에서 제작한 49초 3D Shorts입니다.</b></a><br>
 <sub><a href="https://x.com/outrunai/status/2134003627085939035">@outrunai</a> · 0:49</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134009690988371968/vid/avc1/720x1280/9LYmeDLORZqOsMiU.mp4?tag=14"><img width="100%" src="previews/marcusmakes-251758.jpg" alt=""><br>
 <b>나는 GPT-6.3 Astra에게 The Three-Body Problem의 물방울 공격을 재현해 달라고 요청했습니다. 2,000척의 군함을 건조했습니다.</b></a><br>
@@ -6844,13 +6934,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3의 79시간은 어떤 모습인가요? Glass Rose: The Last Hero는 던전 루터와 증분 게임을 혼합합니다.</b></a><br>
 <sub><a href="https://x.com/jjbennett2000/status/2134016696793075908">@jjbennett2000</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134016424167313408/vid/avc1/1600x1200/n_pC7MST9vvlpDxY.mp4"><img width="100%" src="previews/mull_and_muse-929030.jpg" alt=""><br>
 <b>Astra 6.3의 제로샷 &quot;크로스 뷰 스테레오그램&quot;(3D 비디오). 이번에는 추상적인 &quot;마법의 눈&quot; 스타일로...</b></a><br>
 <sub><a href="https://x.com/Mull_and_Muse/status/2134016714668929030">@Mull_and_Muse</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2132946306750443521/vid/avc1/1920x1080/Sl_2Wdzt0rUwkxZs.mp4"><img width="100%" src="previews/jimbloo57917485-122940.jpg" alt=""><br>
 <b>(2) X의 Anvisha: &quot;여기는 뉴욕의 Carbone입니다. - Blender에서 GPT 6.3-Astra로 모델링되었습니다. / X</b></a><br>
@@ -6861,13 +6951,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Codex Astra 6.3에 하나의 프롬프트와 RTX 5080을 제공했습니다. Flore의 영화 같은 4K 영화를 렌더링하는 데 22시간이 걸렸습니다...</b></a><br>
 <sub><a href="https://x.com/kotaku1981/status/2134023665369137634">@kotaku1981</a> · 3:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134031973261754369/pu/vid/avc1/720x1280/DwKyM-U-LiUiNNcA.mp4?tag=12"><img width="100%" src="previews/poseidanai-078616.jpg" alt=""><br>
 <b>GPT-6.3 Astra가 방금 출시되었습니다. 사람들이 이미 Astra로 수행한 가장 미친 짓 10가지가 있습니다. 열쇠가 들렸어...</b></a><br>
 <sub><a href="https://x.com/poseidanai/status/2134032030086078616">@poseidanai</a> · 1:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134052620197339136/vid/avc1/720x1280/zm496b2mhgZJCiIg.mp4?tag=14"><img width="100%" src="previews/byvellum-345733.jpg" alt=""><br>
 <b>저는 항상 롤러코스터를 타고 고대 로마 목욕탕을 통과하고 싶었기 때문에 GPT-6.3으로 만들었습니다...</b></a><br>
@@ -6878,13 +6968,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>무료로 45초 생성시켜 주었으므로 참조 보드 방식으로 다인수 전투 생성. 이번은 현대적보다의 살진. 카메라 워크도 현대적으로 만들게 되면 셀 애니메이션이 아니고 3DCG같이 되어 말했다....... 수정 있고 단축으로 만든 것이 좋을지도 ~. ...</b></a><br>
 <sub><a href="https://x.com/tenkei0715/status/2134061147137486905">@tenkei0715</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134064543349248000/vid/avc1/1920x1080/Lt-0_z1rhrSYcgRp.mp4"><img width="100%" src="previews/nikoskatsikanis-667314.jpg" alt=""><br>
 <b>GPT Astra 6.3 three.js를 사용한 숲 1/10의 3D 실험 - 3개월 간의 실험 - WIP #OpenAI</b></a><br>
 <sub><a href="https://x.com/NikosKatsikanis/status/2134064932488667314">@NikosKatsikanis</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134104581194055680/vid/avc1/1280x720/oGPU6q081lHcPDMg.mp4?tag=14"><img width="100%" src="previews/setoasahi1-500303.jpg" alt=""><br>
 <b>←Fable 5.2 Astra 6.3→ 둘 다 높게 작성 모델은 Fable5.2 쪽이 좋다 작성 시간이 Fable5.2 너무 늦었지만 w</b></a><br>
@@ -6895,13 +6985,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>나는 GPT-6.3 Astra에게 &quot;4D 세계를 3D로 수학적으로 시각화할 수 있습니까?&quot;라는 간단한 질문을 했습니다. 이게 뭐야...</b></a><br>
 <sub><a href="https://x.com/7ak2PyX8nV87895/status/2134126606079905912">@7ak2PyX8nV87895</a> · 0:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134136933978669056/pu/vid/avc1/720x1180/m1HyqV5s0Vn8pZE_.mp4?tag=12"><img width="100%" src="previews/rey2000x-015814.jpg" alt=""><br>
 <b>GPT-6.3 아스트라가 당신의 손 안에 무엇이 있는지 보여줄 것입니다. 시작을 위한 27개의 뼈 🦴 피부에서 뼈대까지 9단계...</b></a><br>
 <sub><a href="https://x.com/rey2000x/status/2134136947543015814">@rey2000x</a> · 0:27</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134143722518724608/vid/avc1/1920x1080/0N3ofcx5gafKnOoy.mp4"><img width="100%" src="previews/ttplanet-607236.jpg" alt=""><br>
 <b>원래 디자인 시트를 참조로 사용하여 GPT-6.3-ASTRA가 포함된 Blender로 완전히 제작되었습니다. AI 영상이 없네...</b></a><br>
@@ -6912,13 +7002,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT6.3 아스트라는 방금 심은 탱크를 만들었습니다. V2EX 사용자가 3D 수족관을 요청하고 순수한 실시간 화면을 얻었습니다.</b></a><br>
 <sub><a href="https://x.com/SyberG3/status/2134155012066460123">@SyberG3</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134202677844451328/vid/avc1/1280x720/6aBgYgCiH9c-6ZhQ.mp4?tag=14"><img width="100%" src="previews/krishnayad56737-783478.jpg" alt=""><br>
 <b>Astra 6.3(C++ 및 Three.js)을 사용하여 내 타이핑 웹사이트용 3D 프로모션 비디오를 만들었습니다. 설명: th...</b></a><br>
 <sub><a href="https://x.com/KrishnaYad56737/status/2134203163867783478">@KrishnaYad56737</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2132235442376298496/vid/avc1/1440x1468/uTxzluMkQKYQVqGe.mp4"><img width="100%" src="previews/dogahack-720504.jpg" alt=""><br>
 <b>✅ 같은 AI, 같은 참고 이미지 그대로, 지시문만을 재작성하면, Blender로 만드는 일본의 절의 완성이 별개가 되었다,라고 투고자 바꾼 것은, AI가 아니라 무엇이었다? Astra 6.3에, Blender로 일본의 절을 재현해...</b></a><br>
@@ -6929,13 +7019,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>두 기사 모두 GPT-6.3 Astra로 제작되었습니다. 하나는 3D 모델 AI(Tripo)로부터 몸체를 얻었습니다. 다른 하나는 아스트라 ...</b></a><br>
 <sub><a href="https://x.com/kfirosb/status/2134217127632552256">@kfirosb</a> · 0:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134261001671397376/vid/avc1/960x404/tBZYXlSfaTxX5utx.mp4"><img width="100%" src="previews/erikerssonai-169066.jpg" alt=""><br>
 <b>한겨울 스웨덴 달라르나. 1869년 12월. 매 크리스마스마다 우리는 톰테를 위해 죽 한 그릇을 남겼습니다. 내 그래...</b></a><br>
 <sub><a href="https://x.com/erikerssonai/status/2134261283369169066">@erikerssonai</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134265190040657920/vid/avc1/1920x1080/JKBChpTpXeB8mvgC.mp4"><img width="100%" src="previews/koi_chiro-659864.jpg" alt=""><br>
 <b>AI를 활용한 3DCG 제작 가능성을 탐구하는 실험. 이번에는 가상의 딜리버리 로봇을 소재로 제품 소개 영상을 만들어 보았습니다. 모델링, 음영, 애니메이션, 조명, 렌더링, 배경음악 효과음 제작...</b></a><br>
@@ -6946,13 +7036,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>이 Shibas 중 하나는 다른 것보다 훨씬 더 긴 프롬프트를 받았습니다. GPT-6.3 Astra에게 부탁했는데...</b></a><br>
 <sub><a href="https://x.com/patricklee90/status/2134645889771901240">@patricklee90</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134643902011555840/vid/avc1/1080x1350/86g1HyOCDu-2tw_Z.mp4"><img width="100%" src="previews/kaireceipts-682094.jpg" alt=""><br>
 <b>오전 2시 17분. 당신은 우유를 원했어요. 냉장고는 이미 꽉 차 있었다. gpt-6.3 astra가 그를 블레이저로 만들었습니다...</b></a><br>
 <sub><a href="https://x.com/kaireceipts/status/2134645318247682094">@kaireceipts</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134626809820205056/vid/avc1/3840x2160/24OVPTppmbT7zAN6.mp4"><img width="100%" src="previews/ploveras-945930.jpg" alt=""><br>
 <b>저는 GPT 6.3 Astra에게 철학에서 하나님에 대한 생각을 보여주는 비디오를 생성해 달라고 요청했습니다.</b></a><br>
@@ -6963,13 +7053,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>이 역, 어디에 있다? GPT-6.3 Astra와 Blender로 만든, 2분 13초의 3DCG 영상입니다. 가상의 와카바 역 아침. 발차하는 전철을 쫓으면, 어느새 거리에. ...</b></a><br>
 <sub><a href="https://x.com/ai2dai_jikken/status/2134620379083940142">@ai2dai_jikken</a> · 2:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134607127280844800/vid/avc1/1280x720/k1IBvJqDfR5ntxua.mp4?tag=14"><img width="100%" src="previews/alanjefferson__-296724.jpg" alt=""><br>
 <b>콘서트 영상이 아닙니다. 코드입니다. @pedroh96은 GPT-6.3 Astra에게 Daft Pun을 재건해달라고 요청했습니다...</b></a><br>
 <sub><a href="https://x.com/alanjefferson__/status/2134607197053296724">@alanjefferson__</a> · 1:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134601092294131712/vid/avc1/2160x1080/VI5QFt3hqPDv7xIx.mp4"><img width="100%" src="previews/ohren_ai-643528.jpg" alt=""><br>
 <b>Romain Huet는 걸어갈 수 있는 몽생미셸(Mont-Saint-Michel) 영화를 공유했는데, 그는 GPT-6.3 Ast...</b></a><br>
@@ -6980,13 +7070,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>누구든지 이것을 할 수 있습니까? 나는 이야기를 썼고 Sonnet 5.5는 그것을 다듬었습니다. 제미니 헬륨이 탄생했습니다...</b></a><br>
 <sub><a href="https://x.com/LinaraScoop/status/2134584136262439086">@LinaraScoop</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2132499294972219393/vid/avc1/1600x900/iNPVDdF-FXAvrApW.mp4"><img width="100%" src="previews/stanmikolajczyk-951604.jpg" alt=""><br>
 <b>GPT-6.3 Astra 테스트 7/7일 보트는 1.5초 동안 동기화되지 않았습니다. 줄을 섰는데...</b></a><br>
 <sub><a href="https://x.com/stanmikolajczyk/status/2134574541061951604">@stanmikolajczyk</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134568791111774209/vid/avc1/1920x1080/_VCDfFqQRk37_-o7.mp4"><img width="100%" src="previews/seirahisada-343170.jpg" alt=""><br>
 <b>🏆 세계 최강 AI 결정전 | AAII TOP 30 Claude Fable 5.2와 GPT-6.3 Astra의 차이는 불과 약 0.16점. 황금 파라오와 백은의 기사, 왕관을 얻는 ...</b></a><br>
@@ -6997,13 +7087,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>눈 내리는 퍼스를 보고 싶었어요 ❄️ 이곳의 크리스마스는 햇빛과 해변이 있어서 지었어요...</b></a><br>
 <sub><a href="https://x.com/T_Zhang80626/status/2134567807501381744">@T_Zhang80626</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134531766828576768/vid/avc1/1920x1080/TxHFhqoUZnK30iEH.mp4"><img width="100%" src="previews/diaen9-800283.jpg" alt=""><br>
 <b>우리는 집을 찾는데 237년을 보냈습니다. 첫 번째 지도에서 우리는 바로 이 곳에 항구를 설정했습니다.</b></a><br>
 <sub><a href="https://x.com/diaen9/status/2134533036129800283">@diaen9</a> · 1:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134102527067246592/vid/avc1/3840x1920/IljAF9NmKmg2Wq8D.mp4"><img width="100%" src="previews/codex_base-016393.jpg" alt=""><br>
 <b>【중의 사람이 공개】 OpenAI의 Romain Huet가 「걷고 안에 넣는 영화」라고 Codex에서의 제작 예를 소개. 무엇이 대단한가 하면 GPT-6.3 Astra가 Codex...</b></a><br>
@@ -7014,13 +7104,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra로 만든, 아무도 사용한 적이 없는 「유용된 카메라」. 비의 거리, 쇼와의 다방, 목욕탕, 신사, 전투기.... Blender로 사진을 재현 할 때마다 얻은 지식 ...</b></a><br>
 <sub><a href="https://x.com/hii_studio_jp/status/2134482299026821268">@hii_studio_jp</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134472486268043264/vid/avc1/1280x720/cSNS6hH2kKVnT_LW.mp4?tag=14"><img width="100%" src="previews/ericsyhex40-297989.jpg" alt=""><br>
 <b>1.28MB의 HTML로 된 화석 정보 T. rex. 보폭 중간에 일시 정지하고 피부에서 뼈대로 전환합니다...</b></a><br>
 <sub><a href="https://x.com/EricSyhex40/status/2134472621748297989">@EricSyhex40</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134466343172722688/vid/avc1/720x1280/h3KQj_hburmMeMzV.mp4?tag=14"><img width="100%" src="previews/theintcurve-683943.jpg" alt=""><br>
 <b>우리는 GPT-6.3 Astra에게 3D 네온 도시를 건설해 달라고 요청했습니다. 그런 다음 동일한 기능을 개선해 달라고 요청했습니다.</b></a><br>
@@ -7031,13 +7121,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra × Angelo × Blender 자작 소설을 원작으로, 약 20시간으로 6분 28초의 단편 애니메이션을 개인 제작했습니다. 총 119컷 중 단 3.5초...</b></a><br>
 <sub><a href="https://x.com/HidamariMage/status/2134465830150971520">@HidamariMage</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134460665159168001/vid/avc1/1920x1080/D5Xi_IJ-zGoZhn1t.mp4"><img width="100%" src="previews/jkgorka-981383.jpg" alt=""><br>
 <b>OpenAI의 Astra Worlds 챌린지를 위해 딸과 함께 열심히 요리를 하고 있습니다. 우리는 구축되었습니다 ...</b></a><br>
 <sub><a href="https://x.com/jkgorka/status/2134461058542981383">@jkgorka</a> · 8:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134128829287247872/vid/avc1/1920x1080/9rA7L75C3MVFDrpd.mp4"><img width="100%" src="previews/dogahack-868535.jpg" alt=""><br>
 <b>✅ 프로그래밍 경험 제로의 사람이, 3D영상을 내보내는 자신 전용의 소프트를 AI에 만들게 해, Blender라면 45~200시간 걸린다고 하는 영상을 19분으로 내보냈다 어떻게, 그렇게...</b></a><br>
@@ -7048,13 +7138,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra에서 시작. 모두 Blender로 만들어졌습니다. 또한, Plus 플랜의 5h 제한을 90% 가지고 있었습니다.</b></a><br>
 <sub><a href="https://x.com/tank__ai/status/2134435093402042644">@tank__ai</a> · 0:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134431577321185281/vid/avc1/1280x720/txmo9zaVMbPUqoYj.mp4?tag=14"><img width="100%" src="previews/mr_lakshya18-224798.jpg" alt=""><br>
 <b>저는 단일 HTML 파일로 오픈 월드 3D 복셀 일본인 Sakuramori를 구축했습니다. 쉐어 아래로 걸어가세요...</b></a><br>
 <sub><a href="https://x.com/Mr_Lakshya18/status/2134432040414224798">@Mr_Lakshya18</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134425721904988160/vid/avc1/1920x1080/Lg8fHAVEdt48iW8f.mp4"><img width="100%" src="previews/0xyayaya-282232.jpg" alt=""><br>
 <b>OpenAI를 사용하면 Codex가 하나의 3D 프로젝트를 거의 48시간 동안 작업할 수 있습니다. 이것이 돌아온 것입니다. 그것'...</b></a><br>
@@ -7065,13 +7155,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>바다를 어떻게 접나요? 등대와 바위, 파도가 함께 휘어진다. 심지어 빔 F...</b></a><br>
 <sub><a href="https://x.com/drd8m/status/2134408464432808421">@drd8m</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134357111001722880/vid/avc1/960x540/W__4W9UQAzny14vh.mp4"><img width="100%" src="previews/erikerssonai-063689.jpg" alt=""><br>
 <b>어떤 일은 보지 않을 때만 일어납니다. WARD 6 — 나의 첫 번째 인터랙티브 3D 공포...</b></a><br>
 <sub><a href="https://x.com/erikerssonai/status/2134357168082063689">@erikerssonai</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134345550539497472/vid/avc1/1280x720/s5FS43qbU5N8eGhS.mp4?tag=14"><img width="100%" src="previews/tom903911669637-564492.jpg" alt=""><br>
 <b>등불축제 속을 날아다니는 등불 중 하나가 된다면 어떨까요? 랜턴을 만들었어요...</b></a><br>
@@ -7082,13 +7172,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>만화가 잘릴 때 문 뒤에는 무엇이 있나요? 🏴‍☠️🦜 알아보기 위해 Toon2World를 만들었습니다....</b></a><br>
 <sub><a href="https://x.com/83Smetana/status/2134333197760725320">@83Smetana</a> · 2:59</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134331516838699008/vid/avc1/1080x1620/1VIc2wcQI8leGDoI.mp4"><img width="100%" src="previews/goverlo_media-500203.jpg" alt=""><br>
 <b>그는 주사위를 흔들고 그 위에 컵을 세게 부딪힌 다음 gpt-6.3 아스트라에게 번호를 물었습니다. 그게 들었어...</b></a><br>
 <sub><a href="https://x.com/Goverlo_Media/status/2134331610929500203">@Goverlo_Media</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134324750851657728/vid/avc1/1280x720/lUNxK-Oy0ItBv4lw.mp4"><img width="100%" src="previews/logbydavid-416444.jpg" alt=""><br>
 <b>Humanoit은 3D 캐릭터 모델링에 대한 포괄적인 가이드입니다. 그것은 모든 것을 하나로 묶습니다 ...</b></a><br>
@@ -7099,13 +7189,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra는 태엽을 감는 새를 위한 Blender 스크립트를 작성했습니다. 비디오는 턴타를 보여줍니다 ...</b></a><br>
 <sub><a href="https://x.com/trentdoneyai/status/2134324304905125909">@trentdoneyai</a> · 1:02</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134318935818276864/pu/vid/avc1/720x720/tHMnzqStKKQh7iH5.mp4?tag=12"><img width="100%" src="previews/aroundus_com-568427.jpg" alt=""><br>
 <b>Nice의 Jetée-Promenade 카지노는 1944년에 철거되었습니다. 이 영화에서 GPT-6.3 Astra는...</b></a><br>
 <sub><a href="https://x.com/aroundus_com/status/2134318986896568427">@aroundus_com</a> · 1:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134312820120391680/vid/avc1/1080x1920/oUk2ExxG0uBPlcDa.mp4"><img width="100%" src="previews/smolderingwick_-602535.jpg" alt=""><br>
 <b>10분 전에 당신은 당신의 아파트를 좋아했습니다. 그러다가 당신의 친구가 첫 번째 집을 샀습니다. 난 엄마...</b></a><br>
@@ -7116,13 +7206,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>이 전체 NYC 경찰 추격전은 GPT 6.3 Astra를 사용하여 Three.js로 구축되었습니다. 🤯 다이나믹 라이트인...</b></a><br>
 <sub><a href="https://x.com/Tr34523/status/2134310042249937289">@Tr34523</a> · 2:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134308909917876224/vid/avc1/1920x1080/1F3GTqjd6BXYY3M3.mp4"><img width="100%" src="previews/mizugame_22-990330.jpg" alt=""><br>
 <b>이 영상의 메이킹입니다. GPT-6.3 Astra가 Blender로 만든 도시를 Python으로 내보내고 C ++에서 Unreal Engine으로 조립할 때까지. ...</b></a><br>
 <sub><a href="https://x.com/mizugame_22/status/2134309140461990330">@mizugame_22</a> · 0:53</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134308016367472640/vid/avc1/1920x1080/Ec6AVHu_3zOW0l_8.mp4"><img width="100%" src="previews/ents1007-773676.jpg" alt=""><br>
 <b>브라우저에서 Three.js 장면을 만들었습니다. 휠을 스크롤하고 강을 따라 표류합니다.</b></a><br>
@@ -7133,13 +7223,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 아스트라가 방금 내 손의 뼈가 27개라고 가르쳐 줬어요 🦴 9단계: 피부, 힘줄, 골격...</b></a><br>
 <sub><a href="https://x.com/ouyunxindg/status/2134303756028166421">@ouyunxindg</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134296526101123072/vid/avc1/2520x1080/jiDtoTrctU7-cLLw.mp4"><img width="100%" src="previews/clairecinema-932711.jpg" alt=""><br>
 <b>OpenAI Codex의 GPT-6.3 Astra가 HappyWan의 얼굴과 Seedance의 클로즈업을 제공할 수 있을까요?</b></a><br>
 <sub><a href="https://x.com/ClaireCinema/status/2134296570413932711">@ClaireCinema</a> · 0:52</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134289842658013185/vid/avc1/1280x720/OyYPqkm61SlvIdMM.mp4"><img width="100%" src="previews/bokulabox-631892.jpg" alt=""><br>
 <b>GPT 6.3 Astra 역시 blender에 일어나고 나서 마무리가 다르다 -</b></a><br>
@@ -7150,13 +7240,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>솔직히 처음에는 이런 결과가 나올 거라고는 예상하지 못했습니다. 본 영상에는 어떤 세대의 모델도 전혀 포함되어 있지 않습니다...</b></a><br>
 <sub><a href="https://x.com/Ausfield_ai/status/2134288145784930548">@Ausfield_ai</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134286228854112256/vid/avc1/1080x1350/c4iB-VGrKEF2ufzg.mp4"><img width="100%" src="previews/kaireceipts-783394.jpg" alt=""><br>
 <b>다음 작품을 기다리는 88일째. Opus 5.5는 9월 22일에 도착했습니다. 이사회에서는 지연되었다고 말했습니다...</b></a><br>
 <sub><a href="https://x.com/kaireceipts/status/2134287472347783394">@kaireceipts</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134274357878763520/vid/avc1/1920x1080/Z1M73oFwaWeQdgnD.mp4"><img width="100%" src="previews/acedergr-590005.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Godot 4를 사용하여 어린이(6~9세)를 위한 아늑한 3D 수학 모험 세계를 구축했습니다 —...</b></a><br>
@@ -7167,13 +7257,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D 모션 캡처에는 일반적으로 웨어러블 센서 또는 D에서 촬영하는 여러 대의 카메라가 필요합니다.</b></a><br>
 <sub><a href="https://x.com/MichaelLIN03/status/2134267388795502790">@MichaelLIN03</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134264132136230912/vid/avc1/720x1280/BWPBaci_SRhhV2OZ.mp4?tag=14"><img width="100%" src="previews/aioaipl-212224.jpg" alt=""><br>
 <b>계단에서 만나요? 🇵🇱 전쟁으로 피폐해진 우크라이나에서 약 50km 떨어진 폴란드 동부...</b></a><br>
 <sub><a href="https://x.com/aioaipl/status/2134264548987212224">@aioaipl</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135004725364076544/vid/avc1/1368x1578/pueiaxjezClFjYrt.mp4"><img width="100%" src="previews/arctanote-650319.jpg" alt=""><br>
 <b>인체 모델을 JavaScript 전용으로 스크래치 제작 계속 (Three.js, GPT-6.3 Astra 조합) ...</b></a><br>
@@ -7184,13 +7274,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>탐색하면서 살아있는 그림으로 변하는 세계를 구축했습니다. 🎨 포털...</b></a><br>
 <sub><a href="https://x.com/adhirajranjann/status/2135008926827790539">@adhirajranjann</a> · 2:58</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135008744337756160/vid/avc1/1280x720/ETBIBGE__fGwRrhw.mp4?tag=14"><img width="100%" src="previews/chc238377-870341.jpg" alt=""><br>
 <b>「시청해주셔서 감사합니다」 키보드가 없습니다. 마우스가 없습니다. 컨트롤러가 없습니다. 주의가 필요한 전부입니다....</b></a><br>
 <sub><a href="https://x.com/chc238377/status/2135008862482870341">@chc238377</a> · 2:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135003715463491584/vid/avc1/1280x720/BskCBKFhP_6Vz7vw.mp4?tag=14"><img width="100%" src="previews/koen_van_geert-394569.jpg" alt=""><br>
 <b>나는 내가 가장 좋아하는 책 중 하나를 읽을 때 느꼈던 느낌을 재현하고 싶었습니다. 그 순간...</b></a><br>
@@ -7201,13 +7291,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>자정 이후 식료품 저장실에서는 무슨 일이 발생합니까? 🌙 세 개의 작은 마을, 커피로 움직이는 트램,...</b></a><br>
 <sub><a href="https://x.com/PixSnack/status/2135000936364097754">@PixSnack</a> · 1:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134714727473561600/vid/avc1/1280x720/t1o-fhk0BCO1z5_g.mp4?tag=14"><img width="100%" src="previews/atelierraise-914729.jpg" alt=""><br>
 <b>메가 요트의 컨셉 디자인을 CAD 데이터로 자연 언어와 그림만으로 제작 한 개인 연구 CAD 커널 : SMLib (NVIDIA) 렌더링 : Blender ...</b></a><br>
 <sub><a href="https://x.com/AtelierRaise/status/2134997325495914729">@AtelierRaise</a> · 1:55</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134961756942352384/vid/avc1/720x1280/cRhIHq7WFZDtgNkr.mp4?tag=14"><img width="100%" src="previews/grostein-859006.jpg" alt=""><br>
 <b>1981년 차이나타운. 저는 한 레스토랑으로 시작했습니다. 그것은 전체 블록으로 변했습니다: 찻집,...</b></a><br>
@@ -7218,13 +7308,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>소리 켜기 🎧 처음 세 음을 들으셨나요? 만타의 대답을 들어보세요. 공명을 만들었어요...</b></a><br>
 <sub><a href="https://x.com/milkteatimee/status/2134961801674801185">@milkteatimee</a> · 0:09</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134942216712077312/vid/avc1/1280x720/catSEZr3UnE8cRTE.mp4"><img width="100%" src="previews/junyeongk05-622437.jpg" alt=""><br>
 <b>주식으로 딸 키우기 주식 투자로 딸을 키울 수 있나요? 시작...</b></a><br>
 <sub><a href="https://x.com/Junyeongk05/status/2134942261775622437">@Junyeongk05</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134878901101109248/vid/avc1/1280x720/ifxnAPTjCYA7C1gS.mp4?tag=14"><img width="100%" src="previews/gangjingu658201-266229.jpg" alt=""><br>
 <b>기계 만들기 — SERAPH 날개 달린 기계는 어떻게 작은 고리를 집나요? 보폭 중간에 일시정지...</b></a><br>
@@ -7235,13 +7325,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>막차 집으로 돌아가는 막차에서 잠에 빠진 소년... GPT-6.3 Astra로 제작...</b></a><br>
 <sub><a href="https://x.com/Unf0ld_ing/status/2134878605461364804">@Unf0ld_ing</a> · 3:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134874528094601216/vid/avc1/1920x1080/uOcp5MMEnaPrAwHp.mp4"><img width="100%" src="previews/unf0ld_ing-295671.jpg" alt=""><br>
 <b>Orbital Dive 거대 행성을 휩쓸고 있는 폭풍 속으로 뛰어들면 어떤 세계가 기다리고 있을까요...</b></a><br>
 <sub><a href="https://x.com/Unf0ld_ing/status/2134875474950295671">@Unf0ld_ing</a> · 3:13</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134873764064100357/vid/avc1/1920x1080/EaFtnIAGj91zDH_K.mp4"><img width="100%" src="previews/die54minute-850617.jpg" alt=""><br>
 <b>노이슈반슈타인의 첫 번째 버전에서는 성 자체가 언덕 위에 서 있었습니다. 그만큼...</b></a><br>
@@ -7252,13 +7342,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>저는 화면에 좀 더 역동적인 것을 표시하고 싶었습니다. 그래서 저는 Framed Worlds를 다음과 같이 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/zachlisko/status/2134862909033283951">@zachlisko</a> · 2:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134861552826155008/pu/vid/avc1/1440x720/2J1KtmKunS_mp-dM.mp4?tag=12"><img width="100%" src="previews/stackbyteid-061119.jpg" alt=""><br>
 <b>AI가 만든, 걸어 들어갈 수 있는 영화. GPT-6.3 아스트라가 몽생미셸 영화를 만든 곳은...</b></a><br>
 <sub><a href="https://x.com/stackbyteid/status/2134861618966061119">@stackbyteid</a> · 1:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134837191243108352/vid/avc1/1280x720/9ErOnuE_IMkKFHwU.mp4?tag=14"><img width="100%" src="previews/jeffstrav-926804.jpg" alt=""><br>
 <b>심연으로 내려가는 것은 쉽습니다. 돌아 오는 것은 또 다른 이야기입니다. Ecos de Orth를 만들었습니다.</b></a><br>
@@ -7269,13 +7359,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>노즈타운 🐾 40cm 높이에서 본 황혼의 한국골목. 우리의 진짜 개 4마리: 반죽 밀기,...</b></a><br>
 <sub><a href="https://x.com/seangold8888/status/2134811310840033514">@seangold8888</a> · 1:54</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134761238961762304/vid/avc1/1280x720/gl1qfxQhv6xYGzcR.mp4?tag=14"><img width="100%" src="previews/iamzellaso-641875.jpg" alt=""><br>
 <b>🌊 해수면 아래 10,935미터까지 다이빙할 수 있다면 어떨까요? 인터랙티브한 Pélago를 만나보세요...</b></a><br>
 <sub><a href="https://x.com/iamzellaso/status/2134761320138641875">@iamzellaso</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134755982475481088/vid/avc1/1080x1080/2VFQpU_0G4ivzAKy.mp4"><img width="100%" src="previews/borq_10-908821.jpg" alt=""><br>
 <b>GPT-6.3 Astra로 제작되었습니다. 400,000개의 입자. 두 개의 이미지. 하나의 3D 개체입니다. 모핑이 없습니다. 아니요...</b></a><br>
@@ -7286,13 +7376,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>나는 나만의 AI 하네스를 만들었습니다. Codex + VS Code + OpenClaw, 몇 가지 변형이 포함되어 있습니다. 그것은...</b></a><br>
 <sub><a href="https://x.com/EpicMindArt/status/2134732062787559444">@EpicMindArt</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134731053571162112/vid/avc1/1280x720/ErQdS6laHQgNqkFI.mp4"><img width="100%" src="previews/cashiki_offcial-398405.jpg" alt=""><br>
 <b>GPT-6.3 Astra를 사용하여 이 영상을 만들었습니다. 이 영상을 얻는 데 초안이 하나만 필요했습니다. 그것은...</b></a><br>
 <sub><a href="https://x.com/cashiki_offcial/status/2134731115248398405">@cashiki_offcial</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134720161332740096/vid/avc1/1280x720/OIqVeVw4VEDiVZ_S.mp4?tag=14"><img width="100%" src="previews/dr_sky12-477495.jpg" alt=""><br>
 <b>VITA: The Living World 🧬🌍 인체의 환상적인 세계. 포도당을 실제와 교환하세요...</b></a><br>
@@ -7303,13 +7393,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>당신은 1889년 서울의 까치입니다. 어디에 착륙하는지 확인하세요. 궁궐에서는 봄이 겨울로 변한다....</b></a><br>
 <sub><a href="https://x.com/ParkOnX/status/2134717904549478505">@ParkOnX</a> · 1:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134703661234151425/vid/avc1/1920x1080/ZmIqfnL1pjij4H-i.mp4"><img width="100%" src="previews/soucapi-376485.jpg" alt=""><br>
 <b>나는 지난 며칠 동안 GPT-6.3 Astra를 사용하여 과거를 되돌아보는 우주를 구축했습니다...</b></a><br>
 <sub><a href="https://x.com/soucapi/status/2134705800975376485">@soucapi</a> · 2:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134556992945446912/vid/avc1/1280x720/cgtwfr3nM4NhDaUS.mp4?tag=14"><img width="100%" src="previews/regtroka-464558.jpg" alt=""><br>
 <b>호랑이는 해변을 가질 수 있습니다. 나는 나무 꼭대기에 건물을 짓고 있습니다. 반얀스카이를 만들었어요...</b></a><br>
@@ -7320,13 +7410,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>그 쿠키는 산타를 위한 것이었어요. 그래서 누군가는 산타가 되어야 했어요. gpt-6.3 astra가 이것을 만들었습니다...</b></a><br>
 <sub><a href="https://x.com/kaireceipts/status/2134691515763237310">@kaireceipts</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134675921248669696/vid/avc1/1920x1080/K6c_97gKpcNpoI4U.mp4"><img width="100%" src="previews/hiroshikiyokawa-124810.jpg" alt=""><br>
 <b>통차 레이스 PV, 예의 제작 중 🏁 @maemae_30 'HATSUNE Racing Yaris' vs @t_bros2</b></a><br>
 <sub><a href="https://x.com/hiroshikiyokawa/status/2134678437487124810">@hiroshikiyokawa</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134675921248669696/vid/avc1/1920x1080/K6c_97gKpcNpoI4U.mp4"><img width="100%" src="previews/hiroshikiyokawa-355463.jpg" alt=""><br>
 <b>통차 레이스 PV, 예의 제작 중 🏁 @maemae_30 'HATSUNE Racing Yaris' vs @t_bros2</b></a><br>
@@ -7337,13 +7427,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>통차 레이스 PV, 예의 제작 중 🏁 maemae 'HATSUNE Racing Yaris' vs t-bros</b></a><br>
 <sub><a href="https://x.com/hiroshikiyokawa/status/2134677251434434804">@hiroshikiyokawa</a> · 0:50</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134676323058556928/pu/vid/avc1/720x1280/7umwEtCLcea9mHP-.mp4?tag=12"><img width="100%" src="previews/anicca_app-994220.jpg" alt=""><br>
 <b>붙잡는 것을 멈추면 어떻게 되나요? 작은 새를 가까이 그리려면 길게 누르세요. 놓고 지켜보세요...</b></a><br>
 <sub><a href="https://x.com/anicca_app/status/2134676521339994220">@anicca_app</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134668329315090432/vid/avc1/1080x1350/LSWBIpypM1yL7BKb.mp4"><img width="100%" src="previews/kaireceipts-655199.jpg" alt=""><br>
 <b>당신은 여행 가방 하나를 기다리고 있습니다. 지금까지: 양말, 선인장, 교통 원뿔. gpt-6.3 아스트라...</b></a><br>
@@ -7354,13 +7444,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Tripo H3.5에서 생성된 모델을 사용하여 GPT-6.3 Astra를 사용하여 호그와트 장면을 만들었습니다....</b></a><br>
 <sub><a href="https://x.com/ZHUOZI6767/status/2134670143343190229">@ZHUOZI6767</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134657924299739136/vid/avc1/1280x720/LmDCgdreLoodz8LO.mp4?tag=14"><img width="100%" src="previews/hayashi311-752057.jpg" alt=""><br>
 <b>GPT-6.3 Astra로 코기엉덩이를 만들어봤습니다. 코기의 나머지 부분도 거기에 있습니다. 그것은 달립니다...</b></a><br>
 <sub><a href="https://x.com/hayashi311/status/2134658089219752057">@hayashi311</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134652969140555776/vid/avc1/1280x720/m1GbE_1V-qu2CoCC.mp4?tag=14"><img width="100%" src="previews/metacamp_-973425.jpg" alt=""><br>
 <b>GPT-6.3 Astra로 풀 3DCG 영상 제작의 검증을 했습니다. 프롬프트 전문도 소비 크레딧(걸린 비용의 환율)도 공개하고 있습니다. ...</b></a><br>
@@ -7371,13 +7461,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>[GPT-6.3 Astra 데모 | 입체 음향] 🎧 헤드폰 이어폰으로 들어주세요. 1980 년대, 아르헨티나의 기술자 휴고 주카렐리 (Hugo ...</b></a><br>
 <sub><a href="https://x.com/SeiraHisada/status/2135008751191290351">@SeiraHisada</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134855180478767104/vid/avc1/3240x2160/LVxnqM4zRtePqiku.mp4"><img width="100%" src="previews/diariobitcoin-316842.jpg" alt=""><br>
 <b>레이브. 외부 자산 없이 GPT 6.3 Astra 및 Three.js를 사용하여 완전히 코드로 제작되었습니다...</b></a><br>
 <sub><a href="https://x.com/DiarioBitcoin/status/2135002666409316842">@DiarioBitcoin</a> · 1:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134984808535396352/vid/avc1/1280x720/ff_blJVmNCt14XmU.mp4"><img width="100%" src="previews/bokulabox-277730.jpg" alt=""><br>
 <b>GPT-6.3 Astra로 blender로 만들어 19판째로 드디어 이 마무리까지 이것</b></a><br>
@@ -7388,13 +7478,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Busy port diorama Made in three.js by GPT 6.3 Astra #diorama #디오라마</b></a><br>
 <sub><a href="https://x.com/NosaRiko/status/2134975905982562638">@NosaRiko</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134125074982871040/vid/avc1/1716x1080/cBeR5vL0-Mzbua-9.mp4"><img width="100%" src="previews/realfedeuru-643326.jpg" alt=""><br>
 <b>영화 같은 3D 스노우보드 게임을 구축하는 GPT-6.3 Astra</b></a><br>
 <sub><a href="https://x.com/RealFedeURU/status/2134952743936643326">@RealFedeURU</a> · 1:02</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134601813059932160/vid/avc1/2560x1440/ErLlSxJ-mLmamw3k.mp4"><img width="100%" src="previews/realfedeuru-270587.jpg" alt=""><br>
 <b>자바스크립트 + Three.js + 레이피어 3D. 21차례 수정 GPT-6.3 Astra + Tripo - 2+...</b></a><br>
@@ -7405,13 +7495,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>거북선(거북선) GPT-6.3 Astra + Blender</b></a><br>
 <sub><a href="https://x.com/MinHoHwang1/status/2134942967630819432">@MinHoHwang1</a> · 1:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134906756790923264/vid/avc1/1280x720/tIWqzo1tNERrkFpT.mp4?tag=14"><img width="100%" src="previews/andromedaalien3-944794.jpg" alt=""><br>
 <b>GPT 6.3 Astra에서 애니메이션과 3D 모델에 도전했지만 어려운 시행 착오 중에 Codex의 상한선이 왔습니다 ...</b></a><br>
 <sub><a href="https://x.com/AndromedaAlien3/status/2134907669827944794">@AndromedaAlien3</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134855327023546368/vid/avc1/1280x720/4aTqEM6jzp5RMigk.mp4?tag=14"><img width="100%" src="previews/davidaldamana-687877.jpg" alt=""><br>
 <b>베니스에서 일식을 어디서 찾을 수 있나요? 종 두 개를 가지고 있는 고양이를 찾아보세요. 노크해...</b></a><br>
@@ -7422,13 +7512,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>@Klonzu 단일 파일 LLM 셰이더가 점점 더 활발해지고 있습니다. 방금 GPT-6.3 Astra, Gemini 헬륨을 주었습니다...</b></a><br>
 <sub><a href="https://x.com/alvinguagua/status/2134841102658367968">@alvinguagua</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134819032352096256/vid/avc1/960x720/WUjVtvqLELnd3SH9.mp4"><img width="100%" src="previews/thatsavant-794980.jpg" alt=""><br>
 <b>최신 DeepSeek 체크포인트에 LEGO Sagrada Família PDF 지침을 제공합니다. 그것은 ...</b></a><br>
 <sub><a href="https://x.com/thatsavant/status/2134819556757794980">@thatsavant</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134767857653194752/vid/avc1/1080x1920/Mxi6FM6ZBkmyPHJI.mp4"><img width="100%" src="previews/tomaszbabiec-709603.jpg" alt=""><br>
 <b>GPT-6.3 Astra + Saisify 워크플로를 사용한 또 다른 실험입니다. 이번에는 AI 크리에이터 두 명이...</b></a><br>
@@ -7439,13 +7529,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>레고는 이것을 싫어할 것입니다. 나는 GPT-6.3 Astra에게 무작위로 쌓인 LEGO 더미 사진을 주고 물었습니다.</b></a><br>
 <sub><a href="https://x.com/tolikovv/status/2134767008353075357">@tolikovv</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134759139091914753/pu/vid/avc1/720x1280/Pp2PJs4P7YWjMlQF.mp4?tag=12"><img width="100%" src="previews/abakagunduz-596052.jpg" alt=""><br>
 <b>블렌더에서 두 모델이 보스포러스 해협을 그렸습니다. 교량의 주 경간은 실제로 1,074...</b></a><br>
 <sub><a href="https://x.com/abakagunduz/status/2134759196612596052">@abakagunduz</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134505901587410945/vid/avc1/1920x1080/QVn7XuuFFRilCKqm.mp4"><img width="100%" src="previews/notinyourfeed-038596.jpg" alt=""><br>
 <b>이 Pixar의 매력적인 3D 만화 마우스 — 노란색 재킷, 니트 녹색 스카프, 6개의 자물쇠...</b></a><br>
@@ -7456,13 +7546,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>31년간의 전쟁, 진흙탕은 살아있습니다. 병사들의 이름이 새겨진 종을 울려보세요...</b></a><br>
 <sub><a href="https://x.com/weibinzhong_at/status/2134739587582885959">@weibinzhong_at</a> · 2:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134605994156077056/vid/avc1/2160x3840/EHg-JIQcfIuHy_5I.mp4"><img width="100%" src="previews/learnwithcheer-104724.jpg" alt=""><br>
 <b>두바이의 타워를 클릭하세요. 아파트를 선택하세요. 아무도 촬영하지 않은 투어를 시청해 보세요. 🙌 잘못된 결정...</b></a><br>
 <sub><a href="https://x.com/learnwithcheer/status/2134725521326104724">@learnwithcheer</a> · 1:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134650983154081792/vid/avc1/1920x804/l5EDBMTqlzay2sMY.mp4"><img width="100%" src="previews/akashbcm-558805.jpg" alt=""><br>
 <b>@0xMovez 님의 글에서 @AmirMushich 님의 자동차 추격 영상을 보고 GPT-6.3 Astra를 테스트해봤습니다...</b></a><br>
@@ -7473,13 +7563,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>@0xMovez 님의 글에서 @AmirMushich 님의 자동차 추격 영상을 보고 GPT-6.3 Astra를 테스트해봤습니다...</b></a><br>
 <sub><a href="https://x.com/Akashbcm/status/2134715011717095662">@Akashbcm</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134324578029600768/vid/avc1/1080x1350/rM1hZ9kyGFPsX_nt.mp4"><img width="100%" src="previews/21stsellout-884896.jpg" alt=""><br>
 <b>@athensxbt는 GPT-6.3 Astra와 Claude Opus 5.6에 Richard를 구축하라는 동일한 프롬프트를 제공했습니다...</b></a><br>
 <sub><a href="https://x.com/21stSellout/status/2134704806379884896">@21stSellout</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134703619538567168/vid/avc1/1660x720/4eD0QGJnQg53GP-J.mp4?tag=14"><img width="100%" src="previews/stonemonkeyfilm-791955.jpg" alt=""><br>
 <b>@higgsfield_ai 주말 동안 내 MacBook M4 Max에서 이것을 복제하려고 시도했습니다.</b></a><br>
@@ -7490,13 +7580,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>@higgsfield_ai의 GPT-6.3 Astra 필름을 내 MacBook에 복제하려고 했습니다.</b></a><br>
 <sub><a href="https://x.com/StoneMonkeyFilm/status/2134703477573955841">@StoneMonkeyFilm</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134701711558082560/vid/avc1/1280x720/bG9oHm0AdMzFBLTW.mp4?tag=14"><img width="100%" src="previews/werchotamalcolm-393085.jpg" alt=""><br>
 <b>프롬프트 하나. GPT-6.3 Astra는 Blender를 열고 실제 고도에서 콘스탄스 호수를 건설했습니다...</b></a><br>
 <sub><a href="https://x.com/werchotamalcolm/status/2134701789576393085">@werchotamalcolm</a> · 1:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134690591145635840/vid/avc1/3840x2160/kEg4XD80U1-Wl3aJ.mp4"><img width="100%" src="previews/zouxuoz_-359697.jpg" alt=""><br>
 <b>@OpenAI의 GPT-6.3 Astra 및 @3js를 사용하여 무엇을 구축할 수 있는지는 정말 놀랍습니다.</b></a><br>
@@ -7507,13 +7597,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Blender로 처음부터 제작된 상세한 3D 자동차입니다. GPT-6.3 Astra는 Python 스크립트를 작성했지만...</b></a><br>
 <sub><a href="https://x.com/jassimamanullah/status/2134692805775872435">@jassimamanullah</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134685013933518848/vid/avc1/1280x720/V6bEZd7zqwAXT8Yn.mp4"><img width="100%" src="previews/zxx1247960-508097.jpg" alt=""><br>
 <b>GPT-6.3 Astra를 56시간 동안 지속적으로 실행한 후 Blender를 사용하여 이것을 만들었습니다...</b></a><br>
 <sub><a href="https://x.com/zxx1247960/status/2134685097387508097">@zxx1247960</a> · 0:27</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134637090339999744/vid/avc1/1080x1920/PC58tOW5cUlbVK6v.mp4"><img width="100%" src="previews/jassimamanullah-770696.jpg" alt=""><br>
 <b>이 3D 애니메이션 스타일은 32개 동영상에서 조회수 1억 3100만 회를 기록했습니다. 각각 12시간이 걸렸습니다. 이제 AI...</b></a><br>
@@ -7524,13 +7614,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>그는 AI에게 뉴욕을 통한 시간 여행을 요청했습니다. GPT-6.3 아스트라가 오래된 가족사진을 복원했는데...</b></a><br>
 <sub><a href="https://x.com/theupsideap/status/2134650270256664687">@theupsideap</a> · 0:59</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134649195319484416/vid/avc1/1080x1920/gW6TGYKCrS0zY4d8.mp4?tag=16"><img width="100%" src="previews/maverickmaltin-238492.jpg" alt=""><br>
 <b>이건 정말 야생이네요...😳 사람들은 이제 ChatGPT를 사용하여 사진에서 집 열쇠를 3D 인쇄하고 있습니다. 이 사람...</b></a><br>
 <sub><a href="https://x.com/maverickmaltin/status/2134649474253238492">@maverickmaltin</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134765294883106817/vid/avc1/1080x1080/mnB13832TFTgaATG.mp4"><img width="100%" src="previews/path_tartib-041840.jpg" alt=""><br>
 <b>#AstraWorlds를 위한 나의 세계 🏔️ K2: 병목 현상. 위성 데이터로 재구성한 진짜 K2…</b></a><br>
@@ -7541,13 +7631,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>당신은 어린 시절의 침실에서 깨어납니다. 때는 2011년 9월 23일 금요일이었습니다. 그 이후의 모든 일은...</b></a><br>
 <sub><a href="https://x.com/BigOaksTree/status/2134807850043990241">@BigOaksTree</a> · 2:53</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134712392391004160/pu/vid/avc1/720x1280/zwI42N8Gs4GYHQVz.mp4?tag=12"><img width="100%" src="previews/lunartechlabs-432164.jpg" alt=""><br>
 <b>동일한 프롬프트, 3D Fusang &amp; Ten Suns 신화를 구축하는 3개의 AI 모델: • GPT 6.3 Astra(Max) —...</b></a><br>
 <sub><a href="https://x.com/lunartechlabs/status/2134712427090432164">@lunartechlabs</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134730971123777536/vid/avc1/720x1280/vHmvOYjfsOefjE_D.mp4"><img width="100%" src="previews/wwwjimm-605015.jpg" alt=""><br>
 <b>GPT-6.3 Astra는 iPhone을 안경이 필요 없는 3D 제품 뷰어로 만들었습니다. 허먼을 이용해서...</b></a><br>
@@ -7558,13 +7648,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>메가라 — 비가 탄생하는 곳. 세 개의 호수가 깨어나도록 노래하고, 장마를 뚫고, 자전거를 타세요...</b></a><br>
 <sub><a href="https://x.com/palaaassh/status/2134870937606742355">@palaaassh</a> · 1:39</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134655331493875712/vid/avc1/1920x1080/crIhlORo5IsevjEG.mp4"><img width="100%" src="previews/zwgagne-266325.jpg" alt=""><br>
 <b>@OpenAI의 Astra Worlds 챌린지의 일환으로 저는 퀘벡의 주권을 상상했습니다.</b></a><br>
 <sub><a href="https://x.com/zwgagne/status/2134656358599266325">@zwgagne</a> · 2:58</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134672728166969344/vid/avc1/1920x1080/7nFSP_UIUpAXobro.mp4"><img width="100%" src="previews/realfedeuru-519536.jpg" alt=""><br>
 <b>GPT-6.3 Astra를 사용하는 브라우저용 3D 모델이 포함된 철권.</b></a><br>
@@ -7575,13 +7665,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>동일한 참조. 같은 프롬프트. 두 개의 브라우저 3D 결과. 내 일회성 테스트에서: GPT-6.3 Astra:...</b></a><br>
 <sub><a href="https://x.com/Simone_dev_com/status/2134696234866610672">@Simone_dev_com</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134712345670619136/pu/vid/avc1/720x1280/BkaefWQ2lUlY1t6r.mp4?tag=12"><img width="100%" src="previews/vaheaslanyann-528335.jpg" alt=""><br>
 <b>동일한 프롬프트, 3D Fusang &amp; Ten Suns 신화를 구축하는 3개의 AI 모델: • GPT 6.3 Astra(Max) —...</b></a><br>
 <sub><a href="https://x.com/vaheaslanyann/status/2134712382450528335">@vaheaslanyann</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134981687335682048/vid/avc1/2400x1080/5b2KGrAHKiVnap6F.mp4"><img width="100%" src="previews/Sumus_Os-600031.jpg" alt=""><br>
 <b>AI를 활용한 3D 환경 조성을 탐구합니다.</b></a><br>
@@ -7592,13 +7682,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Gemini Helium은 Three.js와 Blender로 미래 도시를 렌더링합니다.</b></a><br>
 <sub><a href="https://x.com/kanta13jp1/status/2135104740392681554">@kanta13jp1</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135231020102262784/vid/avc1/1080x1350/Ia-CoNIhXNTLalsB.mp4"><img width="100%" src="previews/husokanus-033788.jpg" alt=""><br>
 <b>야보키르 신다로프는 21번째 생일에 여왕을 희생했습니다. 구케시는 그 자리에서 사임했다.</b></a><br>
 <sub><a href="https://x.com/husokanus/status/2135232042808033788">@husokanus</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135156308261085184/vid/avc1/1080x1350/r3HKbmxOdyBfXvU_.mp4"><img width="100%" src="previews/alex_grankin-356594.jpg" alt=""><br>
 <b>4개의 AI 모델이 나를 Blender의 버거 광고로 만들었습니다. 그들 모두에게 동일한 메시지가 표시됩니다.</b></a><br>
@@ -7609,13 +7699,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>OPUS 5.6이 ASTRA 6.3을 능가합니까?</b></a><br>
 <sub><a href="https://x.com/sandahom/status/2135012909642039773">@sandahom</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135137818779525120/vid/avc1/1280x720/BqxxUTVNqGB6LgYT.mp4"><img width="100%" src="previews/kanta13jp1-799237.jpg" alt=""><br>
 <b>드래곤 뼈대가 있는 환상의 풍경에서 ADA 모드 테스트</b></a><br>
 <sub><a href="https://x.com/kanta13jp1/status/2135137931811799237">@kanta13jp1</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135353892829380608/vid/avc1/1920x1080/Vi5TbAI4BGYUwpxb.mp4"><img width="100%" src="previews/gssxbt-952664.jpg" alt=""><br>
 <b>동일한 3D 기계식 시계 무브먼트 프롬프트, 한 번의 패스, 완전히 다른 두 개의 두뇌.</b></a><br>
@@ -7626,13 +7716,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>동일한 프롬프트, 4가지 AI 모델: 로켓을 발사하고, 부스터를 분리하여 선박에 착륙시킵니다.</b></a><br>
 <sub><a href="https://x.com/alex_grankin/status/2135300561389977932">@alex_grankin</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135297472125652992/vid/avc1/1080x1080/bryJxILilB-K593y.mp4"><img width="100%" src="previews/alex_grankin-249751.jpg" alt=""><br>
 <b>동일한 프롬프트, 4개의 AI 모델: 해질녘 해변을 따라 달리는 골든 리트리버.</b></a><br>
 <sub><a href="https://x.com/alex_grankin/status/2135303077490249751">@alex_grankin</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135297418367262720/vid/avc1/1080x1080/_bdKpEbB9Jz2vpua.mp4"><img width="100%" src="previews/alex_grankin-062143.jpg" alt=""><br>
 <b>동일한 프롬프트, 4개의 AI 모델: 내부에 크리스마스 마을이 있는 스노우 글로브를 선택할 수 있습니다...</b></a><br>
@@ -7643,13 +7733,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>안동 하회마을에서는 조선시대 불꽃놀이가 펼쳐집니다. 로켓은 없어...</b></a><br>
 <sub><a href="https://x.com/horongs_/status/2135027798691729484">@horongs_</a> · 2:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135092114572943360/vid/avc1/1280x720/6uA9ZYgqSGxwaIym.mp4"><img width="100%" src="previews/seangao3d-662993.jpg" alt=""><br>
 <b>나는 아직도 GPT-6.3 Astra를 믿을 수 없으며 Blender에서 이 CGI 악몽을 만들었습니다.</b></a><br>
 <sub><a href="https://x.com/seangao3d/status/2135092333733662993">@seangao3d</a> · 3:06</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135089645142552576/vid/avc1/1920x1080/dfqs--ljzHVnMHd4.mp4"><img width="100%" src="previews/HoytLindley-858403.jpg" alt=""><br>
 <b>성운을 통과해 날아간다면 어떤 느낌일까요?</b></a><br>
@@ -7660,13 +7750,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>빌린 빛의 비하인드 ✨</b></a><br>
 <sub><a href="https://x.com/Simskin3/status/2135326299094716509">@Simskin3</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135102095518752769/vid/avc1/1280x720/7Onlc2-n1yfUdJaE.mp4?tag=14"><img width="100%" src="previews/evgeniichekov-069709.jpg" alt=""><br>
 <b>엽서 속으로 들어갈 수 있다면 어떨까요?</b></a><br>
 <sub><a href="https://x.com/evgeniichekov/status/2135102361593069709">@evgeniichekov</a> · 1:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135363543457259522/vid/avc1/1356x986/i8Jv9DlcBsfpjjxe.mp4"><img width="100%" src="previews/EamonMcKiernan5-050229.jpg" alt=""><br>
 <b>키미K3.2 플래시 파고다섬 키미코드로 원샷!</b></a><br>
@@ -7677,13 +7767,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>우리는 1,300개 이상의 3D 모델을 오픈소스로 제공했습니다.</b></a><br>
 <sub><a href="https://x.com/hervenivon/status/2135371076070711555">@hervenivon</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135315374669512704/vid/avc1/1280x918/hEovUe3kw3rYbCsn.mp4"><img width="100%" src="previews/coderafmaghari-530745.jpg" alt=""><br>
 <b>프롬프트 하나. 두 가지 모델. 나는 어느 것을 배송할지 이미 알고 있습니다.</b></a><br>
 <sub><a href="https://x.com/coderafmaghari/status/2135315407762530745">@coderafmaghari</a> · 1:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135027194376388608/vid/avc1/1280x720/t4fCp0mHqxca3JJI.mp4?tag=14"><img width="100%" src="previews/sangjin57765244-040377.jpg" alt=""><br>
 <b>바다 가장자리를 항해할 수 있다면 어떨까요?</b></a><br>
@@ -7694,13 +7784,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>프로젝트 마이애미를 소개합니다.</b></a><br>
 <sub><a href="https://x.com/zainnotfoundMC/status/2135096544122810763">@zainnotfoundMC</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135333777954279424/vid/avc1/720x720/-DhSIAlmdGaPOKTw.mp4?tag=14"><img width="100%" src="previews/DevTakumaro-714533.jpg" alt=""><br>
 <b>Astra와 Tripo를 사용한 3D 모델링의 하루 vs. Opus를 사용한 10분</b></a><br>
 <sub><a href="https://x.com/DevTakumaro/status/2135335361341714533">@DevTakumaro</a> · 0:13</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135285418895532032/vid/avc1/720x1280/YlHZmVSMLKEPY4YP.mp4?tag=14"><img width="100%" src="previews/TokenMorning-385327.jpg" alt=""><br>
 <b>Claude Opus 5.6은 새로운 #1입니다: GPT-6.3 Astra의 65 대 61입니다.</b></a><br>
@@ -7711,13 +7801,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>약 30시간의 작업 끝에 드디어 완성되었습니다. 향상된 기능 덕분에…</b></a><br>
 <sub><a href="https://x.com/muranamuuyo/status/2135347181355991059">@muranamuuyo</a> · 2:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135351545520930816/vid/avc1/1280x720/pyMCYaz3ZYgoAlCl.mp4"><img width="100%" src="previews/shuminchuuu-319921.jpg" alt=""><br>
 <b>Astra 6.3으로 입자포 만들기</b></a><br>
 <sub><a href="https://x.com/shuminchuuu/status/2135351612793319921">@shuminchuuu</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135361121032994816/vid/avc1/1920x1080/mHDfDfsWP1rh3Ttb.mp4"><img width="100%" src="previews/i988Oo-394763.jpg" alt=""><br>
 <b>GPT-6.3 Astra+Blender+Muse 사용</b></a><br>
@@ -7728,13 +7818,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>gpt-6.3-astra를 사용하여 원시 WebGL2(gzip으로 압축된 7.8KB,…</b></a><br>
 <sub><a href="https://x.com/vincentko_dev/status/2135368077026246882">@vincentko_dev</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135387917350543361/vid/avc1/1920x1080/7uKPUKxybCB-O7Ht.mp4"><img width="100%" src="previews/zwgagne-784175.jpg" alt=""><br>
 <b>@OpenAIDevs Astra Worlds 챌린지를 위해 저는 2050년의 주권 퀘벡을 상상했습니다. ⚜️</b></a><br>
 <sub><a href="https://x.com/zwgagne/status/2135388051731784175">@zwgagne</a> · 2:58</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135297735502778368/vid/avc1/1080x1080/H862LZ093si3YhYB.mp4"><img width="100%" src="previews/alex_grankin-737060.jpg" alt=""><br>
 <b>동일한 프롬프트, 4개의 AI 모델: 두 막대기 사이의 쿵푸 싸움.</b></a><br>
@@ -7745,13 +7835,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>동일한 프롬프트, 3개의 AI 모델, 각각 5개의 실행: 녹색 언덕 위의 빨간 자전거.</b></a><br>
 <sub><a href="https://x.com/MatterUnfolds/status/2135391273796170138">@MatterUnfolds</a> · 0:34</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135298191729795072/vid/avc1/1080x1080/15brMybCuAm_p-sE.mp4"><img width="100%" src="previews/alex_grankin-529882.jpg" alt=""><br>
 <b>동일한 프롬프트, 4개의 AI 모델: 3D 기계식 시계를 하나씩 분해하세요.</b></a><br>
 <sub><a href="https://x.com/alex_grankin/status/2135398707994529882">@alex_grankin</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135401595542306816/vid/avc1/1280x720/m8JJULCt6eCPVdlP.mp4?tag=14"><img width="100%" src="previews/travestyalpha-982988.jpg" alt=""><br>
 <b>잠에서 깨어났을 때 Gladiator 사운드트랙이 머릿속에 맴돌았습니다. 그래서 로마군 81명을 지휘했는데…</b></a><br>
@@ -7762,13 +7852,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>2013년에 집 뒷골목에서 세 장의 사진을 찍었습니다. 몇 년 후, 나는 한 번도 시도하지 못한 기회를 원했습니다…</b></a><br>
 <sub><a href="https://x.com/ChineseDavid376/status/2135417634225320203">@ChineseDavid376</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135413658247442433/vid/avc1/1772x1080/AOkxB619ylFZgZ9k.mp4"><img width="100%" src="previews/jackyang-177092.jpg" alt=""><br>
 <b>Opus 5.6은 3D에서 훨씬 더 좋아졌기 때문에 Gemini Neon 및 GPT-6.3 Astr과 정면으로 대결했습니다.</b></a><br>
 <sub><a href="https://x.com/jackyang/status/2135418181112177092">@jackyang</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135427354184876032/vid/avc1/1920x1080/mhu8f-Az0Y_s1MXH.mp4"><img width="100%" src="previews/sidequest_irl-995307.jpg" alt=""><br>
 <b>Opus 5.6과 Astra 6.3은 방금 Apollo 11에 착륙했습니다.</b></a><br>
@@ -7779,13 +7869,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>이것은 릴이 나를 질투하게 만들었기 때문에 시작되었습니다. 누군가 Astra 6.3을 사용하여 일본 DR을 구축했습니다…</b></a><br>
 <sub><a href="https://x.com/adenbuildsai/status/2135429658674094287">@adenbuildsai</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135429526490677248/vid/avc1/1280x720/85mSdy67TUUbowVZ.mp4"><img width="100%" src="previews/cat2k1963-924914.jpg" alt=""><br>
 <b>정말 놀랍게도 우리입니다. 이는 Astra 6.3을 뻣뻣하게 프롬프트할 필요가 없는 방법을 보여줍니다... 이것은…</b></a><br>
 <sub><a href="https://x.com/cat2k1963/status/2135429831575924914">@cat2k1963</a> · 3:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135364497531396096/vid/avc1/1080x1350/ckavwfryh3S70Bp1.mp4"><img width="100%" src="previews/burakbuilds-890774.jpg" alt=""><br>
 <b>나는 여전히 GPT-6.3 Astra를 내 코드베이스에서 멀리 떨어져 있습니다.</b></a><br>
@@ -7796,13 +7886,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>블렌더 아스트라 6.3 지난주 실험입니다. 컨셉부터 렌더링까지 2시간 걸렸습니다.</b></a><br>
 <sub><a href="https://x.com/Opusgeo/status/2135443907735392259">@Opusgeo</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135465188899897344/vid/avc1/1080x1620/hFhMawVM8XXlkP1N.mp4"><img width="100%" src="previews/ferroblob-318178.jpg" alt=""><br>
 <b>제니퍼 로렌스가 손 움직임으로 측정하여 자신이 팀 예레미야인 이유를 설명합니다.</b></a><br>
 <sub><a href="https://x.com/ferroblob/status/2135465236874318178">@ferroblob</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135492565030027264/vid/avc1/864x720/VJ8s92GcnwqTd-8U.mp4?tag=14"><img width="100%" src="previews/dnhrknss-446568.jpg" alt=""><br>
 <b>후속 연구: T-800 본체, 조작 및 애니메이션. 목표는 편집 가능한 프로덕션을 구축하는 것입니다.</b></a><br>
@@ -7813,13 +7903,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>저는 Blender에서 Chat GPT 6.3 Astra로 작업했습니다.</b></a><br>
 <sub><a href="https://x.com/conanfredleseul/status/2135496091785212333">@conanfredleseul</a> · 0:06</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135523637989957632/vid/avc1/1280x720/oSfHsJ4RKozGG2em.mp4?tag=14"><img width="100%" src="previews/ElijaSold-525508.jpg" alt=""><br>
 <b>Opus 5.6은 이제 블렌더에서 꽤 괜찮습니다 🙌</b></a><br>
 <sub><a href="https://x.com/ElijaSold/status/2135525226452525508">@ElijaSold</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135527437295648768/vid/avc1/720x720/M1YcgNOZxuAy6dfb.mp4?tag=14"><img width="100%" src="previews/DadAndSonLab-908900.jpg" alt=""><br>
 <b>정오에 화성 탐사선에 무선 통신을 보낸다고 상상해 보세요. 안녕하세요. 거기까지 가는데 10분 정도 걸립니다. 로브…</b></a><br>
@@ -7830,13 +7920,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>아처만의 3D 세계를 만들어봤습니다! 앞으로 더 많이 올 것입니다! 🦴</b></a><br>
 <sub><a href="https://x.com/mr_keyboarder/status/2135528113580728758">@mr_keyboarder</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135532459567525888/vid/avc1/720x1280/sGv5ZBsWxxRkEdrw.mp4?tag=14"><img width="100%" src="previews/TROWBRIDGELS-540943.jpg" alt=""><br>
 <b>GPT 6.3 Astra에 4개의 단어를 입력하고 1개의 독립형 HTML 파일로 전체 브래지어에 애니메이션을 적용했습니다.</b></a><br>
 <sub><a href="https://x.com/TROWBRIDGELS/status/2135532531470540943">@TROWBRIDGELS</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135566311459811328/vid/avc1/1280x544/oh2RSqU0kDJd3saC.mp4?tag=14"><img width="100%" src="previews/younghoax20-514669.jpg" alt=""><br>
 <b>나방의 눈으로 본 용은 어떤 모습일까요?</b></a><br>
@@ -7847,13 +7937,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>개방형 데이터, Three.js 및 WebGPU를 사용한 실시간 렌더링 재현</b></a><br>
 <sub><a href="https://x.com/AllegrettoJP/status/2135584734898245743">@AllegrettoJP</a> · 9:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135588369702723584/vid/avc1/1920x1080/CJDpwuDVuawmYis0.mp4"><img width="100%" src="previews/serhatbuilds-878856.jpg" alt=""><br>
 <b>#Blender에서 GPT-6.3 Astra에게 화물열차 위로 랠리카를 뛰어넘어달라고 요청했습니다.</b></a><br>
 <sub><a href="https://x.com/serhatbuilds/status/2135588572853878856">@serhatbuilds</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135620225693597696/vid/avc1/720x1280/RYQSE3K1g9m5FDNz.mp4"><img width="100%" src="previews/IndSocial_CR-693441.jpg" alt=""><br>
 <b>ChatGPT 아스트라 vs 클로드: 아이폰 광고를 더 잘 만든 사람..?</b></a><br>
@@ -7864,13 +7954,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>@cludeai 유망해 보이네요!</b></a><br>
 <sub><a href="https://x.com/CrowdWiggel/status/2135634995847037164">@CrowdWiggel</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135686060940328961/vid/avc1/1760x1080/GtWswiKsyZighYYH.mp4"><img width="100%" src="previews/kevinluoya-741569.jpg" alt=""><br>
 <b>드론이 초고층 빌딩 옆면에 착륙할 수 있다면 어떨까요?</b></a><br>
 <sub><a href="https://x.com/kevinluoya/status/2135687248171741569">@kevinluoya</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136096545829531648/vid/avc1/3840x2160/XAVkGSQr7nmJXMZe.mp4"><img width="100%" src="previews/bytebot-313022.jpg" alt=""><br>
 <b>Long been a fan of the Nakagin Capsule Tower, part of the Japanese Metabolism movement th…</b></a><br>
@@ -7881,13 +7971,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>TWO ELVES BUMPED SANTA'S LADDER ON CHRISTMAS EVE AND EVERY SHELF IN HIS WAREHOUSE CAME DO…</b></a><br>
 <sub><a href="https://x.com/Scratcherrrr/status/2136094040911196329">@Scratcherrrr</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136090252247015424/vid/avc1/1920x1080/CqcL82I3mUkR62Yf.mp4"><img width="100%" src="previews/coder_chao-730720.jpg" alt=""><br>
 <b>The first 4 seconds are v1. When the bell rings, v2 begins.</b></a><br>
 <sub><a href="https://x.com/coder_chao/status/2136090721484730720">@coder_chao</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136090367468638208/vid/avc1/1138x640/-qoOjFEZ50wCBb_p.mp4"><img width="100%" src="previews/impactxadvisory-531240.jpg" alt=""><br>
 <b>🇮🇳 Ancient Varanasi meets futuristic AI! ✨</b></a><br>
@@ -7898,13 +7988,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>🧨THIS ISN'T REAL. IT WAS MADE WITH GPT 6.3 Astra</b></a><br>
 <sub><a href="https://x.com/John1cs2/status/2136088075100913923">@John1cs2</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136085242691878912/vid/avc1/720x1280/ccFzhseAO2PFp_cc.mp4?tag=14"><img width="100%" src="previews/JimmyChengw57-459760.jpg" alt=""><br>
 <b>Where do you think this lake is?</b></a><br>
 <sub><a href="https://x.com/JimmyChengw57/status/2136087665464459760">@JimmyChengw57</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136087080413663232/vid/avc1/1280x720/_udpRUGLF3fRwVEe.mp4"><img width="100%" src="previews/1997JohnUtah-859956.jpg" alt=""><br>
 <b>Fed a real apartment video to Codex (6.3 Astra persistent) — it built, rendered, and iter…</b></a><br>
@@ -7915,13 +8005,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra finished this film in 34 minutes. Opus 5.6 took 6 hours 17 minutes.</b></a><br>
 <sub><a href="https://x.com/cpu55/status/2136054300745068846">@cpu55</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136044999989145602/vid/avc1/1280x720/eXCzPFsV6hRPL7z3.mp4?tag=14"><img width="100%" src="previews/ruoxianvo-600203.jpg" alt=""><br>
 <b>After I asked GPT6.3 Astra to help me generate a video of the scenery it deemed the most…</b></a><br>
 <sub><a href="https://x.com/ruoxianvo/status/2136045786429600203">@ruoxianvo</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136029744244350976/vid/avc1/1280x720/yyj4t3NdPGSE2dU-.mp4?tag=14"><img width="100%" src="previews/alvinguagua-473638.jpg" alt=""><br>
 <b>Gemini 4 Neon vs GPT-6.3 Astra: 24 m² of steel plate, 10,000 kg of cargo in 3D.Both solve…</b></a><br>
@@ -7932,13 +8022,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Gemini 4 Neon vs GPT-6.3 Astra — 3D Snowball Fort Duel (judge: DeepSeek V4.1-Flash).Both…</b></a><br>
 <sub><a href="https://x.com/alvinguagua/status/2136029479973818586">@alvinguagua</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136027305596076032/vid/avc1/1920x1080/LKDgBqAGPDYtjK_t.mp4"><img width="100%" src="previews/omersgi-730664.jpg" alt=""><br>
 <b>I asked GPT-6.3 Astra to make a short film about how far one person can go with AI.</b></a><br>
 <sub><a href="https://x.com/omersgi/status/2136027889669730664">@omersgi</a> · 1:48</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136023428763451392/vid/avc1/2160x3840/P4hrqvWsHpYYovrT.mp4"><img width="100%" src="previews/chalmo8888-547864.jpg" alt=""><br>
 <b>I thought the cathedral was enormous.</b></a><br>
@@ -7949,13 +8039,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Which AI model can make MetaHuman's eyes blink more naturally in 3D?</b></a><br>
 <sub><a href="https://x.com/vectro/status/2136002593511936319">@vectro</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135973868930260992/vid/avc1/1280x720/tsPK6Kmw6yec9BF6.mp4?tag=14"><img width="100%" src="previews/8ypY5iqgoic6xVY-874066.jpg" alt=""><br>
 <b>Some walks don’t exist anymore.</b></a><br>
 <sub><a href="https://x.com/8ypY5iqgoic6xVY/status/2135977644193874066">@8ypY5iqgoic6xVY</a> · 0:51</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135976400045981697/vid/avc1/1440x1080/Ntacw-YJ2Qe0-YRy.mp4"><img width="100%" src="previews/dao_leno-570285.jpg" alt=""><br>
 <b>No video model made this crow.</b></a><br>
@@ -7966,13 +8056,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>15 models, 329 days, one test: &quot;draw a pelican riding a bicycle.&quot;</b></a><br>
 <sub><a href="https://x.com/qiwihuixy/status/2135975106396463371">@qiwihuixy</a> · 1:05</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135934768994988032/vid/avc1/720x1280/3duG4xiloFfyXZ2o.mp4?tag=14"><img width="100%" src="previews/citytimelab-826572.jpg" alt=""><br>
 <b>Three blocks of Lower Manhattan used to be the East River. How did NYC build streets on w…</b></a><br>
 <sub><a href="https://x.com/citytimelab/status/2135934877698826572">@citytimelab</a> · 0:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135933386992586752/vid/avc1/1920x1080/HORRUa0-vSVvg9sE.mp4"><img width="100%" src="previews/valhalla_dev-966007.jpg" alt=""><br>
 <b>SHEAR RATE - Me+Hermes+Astra 6.3</b></a><br>
@@ -7983,13 +8073,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I got tired of paying for Tripo, so I decided to see how far I could get without it 😂</b></a><br>
 <sub><a href="https://x.com/xwyAdam/status/2135934181721141707">@xwyAdam</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135933741600301056/vid/avc1/1280x720/6vPJBUNvvWKibKcI.mp4?tag=14"><img width="100%" src="previews/ivreace-366127.jpg" alt=""><br>
 <b>explorasi gpt astra with blender</b></a><br>
 <sub><a href="https://x.com/ivreace/status/2135934144467366127">@ivreace</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135931709707386880/vid/avc1/1536x720/L6PIS9KaMKGhW7qc.mp4?tag=14"><img width="100%" src="previews/Larry27107710-980811.jpg" alt=""><br>
 <b>He made sure the little bird had a soft landing.</b></a><br>
@@ -8000,13 +8090,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>@ethanplusai Love seeing from-scratch 3D renderer evals! Did a similar zero-library 1-sho…</b></a><br>
 <sub><a href="https://x.com/alvinguagua/status/2135927250923217055">@alvinguagua</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135925040504094720/vid/avc1/1280x720/TTgUa905aV906Apv.mp4?tag=14"><img width="100%" src="previews/yunwoong7-172658.jpg" alt=""><br>
 <b>Same tower, this time by Astra 6.3.</b></a><br>
 <sub><a href="https://x.com/yunwoong7/status/2135925176177172658">@yunwoong7</a> · 1:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135910977279299584/pu/vid/avc1/1920x1080/Ue2X8ABAsa2iF-NQ.mp4?tag=14"><img width="100%" src="previews/MachineCinemaAI-827110.jpg" alt=""><br>
 <b>The feathers looked great. Then the parrot’s face moved independently of its body.</b></a><br>
@@ -8017,13 +8107,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3 vs Opus 5.6 in Dragon Knight 3d modeling.</b></a><br>
 <sub><a href="https://x.com/kzky87/status/2135901284238754105">@kzky87</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135886707614486528/vid/avc1/1920x842/CWbYU6aZpqne16Rv.mp4"><img width="100%" src="previews/CsPharmCryptoX-950536.jpg" alt=""><br>
 <b>Something else I am working on with Dot /GPT 6.3 Astra.</b></a><br>
 <sub><a href="https://x.com/CsPharmCryptoX/status/2135889354731950536">@CsPharmCryptoX</a> · 0:49</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135886199919173634/vid/avc1/1070x1886/oPPlRqp_mK6tzPoI.mp4"><img width="100%" src="previews/doroheh-960065.jpg" alt=""><br>
 <b>GPT ASTRA CAN'T DETECT LIES.</b></a><br>
@@ -8034,13 +8124,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>An AI model just tracked where two people were looking, frame by frame, in a talk show cl…</b></a><br>
 <sub><a href="https://x.com/creatorslop/status/2135882333009871222">@creatorslop</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135876151847366656/vid/avc1/1080x2266/w8eZw5-1S-UH7973.mp4"><img width="100%" src="previews/Ca3rw3n-612145.jpg" alt=""><br>
 <b>Lumen running on @GeminiApp Neon, @ChatGPT Astra and @NousResearch Hermes helping me desi…</b></a><br>
 <sub><a href="https://x.com/Ca3rw3n/status/2135876219396612145">@Ca3rw3n</a> · 0:41</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135872602769960960/vid/avc1/1080x1920/EgOAbMKaFmZKtTsj.mp4"><img width="100%" src="previews/HolyGrail__69-133877.jpg" alt=""><br>
 <b>This 16-year-old Chinese high school student built a Quant Pattern Matching system using…</b></a><br>
@@ -8051,13 +8141,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3 Astra made this in Blender 3d</b></a><br>
 <sub><a href="https://x.com/_ThisIsAbdul/status/2135871970298229242">@_ThisIsAbdul</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135856197995466752/vid/avc1/1280x720/GBSen2aznhHaaVYS.mp4"><img width="100%" src="previews/0xBxlxl-588082.jpg" alt=""><br>
 <b>What if a medicine bottle could measure its own dose? I made FORMA with ChatGPT Astra 6.3…</b></a><br>
 <sub><a href="https://x.com/0xBxlxl/status/2135856251552588082">@0xBxlxl</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135856033582948353/vid/avc1/1080x960/_X6cCl1TgibTflhW.mp4"><img width="100%" src="previews/D18Real-423459.jpg" alt=""><br>
 <b>&quot;Build a SpaceX rocket in 3D. Any tools. Any style. Make it yours.&quot;</b></a><br>
@@ -8068,13 +8158,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Frostlight 💎</b></a><br>
 <sub><a href="https://x.com/YYaigha/status/2135850743357899113">@YYaigha</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135849545791651841/pu/vid/avc1/720x1280/LvLWzR7bzw69rc1T.mp4?tag=12"><img width="100%" src="previews/BuildCoherence-402477.jpg" alt=""><br>
 <b>What happens when you turn up an AI's effort level?</b></a><br>
 <sub><a href="https://x.com/BuildCoherence/status/2135849641371402477">@BuildCoherence</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135849336323887104/vid/avc1/720x1280/rbtqLP8mOaDZ35qQ.mp4?tag=14"><img width="100%" src="previews/vlad3eko-543162.jpg" alt=""><br>
 <b>I paid $30 for the experience.</b></a><br>
@@ -8085,13 +8175,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Before astra-6.3 scooped me &amp;amp; commoditised the entire open world / 3D recreation spac…</b></a><br>
 <sub><a href="https://x.com/MuzzYasir/status/2135808037973848118">@MuzzYasir</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135806141460287488/vid/avc1/1280x720/EnCXqYSyhqq4K3qd.mp4?tag=14"><img width="100%" src="previews/Maxmannn__-994869.jpg" alt=""><br>
 <b>Built with Opus 5.6 and Astra 6.3 using Volvo 745 Turbo. Unreal Engine 5.8.</b></a><br>
 <sub><a href="https://x.com/Maxmannn__/status/2135806814536994869">@Maxmannn__</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135797499541762048/vid/avc1/1200x720/vgZEGorb8POYqFBl.mp4?tag=14"><img width="100%" src="previews/i_dodgerini-006980.jpg" alt=""><br>
 <b>Il Diavolo and the vicinity of Estadio BBVA, cooked by GPT 6.3 Astra (Blender + Three.js)</b></a><br>
@@ -8102,13 +8192,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I asked Opus 5.6 and GPT-6.3 Astra to animate a train carrying a snow globe with the same…</b></a><br>
 <sub><a href="https://x.com/devhe4d/status/2135795621537755534">@devhe4d</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135793286044332032/vid/avc1/1280x720/cN9CQlZp_NhWRuwY.mp4?tag=14"><img width="100%" src="previews/kirill_samun-092396.jpg" alt=""><br>
 <b>I can't code. Hello World is roughly my limit.</b></a><br>
 <sub><a href="https://x.com/kirill_samun/status/2135793723808092396">@kirill_samun</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135789272560996352/vid/avc1/1920x1080/ynflQexGXA66kAKl.mp4"><img width="100%" src="previews/0xEver4k-280469.jpg" alt=""><br>
 <b>three of the strongest models. one prompt. a snow globe in Blender.</b></a><br>
@@ -8119,13 +8209,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>4 AI models, 1 Hermes Agent session, 1 feature.</b></a><br>
 <sub><a href="https://x.com/hands_on_han/status/2135772558838685774">@hands_on_han</a> · 0:57</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135767441884000256/vid/avc1/1080x1350/Nd4RuMb4-_yD5LCE.mp4"><img width="100%" src="previews/emmanuelguillo-324811.jpg" alt=""><br>
 <b>I wanted to see what the new Opus 5.6 could do in 3D. I'd been all in on Astra 6.3 lately…</b></a><br>
 <sub><a href="https://x.com/emmanuelguillo/status/2135767526789324811">@emmanuelguillo</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135293364547543040/vid/avc1/1920x1080/JU_x1Y2T721idBtL.mp4"><img width="100%" src="previews/thealphatron-831832.jpg" alt=""><br>
 <b>Couldn't resist testing out the new Kling 4.5 model using  connected to ChatGPT Astra, wi…</b></a><br>
@@ -8136,13 +8226,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>GPT-6.3-Astra (Ultra) pirate ship 3D test.</b></a><br>
 <sub><a href="https://x.com/Pavelatman/status/2135760786538762612">@Pavelatman</a> · 1:01</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135749355688591360/vid/avc1/1280x720/scHsRJKEYgHSujM9.mp4?tag=14"><img width="100%" src="previews/Lok3shRaju-001230.jpg" alt=""><br>
 <b>We built Christmas in New York with GPT-6.3 Astra and Three.js 🎄</b></a><br>
 <sub><a href="https://x.com/Lok3shRaju/status/2135749528901001230">@Lok3shRaju</a> · 1:04</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135747932305645568/vid/avc1/720x1280/P6XRQQipHdoUM4lv.mp4"><img width="100%" src="previews/munirj4-729158.jpg" alt=""><br>
 <b>Recreated Palani Murugan Temple in 3D using GPT-6.3 Astra 🦚</b></a><br>
@@ -8153,13 +8243,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Same prompt. 3 AI models. One 15-second 3D film, made only with code.</b></a><br>
 <sub><a href="https://x.com/mohamedlarjx/status/2135741085188256199">@mohamedlarjx</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135738383607726080/vid/avc1/720x1280/9Hz5TuEw2kzEzY_Z.mp4"><img width="100%" src="previews/Niaoshubaba-244371.jpg" alt=""><br>
 <b>China in One Stroke | A 24-Second AI Short Follow one red stroke from silk and waterfalls…</b></a><br>
 <sub><a href="https://x.com/Niaoshubaba/status/2135738683907244371">@Niaoshubaba</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2135738338011152384/pu/vid/avc1/1280x720/XK1iI4pubGCDZ2ad.mp4?tag=12"><img width="100%" src="previews/nelsonpklark-601239.jpg" alt=""><br>
 <b>A full race replay system in Pitlane.</b></a><br>
@@ -8170,13 +8260,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Same prompt: &quot;3D rainy Tokyo night in one HTML file.&quot;</b></a><br>
 <sub><a href="https://x.com/MiloCraftAI/status/2135734651427946785">@MiloCraftAI</a> · 0:15 · <a href="prompts/MiloCraftAI-946785.md">프롬프트 원문</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135731571244040192/vid/avc1/1206x2622/7hSsbKPpma5QeJaV.mp4"><img width="100%" src="previews/steverover-732429.jpg" alt=""><br>
 <b>Photography has been my work for 10 years, I was mainly a black and white photog.</b></a><br>
 <sub><a href="https://x.com/steverover/status/2135731661790732429">@steverover</a> · 0:33</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135723885538811904/vid/avc1/1920x1080/1_t6pbJWKsjplTIh.mp4"><img width="100%" src="previews/PengYu48600-990121.jpg" alt=""><br>
 <b>I flew a wingsuit into an ice cave. Then the mountain turned into wireframe.</b></a><br>
@@ -8187,13 +8277,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>CSslop, running in the browser. No Blender. It downloaded the map online. I used Astra 6.…</b></a><br>
 <sub><a href="https://x.com/jainextwt/status/2135708881498337465">@jainextwt</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2136061840807596032/pu/vid/avc1/1280x960/jOR_XIWMSMjabvMR.mp4?tag=14"><img width="100%" src="previews/iam_gorizawa-451891.jpg" alt=""><br>
 <b>Project built by leaving ideation and production to Claude and Codex</b></a><br>
 <sub><a href="https://x.com/iam_gorizawa/status/2136061897598451891">@iam_gorizawa</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136035660738052096/vid/avc1/1280x720/irkencqWo2A6Rc2e.mp4"><img width="100%" src="previews/haruo666-759353.jpg" alt=""><br>
 <b>A family Christmas party living room modeled in Blender</b></a><br>
@@ -8204,13 +8294,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Digital human built iteratively with Astra</b></a><br>
 <sub><a href="https://x.com/enhanced_jp/status/2136031629412032732">@enhanced_jp</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135893671451222016/vid/avc1/2160x1080/kYUcBex6PUUeYcGl.mp4"><img width="100%" src="previews/makotookawa-575300.jpg" alt=""><br>
 <b>Humanoit 1.2: a generated woman turned into a 3D model and directed via Blender MCP</b></a><br>
 <sub><a href="https://x.com/makotookawa/status/2135894361334575300">@makotookawa</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135701724258344960/vid/avc1/1080x1440/Y3BSdpVboX4IDpzX.mp4"><img width="100%" src="previews/tetumemo-791927.jpg" alt=""><br>
 <b>A 3D character animated by measuring the artwork, without Blender</b></a><br>
@@ -8221,13 +8311,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Recreating the Susukino crossing in Sapporo in 3D</b></a><br>
 <sub><a href="https://x.com/gamesushikun/status/2135870918010523906">@gamesushikun</a> · 0:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136072183978119169/vid/avc1/1280x720/THi9qhSobAo8uzl8.mp4"><img width="100%" src="previews/ciaoalfi-921076.jpg" alt=""><br>
 <b>anthropic is pathetic for flagging a simple 3d scene like this. no wonder everyone is dec…</b></a><br>
 <sub><a href="https://x.com/ciaoalfi/status/2136072231788921076">@ciaoalfi</a> · 0:11</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136071284002045953/vid/avc1/1080x1920/_ksbfLXhdumpgZMg.mp4"><img width="100%" src="previews/rinoy_rk-105299.jpg" alt=""><br>
 <b>An entire Christmas city inside a single HTML file under 560 KB 🤯🎄</b></a><br>
@@ -8238,13 +8328,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Coffee is a must on a windy cold morning. Made with Astra 6.3  + Blender.</b></a><br>
 <sub><a href="https://x.com/khan_the_rockz/status/2136076247478190102">@khan_the_rockz</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136078339127275520/vid/avc1/1920x1080/Fc_tbt44ig9Xf-Fh.mp4"><img width="100%" src="previews/aut0nate-717312.jpg" alt=""><br>
 <b>I thought I’d have a go at recreating Monte Cassino Abbey in 3D using Codex and GPT-6.3 A…</b></a><br>
 <sub><a href="https://x.com/aut0nate/status/2136078426410717312">@aut0nate</a> · 0:42</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136082821189881856/vid/avc1/1280x640/lCMAChfCdpsRedLE.mp4"><img width="100%" src="previews/nonauctor-263259.jpg" alt=""><br>
 <b>Made a little short film in Blender using Astra 6.3</b></a><br>
@@ -8255,13 +8345,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3 is unreal...</b></a><br>
 <sub><a href="https://x.com/framerbytamas/status/2136091826360861117">@framerbytamas</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136109519906435072/vid/avc1/720x910/ltUYBQFGdhY6-mM0.mp4?tag=14"><img width="100%" src="previews/boyang_xie-674028.jpg" alt=""><br>
 <b>ok here's what we have done with GPT6.3-Astra, it helps make these smooth 3D characters i…</b></a><br>
 <sub><a href="https://x.com/boyang_xie/status/2136110237828674028">@boyang_xie</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136053264672251904/vid/avc1/1920x1080/DawvxyqI-Vgr5Q6f.mp4"><img width="100%" src="previews/anvik_design-556222.jpg" alt=""><br>
 <b>I animated a TIE Fighter using just code and shaders with Astra 6.3.</b></a><br>
@@ -8272,13 +8362,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Video diffusion makes gears look real—until they melt.</b></a><br>
 <sub><a href="https://x.com/PrideskyR/status/2136116887444390068">@PrideskyR</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136126694092095488/vid/avc1/2594x1866/3nzDxu5mKl4LZLck.mp4"><img width="100%" src="previews/BenHuckle-558141.jpg" alt=""><br>
 <b>It’s Christmas Eve, so naturally I’ve used GPT-6.3 Astra to build a Christmas present wra…</b></a><br>
 <sub><a href="https://x.com/BenHuckle/status/2136127005154558141">@BenHuckle</a> · 0:11</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136127342812577792/vid/avc1/1920x1080/UaGC8VSjHzdwe88A.mp4"><img width="100%" src="previews/slotosch-837657.jpg" alt=""><br>
 <b>Together with my two boys, I explored what the latest frontier models can do, incl. GPT A…</b></a><br>
@@ -8289,13 +8379,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I just wanted to see the Titanic leave port.</b></a><br>
 <sub><a href="https://x.com/snakeace/status/2136132527287087343">@snakeace</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136134108023566336/vid/avc1/1920x1080/tWPYjiAUHnXQh4AC.mp4"><img width="100%" src="previews/roughneckactual-605425.jpg" alt=""><br>
 <b>Two cars. One switchback.</b></a><br>
 <sub><a href="https://x.com/roughneckactual/status/2136134316375605425">@roughneckactual</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136142361289793536/vid/avc1/1116x720/gx3Y_IWerwKTAz-p.mp4?tag=14"><img width="100%" src="previews/oTheomiranda-146365.jpg" alt=""><br>
 <b>Blender to After Effects with one button.</b></a><br>
@@ -8306,13 +8396,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>No manual modeling❗️</b></a><br>
 <sub><a href="https://x.com/ycXtech_/status/2136144573214908898">@ycXtech_</a> · 1:06</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136143826037112832/vid/avc1/1920x2160/N1KSbOdJb2__csEr.mp4"><img width="100%" src="previews/bladevsworld-362694.jpg" alt=""><br>
 <b>Opus 5.6 vs Astra 6.3. same prompt, one cyberpunk city, built LIVE in your browser.</b></a><br>
 <sub><a href="https://x.com/bladevsworld/status/2136146645557362694">@bladevsworld</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136146713953943553/vid/avc1/1280x720/3qiGWwHfWaRnxvEO.mp4"><img width="100%" src="previews/OriNizan-935219.jpg" alt=""><br>
 <b>I got tired of managing AI agents in tabs. So I built them a space.</b></a><br>
@@ -8323,13 +8413,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Astra 6.3 made this vfx cutscene animation in one prompt in Roblox btw using my skill</b></a><br>
 <sub><a href="https://x.com/klumann_/status/2136151696653074868">@klumann_</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136164106801659904/vid/avc1/720x1560/_IfjvdxpoGBSTjah.mp4?tag=14"><img width="100%" src="previews/st_thiccolas_-661658.jpg" alt=""><br>
 <b>GPT 6.3 Astra. 12 hours of work.</b></a><br>
 <sub><a href="https://x.com/st_thiccolas_/status/2136164592103661658">@st_thiccolas_</a> · 0:11</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136175047781801984/vid/avc1/1280x720/KhGzgwTnDgRt0v4a.mp4"><img width="100%" src="previews/allanhorizons-848117.jpg" alt=""><br>
 <b>From imagination to reality thanks to gpt Astra 6.3 blender and unreal engine</b></a><br>
@@ -8340,13 +8430,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Starship Catch | Real Footage vs. Blender Render</b></a><br>
 <sub><a href="https://x.com/Zhirun_ZR/status/2136181814314352942">@Zhirun_ZR</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136214988402442240/vid/avc1/1280x720/ribXqzcWPdVasGSu.mp4"><img width="100%" src="previews/LateNightsGames-695642.jpg" alt=""><br>
 <b>@ChatGPT  @thsottiaux new sound and some work with astra 6.3 persistent mode | A man drin…</b></a><br>
 <sub><a href="https://x.com/LateNightsGames/status/2136215022665695642">@LateNightsGames</a> · 1:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136217741988184064/vid/avc1/720x1280/PtIOMiQ_emtNGmhK.mp4?tag=14"><img width="100%" src="previews/Majdstoic-602298.jpg" alt=""><br>
 <b>Gpt 6.3 astra made this in 5 min and you're telling me that editors and 3d animators aren…</b></a><br>
@@ -8357,13 +8447,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>@Yellow_LTE Building my own video engine using open weight model training LoRA, Meta jepa…</b></a><br>
 <sub><a href="https://x.com/Neve2ai/status/2136232180778930264">@Neve2ai</a> · 0:54</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136243886343217152/vid/avc1/1280x720/ev9yaoiTpgB13PQ2.mp4?tag=14"><img width="100%" src="previews/theetaz-843930.jpg" alt=""><br>
 <b>Astra 6.3’s 3D capabilities are mind-boggling</b></a><br>
 <sub><a href="https://x.com/theetaz/status/2136244642475843930">@theetaz</a> · 0:57</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136266383579369472/vid/avc1/1280x720/6GBZICFgafu2Cjor.mp4?tag=14"><img width="100%" src="previews/tangshuai123-996138.jpg" alt=""><br>
 <b>@thsottiaux I created this commercial using GPT-6.3 Astra and Blender.</b></a><br>
@@ -8374,13 +8464,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Abandoned pool scene you can explore in the browser, built with GPT-6.3 Astra</b></a><br>
 <sub><a href="https://x.com/codex_aca/status/2136295882001924331">@codex_aca</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136339757148086272/vid/avc1/1920x1080/LvxlDgbcqNZHQ45Z.mp4"><img width="100%" src="previews/milo_reed-263751.jpg" alt=""><br>
 <b>Kling 4.5 is unreal! I've been looping this animation nonstop since I rendered it.</b></a><br>
 <sub><a href="https://x.com/milo_reed/status/2136340126796263751">@milo_reed</a> · 0:33</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136340504392450048/vid/avc1/1280x720/T2yTYVgU5AdJJQ9Z.mp4"><img width="100%" src="previews/Oderatec-078044.jpg" alt=""><br>
 <b>I asked GPT 6.3 Astra to build Awka in 3D using my phone.</b></a><br>
@@ -8391,13 +8481,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>𝗔𝗜 𝘃𝗶𝗱𝗲𝗼: $𝟬.𝟴𝟬. 𝗖𝗼𝗱𝗲𝘅'𝘀 𝟯𝗗 𝗰𝗼𝗽𝘆: $𝟯𝟭𝟱</b></a><br>
 <sub><a href="https://x.com/mhdibrahimcn/status/2136344713737490867">@mhdibrahimcn</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136348032228556801/vid/avc1/1280x720/sPogX3ciYAfIPV21.mp4?tag=14"><img width="100%" src="previews/RayHernbrode-237234.jpg" alt=""><br>
 <b>Built this in Blender with Astra 6.3 a few days ago. Little project I am working on  it's…</b></a><br>
 <sub><a href="https://x.com/RayHernbrode/status/2136348180858237234">@RayHernbrode</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136374290819727361/vid/avc1/1280x720/nSFev9WUPW0tOMeD.mp4"><img width="100%" src="previews/1HSUJING1-134056.jpg" alt=""><br>
 <b>I made this Porsche 964 CGI film without ever opening Blender.</b></a><br>
@@ -8408,13 +8498,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Opus 5.6 just dropped a whole f*cking mountain on a skier.</b></a><br>
 <sub><a href="https://x.com/CroveLix/status/2136382673543147543">@CroveLix</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136382540860780544/vid/avc1/1280x720/AISi68tkZykx3aKw.mp4?tag=14"><img width="100%" src="previews/quietpilotpeter-248159.jpg" alt=""><br>
 <b>I had way too much fun with this — can GPT-6.3-Astra rebuild a real place in UE5 from jus…</b></a><br>
 <sub><a href="https://x.com/quietpilotpeter/status/2136382723879248159">@quietpilotpeter</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136385568124895232/vid/avc1/1920x1080/70P3cmDTFNW-ejuj.mp4"><img width="100%" src="previews/noahmxiao-618051.jpg" alt=""><br>
 <b>Police mech</b></a><br>
@@ -8425,13 +8515,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Here is a complete build of the F1 Car used in the F1 2026 Season in Motion film</b></a><br>
 <sub><a href="https://x.com/I_liveinmyworld/status/2136403242343162016">@I_liveinmyworld</a> · 0:34</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136437166402363392/vid/avc1/1280x720/rfTw_NMt9BF9HU3r.mp4?tag=14"><img width="100%" src="previews/S0Regieleki-985154.jpg" alt=""><br>
 <b>Kamakura's Shichirigahama beach recreated in three.js by Astra 6.3</b></a><br>
 <sub><a href="https://x.com/S0Regieleki/status/2136438218358985154">@S0Regieleki</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135309308430819328/vid/avc1/1080x1220/0eSn59FprG78XnhI.mp4"><img width="100%" src="previews/RealFedeURU-542537.jpg" alt=""><br>
 <b>Opus 5.6 + Blender vs ChatGPT-6.3 Astra + Blender</b></a><br>
@@ -8442,13 +8532,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>RUMi’s rad adventure:</b></a><br>
 <sub><a href="https://x.com/StudioCrewOS/status/2136442163408027704">@StudioCrewOS</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136468378407604224/vid/avc1/1280x720/a5Pf86Qvj1avdD4M.mp4?tag=14"><img width="100%" src="previews/escheepens-970211.jpg" alt=""><br>
 <b>Remember Ignition? I built Piccolo GP with GPT-6.3 Astra to bring back that feeling.</b></a><br>
 <sub><a href="https://x.com/escheepens/status/2136468583781970211">@escheepens</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135344169568866304/vid/avc1/720x1280/VHzDhj6N3AgnqmwK.mp4?tag=14"><img width="100%" src="previews/iamshantanubose-954392.jpg" alt=""><br>
 <b>Stadiums use 6+ cameras for a DRS replay. GPT-6.3 Astra tried it with one.</b></a><br>
@@ -8459,13 +8549,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>A short film made with GPT-6.3 Astra used no video model. The AI wrote about 40,000 lines…</b></a><br>
 <sub><a href="https://x.com/rickliu1028/status/2136481463029903713">@rickliu1028</a> · 0:31</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136489251290398720/vid/avc1/1280x720/8SKge-FXLCb2wEFS.mp4?tag=14"><img width="100%" src="previews/Ryan_ruq-453999.jpg" alt=""><br>
 <b>I made this 3-minute J-36 CG short with GPT-6.3 Astra, Blender, and just a few photos I f…</b></a><br>
 <sub><a href="https://x.com/Ryan_ruq/status/2136489879710453999">@Ryan_ruq</a> · 1:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136489575572987904/vid/avc1/1280x720/nbwZUGyLq7xYhh34.mp4?tag=14"><img width="100%" src="previews/Ryan_ruq-643349.jpg" alt=""><br>
 <b>I also made this little behind-the-scenes video with GPT-6.3 Astra.</b></a><br>
@@ -8476,13 +8566,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>astra just embarrassed opus and it's not even close 😭</b></a><br>
 <sub><a href="https://x.com/qp_rexy/status/2136514200792956968">@qp_rexy</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136517966607101953/vid/avc1/720x1280/E5jlgWZPEdUk2YCD.mp4?tag=14"><img width="100%" src="previews/helomyprens-748212.jpg" alt=""><br>
 <b>Model  by GPT Astra 6.3 using Bob 3D Engine. Animated by Astra by itself.</b></a><br>
 <sub><a href="https://x.com/helomyprens/status/2136519676213748212">@helomyprens</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2136522574259437568/pu/vid/avc1/720x1280/K4oBZP47GYFS9I9n.mp4?tag=12"><img width="100%" src="previews/aabyzov-517155.jpg" alt=""><br>
 <b>OpenAI’s GPT-Ada write-up separates camera motion from the set. I moved only the camera.…</b></a><br>
@@ -8493,13 +8583,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Game made with ChatGPT Astra 6.3, Blender and Opus 5.6</b></a><br>
 <sub><a href="https://x.com/viokeoke/status/2136554478900060396">@viokeoke</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136560253260996608/vid/avc1/1080x1350/fJCUMME8IRDPyBwM.mp4"><img width="100%" src="previews/mkrupinski-997009.jpg" alt=""><br>
 <b>I give every new model the same test: build a 3D gym.</b></a><br>
 <sub><a href="https://x.com/mkrupinski/status/2136560379404997009">@mkrupinski</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136560825032732672/vid/avc1/1080x1920/hCP9b3l2FC6m17u6.mp4"><img width="100%" src="previews/luexig-491949.jpg" alt=""><br>
 <b>All of Acapulco modeled in 3D in five days with GPT-6.3 Astra and Opus 5.6 agents</b></a><br>
@@ -8510,13 +8600,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Gojo vs Minato. The strongest sorcerer against the Yellow Flash, in the rain.</b></a><br>
 <sub><a href="https://x.com/0xGisu/status/2136565895312925038">@0xGisu</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136575931871281152/vid/avc1/1440x1440/bBFgWCnMwRbdjL_b.mp4"><img width="100%" src="previews/0xOrvex-582990.jpg" alt=""><br>
 <b>I ASKED ASTRA 6.3 WHAT HOME ALONE WOULD DO TO HARRY AND MARV IN REAL LIFE...</b></a><br>
 <sub><a href="https://x.com/0xOrvex/status/2136575968546582990">@0xOrvex</a> · 0:47</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136582527720771584/vid/avc1/1920x1080/BWsvg7fJmSgq7gyx.mp4"><img width="100%" src="previews/samiphere-395672.jpg" alt=""><br>
 <b>My kids’ curiosity about Santa turned into a Christmas film.</b></a><br>
@@ -8527,13 +8617,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Got a funny idea and my Gpt astra along with Kling 4.5 were like : Say no more.</b></a><br>
 <sub><a href="https://x.com/ezzmo03/status/2136617602990346546">@ezzmo03</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136620741038944256/vid/avc1/1920x1080/-fyJbus7DRJKCqD5.mp4"><img width="100%" src="previews/abhishekray-362769.jpg" alt=""><br>
 <b>been fascinated with mac mini</b></a><br>
 <sub><a href="https://x.com/abhishekray/status/2136620956697362769">@abhishekray</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136626255151714304/vid/avc1/1080x1920/fqq1FTplLahmz808.mp4"><img width="100%" src="previews/jomangblandino-472000.jpg" alt=""><br>
 <b>I was working on this render in Blender, and I decided to have Claude Opus 5.6, GPT Astra…</b></a><br>
@@ -8544,13 +8634,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I asked Astra 6.3 to compare Harry Potter in 2001 and 2026, frame by frame.</b></a><br>
 <sub><a href="https://x.com/byrdo_metalhead/status/2136629064995910044">@byrdo_metalhead</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136634123989012481/vid/avc1/720x1280/Y78WorWa0YSjdBhI.mp4"><img width="100%" src="previews/RareCandy77-062588.jpg" alt=""><br>
 <b>A lot of GPT 6.3 Astra and Opus 5.6 + blender. Gemini 4 Neon as a reviewer on each loop.…</b></a><br>
 <sub><a href="https://x.com/RareCandy77/status/2136634149872062588">@RareCandy77</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136642470993973248/vid/avc1/3840x2160/7LfbY67fCqHJwmmM.mp4"><img width="100%" src="previews/makerush12yk-815752.jpg" alt=""><br>
 <b>Would you believe this entire action scene was made with AI? 🤯</b></a><br>
@@ -8561,13 +8651,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Merry Christmas</b></a><br>
 <sub><a href="https://x.com/ljding0/status/2136670184643436824">@ljding0</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136690368729026560/vid/avc1/720x900/JqopFt56jpzZOfyX.mp4?tag=14"><img width="100%" src="previews/dave_quinta-258764.jpg" alt=""><br>
 <b>The new Harry Potter series is out!!!</b></a><br>
 <sub><a href="https://x.com/dave_quinta/status/2136690453311258764">@dave_quinta</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136702546345705472/vid/avc1/1280x720/_6r_OxSwBA6l0zbV.mp4?tag=14"><img width="100%" src="previews/SplodeLab-639670.jpg" alt=""><br>
 <b>Live Coding a VJ Loop with Astra 6.3 in Splode Lab Live</b></a><br>
@@ -8578,13 +8668,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Built in Three.js. Skydive and Astra 6.3 helped build this. Given that we've got resets f…</b></a><br>
 <sub><a href="https://x.com/adamarul09/status/2136763047327002916">@adamarul09</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136773521732984832/vid/avc1/1080x1920/ck9KyyZYiiFuWEBX.mp4"><img width="100%" src="previews/RZeducator-031362.jpg" alt=""><br>
 <b>Made with Just only astra 6.3 and Blender(Blender mcp), No external skills, No external p…</b></a><br>
 <sub><a href="https://x.com/RZeducator/status/2136774031953031362">@RZeducator</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136808773964664833/vid/avc1/1920x1080/MKQYclbmCBaUPAA-.mp4"><img width="100%" src="previews/PatForAI-249556.jpg" alt=""><br>
 <b>This is INSANE!!!</b></a><br>
@@ -8595,13 +8685,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>A cinematic 3D elf portrait made with GPT-6.3 Astra in Codex, Blender, Midjourney V9 and…</b></a><br>
 <sub><a href="https://x.com/GhostInLatentAI/status/2136810653784670223">@GhostInLatentAI</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136813111017459713/vid/avc1/1056x1188/ZA6ZzjxPhDnEPDeD.mp4"><img width="100%" src="previews/serthhp-419487.jpg" alt=""><br>
 <b>GPT Astra 6.3 + Blender</b></a><br>
 <sub><a href="https://x.com/serthhp/status/2136813463343419487">@serthhp</a> · 0:07</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136815421307453440/vid/avc1/720x1566/A0QBakXBCTOLB7cy.mp4?tag=14"><img width="100%" src="previews/XyaKim-686860.jpg" alt=""><br>
 <b>Thanks for the Christmas gift, Codex. 🎄</b></a><br>
@@ -8612,13 +8702,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>I ASKED GPT-6.3 ASTRA TO GIVE A MACHINE THE ABILITY TO BREATHE.</b></a><br>
 <sub><a href="https://x.com/defxcem/status/2136816432847388998">@defxcem</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136820381675831296/vid/avc1/1280x720/uxbAaSLzYVMQ7wyR.mp4?tag=14"><img width="100%" src="previews/GhostInLatentAI-683506.jpg" alt=""><br>
 <b>Final render vs. wireframe: a cinematic, editable 3D elf portrait made in Blender with GP…</b></a><br>
 <sub><a href="https://x.com/GhostInLatentAI/status/2136820647959683506">@GhostInLatentAI</a> · 1:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136706876515454976/vid/avc1/1920x1080/LJVlpXP0ON9n-CeI.mp4"><img width="100%" src="previews/ethanrhill-200034.jpg" alt=""><br>
 <b>The image isn’t the impressive part. The world behind it is.</b></a><br>
@@ -8629,13 +8719,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>The World We Drew: 3D sailing adventure built in Unity 6</b></a><br>
 <sub><a href="https://x.com/noeldelisle/status/2136876348559819119">@noeldelisle</a> · 2:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137022342790565888/vid/avc1/1920x1080/4-NUcs53MoYfHDVJ.mp4"><img width="100%" src="previews/KanaWorks_AI-416252.jpg" alt=""><br>
 <b>36-second short Sky Beneath the Ice, with a punch and a contact test</b></a><br>
 <sub><a href="https://x.com/KanaWorks_AI/status/2137022413699416252">@KanaWorks_AI</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2136982387980689408/pu/vid/avc1/1280x720/v63AJ3n6hL-_0ejd.mp4?tag=12"><img width="100%" src="previews/abexpro-251549.jpg" alt=""><br>
 <b>VRChat fireworks set with 18 spherical bursts that trail and slowly fade</b></a><br>
@@ -8646,13 +8736,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Opening of The World We Drew, a 3D open-world sailing adventure</b></a><br>
 <sub><a href="https://x.com/noeldelisle/status/2136853127143870894">@noeldelisle</a> · 2:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137018713018912769/vid/avc1/1080x1350/OA7FdryyHl7MmV5m.mp4"><img width="100%" src="previews/Dilmerv-841734.jpg" alt=""><br>
 <b>Recreation of a VR mech demo, with a few added tweaks</b></a><br>
 <sub><a href="https://x.com/Dilmerv/status/2137018742546841734">@Dilmerv</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137138855824261120/vid/avc1/720x1280/67bUX306IuK9E9xH.mp4"><img width="100%" src="previews/DailyRabbitFeed-264236.jpg" alt=""><br>
 <b>Ancient Rome restoration compared, with Opus 5.6's living Colosseum above</b></a><br>
@@ -8663,13 +8753,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Guangzhou 2097: flying taxis cross the Pearl River past a giant screen</b></a><br>
 <sub><a href="https://x.com/XN929NX/status/2137139217964929404">@XN929NX</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136929882835677184/vid/avc1/1920x1080/jE_f8MT-RVjs4_j1.mp4"><img width="100%" src="previews/WonderingDavid-636293.jpg" alt=""><br>
 <b>Twin-turbo F1 concept car whose headlights alone have 110 parts</b></a><br>
 <sub><a href="https://x.com/WonderingDavid/status/2136930506046636293">@WonderingDavid</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136922532372475904/vid/avc1/1080x1920/8JFUCbsbCxkY6LOX.mp4"><img width="100%" src="previews/NoirConseil-291416.jpg" alt=""><br>
 <b>What happens after asking an AI are you alive: Claude above, Astra below</b></a><br>
@@ -8680,13 +8770,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Test Human Realistic #1 for Astra 6.3 only code and Blender</b></a><br>
 <sub><a href="https://x.com/orcaxbt1/status/2136794538257842510">@orcaxbt1</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134786999923933184/vid/avc1/1920x1080/LQzV-OufvbfnWbv6.mp4"><img width="100%" src="previews/The_DailyAi-015587.jpg" alt=""><br>
 <b>Logo hidden in everyday objects, including a coffee cup</b></a><br>
 <sub><a href="https://x.com/The_DailyAi/status/2136854561424015587">@The_DailyAi</a> · 0:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136858887697408000/vid/avc1/1920x1080/dz1E70Sktb6Xe51c.mp4"><img width="100%" src="previews/s_ivica-577139.jpg" alt=""><br>
 <b>Solarpunk biosphere with waterfalls, mist and sunbeams</b></a><br>
@@ -8697,13 +8787,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Someone really cooked this one! 🔥</b></a><br>
 <sub><a href="https://x.com/RahulDahre/status/2137003597351256365">@RahulDahre</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137097801066799104/vid/avc1/960x720/gNingq3UJ0ibNLh3.mp4?tag=14"><img width="100%" src="previews/uhbnjii-058835.jpg" alt=""><br>
 <b>Can fire hide snow? 1,198 cubes turned by 90 degrees</b></a><br>
 <sub><a href="https://x.com/uhbnjii/status/2137098207671058835">@uhbnjii</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136832663818555392/vid/avc1/1920x1080/kUlN8MuOJ1lAoHcT.mp4"><img width="100%" src="previews/Mach_Narration-585111.jpg" alt=""><br>
 <b>Four Seasons in Huizhou: a year in 60 seconds, including a raindrop on a roof tile</b></a><br>
@@ -8714,13 +8804,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Someone asked GPT 6.3 Astra to build Super Mario in 3D. It came back looking like a movie.</b></a><br>
 <sub><a href="https://x.com/bigbrainagi/status/2137032589756014915">@bigbrainagi</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136844953934319616/vid/avc1/720x1280/MbqIzGLoQ5NW2slI.mp4?tag=14"><img width="100%" src="previews/FantasiaWorldAI-271462.jpg" alt=""><br>
 <b>Its creator says GPT-6.3 Astra wrote more than 40,000 lines of Blender Python for this fi…</b></a><br>
 <sub><a href="https://x.com/FantasiaWorldAI/status/2136845133488271462">@FantasiaWorldAI</a> · 1:05</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136866366749573120/vid/avc1/1280x720/76dJYuZtxHqdYfkh.mp4?tag=14"><img width="100%" src="previews/miruasmiruas-169208.jpg" alt=""><br>
 <b>Lamborghini Aventador SVJ cinematic edited in Blender by GPT-6.3 Astra</b></a><br>
@@ -8731,13 +8821,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>A belated Christmas gift for @botcircuits and @theproduct_guy_ 🎄 Free, uncommissioned, an…</b></a><br>
 <sub><a href="https://x.com/SecretSeoul/status/2137183632569810948">@SecretSeoul</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136871315210375168/vid/avc1/1280x720/kk30Ceeok0UZNy8Y.mp4?tag=14"><img width="100%" src="previews/soundsof_echoes-752780.jpg" alt=""><br>
 <b>Model of SG-1 and Stargate Atlantis built with help from GPT Astra 6.3</b></a><br>
 <sub><a href="https://x.com/soundsof_echoes/status/2136871689652752780">@soundsof_echoes</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137021532547248128/vid/avc1/720x1280/jj0CRk7x_IpromG2.mp4"><img width="100%" src="previews/Rhoxbt-961446.jpg" alt=""><br>
 <b>you pay for opus 5.6 and astra 6.3 and one person with a mouse still animates better than…</b></a><br>
@@ -8748,13 +8838,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Tried this with an overnight sleeper train on xhigh, same prompt, no edits.</b></a><br>
 <sub><a href="https://x.com/VijayRa63429774/status/2137139005150081398">@VijayRa63429774</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137154106972356608/vid/avc1/720x1280/WQdx-q4X72rFYJ53.mp4?tag=14"><img width="100%" src="previews/L87794223-362753.jpg" alt=""><br>
 <b>I asked GPT-6.3 Astra to help me turn GPT-chan fan art into two 3D models in Blender. 🐉</b></a><br>
 <sub><a href="https://x.com/L87794223/status/2137154411403362753">@L87794223</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136832744508588032/vid/avc1/1920x1080/MZOKaoXSQOLCXN5r.mp4"><img width="100%" src="previews/kevinlee_ai-550905.jpg" alt=""><br>
 <b>8v8 tank battle demo made with GPT-6.3 Astra</b></a><br>
@@ -8765,13 +8855,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D elf portrait shown as final render, wireframe, skin maps and render passes</b></a><br>
 <sub><a href="https://x.com/GhostInLatentAI/status/2136831878460268845">@GhostInLatentAI</a> · 1:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137177963112382464/vid/avc1/964x720/tE1MkOiFDrSeUy_M.mp4?tag=14"><img width="100%" src="previews/Engineer_Grotle-252869.jpg" alt=""><br>
 <b>Oni enemy encounter with added animation, simple AI and battle music</b></a><br>
 <sub><a href="https://x.com/Engineer_Grotle/status/2137179344116252869">@Engineer_Grotle</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136866364451373056/vid/avc1/1920x1080/xhg8PfpDidOC0eYW.mp4"><img width="100%" src="previews/ugonfor-452059.jpg" alt=""><br>
 <b>Xiaomi SU7 modeled inside a CATIA-like program that handles CAD files</b></a><br>
@@ -8782,13 +8872,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>3D nebula explorer with 10 explorable nebulae</b></a><br>
 <sub><a href="https://x.com/faculty_studio/status/2136948696852123739">@faculty_studio</a> · 0:19</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137142132838424576/vid/avc1/1280x720/OtiQvsymk4fikKJN.mp4?tag=14"><img width="100%" src="previews/gunslily-472885.jpg" alt=""><br>
 <b>3D model, with video and dialogue also made by Astra</b></a><br>
 <sub><a href="https://x.com/gunslily/status/2137142974639472885">@gunslily</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137141569434382336/vid/avc1/1920x1080/9IfWMxG5NcIRsfTZ.mp4"><img width="100%" src="previews/noahmxiao-996085.jpg" alt=""><br>
 <b>Soldier mecha built with Astra 6.3 and Three.js</b></a><br>
@@ -8799,13 +8889,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Behold the power of Astra 6.3</b></a><br>
 <sub><a href="https://x.com/manolichtfo/status/2136920558210273447">@manolichtfo</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136975404988788736/vid/avc1/1280x720/tnn0fVP9yndtjYDc.mp4?tag=14"><img width="100%" src="previews/absonzhuo-790812.jpg" alt=""><br>
 <b>Flower blooming in Blender, shown as a 15-second film and a 45-second breakdown</b></a><br>
 <sub><a href="https://x.com/absonzhuo/status/2137020661184790812">@absonzhuo</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135471244208201728/vid/avc1/3840x2160/BP6gSEG2IO7aGf16.mp4"><img width="100%" src="previews/hassantechflow-073529.jpg" alt=""><br>
 <b>Blender bus, a man sitting on a bench, and an animation with both</b></a><br>
@@ -8816,13 +8906,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Blender scene made with GPT-6.3 Astra in a couple of hours</b></a><br>
 <sub><a href="https://x.com/PixelGriff/status/2136825368677912869">@PixelGriff</a> · 5:22</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136964563027558400/vid/avc1/1080x1350/DYyaU9LZxflrcikE.mp4"><img width="100%" src="previews/ZapTink-912784.jpg" alt=""><br>
 <b>Watch commercial made with Python and Blender, using 914 scene objects</b></a><br>
 <sub><a href="https://x.com/ZapTink/status/2136964803721912784">@ZapTink</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136875426677194752/vid/avc1/1280x720/HV3Ma6EqVHpottEj.mp4?tag=14"><img width="100%" src="previews/MsyuKuhl-117721.jpg" alt=""><br>
 <b>Fully rigged Blender model with a voice generated by Astra</b></a><br>
@@ -8833,13 +8923,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>House interior reconstructed in Blender from photos and given a renovation</b></a><br>
 <sub><a href="https://x.com/Ian_Perf/status/2136923907445891126">@Ian_Perf</a> · 2:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136965907918536704/vid/avc1/1080x1350/7Y4co5RTZAR9B51t.mp4"><img width="100%" src="previews/ZapTink-373893.jpg" alt=""><br>
 <b>20-second Astra film made with Blender and Python, focused on tiny details</b></a><br>
 <sub><a href="https://x.com/ZapTink/status/2136966091440373893">@ZapTink</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136924817483804672/vid/avc1/1280x720/gwQd7NfkNywKxoWG.mp4?tag=14"><img width="100%" src="previews/HATA42_-897806.jpg" alt=""><br>
 <b>3D neon city born from a drop, made in just 7 minutes</b></a><br>
@@ -8850,13 +8940,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Coinbase's card ad rebuilt in one shot with Astra and Blender</b></a><br>
 <sub><a href="https://x.com/daniil_furashov/status/2136934551473750205">@daniil_furashov</a> · 0:34</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137163221647937536/vid/avc1/2168x1240/f5WORkDDm1vud37S.mp4"><img width="100%" src="previews/bumboo500y-903189.jpg" alt=""><br>
 <b>My Grokbot gave a same photo of a red London phone box to the two AI agents, each rebuilt…</b></a><br>
 <sub><a href="https://x.com/bumboo500y/status/2137163262013903189">@bumboo500y</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137167066020933632/vid/avc1/1920x1080/a8Mj8mL3e01Hg_7z.mp4"><img width="100%" src="previews/networkvagrant-784839.jpg" alt=""><br>
 <b>Had Astra 6.3 build a Gaussian splat from a blender scene it built from scratch. 44.3 mil…</b></a><br>
@@ -8867,13 +8957,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>No video model made this. Every thermos, every flake of paint and the 1998 calendar on th…</b></a><br>
 <sub><a href="https://x.com/linchenghu3/status/2137175962530058387">@linchenghu3</a> · GIF</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137178948966477824/vid/avc1/1920x1080/vjIBTvoyB9XJPfGv.mp4"><img width="100%" src="previews/SimonChapmanAI-281373.jpg" alt=""><br>
 <b>At 12:06 today I sent my AI agent William two @Monisburst films: &quot;try a similar style for…</b></a><br>
 <sub><a href="https://x.com/SimonChapmanAI/status/2137178994093281373">@SimonChapmanAI</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133278746522075137/vid/avc1/748x720/P7lNy3PYjSj0BfFD.mp4"><img width="100%" src="previews/larprein-503704.jpg" alt=""><br>
 <b>opus 5.6, fable 5.2, astra 6.3, godot, blender</b></a><br>
@@ -8884,13 +8974,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>#MMD #GFL #GFL2 #소녀전선 #소녀전선2 #ドールズフロントライン</b></a><br>
 <sub><a href="https://x.com/Soppomodiilover/status/2137197865210708352">@Soppomodiilover</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137197524163379200/vid/avc1/720x1280/_EntoZCUwKkGqW7N.mp4?tag=14"><img width="100%" src="previews/hmt_ai-082588.jpg" alt=""><br>
 <b>Tạo video AI từ code không dùng model chuyên dụng như Kling, Flows hay Higfields</b></a><br>
 <sub><a href="https://x.com/hmt_ai/status/2137198444230082588">@hmt_ai</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137201545338880000/vid/avc1/1280x720/cbrFUJi2FBAvA1go.mp4"><img width="100%" src="previews/JhonCen74510966-025939.jpg" alt=""><br>
 <b>@kdo12_ انا اصنع لعبة بالذكاء الاصطناعي واريد ان اربح منها ملايين مصممة بالكامل ب gpt ast…</b></a><br>
@@ -8901,13 +8991,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>gave two AIs the same prompt: build a mini Lotte World in 3D</b></a><br>
 <sub><a href="https://x.com/bumboo500y/status/2137213165830390178">@bumboo500y</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137217264088948736/vid/avc1/1080x1920/6_4jdXge7PLK1aSz.mp4"><img width="100%" src="previews/bumboo500y-080504.jpg" alt=""><br>
 <b>asked two AIs to build a mini Lotte World (Seoul's amusement park) in 3D</b></a><br>
 <sub><a href="https://x.com/bumboo500y/status/2137217326261080504">@bumboo500y</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137218061656875009/vid/avc1/1920x1080/ll8St88W0bxy8oAL.mp4"><img width="100%" src="previews/tomatobuilds-664633.jpg" alt=""><br>
 <b>I used @threejs  to turn Three.js into a city.</b></a><br>
@@ -8918,13 +9008,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Second attempt  of astra 6.3 attempt to 3d model with blender from reference image.  I do…</b></a><br>
 <sub><a href="https://x.com/pppalne/status/2137223924647854339">@pppalne</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137135414242840576/vid/avc1/1920x1440/F-nejXo1iQh6UFQY.mp4"><img width="100%" src="previews/davieddevi-836409.jpg" alt=""><br>
 <b>WHAT THE ACTUAL F*CK?!</b></a><br>
 <sub><a href="https://x.com/davieddevi/status/2137231667953836409">@davieddevi</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137253452493524992/vid/avc1/1080x1920/jL8AOH96nIy0XeAr.mp4"><img width="100%" src="previews/vladzhirnov-165015.jpg" alt=""><br>
 <b>I can't believe Astra 6.3 just made this with Three.js 😵‍</b></a><br>
@@ -8935,13 +9025,13 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <b>Soldiers taking cover behind a water bottle and desk lamp. Built with GPT Astra 6.3 in Co…</b></a><br>
 <sub><a href="https://x.com/amitgangane_/status/2137265224227201048">@amitgangane_</a> · 0:31</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137272268489375745/vid/avc1/3840x2160/QUPQHNlzFmhjD8S6.mp4"><img width="100%" src="previews/paapfly-390232.jpg" alt=""><br>
 <b>🐙 I like animals and the octopus is a pretty incredible one as far as those go. So this i…</b></a><br>
 <sub><a href="https://x.com/paapfly/status/2137272414455390232">@paapfly</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137287334911778816/vid/avc1/1920x1080/X0UjZoUTlVAHCJsN.mp4"><img width="100%" src="previews/randomor-836943.jpg" alt=""><br>
 <b>astra 6.3 created this for @doublememoryapp. it started off quite sloppy, but 3rd prompt…</b></a><br>
@@ -8953,9 +9043,16 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 <sub><a href="https://x.com/aabyzov/status/2137292463840621007">@aabyzov</a> · 0:24</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137309442647425024/vid/avc1/1920x1080/R8wd1p5wZ4KI6rH8.mp4"><img width="100%" src="previews/casuallycoded-669351.jpg" alt=""><br>
+<b>I asked 3 AI models to choreograph 108 flying swords around the moon.</b></a><br>
+<sub><a href="https://x.com/casuallycoded/status/2137309483055669351">@casuallycoded</a> · 0:15</sub>
+</td>
+</tr>
 </table>
 
-<a href="README.ko.md#motion">모션 그래픽 1982</a> · <a href="#3d">3D 장면 1577</a> · <a href="GAMES.ko.md#games">게임 1637</a> · <a href="MORE.ko.md#editing">영상 편집 118</a> · <a href="MORE.ko.md#physics">물리 시뮬레이션 379</a> · <a href="MORE.ko.md#audio">음악과 오디오 504</a> · <a href="MORE.ko.md#ui">UI 애니메이션 105</a>
+<a href="README.ko.md#motion">모션 그래픽 2000</a> · <a href="#3d">3D 장면 1594</a> · <a href="GAMES.ko.md#games">게임 1647</a> · <a href="MORE.ko.md#editing">영상 편집 118</a> · <a href="MORE.ko.md#physics">물리 시뮬레이션 379</a> · <a href="MORE.ko.md#audio">음악과 오디오 506</a> · <a href="MORE.ko.md#ui">UI 애니메이션 105</a>
 
 카테고리별 수집 당시 좋아요 순입니다. 권리는 각 제작자에게 있습니다. 수정이나 삭제 요청은 원문 링크와 함께 Issues에 남겨 주세요.
 
