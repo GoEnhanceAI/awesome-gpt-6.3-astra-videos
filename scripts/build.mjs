@@ -6,7 +6,7 @@ assert(existsSync(input), 'Provide the local dataset: node scripts/build.mjs <pa
 const data = JSON.parse(readFileSync(input, 'utf8'));
 const videos = data.cases;
 // These MP4 URLs return 403 or 404. Keep the sources accessible from their covers.
-const sourceOnly = new Set(['justfly110-636715', 'donguri_matsu-587048']);
+const sourceOnly = new Set(['justfly110-636715', 'donguri_matsu-587048', 'Okumun_vfx-147791', 'noravector-298618']);
 const remoteClips = new Set(JSON.parse(readFileSync('data/remote-clips.json', 'utf8')));
 const clipUrl = v => remoteClips.has(v.id)
   ? v.media.video_url
