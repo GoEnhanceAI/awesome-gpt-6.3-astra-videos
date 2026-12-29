@@ -1,7 +1,7 @@
 <div align="center">
 <h1>GPT-6.3 Astra Videoları</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7181-18181b">
-<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-130-00796b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7239-18181b">
+<img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-131-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="MORE.md">English</a> · <a href="MORE.es.md">Español</a> · <a href="MORE.pt.md">Português</a> · <a href="MORE.ja.md">日本語</a> · <a href="MORE.ko.md">한국어</a> · <a href="MORE.de.md">Deutsch</a> · <a href="MORE.fr.md">Français</a> · <a href="MORE.it.md">Italiano</a> · <a href="MORE.tr.md">Türkçe</a> · <a href="MORE.ru.md">Русский</a> · <a href="MORE.zh-CN.md">简体中文</a> · <a href="MORE.zh-TW.md">繁體中文</a></p>
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
@@ -9,11 +9,11 @@
 
 GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa, X gönderisi için yazarın adına tıklayın. Özetler birebir alıntı değildir.
 
-<a href="README.tr.md#motion">Hareketli grafikler 2250</a> · <a href="SCENES.tr.md#3d">3B sahneler 1821</a> · <a href="GAMES.tr.md#games">Oyunlar 1920</a> · <a href="#editing">Video düzenleme 123</a> · <a href="#physics">Fizik simülasyonları 410</a> · <a href="#audio">Müzik ve ses 547</a> · <a href="#ui">Arayüz animasyonu 110</a>
+<a href="README.tr.md#motion">Hareketli grafikler 2260</a> · <a href="SCENES.tr.md#3d">3B sahneler 1833</a> · <a href="GAMES.tr.md#games">Oyunlar 1952</a> · <a href="#editing">Video düzenleme 126</a> · <a href="#physics">Fizik simülasyonları 411</a> · <a href="#audio">Müzik ve ses 547</a> · <a href="#ui">Arayüz animasyonu 110</a>
 
 <a id="editing"></a>
 
-## Video düzenleme (123)
+## Video düzenleme (126)
 
 <table>
 <tr>
@@ -528,6 +528,11 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137867429019865088/vid/avc1/1920x1080/ENh-kLlsAKY7y71S.mp4"><img width="100%" src="previews/Yuupapa_free-050197.jpg" alt=""><br>
+<b>#PR Renoise( @renoiseai @renoiseaijp )内の「Kling 4.5 Preview」で生成した20秒の動画2本(戦闘シーン・変身シーン)とセリフ音声を、新機能「Renoise Cut…</b></a><br>
+<sub><a href="https://x.com/Yuupapa_free/status/2137867565083050197">@Yuupapa_free</a> · 0:40</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/eriko_adachi-400348.mp4"><img width="100%" src="previews/eriko_adachi-400348.jpg" alt=""><br>
 <b>Astra özelliklerini tanıtıyor</b></a><br>
 <sub><a href="https://x.com/Eriko_Adachi/status/2131705412546400348">@Eriko_Adachi</a> · 2:00</sub>
@@ -537,13 +542,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>AMV: Astra ve Sonnet 5.6</b></a><br>
 <sub><a href="https://x.com/DanielMr81192/status/2131519728338534803">@DanielMr81192</a> · 3:42</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/meengineer7-695005.mp4"><img width="100%" src="previews/meengineer7-695005.jpg" alt=""><br>
 <b>Oyuncak araba 30 saniyelik reklama dönüşüyor</b></a><br>
 <sub><a href="https://x.com/meengineer7/status/2133212653258695005">@meengineer7</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/andrefrelicot-332009.mp4"><img width="100%" src="previews/andrefrelicot-332009.jpg" alt=""><br>
 <b>Dairesel yaylarla çizilmiş bir geyik ve bir kutup ayısı</b></a><br>
@@ -554,13 +559,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Yolda gerçek zamanlı bir yürüyüş</b></a><br>
 <sub><a href="https://x.com/mansosai/status/2133338599537909933">@mansosai</a> · 0:08</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/creatormagicai-960104.mp4"><img width="100%" src="previews/creatormagicai-960104.jpg" alt=""><br>
 <b>ColdFusion tarzı fragman</b></a><br>
 <sub><a href="https://x.com/CreatorMagicAI/status/2133466464417960104">@CreatorMagicAI</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/hoardkinapp-772237.mp4"><img width="100%" src="previews/hoardkinapp-772237.jpg" alt=""><br>
 <b>Hoardkin ürün videosu</b></a><br>
@@ -571,13 +576,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Steven Bartlett tarzı fragman</b></a><br>
 <sub><a href="https://x.com/CreatorMagicAI/status/2133499664703914266">@CreatorMagicAI</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/creatormagicai-769779.mp4"><img width="100%" src="previews/creatormagicai-769779.jpg" alt=""><br>
 <b>Apple tarzı fragman</b></a><br>
 <sub><a href="https://x.com/CreatorMagicAI/status/2133522074689769779">@CreatorMagicAI</a> · 0:59</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pranaygrov89355-579444.mp4"><img width="100%" src="previews/pranaygrov89355-579444.jpg" alt=""><br>
 <b>Tek Nefes, Redline: Formula 1 kısa filmi</b></a><br>
@@ -588,13 +593,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Game of Thrones dünyasında Jaipur</b></a><br>
 <sub><a href="https://x.com/kritisharma275/status/2133560169162530862">@kritisharma275</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/creatormagicai-023516.mp4"><img width="100%" src="previews/creatormagicai-023516.jpg" alt=""><br>
 <b>Netflix tarzı fragman</b></a><br>
 <sub><a href="https://x.com/CreatorMagicAI/status/2133561081545023516">@CreatorMagicAI</a> · 0:58</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/badcolt1-171247.mp4"><img width="100%" src="previews/badcolt1-171247.jpg" alt=""><br>
 <b>Astra ve Qwen aynı çekimi düzenliyor</b></a><br>
@@ -605,13 +610,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Çilekteki harflerle ilgili bir hareketli çizgi roman</b></a><br>
 <sub><a href="https://x.com/samarthg1911/status/2133841099957612922">@samarthg1911</a> · 2:56</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/meowtastic77547-280272.mp4"><img width="100%" src="previews/meowtastic77547-280272.jpg" alt=""><br>
 <b>Meow-O karakter donanımının test edilmesi</b></a><br>
 <sub><a href="https://x.com/Meowtastic77547/status/2133879975820280272">@Meowtastic77547</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/reyvaxo-171933.mp4"><img width="100%" src="previews/reyvaxo-171933.jpg" alt=""><br>
 <b>Üç etkileşimli dört zamanlı motor</b></a><br>
@@ -622,13 +627,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Yedek Sandalye: Bir kesimi 36 kare hareket ettirme</b></a><br>
 <sub><a href="https://x.com/Petix_ai/status/2133912600643559459">@Petix_ai</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/00nicomaru00-625065.mp4"><img width="100%" src="previews/00nicomaru00-625065.jpg" alt=""><br>
 <b>Live2D tarzı nefes alma ve sallanma</b></a><br>
 <sub><a href="https://x.com/00Nicomaru00/status/2133918570329625065">@00Nicomaru00</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/goderbug-661263.mp4"><img width="100%" src="previews/goderbug-661263.jpg" alt=""><br>
 <b>Brif: Codex karar günlüğü</b></a><br>
@@ -639,13 +644,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra, Unreal Engine 5.9'da canlı olarak 18.410 parçalık bir gökdelen inşa etti. Ayrıca Unreal'in Chat'ten nasıl çalıştırılacağı...</b></a><br>
 <sub><a href="https://x.com/GreatCreations_/status/2133925270482559432">@GreatCreations_</a> · 0:11</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133929184535724032/vid/avc1/1280x720/AjvdxF0FAyChSzCF.mp4?tag=14"><img width="100%" src="previews/mshn9_q8-035141.jpg" alt=""><br>
 <b>GPT astra 6.3'ten beni aşamaları falan ayarlayabileceğim bir editör yapmasını istedim. ve bununla birlikte geldi...</b></a><br>
 <sub><a href="https://x.com/Mshn9_q8/status/2133929535918035141">@Mshn9_q8</a> · 1:01</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133975805973741568/vid/avc1/720x720/ZrMnQa1jzGDtw5-N.mp4?tag=14"><img width="100%" src="previews/peblo_code-556283.jpg" alt=""><br>
 <b>GPT-6.3 Astra, Tiktok'un bir düzenlemesini kopyalıyor. ☠️Bunu sadece 15 dakikada yaptım. Bağlantıyı rastgele bir editöre kopyaladım...</b></a><br>
@@ -656,13 +661,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>ChatGPT Astra 6.3 ile bu kadarını yaratabildim! Şarkı, ChatGPT'nin Suno'ya bağlanmasıyla oluşturuldu. Görüntü oluşturmadan video düzenlemeye kadar her şeyi Astra 6.3'e bırakın. Bir prototip yaptırdım ama sorun şu ki bir sonraki bu kalitede olacak...</b></a><br>
 <sub><a href="https://x.com/Mi003K2469/status/2134256680733147513">@Mi003K2469</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134531254385250304/vid/avc1/1080x1350/f-wX68bdMIT80_sc.mp4"><img width="100%" src="previews/eggkyunio-373350.jpg" alt=""><br>
 <b>Sedance 2.6 Renoise'a geldi 🙌 Renoise'ın unutulmaz ilk çalışması... [Abur cuburun lezzetini keşfeden prensesler arasında hamburger yeme yarışması 🍔]...</b></a><br>
 <sub><a href="https://x.com/eggkyunio/status/2134531901247373350">@eggkyunio</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134527984757604353/vid/avc1/1280x720/04Xs9SSQ0hHSSBlH.mp4"><img width="100%" src="previews/windy63368674-257055.jpg" alt=""><br>
 <b>Alice'in kararlılığı &quot;Kling4.5+GPT 6.3 Astra&quot; Düzenleme:GPT 6.3 Astra Video materyali oluşturma: kling 4.5 Önizleme</b></a><br>
@@ -673,13 +678,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Bunu buldum: Bir saat mekanizmasının nasıl çalıştığını açıklayan 3 boyutlu bir animasyon. Bu formatın...</b></a><br>
 <sub><a href="https://x.com/0li_o1/status/2134453022604603477">@0li_o1</a> · 0:14</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134329167487328256/vid/avc1/1080x1920/a33nLX40Mddwyxh9.mp4"><img width="100%" src="previews/bek__tech-314253.jpg" alt=""><br>
 <b>GPT Voice devam ederken Siri neden kesintiye uğradığında duruyor? Yaşlı asistanlar...</b></a><br>
 <sub><a href="https://x.com/bek__tech/status/2134329262488314253">@bek__tech</a> · 0:26</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134945615322726400/vid/avc1/1280x720/JRUMPZ9uk67P93Te.mp4?tag=14"><img width="100%" src="previews/stellar520520-722340.jpg" alt=""><br>
 <b>Tamam, bunu göstermem gerekiyor. 🤯 Bu bir dakikalık belgeseli GPT-6.3 Astra ile yaptım...</b></a><br>
@@ -690,13 +695,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra beni şaşırttı açıkçası sonunda uyuyabilirim. siz gidip bir şeyler yakalayın,...</b></a><br>
 <sub><a href="https://x.com/1hrOk/status/2134927753799496106">@1hrOk</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134078822253580288/vid/avc1/1080x1920/Y3ZipxJV7h_aWSW0.mp4"><img width="100%" src="previews/kariutakayuki-921289.jpg" alt=""><br>
 <b>Harika bir başlangıç ​​oldu. Ancak daha önce gördüğüm evin illüstrasyonu yeniden ortaya çıkıyor. Ve birçok kez. GPT-6.3 Bu, videolarımı düzenlemek için Astra'yı nasıl kullanmak istediğimin ve yarı yolda &quot;Bir dakika&quot; demek istediğimin hikayesi.</b></a><br>
 <sub><a href="https://x.com/kariutakayuki/status/2134785927062921289">@kariutakayuki</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136827307742445568/vid/avc1/1280x720/LuvZTBPmSr_mjk5j.mp4"><img width="100%" src="previews/synestiq-230564.jpg" alt=""><br>
 <b>Multi-agent system built from scratch, with audio and editing by Astra</b></a><br>
@@ -707,17 +712,29 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Raw video enhanced, edited and extended with B-roll and 3D models</b></a><br>
 <sub><a href="https://x.com/Methodman80x20/status/2137076880176222462">@Methodman80x20</a> · 0:41</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137275572447576064/vid/avc1/1080x1920/ahOa8SHzYu6A4d4g.mp4"><img width="100%" src="previews/maxy775-370356.jpg" alt=""><br>
 <b>Humans spent years learning to edit video. AI just deleted the job description. 🎬</b></a><br>
 <sub><a href="https://x.com/maxy775/status/2137275966070370356">@maxy775</a> · 1:01</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137866409116151808/vid/avc1/720x1280/joQCYOU1Xfxuz3CJ.mp4"><img width="100%" src="previews/su_nagomi-808391.jpg" alt=""><br>
+<b>「あなたが最高だと思える、究極のヒーリング動画を作ってほしい」 GPT-6.3 Astraにこう頼んだら、コードだけでこの映像を作ってくれた🌙🐋 動画生成AIは使っていません。</b></a><br>
+<sub><a href="https://x.com/su_nagomi/status/2137867340364808391">@su_nagomi</a> · 1:00</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137872995863429120/vid/avc1/720x900/cA66TFD4CiBQRN4B.mp4"><img width="100%" src="previews/DailyRabbitFeed-677231.jpg" alt=""><br>
+<b>The AI just recreated Trump's signature, looking only at the movement of the hand - without a single glance…</b></a><br>
+<sub><a href="https://x.com/DailyRabbitFeed/status/2137873019938677231">@DailyRabbitFeed</a> · 0:12</sub>
 </td>
 </tr>
 </table>
 
 <a id="physics"></a>
 
-## Fizik simülasyonları (410)
+## Fizik simülasyonları (411)
 
 <table>
 <tr>
@@ -1939,12 +1956,17 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <sub><a href="https://x.com/adityawaslost/status/2137415139544715268">@adityawaslost</a> · 0:36</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2137867013716410369/vid/avc1/864x1080/Gu2ZedxvgmAEDeM8.mp4"><img width="100%" src="previews/vanccedilz-864085.jpg" alt=""><br>
+<b>I wanted to see what a car crash simulation could look like with GPT 6.3 Astra.</b></a><br>
+<sub><a href="https://x.com/vanccedilz/status/2137867080271864085">@vanccedilz</a> · 0:40</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/ikura_no_oyaji-996038.mp4"><img width="100%" src="previews/ikura_no_oyaji-996038.jpg" alt=""><br>
 <b>Zincirleme tepki düzeneği</b></a><br>
 <sub><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">@ikura_no_oyaji</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/srikanthvaluri-255757.mp4"><img width="100%" src="previews/srikanthvaluri-255757.jpg" alt=""><br>
 <b>Earth-616 ve Earth-828'in simülasyonu</b></a><br>
@@ -1955,13 +1977,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Düşük frekanslı ses simülasyonu</b></a><br>
 <sub><a href="https://x.com/Jawsawn/status/2133885759039922218">@Jawsawn</a> · 0:44</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133947886010605568/vid/avc1/1920x1080/O1I3vqUEWzFp070h.mp4"><img width="100%" src="previews/linmi7362-665695.jpg" alt=""><br>
 <b>Unreal'e benziyor. Bu, Codex'te GPT-6.3 Astra Ultra ile oluşturulmuş Three.js WebGPU'dur ve aradaki fark bu değil...</b></a><br>
 <sub><a href="https://x.com/LinMI7362/status/2133947922429665695">@LinMI7362</a> · 0:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133968210764435456/vid/avc1/1920x1080/GmZ4vH4S_sk8f3zI.mp4"><img width="100%" src="previews/kerroudjm-655676.jpg" alt=""><br>
 <b>Steven'ın burada yaptıklarını seviyorum! Keşfetme ve keşfetme isteği uyandıran açık dünya hissine sahip...</b></a><br>
@@ -1972,13 +1994,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>KALECİ KAR KARTINDA 95. DAKİKA'DA BİR GOL ATTI. 🤯🇦🇷 GPT-6.3 Astra × OpenAI Skydive Gerçekdışı...</b></a><br>
 <sub><a href="https://x.com/jl19831113/status/2134146527870542315">@jl19831113</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134154160669155328/vid/avc1/1280x720/vn9JLhRIR3urwWZu.mp4?tag=14"><img width="100%" src="previews/yk_llm_gpt-045429.jpg" alt=""><br>
 <b>GPT-6.3-Astra'ya odanızın kaba bir fotoğrafını verip onu 3D'ye dönüştürmesini sağlamak oldukça ilginç. Hareket etmeden önce anıları korumak veya iç tasarımı simüle etmek gibi çeşitli amaçlar için kullanılabilir. Video odamın gerçek bir kopyasıdır</b></a><br>
 <sub><a href="https://x.com/yk_llm_gpt/status/2134154412579045429">@yk_llm_gpt</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134618212763623424/vid/avc1/1920x1080/qZS1Et0xqYl91J1w.mp4"><img width="100%" src="previews/offxaii-992020.jpg" alt=""><br>
 <b>GPT-6.3 Astra'ya bisküvinin yarısını kaybetmeden çayıma nasıl batıracağımı sordum. Bu mod...</b></a><br>
@@ -1989,13 +2011,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Swoosh'u GPT-6.3 Astra ile @remix'te oluşturdum. Swoosh ile mükemmel planörü tasarlayın, rahat bir...</b></a><br>
 <sub><a href="https://x.com/StarkHODL/status/2134555716501537133">@StarkHODL</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134940775431712768/vid/avc1/640x800/rKEC783cCQU96kAt.mp4"><img width="100%" src="previews/anxuanng-261692.jpg" alt=""><br>
 <b>gpt-6.3 astra kendi şelale fiziğini kodladı ve onu Crucible'a yerleştirdi, bu da bir nevi...</b></a><br>
 <sub><a href="https://x.com/anxuanng/status/2134944826760261692">@anxuanng</a> · 0:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133813458659610624/vid/avc1/1920x1080/LLcu4peC4O2Q1q8u.mp4"><img width="100%" src="previews/rowwhisper-409067.jpg" alt=""><br>
 <b>Sonunda GPT-6.3 Astra için iyi bir kullanım alanı bulduk. 😭 Birisi bunu meşhur şeyi simüle etmek için kullandı...</b></a><br>
@@ -2006,13 +2028,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra, Cristiano Ronaldo'nun efsanevi bisiklet vuruşunu bu şekilde simüle ediyor...</b></a><br>
 <sub><a href="https://x.com/mceccaranii/status/2134677240332091521">@mceccaranii</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135074518125142016/vid/avc1/1080x1350/7U6VbQV1hLA-HIim.mp4"><img width="100%" src="previews/aixnul-398555.jpg" alt=""><br>
 <b>GPT-6.3 Astra, Titanik'in nasıl battığını gösteren bu 3 boyutlu simülasyonu oluşturdu.</b></a><br>
 <sub><a href="https://x.com/aixnul/status/2135074572592398555">@aixnul</a> · 0:23</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136093543164977153/vid/avc1/480x600/tOZRWNE6vjyxeYtV.mp4"><img width="100%" src="previews/pipe_render_sub-037073.jpg" alt=""><br>
 <b>Artificial creature that flies on light alone, simulated with Astra 6.3</b></a><br>
@@ -2023,13 +2045,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Guys you all won’t believe this</b></a><br>
 <sub><a href="https://x.com/cyrildelight_/status/2136545013492277471">@cyrildelight_</a> · 0:23</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137168120368291840/vid/avc1/1920x1080/mm1jNCHVEKVtifBG.mp4"><img width="100%" src="previews/Golaufhn-585235.jpg" alt=""><br>
 <b>While you’re arguing which model is smarter, Astra built a full interactive soft-body sim…</b></a><br>
 <sub><a href="https://x.com/Golaufhn/status/2137168157655585235">@Golaufhn</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137681923732320256/vid/avc1/1280x720/amoUevh1ZDk6DwyE.mp4?tag=14"><img width="100%" src="previews/weareunkredible-817912.jpg" alt=""><br>
 <b>When do you hit the brakes?</b></a><br>
@@ -2040,13 +2062,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Son Işık: bir kara delik simülasyonu</b></a><br>
 <sub><a href="https://x.com/haritr2012/status/2133469853675897193">@haritr2012</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133929020647460864/vid/avc1/820x718/bNcDJI21LeBRb6ON.mp4"><img width="100%" src="previews/fateofmuffins-735246.jpg" alt=""><br>
 <b>Giyim fiziği! Bunları çıkarabilirsin. Altındaki her şey de modellendi... GPT 6.3 Astra ciddi anlamda gidiyor...</b></a><br>
 <sub><a href="https://x.com/FateOfMuffins/status/2133929033561735246">@FateOfMuffins</a> · 0:49</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134135965375729664/vid/avc1/854x480/ijXE4EsRjvDusgft.mp4"><img width="100%" src="previews/jl19831113-043046.jpg" alt=""><br>
 <b>Brezilya sokak futbolunun farklı bir etki yaratmasının nedeni budur. 🇧🇷🔥 GPT-6.3 Astra × OpenAI Skydive Unreal Engine 5...</b></a><br>
@@ -2057,13 +2079,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>herkes sifonu çekmeden önce kapağı kapatın diyor GPT-6.3 Astr'de 26.000 damlacığı simüle ettim...</b></a><br>
 <sub><a href="https://x.com/itszonium/status/2134645081760219386">@itszonium</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134008445565018113/vid/avc1/1692x1056/Rphwzp6Ms773Oj2r.mp4"><img width="100%" src="previews/promptuniverse7-911717.jpg" alt=""><br>
 <b>GPT-6.3 Astra ile 48 saatte üretildi. 24 km'lik dağ yolunda fotogerçekçi spor araba. Koşuyor...</b></a><br>
 <sub><a href="https://x.com/PromptUniverse7/status/2134605164526911717">@PromptUniverse7</a> · 0:44</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134554293420408833/vid/avc1/1920x1080/fr3Y-KdCtiTrZ1P_.mp4"><img width="100%" src="previews/computeghost-968430.jpg" alt=""><br>
 <b>Tamam tamam şimdilik sonuncusu GPT-6.3 Astra + Higgsfield MCP (Kling 4.5). Karakter tasarımı,...</b></a><br>
@@ -2074,13 +2096,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra, efsanevi kızılötesi sesin tetiklediğini söylediği &quot;kahverengi notayı&quot; simüle etti...</b></a><br>
 <sub><a href="https://x.com/stichtechnology/status/2134275891790582156">@stichtechnology</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134266136883806208/vid/avc1/540x540/wkX4dia0DBLWRxV1.mp4"><img width="100%" src="previews/anxuanng-072185.jpg" alt=""><br>
 <b>GPT-6.3 Astra, Claude Opus 5.5 ve Gemini 4 Neon için bir fizik kıyaslaması oluşturdum...</b></a><br>
 <sub><a href="https://x.com/anxuanng/status/2134272546556072185">@anxuanng</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134975541027491840/vid/avc1/720x914/hstPeC2z9f5ngV18.mp4"><img width="100%" src="previews/mceccaranii-023556.jpg" alt=""><br>
 <b>Tren biletlerinin geleceği tamamen değişmek üzere. GPT-6.3 Astra ile şunları yapabilirsiniz...</b></a><br>
@@ -2091,13 +2113,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Tek kişi olarak oynadığınız hiper gerçekçi bir su simülatörü oluşturmak için GPT-6.3 Astra'yı kullandım.</b></a><br>
 <sub><a href="https://x.com/STBLCN/status/2134759582899597513">@STBLCN</a> · 0:25</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134748445252444160/vid/avc1/1920x1080/L8opxVmx80zBwCq5.mp4"><img width="100%" src="previews/0xporterio-939167.jpg" alt=""><br>
 <b>GPT-6.3 Astra, spor salonunuzun koltuk altı kokusunun tam olarak ne kadar uzağa yayıldığını simüle etti. Adam...</b></a><br>
 <sub><a href="https://x.com/0xPorterio/status/2134748901915939167">@0xPorterio</a> · 0:50</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134741713503850496/vid/avc1/2160x3840/N5zwh6366Xq9_p1E.mp4"><img width="100%" src="previews/yubin_shi1101-123132.jpg" alt=""><br>
 <b>Peki ya 1937'den kalma bir fotoğrafın içine girebilseydiniz? Bir şeyi yeniden oluşturmak için GPT-6.3 Astra'yı kullandım...</b></a><br>
@@ -2108,13 +2130,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Ya OpenAI yanlışlıkla dünyanın en büyük kumarhane hilesini yaptıysa? Bu GPT-6.3'ü izleyin...</b></a><br>
 <sub><a href="https://x.com/MichaelAetherAI/status/2134744173945221150">@MichaelAetherAI</a> · 0:36</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134724132117893122/vid/avc1/1080x1348/WPnbd_DRSKp4BAID.mp4"><img width="100%" src="previews/0xchimeleo-166481.jpg" alt=""><br>
 <b>Üst yarı 1940'tan kalma gerçek filmdir. Alt yarı ise koddur. GPT-6.3 Astra bunu 8'de yazdı...</b></a><br>
 <sub><a href="https://x.com/0xchimeleo/status/2134724508049166481">@0xchimeleo</a> · 0:18</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134764689498263552/vid/avc1/1920x1080/NcSHJYy2i-Y_xFqN.mp4"><img width="100%" src="previews/swayzmode-125069.jpg" alt=""><br>
 <b>GPT-6.3 Astra tuvalet sorununu çözmüş olabilir, dört konumlu bir 3 boyutlu röntgen çektim...</b></a><br>
@@ -2125,13 +2147,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Claude Opus 5.6 her şeyi sorgulamamı sağladı.</b></a><br>
 <sub><a href="https://x.com/mceccaranii/status/2135131916873437304">@mceccaranii</a> · 1:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135471923563831296/vid/avc1/1920x1080/3zQxzs0_EMKfbG4U.mp4"><img width="100%" src="previews/zitian_tang-947895.jpg" alt=""><br>
 <b>GPT-6 Astra bu görevi simülasyon yoluyla çözebilir mi? Astra sıklıkla fiziksel davranışı alır…</b></a><br>
 <sub><a href="https://x.com/zitian_tang/status/2135472629238947895">@zitian_tang</a> · 0:09</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135506219695480833/vid/avc1/1276x720/m7odIe_k5MXORMVo.mp4"><img width="100%" src="previews/xJellybon-167468.jpg" alt=""><br>
 <b>GPT-6.3 Astra insanlığın en eski sorununu çözdü.</b></a><br>
@@ -2142,13 +2164,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Bir baba ile kızı arasındaki Alzheimer hastalığını konu alan bu 2 dakikalık animasyonlu kısa videoyu ...</b></a><br>
 <sub><a href="https://x.com/AK_Bhavya/status/2135525131153711523">@AK_Bhavya</a> · 1:59</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135750076635230208/vid/avc1/1280x720/tf_R7lFV_5RRdurW.mp4?tag=14"><img width="100%" src="previews/general__td-461314.jpg" alt=""><br>
 <b>Another try to make rain droplets with gpt astra 6.3 took 1 hour!</b></a><br>
 <sub><a href="https://x.com/general__td/status/2135750502474461314">@general__td</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136135837444112384/vid/avc1/3840x2160/843lmBDJLdnn80PF.mp4"><img width="100%" src="previews/sas1kkk-195010.jpg" alt=""><br>
 <b>I asked GPT-6.3 Astra to create a virtual ballistics laboratory.</b></a><br>
@@ -2159,13 +2181,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>imagine if every sneeze was visible to the human eye.</b></a><br>
 <sub><a href="https://x.com/kennydzst/status/2136486089762234369">@kennydzst</a> · 0:33</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136914173355237376/vid/avc1/808x720/kDbHY90FWGtKHXAR.mp4?tag=14"><img width="100%" src="previews/qp_rexy-237578.jpg" alt=""><br>
 <b>AI video beside its Blender rebuild with a feathered character and 142 poses</b></a><br>
 <sub><a href="https://x.com/qp_rexy/status/2136914338447237578">@qp_rexy</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2131776855195951105/vid/avc1/720x1280/6CZI45roVU__E3Ms.mp4"><img width="100%" src="previews/MachineCinemaAI-080017.jpg" alt=""><br>
 <b>The tears in a 30-second animation by @simonw have their own fluid simulator.</b></a><br>
@@ -2176,13 +2198,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>DON’T TAKE YOUR EYES OFF THE BLUE LIGHT.</b></a><br>
 <sub><a href="https://x.com/defxcem/status/2137346922801172760">@defxcem</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136885259673444352/vid/avc1/1514x720/sbxYybK3DJ0t8iEN.mp4?tag=16"><img width="100%" src="previews/0xAndriy_L-441962.jpg" alt=""><br>
 <b>🚨 103,841 raindrops hit the windshield before the first frame of “2 AM.” GPT-6.3 Astra wrote a custom C++/Me…</b></a><br>
 <sub><a href="https://x.com/0xAndriy_L/status/2137526333349441962">@0xAndriy_L</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137527737917288448/vid/avc1/3840x2160/g8PfcYk1bw_alXmx.mp4"><img width="100%" src="previews/MuralistRNow-341030.jpg" alt=""><br>
 <b>GPT-6.3 Astra built this!!️🤯 It made a simulation of the experience in a black hole for 1 minute.</b></a><br>
@@ -2193,13 +2215,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Blender'da birinci şahıs yeniden yükleme animasyonu</b></a><br>
 <sub><a href="https://x.com/SBIHProd/status/2133538739876164085">@SBIHProd</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134003284746928128/vid/avc1/1080x1920/zijzpkKGRy4I35mQ.mp4"><img width="100%" src="previews/sexpertcoder-876773.jpg" alt=""><br>
 <b>Yapay zeka tarafından oluşturulan ve iki kez ötenazi yapılması gerektiği gibi görünmeyen ilk gerçek zamanlı 3D anime kızım...</b></a><br>
 <sub><a href="https://x.com/SexpertCoder/status/2134003596928876773">@SexpertCoder</a> · 0:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134023317732413440/vid/avc1/2542x1356/TOh_2ymQ8_Xug4Uc.mp4"><img width="100%" src="previews/felixkhazin-846962.jpg" alt=""><br>
 <b>Astra 6.3 bir sonraki seviye muhteşem...bu A320 Neo PW motor simülasyonunu bana 20 dakikada oluşturdu...İnanılmaz.</b></a><br>
@@ -2210,13 +2232,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Kar fırtınasında badminton mu? Şu ana kadar buna ihtiyacım olduğunu bilmiyordum. 🏸❄️ GPT-6.3 Astra × OpenAI Skydive Gerçekdışı...</b></a><br>
 <sub><a href="https://x.com/jl19831113/status/2134153166056747516">@jl19831113</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134214489377521664/vid/avc1/1080x1920/bprbw8am3KNkiiLH.mp4"><img width="100%" src="previews/the_null_path-938614.jpg" alt=""><br>
 <b>Güney Abydos Kemet · c. MÖ 1550–1525 Bunu Unity'de GPT 6.3 Astra'nın yardımıyla denedim. Bir yansıma bunu yapabilir...</b></a><br>
 <sub><a href="https://x.com/The_Null_Path/status/2134214532494938614">@The_Null_Path</a> · 0:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134404217078988800/vid/avc1/1920x1080/oSYWHD1hs5OWFANw.mp4"><img width="100%" src="previews/shunfille-056544.jpg" alt=""><br>
 <b>GPT-6.3 Astra, insanlığın en eski sorunlarından biri olan tuvalet sıçramasını ele aldı. Bu mod...</b></a><br>
@@ -2227,13 +2249,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>25 yıldır reklam brifingleri üzerinde çalışıyorum. Bu sefer Way Off Brief'e gittim. DANA'yı ben inşa ettim...</b></a><br>
 <sub><a href="https://x.com/aandreyo/status/2134689031216644532">@aandreyo</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135010270988656640/vid/avc1/1920x1080/H3lnYNgLIITqOX0U.mp4"><img width="100%" src="previews/genneelcool-187673.jpg" alt=""><br>
 <b>GPT-6.3 Astra'ya lityum iyon eskitme modeli verdim ve ondan daha iyi bir alışkanlık bulmasını istedim...</b></a><br>
 <sub><a href="https://x.com/genneelcool/status/2135010310914187673">@genneelcool</a> · 0:32</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134475090175627264/vid/avc1/1920x1080/dSbwQBMrK9TqNTLA.mp4"><img width="100%" src="previews/aarshynov-838396.jpg" alt=""><br>
 <b>kutsal f*ck gpt-6.3 astra az önce osuruk 6 yolcu üzerinde tam bir olay yeri incelemesi gerçekleştirdi...</b></a><br>
@@ -2244,13 +2266,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra insanlığın en sinir bozucu banyo sorunlarından birini çözmüş olabilir. 💀...</b></a><br>
 <sub><a href="https://x.com/aiwithjainam/status/2135001450170483196">@aiwithjainam</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134901769960652800/vid/avc1/1920x1080/3-Bs4Jv7plZhH2Y_.mp4"><img width="100%" src="previews/buildwahab-108358.jpg" alt=""><br>
 <b>Her zaman yağmurda koşmanın seni daha kuru tutup tutmadığını merak etmişimdir. Bu yüzden GPT-6.3 kullandım ...</b></a><br>
 <sub><a href="https://x.com/Buildwahab/status/2134998881889108358">@Buildwahab</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134994841243140096/vid/avc1/1280x720/oWxId2ebOEkOrYYX.mp4"><img width="100%" src="previews/elletheboo-627097.jpg" alt=""><br>
 <b>Birisi GPT 6.3 Astra'ya oldukça beklenmedik bir görev verdi: 48 tasarımlı tuvalet arkalığını onarmak...</b></a><br>
@@ -2261,13 +2283,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>lanet olsun GPT-6.3 Astra fizik trendi tüm çocukluğumu sorgulamama sebep oldu 18,281...</b></a><br>
 <sub><a href="https://x.com/SyntheqX/status/2134977968065884403">@SyntheqX</a> · 0:09</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134907147917856768/vid/avc1/1280x720/6kEhxfyCuY2TG-66.mp4"><img width="100%" src="previews/maksonch1kk_-054093.jpg" alt=""><br>
 <b>Duşunuz neden her zaman çok sıcak veya çok soğuk 🚿 GPT-6.3 Astra 310.000 duşu simüle etti...</b></a><br>
 <sub><a href="https://x.com/Maksonch1kk_/status/2134907190662054093">@Maksonch1kk_</a> · 0:12</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134843209196924928/vid/avc1/1440x900/JPwQW2rheRWgrC5D.mp4"><img width="100%" src="previews/hontas_farmer-975786.jpg" alt=""><br>
 <b>GPT 6.3 Astra, üzerinde çalıştığım değiştirilmiş Einstein Alan denklemlerine bir çözüm getirdi...</b></a><br>
@@ -2278,13 +2300,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Openai'nin en akıllı yapay zekası dünyadaki en anlamsız sorunu çözdü: kaşık...</b></a><br>
 <sub><a href="https://x.com/nemorexyz/status/2134782162574430254">@nemorexyz</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134699046535352322/vid/avc1/1280x720/aUp_rF8T1yq33tRt.mp4?tag=14"><img width="100%" src="previews/progressflex_-346492.jpg" alt=""><br>
 <b>Bu gerçek zamanlı 3D çift simülatörü oyununu oluşturmak için GPT-6.3 Astra'yı kullandım. Birçok...</b></a><br>
 <sub><a href="https://x.com/ProgressFlex_/status/2134701744693346492">@ProgressFlex_</a> · 1:10</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134674046818119680/vid/avc1/1920x1080/S2RpyBiues7ggqVH.mp4"><img width="100%" src="previews/0xmodsley-076260.jpg" alt=""><br>
 <b>GPT-6.3 Astra, Poseidon'un Öpücüğü'nü çözmek için az önce 888 akıcı simülasyon harcadı. 6 standart tuvalet...</b></a><br>
@@ -2295,13 +2317,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra, yakın zamanda dünyanın en pahalı adli tıp soruşturmasını gerçekleştirmiş olabilir...</b></a><br>
 <sub><a href="https://x.com/Balanarxbt/status/2134656233852240040">@Balanarxbt</a> · 0:43</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134654603094605826/vid/avc1/1276x718/FyyDnRdJ9zKzLZno.mp4"><img width="100%" src="previews/indsocial_cr-308282.jpg" alt=""><br>
 <b>Yapay zeka sessiz osurmayı çözdü... ardından koku testinde hemen başarısız oldu. 😂 GPT-6.3 Astra...</b></a><br>
 <sub><a href="https://x.com/IndSocial_CR/status/2134654626964308282">@IndSocial_CR</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134967934585806848/vid/avc1/1280x1280/WbdNcr-mGA3NadDP.mp4"><img width="100%" src="previews/tafidoesit-537513.jpg" alt=""><br>
 <b>İnsanların %99'u hala aynı okyanusta GPT-6.3 Astra'yı yanlış kullanıyor. aynı yaratık. 4 farklı...</b></a><br>
@@ -2312,13 +2334,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Opus 5.6 ile 3D'yi test ediyordum ve bir şeyler hissettim.</b></a><br>
 <sub><a href="https://x.com/sanvithreddyy/status/2135231033448579463">@sanvithreddyy</a> · 0:04</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135371593065050112/vid/avc1/1280x720/IrI0-cO9bZUfyJ3b.mp4?tag=14"><img width="100%" src="previews/JH_JonghwaK-753279.jpg" alt=""><br>
 <b>Tarayıcınızda F-22 vs Su-57 ✈️</b></a><br>
 <sub><a href="https://x.com/JH_JonghwaK/status/2135371884623753279">@JH_JonghwaK</a> · 0:15</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134733449256742912/vid/avc1/1280x720/thBOdaFsIxjInI5v.mp4"><img width="100%" src="previews/AnalisaLup97329-489272.jpg" alt=""><br>
 <b>GPT-6.3 Astra 40 trilyon dolarlık Federal Borç'u çözmüş olabilir.</b></a><br>
@@ -2329,13 +2351,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Gama ışınlarının antimaddeyi nasıl yarattığı — gerçek bir Geant4 parçacık fiziği simülasyonundan alınmıştır...</b></a><br>
 <sub><a href="https://x.com/zeligtech/status/2135433078697038204">@zeligtech</a> · 2:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135451852485312512/vid/avc1/720x900/hTVvNhBpI1gFFNoJ.mp4"><img width="100%" src="previews/oytayd-861077.jpg" alt=""><br>
 <b>@OpenAI’nin GPT-ASTRA 6.3 #Astra İLE İNHALER TEKNİĞİ BİLİMİNİ YENİDEN YENİLEDİK 🫁</b></a><br>
 <sub><a href="https://x.com/oytayd/status/2135451898815861077">@oytayd</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135465456030904320/vid/avc1/1280x720/XCfDbQ3TOeRmFqUy.mp4"><img width="100%" src="previews/0xgIoomy-308047.jpg" alt=""><br>
 <b>evinizdeki en tehlikeli milimetre duşunuzdur</b></a><br>
@@ -2346,13 +2368,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra ile etkileşimli bir MQ-9 Reaper oluşturdum.</b></a><br>
 <sub><a href="https://x.com/davedotts/status/2135544880231510417">@davedotts</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135663525104345088/vid/avc1/1920x1080/IAEKymDPU_UNa7wW.mp4"><img width="100%" src="previews/DailyAIObserver-553142.jpg" alt=""><br>
 <b>Astra 6.3'e kadınların ıslanmadan ayakta işeyip işeyemediklerini öğrenmek için sordum...</b></a><br>
 <sub><a href="https://x.com/DailyAIObserver/status/2135663644004553142">@DailyAIObserver</a> · 0:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135700360387837952/vid/avc1/1920x1080/UOuhR2HDL4tFPUtX.mp4"><img width="100%" src="previews/Brianelvio-922763.jpg" alt=""><br>
 <b>“Lütfen kapılardan uzak durun…” 🚝</b></a><br>
@@ -2363,13 +2385,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>#GPT-6.3 #Astra #determined the #ideal #morning #wakeup routine to stay energized all day…</b></a><br>
 <sub><a href="https://x.com/UsUn583176/status/2135877602711609476">@UsUn583176</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135870276793774080/vid/avc1/1498x720/PLgGC5iSiR4zk8Dx.mp4?tag=14"><img width="100%" src="previews/baphaelman-441931.jpg" alt=""><br>
 <b>BART phonk edit ad</b></a><br>
 <sub><a href="https://x.com/baphaelman/status/2135870492716441931">@baphaelman</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135867339933388801/vid/avc1/1080x1350/EUi2iOz0I0ue53a1.mp4"><img width="100%" src="previews/CoSieKlika-291812.jpg" alt=""><br>
 <b>Claude Fable 5.2 vs GPT-6.3 Astra. 7 rounds. 🥊</b></a><br>
@@ -2380,13 +2402,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Can the robot see the box? Can it get past the forklift with the box in its arms?</b></a><br>
 <sub><a href="https://x.com/The_Donsie/status/2135749972389741031">@The_Donsie</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136164013914386432/vid/avc1/720x1280/P9FHnXmoyy5BCSVn.mp4?tag=14"><img width="100%" src="previews/FantasiaWorldAI-074461.jpg" alt=""><br>
 <b>Its creator says GPT-6.3 Astra simulated the Moon losing its orbital speed and hitting Ea…</b></a><br>
 <sub><a href="https://x.com/FantasiaWorldAI/status/2136164118940074461">@FantasiaWorldAI</a> · 0:42</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/tweet_video/HaVXY7caMAAYQZ6.mp4"><img width="100%" src="previews/MuzafferKal_-075596.jpg" alt=""><br>
 <b>how do bees do it?</b></a><br>
@@ -2397,13 +2419,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>no way this was built with GPT 6.3 ASTRA a iRl breast simulator</b></a><br>
 <sub><a href="https://x.com/framesbyniteshh/status/2136691093613969805">@framesbyniteshh</a> · 0:17</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136812983615459329/vid/avc1/2160x2700/ApPbWTP2dwWh6MhR.mp4"><img width="100%" src="previews/grovenx-055134.jpg" alt=""><br>
 <b>YOU MIGHT BE CLOSING YOUR BLINDS THE WRONG WAY.</b></a><br>
 <sub><a href="https://x.com/grovenx/status/2136813304203055134">@grovenx</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136839766788259840/vid/avc1/720x1280/Z4sGVXrogMfg-4RC.mp4?tag=14"><img width="100%" src="previews/FantasiaWorldAI-709144.jpg" alt=""><br>
 <b>Tsunami simulation in a glass lab tank flooding a model coastal town</b></a><br>
@@ -2414,13 +2436,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>bro opus 5.6 and astra 6.3 built this bird in blender by themselves 😭</b></a><br>
 <sub><a href="https://x.com/qp_rexy/status/2136960260976070679">@qp_rexy</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137075618831585280/vid/avc1/1920x1080/NqFrUK48dE-AzN9W.mp4"><img width="100%" src="previews/BK_7195-025401.jpg" alt=""><br>
 <b>Three Futures: quantum interference shown with a four-dimensional cube and music</b></a><br>
 <sub><a href="https://x.com/BK_7195/status/2137075857521025401">@BK_7195</a> · 1:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137165838960459776/vid/avc1/1280x720/x5bwfThG4T5SLsB8.mp4?tag=14"><img width="100%" src="previews/alex_cherkesov-488386.jpg" alt=""><br>
 <b>Over the last few days, Astra 6.3 and I built Entropy, a 3D simulator of material aging o…</b></a><br>
@@ -2431,13 +2453,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>A typhoon, built mainly with GPT-6.3 Astra.</b></a><br>
 <sub><a href="https://x.com/zakideee/status/2137193297823334404">@zakideee</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137217337027710976/vid/avc1/720x900/hD21jgSG47hSIzDm.mp4?tag=14"><img width="100%" src="previews/justmortyk-373176.jpg" alt=""><br>
 <b>Claude Opus 5.6 vs GPT-6.3 Astra</b></a><br>
 <sub><a href="https://x.com/justmortyk/status/2137217428245373176">@justmortyk</a> · 0:14</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136972484247261184/vid/avc1/1080x1920/T7LONVx5Ja2UYiQl.mp4"><img width="100%" src="previews/byrdo_metalhead-404654.jpg" alt=""><br>
 <b>AI could see inside a tornado? 🌪️</b></a><br>
@@ -2448,13 +2470,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Houdini Ocean Storm | GPU FLIP</b></a><br>
 <sub><a href="https://x.com/miaidswei/status/2137431413708530156">@miaidswei</a> · 0:40</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137500554192687104/vid/avc1/1920x1080/Sx1GcbPLMUv6733n.mp4"><img width="100%" src="previews/mujebolnedo-636206.jpg" alt=""><br>
 <b>I MADE 4 AI MODELS BREAK DOWN A DESERT CHECKPOINT AMBUSH AND THE SNIPER</b></a><br>
 <sub><a href="https://x.com/mujebolnedo/status/2137501163184636206">@mujebolnedo</a> · 0:17</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137288423283023874/vid/avc1/1280x1440/B_SPhOnlEN0plHPK.mp4"><img width="100%" src="previews/MuralistRNow-444289.jpg" alt=""><br>
 <b>Both GPT-6.3 Astra and Opus 5.6 built an unrealistic tsunami🌊 The entire thing is created using Threejs .</b></a><br>
@@ -2465,13 +2487,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>One glider, no engine, Austria's Alpine lakes below.</b></a><br>
 <sub><a href="https://x.com/turgut_adem/status/2137764268414296304">@turgut_adem</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/jakitreehorne-496054.mp4"><img width="100%" src="previews/jakitreehorne-496054.jpg" alt=""><br>
 <b>Üç sahne ve kamera arkası Blender görünümü</b></a><br>
 <sub><a href="https://x.com/JakiTreehorne/status/2133295051434496054">@JakiTreehorne</a> · 0:36</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/pittari_ai-470870.mp4"><img width="100%" src="previews/pittari_ai-470870.jpg" alt=""><br>
 <b>Three.js'de bir NPC'yi simüle etme</b></a><br>
@@ -2482,13 +2504,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Varşova üzerinde F-35 uçuş simülatörü</b></a><br>
 <sub><a href="https://x.com/RealFedeURU/status/2133506643304611870">@RealFedeURU</a> · 0:45</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/melanepro-599024.mp4"><img width="100%" src="previews/melanepro-599024.jpg" alt=""><br>
 <b>Uzay Atlaması: 40 km'lik serbest düşüş</b></a><br>
 <sub><a href="https://x.com/MelanePro/status/2133888581332599024">@MelanePro</a> · 1:01</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://raw.githubusercontent.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos/main/clips/mhdibrahimcn-929151.mp4"><img width="100%" src="previews/mhdibrahimcn-929151.jpg" alt=""><br>
 <b>Fırtınada WebGPU römorkörü</b></a><br>
@@ -2499,13 +2521,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Starship: Kurgusal bir 3D uçuş simülasyonu</b></a><br>
 <sub><a href="https://x.com/Zhangpengsong11/status/2133925008389128566">@Zhangpengsong11</a> · 3:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2133925283267051520/vid/avc1/646x1280/9PonAmO2liyjGJw_.mp4"><img width="100%" src="previews/zhangpengsong11-787338.jpg" alt=""><br>
 <b>Yapay Zeka Destekli 3D Simülasyon: Elon Musk'un Yıldız Gemisinin İçinde | GPT 6.3 Astra Kurgusal Demosu</b></a><br>
 <sub><a href="https://x.com/Zhangpengsong11/status/2133925327793787338">@Zhangpengsong11</a> · 0:16</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134040540492726272/vid/avc1/1280x720/W_BEvFQE3Re-Hocp.mp4"><img width="100%" src="previews/mimighost008-889611.jpg" alt=""><br>
 <b>Dün #AvengersDoomsday'i izledim ve dünyanın çarpışma olayının doğru olup olmadığını merak ettim...</b></a><br>
@@ -2516,13 +2538,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra'ya 3 boyutlu havuz simülasyonunda basit bir görev verdim. &quot;8'li topu tek atışta batırın.&quot; 7 top blok...</b></a><br>
 <sub><a href="https://x.com/aiwithzaka/status/2134109293356216364">@aiwithzaka</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134201411600809985/vid/avc1/1920x1080/WenN39viozrsZVkl.mp4"><img width="100%" src="previews/wms2537-673759.jpg" alt=""><br>
 <b>gpt 6.3 Astra tarafından yapılan havaalanı simülasyonu</b></a><br>
 <sub><a href="https://x.com/wms2537/status/2134202146287673759">@wms2537</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134259830260940800/vid/avc1/1280x720/0tQ8ZltP8cq5jwYf.mp4?tag=14"><img width="100%" src="previews/enjoylolostudio-972116.jpg" alt=""><br>
 <b>Kolezyum'da ellerinizle delikler açabilirsiniz. SPQR Destruction benim Godot voksel denemem: Roman l...</b></a><br>
@@ -2533,13 +2555,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6'ya göre en büyük sıçrama, modellerin çıktılarını inceleyip hataları düzeltebilmesiyle geldi...</b></a><br>
 <sub><a href="https://x.com/Copula_Lab/status/2134645551941763497">@Copula_Lab</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134437840138510336/pu/vid/avc1/1280x720/gAZ7hoTju0gP7tbG.mp4?tag=12"><img width="100%" src="previews/akcr7_ai-976529.jpg" alt=""><br>
 <b>Sizi sonuna kadar izlemek isteyeceğiniz bir yapay zeka videosuyla tanıştırmak istiyorum. Klozete su sıçratıyor, mikrodalgada eşit olmayan ısınma. GPT-6.3 Astra, cevabı daraltmak için şekli değiştirir ve karşılaştırır. İlginç olan, süreci görebilmenizdir. ...</b></a><br>
 <sub><a href="https://x.com/akcr7_ai/status/2134630764108976529">@akcr7_ai</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134623292115857408/vid/avc1/1920x1080/hCYqkiT-eSeVXCSb.mp4"><img width="100%" src="previews/bebrasol-819338.jpg" alt=""><br>
 <b>GPT-6.3 Astra, insanlığın yüzyıllardır uğraştığı bir sorunu çözebilecek mi? Diye sordum...</b></a><br>
@@ -2550,13 +2572,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>OpenAI GPT-6.3 Astra ile gerçek bir yarış simülatörü oluşturduk ve onu bizzat Astra'nın kullanmasını sağladık. Eğer 120 km/s hızla gidiyorsanız yapay zeka araçtan önce 3 saniye düşünecek...</b></a><br>
 <sub><a href="https://x.com/eichiyorozu/status/2134620688355082727">@eichiyorozu</a> · 18:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134617232231575552/vid/avc1/1280x720/uHzVUcSydFU08aD-.mp4?tag=14"><img width="100%" src="previews/tr3x3r-436693.jpg" alt=""><br>
 <b>GPT-6.3 Astra ve Fable 5.2 Dynamic hava durumu ile bir haftada 4 oyunculu bir yelken simülasyonu oluşturdum...</b></a><br>
 <sub><a href="https://x.com/TR3x3r/status/2134618839761436693">@TR3x3r</a> · 4:19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134566032073469952/vid/avc1/1920x1080/oPbI1FMi7Zeh3AhI.mp4"><img width="100%" src="previews/spacedaily42-400781.jpg" alt=""><br>
 <b>Starship Flight 16'nın fırlatma penceresinin Pekin saatiyle 05.00'te açılması bekleniyor.</b></a><br>
@@ -2567,13 +2589,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Gece gökyüzünü belli belirsiz görmeme izin verecek bir şey yaratmak istedim, bu yüzden bir prototip simülatörü oluşturdum. ChatGPT tarafından oluşturulan görüntünün Codex'e (GPT-6.3 Astra/Persistent) aktarılması yaklaşık 30 dakika sürer...</b></a><br>
 <sub><a href="https://x.com/_haku_usa_/status/2134561038481924133">@_haku_usa_</a> · 0:47</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134530540330274816/vid/avc1/1280x960/DEeSEm_LPIxrvIUZ.mp4"><img width="100%" src="previews/shauryabuilds-406362.jpg" alt=""><br>
 <b>Süpermarkettesin. Bir kasada 30 eşyası olan bir adam var. Diğerinde 3 kişi var.</b></a><br>
 <sub><a href="https://x.com/ShauryaBuilds/status/2134530567857406362">@ShauryaBuilds</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134437375518691328/vid/avc1/1280x720/BlrXA1onmBLo8iLl.mp4?tag=14"><img width="100%" src="previews/imwilsontom-984927.jpg" alt=""><br>
 <b>GPT-6.3 Astra, tuvalet tasarımları üzerinde yaklaşık 900 simülasyon çalıştırdı. azaltan bir şekil buldu...</b></a><br>
@@ -2584,13 +2606,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra'dan 4 yönlü durağı optimize etmesini istedim. 2 milyon simülasyondan sonra: %61 daha fazla...</b></a><br>
 <sub><a href="https://x.com/glitchtests/status/2134374877259862392">@glitchtests</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134358838560395264/vid/avc1/1920x804/51ZqpdUQk-Lw6Ofn.mp4"><img width="100%" src="previews/squeakalgaib-232612.jpg" alt=""><br>
 <b>Tamam, yapay zekaya gerçekte neler oluyor?! 🤯 GPT-6.3 Astra'dan bir şehir oluşturmasını istedim...</b></a><br>
 <sub><a href="https://x.com/SqueakAlGaib/status/2134360027444232612">@SqueakAlGaib</a> · 1:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2134348393690300416/pu/vid/avc1/1280x720/Ri3JLMpEgEGaQgtX.mp4?tag=12"><img width="100%" src="previews/aiqing616919-640728.jpg" alt=""><br>
 <b>OpenAI, geliştiricilerden GPT-6.3 Astra ile başka bir CRUD uygulaması geliştirmelerini istemiyor. Cesur...</b></a><br>
@@ -2601,13 +2623,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra, insan vücudundaki ilk fiziksel olarak doğru spagetti simülatörünü yarattı.</b></a><br>
 <sub><a href="https://x.com/PlexInphinity/status/2134322213897597118">@PlexInphinity</a> · 0:53</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134279267177615361/vid/avc1/1280x720/-6lVXW65bqIEYjlH.mp4?tag=14"><img width="100%" src="previews/erebos__dark-738775.jpg" alt=""><br>
 <b>Ya Ay 400 km'de yörüngede dönseydi ya da Dünya'da Satürn'ün halkaları olsaydı? Bu gerçek zamanlı 3D'yi oluşturduk...</b></a><br>
 <sub><a href="https://x.com/erebos__dark/status/2134280023649738775">@erebos__dark</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134770618981654528/vid/avc1/1316x720/7gY3fWdeihbfbv0X.mp4?tag=14"><img width="100%" src="previews/judeloszz-846070.jpg" alt=""><br>
 <b>Artık sert bir darbenin bir cisim üzerindeki etkisini ölçmek için bilgisayar görüşünü fizikle birleştirebiliyoruz...</b></a><br>
@@ -2618,13 +2640,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra ve C++ kullanarak 30 saniyelik bir sinematik animasyon oluşturdum. 🤯 SKYbreak ile tanışın. 🏙️...</b></a><br>
 <sub><a href="https://x.com/RahulDahre/status/2134696101718712524">@RahulDahre</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134489520103956480/vid/avc1/1920x1080/_c0YLW9itIk3JciF.mp4"><img width="100%" src="previews/yoryanseaver-310161.jpg" alt=""><br>
 <b>GPT 6.3 Astra'dan Herman'ı örnek alarak dünyanın en iyi ergonomik sandalyesini tasarlamasını istedim...</b></a><br>
 <sub><a href="https://x.com/YoRyanSeaver/status/2134661959618310161">@YoRyanSeaver</a> · 1:42</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135005988948213760/vid/avc1/1920x1080/HOer9XbbWRAYxiqj.mp4"><img width="100%" src="previews/denycodes-698617.jpg" alt=""><br>
 <b>GPT-6.3 Astra'nın 1943 Philadelphia Deneyini gerçek Maxwell kullanarak simüle etmesini sağladım...</b></a><br>
@@ -2635,13 +2657,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra, Titanik kapısı tartışmasını yeni bitirmiş olabilir. 35.000 simülasyon çalıştırdı...</b></a><br>
 <sub><a href="https://x.com/pupikexe/status/2134960777303851049">@pupikexe</a> · 0:38</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134392830592204800/vid/avc1/1080x1350/bbYe2axQcxBnxXFV.mp4"><img width="100%" src="previews/realfedeuru-385659.jpg" alt=""><br>
 <b>GPT-6.3 Astra, Gemini Helium, Claude Opus 5.5 ve Kimi K3'ün her biri birer robot gövdeye sahip...</b></a><br>
 <sub><a href="https://x.com/RealFedeURU/status/2134950568049385659">@RealFedeURU</a> · 1:28</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134932292691009536/vid/avc1/1920x1080/2TemI5PRDEeg2DwI.mp4"><img width="100%" src="previews/tomjreal-538357.jpg" alt=""><br>
 <b>Yeni piyasaya sürülen OpenAI GPT-6.3 Astra, Poseidon'un Kiss denklemini çözdü. 6'sını analiz etti...</b></a><br>
@@ -2652,13 +2674,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra 100 erkeği 1 gorile karşı karşıya getirmiş olabilir. 682.000 simüle çalıştırdı...</b></a><br>
 <sub><a href="https://x.com/pupikexe/status/2134924423140446408">@pupikexe</a> · 0:27</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134919200812711936/vid/avc1/1280x720/xHXRRKWNsqRl5ECl.mp4?tag=14"><img width="100%" src="previews/chenxin920-863786.jpg" alt=""><br>
 <b>Roberto Carlos'un serbest vuruşu neden büküldü? Birini açmak için Codex ve GPT-6.3 Astra'yı kullandım...</b></a><br>
 <sub><a href="https://x.com/chenxin920/status/2134919422657863786">@chenxin920</a> · 0:25</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134850549761933312/vid/avc1/1280x720/8dKHPp7XDmuNVM0C.mp4?tag=14"><img width="100%" src="previews/tempomailusa-705238.jpg" alt=""><br>
 <b>Ben bir oyun geliştiricisi değilim. Zaten yapay zekayla bir sürüş simülatörü geliştiriyorum. GPT'yi kullanıyor...</b></a><br>
@@ -2669,13 +2691,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>🚽 GPT-6.3 Astra, tuvalet sıçramasını durdurmak için 888 simülasyon çalıştırdı İnsanlık, OpenAI'yi geliştirdi...</b></a><br>
 <sub><a href="https://x.com/chukwuebuka7914/status/2134834450156474478">@chukwuebuka7914</a> · 0:30</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134814335772078080/vid/avc1/1920x1080/F9FQ-Af7CXy-stR2.mp4"><img width="100%" src="previews/lushsurge-014353.jpg" alt=""><br>
 <b>🤣 Öldü. Birisi GPT-6.3 Astra'ya 888 akışkan simülasyonu yaptırdı ve bunun nasıl yapılacağını bulmaya çalıştı...</b></a><br>
 <sub><a href="https://x.com/LushSurge/status/2134814487392014353">@LushSurge</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134774230961254401/vid/avc1/720x900/ZpMCHqcWOiKL8nNs.mp4"><img width="100%" src="previews/woodywusomm-490235.jpg" alt=""><br>
 <b>&quot;GPT-6.3 Astra az önce çözülmüş olabilir...&quot; artık bir formattır. Tüm dalgadaki en iyi sayı: a...</b></a><br>
@@ -2686,13 +2708,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Mikrodalga fırınınız dengesiz bir şekilde ısınıyor: kaynayan kenarlar, buzlu bir çekirdek. Tanıdık geliyor mu? 🥶🔥 Bunda...</b></a><br>
 <sub><a href="https://x.com/Umbrant_X/status/2134756823110447438">@Umbrant_X</a> · 0:15</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134747131156058112/vid/avc1/1600x900/WOtpTNwR4oIySgWc.mp4"><img width="100%" src="previews/glitchtests-792900.jpg" alt=""><br>
 <b>GPT-6.3 Astra ve CAPTCHA Giderek zorlaşan 3 mücadeleyi simüle ettim: → Mükemmel piksel...</b></a><br>
 <sub><a href="https://x.com/glitchtests/status/2134747174965792900">@glitchtests</a> · 0:20</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134688844322680832/vid/avc1/1080x1920/BKy5rmOICPSjZGeL.mp4"><img width="100%" src="previews/jomangblandino-090052.jpg" alt=""><br>
 <b>Ve işte GPT 6.3 Astra ve Nano Banana 3 ve yön ile Blender'de yapılmış animasyonlu versiyon...</b></a><br>
@@ -2703,13 +2725,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>OpenAI'nin GPT-6.3 Astra'sı, bir hatadan yararlanarak Vending-Bench 2'de 500 doları 1048 dolara çevirdi...</b></a><br>
 <sub><a href="https://x.com/Zorwerk/status/2134687771340284299">@Zorwerk</a> · 0:36</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134672927459352576/vid/avc1/1280x720/zi5_Nzb8LqGhr4lY.mp4?tag=14"><img width="100%" src="previews/syedzawwarahmed-589704.jpg" alt=""><br>
 <b>GPT 6.3 Astra ile kara deliğe serbest düşme simülasyonu oluşturuldu.</b></a><br>
 <sub><a href="https://x.com/SyedZawwarAhmed/status/2134673385309589704">@SyedZawwarAhmed</a> · 1:00</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134658460742770688/vid/avc1/1080x1350/2FfCR3pxemEAXO4X.mp4"><img width="100%" src="previews/kaireceipts-554124.jpg" alt=""><br>
 <b>bir bilyenin bir Noel ağacını açması gerekiyor. Bir şey ona çarpana kadar hiçbir şey hareket edemez.</b></a><br>
@@ -2720,13 +2742,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>İnsanların GPT-6.3 Astra'yı kullanarak 10 dakikada harika 3D dünyalar yarattığını görüyorum.</b></a><br>
 <sub><a href="https://x.com/petrnagy/status/2134645450393215439">@petrnagy</a> · 0:13</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134864167635177472/vid/avc1/1920x1080/gMusQrAiHWglKLgD.mp4"><img width="100%" src="previews/ohren_ai-198296.jpg" alt=""><br>
 <b>GPT-6.3 Astra, bu düşüşün arkasındaki C++ kodunu dönen bir kara deliğe yazdı, yaratıcısı...</b></a><br>
 <sub><a href="https://x.com/ohren_ai/status/2134864220911198296">@ohren_ai</a> · 1:08</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2134937113447854080/vid/avc1/1920x1080/_g-mabIrMFwuXYGB.mp4"><img width="100%" src="previews/mymobile_india-216086.jpg" alt=""><br>
 <b>😂 Her kaşık yıkadığınızda su sıçramasından bıktınız mı? GPT-6.3 Astra'nın 982 çalıştırdığı bildirildi...</b></a><br>
@@ -2737,13 +2759,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>🤦‍♂️🤦‍♂️🤦‍♂️🤦‍♂️🤦‍♂️GPT-6.3 Astra bilimsel bir atılım gerçekleştirdi. &quot;Ne kadar olursa olsun...</b></a><br>
 <sub><a href="https://x.com/AShyshko/status/2135138122446913680">@AShyshko</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135173217878728704/vid/avc1/1280x720/wsq8CdkdU3Zboimu.mp4?tag=14"><img width="100%" src="previews/SpirkovskiZoran-657784.jpg" alt=""><br>
 <b>Opus 5.6 az önce yayınlandı, videolar feed'inize akın etmeden önce GPT ile yaptığım şey şu:</b></a><br>
 <sub><a href="https://x.com/SpirkovskiZoran/status/2135173278880657784">@SpirkovskiZoran</a> · 0:35</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135240410746548224/vid/avc1/720x1280/Ixpy4lSbss_Mb3Mr.mp4?tag=14"><img width="100%" src="previews/NguyenH11967062-308899.jpg" alt=""><br>
 <b>Aynı istem, iki yapay zeka: bir misket koşusu oluşturun. Kendi fiziğini yaz. 200 bilye, bir kase...</b></a><br>
@@ -2754,13 +2776,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Ölen bir yıldız bir pilotun elindeki DNA'ya nasıl zarar verebilir?</b></a><br>
 <sub><a href="https://x.com/zeligtech/status/2135069045137584234">@zeligtech</a> · 2:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135215576129970176/vid/avc1/720x900/HBQYmR4CnNgQI85w.mp4"><img width="100%" src="previews/WoodyWuSomm-798761.jpg" alt=""><br>
 <b>POS'unuz tamamen dolu bir Cuma günü saat 6:31'de kapanır.</b></a><br>
 <sub><a href="https://x.com/WoodyWuSomm/status/2135215609067798761">@WoodyWuSomm</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135036202579574784/vid/avc1/1280x720/S0eQBM_UinhzpBQA.mp4?tag=14"><img width="100%" src="previews/LumoGame-803030.jpg" alt=""><br>
 <b>Kendi uzay simülatörüm LumoCosmos'u inşa ediyorum. Satürn'ün etrafında uçabilir, yere inebilirsiniz...</b></a><br>
@@ -2771,13 +2793,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Memora'yla tanışın 🧠</b></a><br>
 <sub><a href="https://x.com/fakhyy_/status/2134991233345077252">@fakhyy_</a> · 0:32</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135360523315396609/vid/avc1/1280x720/IZ81zOuYKNcSWM0_.mp4"><img width="100%" src="previews/Suryansh1st-289742.jpg" alt=""><br>
 <b>GPT-6.3 Astra bana hayatım boyunca ayakkabılarımı yanlış bağladığımı gösterdi.</b></a><br>
 <sub><a href="https://x.com/Suryansh1st/status/2135360566680289742">@Suryansh1st</a> · 0:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135362572023185408/vid/avc1/1280x720/0ohmV0JHMS-KWPHI.mp4?tag=14"><img width="100%" src="previews/chukyoeizo-192075.jpg" alt=""><br>
 <b>Yaklaşık 30 dakikada oluşturulan canlı sahne aydınlatma simülatörü uygulaması</b></a><br>
@@ -2788,13 +2810,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>@hanghuang_ Harika girişim! Kar küreme simülatörü ilginizi çekebilir mi? 😁 İnşa edilmiş…</b></a><br>
 <sub><a href="https://x.com/SalenoXP/status/2135368706024984704">@SalenoXP</a> · 0:28</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135388205910200321/vid/avc1/1080x1920/88izQRoqRhdQXad3.mp4"><img width="100%" src="previews/Herinqvant-007261.jpg" alt=""><br>
 <b>GPT 6.3 Astra'nın fiziğini nasıl buldunuz?</b></a><br>
 <sub><a href="https://x.com/Herinqvant/status/2135388254388007261">@Herinqvant</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135416352974180352/vid/avc1/720x810/KnoOgwYvqekLs_05.mp4"><img width="100%" src="previews/DailyRabbitFeed-229563.jpg" alt=""><br>
 <b>Bölünmüş ekran: Claude Opus 5.6 ve ChatGPT-6.3 Astra. Her ikisi de Three.js'de bir kaçış yolu oluşturdu…</b></a><br>
@@ -2805,13 +2827,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Astra 6.3 ile OSU Kampüs Simülatörü oluşturuldu. Yürüyün, jetpack yapın ve dijital ikizde süzülün…</b></a><br>
 <sub><a href="https://x.com/badatalalala/status/2135424985128980805">@badatalalala</a> · 0:41</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135441914325315584/vid/avc1/1920x1080/5WJS4d1fpVorgHUk.mp4"><img width="100%" src="previews/nexor_mind-952872.jpg" alt=""><br>
 <b>Sizden sonra Noel ışıklarını yeniden düzenleyen kişinin haklı olduğunu üzülerek bildiririm</b></a><br>
 <sub><a href="https://x.com/nexor_mind/status/2135442030083952872">@nexor_mind</a> · 0:24</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135523043099471872/vid/avc1/1920x1080/nUtYhNpL1KHB2MXQ.mp4"><img width="100%" src="previews/Lance82077-457970.jpg" alt=""><br>
 <b>Sinema okulu mezunu.</b></a><br>
@@ -2822,13 +2844,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra + Blender ile Bilgisayarımda Kara Delik Oluşturmak</b></a><br>
 <sub><a href="https://x.com/unknown_peter_/status/2135663433060372954">@unknown_peter_</a> · 1:00</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135656045938647040/vid/avc1/1080x1920/0_5WitcFXbPSOjs9.mp4"><img width="100%" src="previews/lixuepeng5202-304686.jpg" alt=""><br>
 <b>GPT-6.3 Astra Ultra ve Gemini 4 Carbon (High)'dan her birinin Çin döner aracı yapmasını istedim…</b></a><br>
 <sub><a href="https://x.com/lixuepeng5202/status/2135666787077304686">@lixuepeng5202</a> · 0:29</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135694951111340033/vid/avc1/720x1280/SWPbt9rraLBYTT_3.mp4?tag=14"><img width="100%" src="previews/TeremokVasilii-251497.jpg" alt=""><br>
 <b>Jüpiter'in bulutlarına doğru ilerleyen bir sonda ne görür? 54 saniyelik hayali bir iniş yaratığı…</b></a><br>
@@ -2839,13 +2861,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra ile kurduğum tayfun simülatörüme afet sistemi ekledim. 🌪️</b></a><br>
 <sub><a href="https://x.com/ChaosPetn12u/status/2135702370139136486">@ChaosPetn12u</a> · 0:18</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136097077621104640/vid/avc1/1280x720/0LfKF0hV-pP-NCNv.mp4?tag=14"><img width="100%" src="previews/Arienai_1-926381.jpg" alt=""><br>
 <b>Using Rust, Bevy + @dycwjb5992363 's Motion &amp;amp; Cloth Sim, Silk Shaders, &amp;amp; Masonry</b></a><br>
 <sub><a href="https://x.com/Arienai_1/status/2136098116415926381">@Arienai_1</a> · 0:13</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136094599886356480/vid/avc1/720x1564/PemYb9yAYB98N4IJ.mp4?tag=14"><img width="100%" src="previews/aldistefanusf-989022.jpg" alt=""><br>
 <b>Been playing around with GPT-6.3-Astra to build a Singapore bus 106 simulator:</b></a><br>
@@ -2856,13 +2878,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>This storm is 100% code.</b></a><br>
 <sub><a href="https://x.com/dao_leno/status/2135976600235843728">@dao_leno</a> · 0:12</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2135926468983361536/vid/avc1/720x1560/N6GdO9RB4-6k9uDt.mp4?tag=14"><img width="100%" src="previews/st_thiccolas_-604209.jpg" alt=""><br>
 <b>I asked Astra 6.3 to build me a realistic skiing simulator.</b></a><br>
 <sub><a href="https://x.com/st_thiccolas_/status/2135926839734604209">@st_thiccolas_</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136042041511714816/vid/avc1/1080x1350/AusO9x2j3YrHLyqp.mp4"><img width="100%" src="previews/FumiShingai-733728.jpg" alt=""><br>
 <b>Simulating the 2030 F1 V8 engine sound</b></a><br>
@@ -2873,13 +2895,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Same 1-prompt 3D challenge: a live 4,000m deep-sea submersible with hydrostatic physics,…</b></a><br>
 <sub><a href="https://x.com/GoldCodeHQ/status/2136107291841576961">@GoldCodeHQ</a> · 0:30 · <a href="prompts/GoldCodeHQ-576961.md">Özgün istem</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136168737283715073/vid/avc1/720x900/0pO4bnXLDtz2N4Oz.mp4?tag=14"><img width="100%" src="previews/SubiezCrypto-355616.jpg" alt=""><br>
 <b>Blink and the casino table turns into a shop counter.</b></a><br>
 <sub><a href="https://x.com/SubiezCrypto/status/2136168770498355616">@SubiezCrypto</a> · 0:27</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136133504723222528/vid/avc1/1280x720/d2Lf7mBVrsU-fpBq.mp4"><img width="100%" src="previews/Dean_Deploy-641215.jpg" alt=""><br>
 <b>I asked GPT-6.3 Astra to predict the next 3 seconds of reality.</b></a><br>
@@ -2890,13 +2912,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>All I want for Christmas is a drafting assistant that can’t send email.</b></a><br>
 <sub><a href="https://x.com/SnowCrashLabs/status/2136190173448925595">@SnowCrashLabs</a> · 0:26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136304881971482624/vid/avc1/3840x2160/6aFBS6Xuat5PLPWo.mp4"><img width="100%" src="previews/defxcem-025740.jpg" alt=""><br>
 <b>I ASKED ASTRA 6.3 HOW TO FART ON A CROWDED BUS WITHOUT GETTING CAUGHT...</b></a><br>
 <sub><a href="https://x.com/defxcem/status/2136304980500025740">@defxcem</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136402401695555584/vid/avc1/1920x720/Q6ddNXTsXHKGDEhl.mp4?tag=14"><img width="100%" src="previews/opipa-937161.jpg" alt=""><br>
 <b>GPT 6.3 Astra is incredible in making simulation indeed. Just prompted Astra to construct…</b></a><br>
@@ -2907,13 +2929,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Simulating whether one Santa can deliver presents to 8.3 billion people</b></a><br>
 <sub><a href="https://x.com/yudotanaka/status/2136437355133456791">@yudotanaka</a> · 0:48</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2136484832171450368/pu/vid/avc1/1920x1080/V7ND1ETml708Jr9k.mp4?tag=14"><img width="100%" src="previews/GoldCodeHQ-866848.jpg" alt=""><br>
 <b>A live volcanic surge, snapping bridge cables, twin cryo-jet cannons, and evacuation phys…</b></a><br>
 <sub><a href="https://x.com/GoldCodeHQ/status/2136484874101866848">@GoldCodeHQ</a> · 0:18 · <a href="prompts/GoldCodeHQ-866848.md">Özgün istem</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136486084322234368/vid/avc1/1280x720/fbGio7xCGmv62Gn-.mp4"><img width="100%" src="previews/Greg_TheBuilder-682533.jpg" alt=""><br>
 <b>Gave Astra 6.3 on goal, build, design and invent racer rover for Mars environment. 52 min…</b></a><br>
@@ -2924,13 +2946,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Round of improvements with GPT-6.3 Astra on my MokaPotSimulator: 3D models, coffee mix st…</b></a><br>
 <sub><a href="https://x.com/angzuff/status/2136567715901112509">@angzuff</a> · 0:29</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2136643475814641664/pu/vid/avc1/720x1280/o6TyW14z8tZVboNJ.mp4?tag=12"><img width="100%" src="previews/stackbyteid-721232.jpg" alt=""><br>
 <b>You know that cold toilet splash? Someone had GPT-6.3 Astra try to fix it.</b></a><br>
 <sub><a href="https://x.com/stackbyteid/status/2136643496647721232">@stackbyteid</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136683971664596992/vid/avc1/1920x1080/5otKVx-yq6Ge952I.mp4"><img width="100%" src="previews/dytschgo-372250.jpg" alt=""><br>
 <b>told my astra 6.3 to make the T26 tank physics as accurate as possible and added &quot;do some…</b></a><br>
@@ -2941,13 +2963,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>I gave GPT-6.3 Astra Ultra and Gemini 4 Carbon (High) the same challenge. Build a Chinese…</b></a><br>
 <sub><a href="https://x.com/lixuepeng5202/status/2136746799301792005">@lixuepeng5202</a> · 0:24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136749995974176769/vid/avc1/1600x1194/l_tRm2UxXxFUmZvD.mp4"><img width="100%" src="previews/Kaw__95-869108.jpg" alt=""><br>
 <b>I built a real-time black hole simulator in the browser with ChatGPT Dot + Astra 6.3.</b></a><br>
 <sub><a href="https://x.com/Kaw__95/status/2136750088831869108">@Kaw__95</a> · 0:21</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136800261352144897/vid/avc1/1280x720/JI2cBZ_gGk2-IiXA.mp4?tag=14"><img width="100%" src="previews/_tiwariabhigyan-870922.jpg" alt=""><br>
 <b>One shotted SpaceX booster landing and payload delivery, tbh physics might be funny 😂. Bu…</b></a><br>
@@ -2958,13 +2980,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Here's a space video which i made using Antigravity</b></a><br>
 <sub><a href="https://x.com/AiwithVinay/status/2136820579349000274">@AiwithVinay</a> · 1:08 · <a href="prompts/AiwithVinay-000274.md">Özgün istem</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137149085786222593/vid/avc1/1920x1080/tsrXkSWVTLWtiJuv.mp4"><img width="100%" src="previews/floki_web3-982798.jpg" alt=""><br>
 <b>ChatGPT 6.3 Astra is getting wild</b></a><br>
 <sub><a href="https://x.com/floki_web3/status/2137149221811982798">@floki_web3</a> · 1:30</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137150145485578240/vid/avc1/1280x720/08OpDBavLOUjN4C_.mp4?tag=14"><img width="100%" src="previews/Graflek-209172.jpg" alt=""><br>
 <b>What does the world look like through the eyes of a whale?</b></a><br>
@@ -2975,13 +2997,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>GPT-6.3 Astra wrote the rendering code for a 20-second film called &quot;2 AM&quot;!</b></a><br>
 <sub><a href="https://x.com/ohren_ai/status/2137027378698391838">@ohren_ai</a> · 0:20</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137180814530252800/vid/avc1/1920x1080/bNJjoFZvv8bx6Rjj.mp4"><img width="100%" src="previews/wendy7756-820286.jpg" alt=""><br>
 <b>I made a Harry Potter simulator with GPT-6.3 Astra+ Blender.</b></a><br>
 <sub><a href="https://x.com/wendy7756/status/2137181122601820286">@wendy7756</a> · 0:40</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137183794809737216/vid/avc1/1080x1080/zJc7-_53aGqwlhS2.mp4"><img width="100%" src="previews/jaywulab-849381.jpg" alt=""><br>
 <b>27m 25s vs ~1 min. Same rescue-clip concept, two completely different AI video paradigms.</b></a><br>
@@ -2992,13 +3014,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Built this wooden-tray physics simulation with GPT-6.3 Astra via the Token360 API.</b></a><br>
 <sub><a href="https://x.com/Token360AI/status/2136903919251169382">@Token360AI</a> · 0:16</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2136843132796801024/vid/avc1/1920x1080/dHBKOcrCjH6GEpcC.mp4"><img width="100%" src="previews/excitedfounder-571970.jpg" alt=""><br>
 <b>Sailing simulator with enhancements made in persistent mode</b></a><br>
 <sub><a href="https://x.com/excitedfounder/status/2136843816380571970">@excitedfounder</a> · 0:34</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137173716371156992/vid/avc1/1280x694/IPgDTGBaIgqbn33Z.mp4"><img width="100%" src="previews/SangHuynhXuan-823178.jpg" alt=""><br>
 <b>Browser kart racer ported to native Swift and Metal, checked frame by frame</b></a><br>
@@ -3009,13 +3031,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>Tsunami simulator built with GPT-6.3 Astra, shown with people added</b></a><br>
 <sub><a href="https://x.com/NikoRunsIt/status/2137141351779017086">@NikoRunsIt</a> · 0:10</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2137465485981556736/pu/vid/avc1/1920x1080/h-uDaKrtCcVp12d2.mp4?tag=14"><img width="100%" src="previews/danmastrow-600391.jpg" alt=""><br>
 <b>Making the most realistic Australian backyard simulation in Astra 6.3</b></a><br>
 <sub><a href="https://x.com/danmastrow/status/2137465535868600391">@danmastrow</a> · 0:22</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137591745982701568/vid/avc1/1280x720/_zrhoaac2s-LLBPs.mp4"><img width="100%" src="previews/DiveshPranam-248045.jpg" alt=""><br>
 <b>🚨 HOLLYWOOD SPENDS HUNDRED OF MILLIONS ON CGI.</b></a><br>
@@ -3026,13 +3048,13 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 <b>What if you could fall into a black hole?</b></a><br>
 <sub><a href="https://x.com/orqyra/status/2137665025796161940">@orqyra</a> · 0:21</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/ext_tw_video/2137678000283901952/pu/vid/avc1/1920x1080/DCTCRSqNCQLkwd94.mp4?tag=14"><img width="100%" src="previews/danmastrow-712869.jpg" alt=""><br>
 <b>Catching bugs in the most realistic Australian backyard, built with Astra 6.3, sausage physics + splatting w…</b></a><br>
 <sub><a href="https://x.com/danmastrow/status/2137678077341712869">@danmastrow</a> · 0:45</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2137719979575296000/vid/avc1/1920x1080/ZaZJxjkN7btX7FzH.mp4"><img width="100%" src="previews/dwaynexcrawford-580309.jpg" alt=""><br>
 <b>18 holes.</b></a><br>
@@ -6785,7 +6807,7 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 </tr>
 </table>
 
-<a href="README.tr.md#motion">Hareketli grafikler 2250</a> · <a href="SCENES.tr.md#3d">3B sahneler 1821</a> · <a href="GAMES.tr.md#games">Oyunlar 1920</a> · <a href="#editing">Video düzenleme 123</a> · <a href="#physics">Fizik simülasyonları 410</a> · <a href="#audio">Müzik ve ses 547</a> · <a href="#ui">Arayüz animasyonu 110</a>
+<a href="README.tr.md#motion">Hareketli grafikler 2260</a> · <a href="SCENES.tr.md#3d">3B sahneler 1833</a> · <a href="GAMES.tr.md#games">Oyunlar 1952</a> · <a href="#editing">Video düzenleme 126</a> · <a href="#physics">Fizik simülasyonları 411</a> · <a href="#audio">Müzik ve ses 547</a> · <a href="#ui">Arayüz animasyonu 110</a>
 
 Her kategori beğeni sayısına göre sıralıdır. Haklar içerik sahiplerine aittir. Düzeltme veya kaldırma için kaynak bağlantısıyla bir issue açın.
 
