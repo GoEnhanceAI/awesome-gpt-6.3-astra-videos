@@ -1,6 +1,6 @@
 <div align="center">
 <h1>GPT-6.3 Astra 영상 모음</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="SCENES.md">English</a> · <a href="SCENES.es.md">Español</a> · <a href="SCENES.pt.md">Português</a> · <a href="SCENES.ja.md">日本語</a> · <a href="SCENES.ko.md">한국어</a> · <a href="SCENES.de.md">Deutsch</a> · <a href="SCENES.fr.md">Français</a> · <a href="SCENES.it.md">Italiano</a> · <a href="SCENES.tr.md">Türkçe</a> · <a href="SCENES.ru.md">Русский</a> · <a href="SCENES.zh-CN.md">简体中文</a> · <a href="SCENES.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작성자 이름을 누르면 X 게시물이 열립니다. 요약은 프롬프트 원문이 아닙니다.
 
-<a href="README.ko.md#motion">모션 그래픽 2278</a> · <a href="#3d">3D 장면 1843</a> · <a href="GAMES.ko.md#games">게임 1969</a> · <a href="MORE.ko.md#editing">영상 편집 127</a> · <a href="MORE.ko.md#physics">물리 시뮬레이션 414</a> · <a href="MORE.ko.md#audio">음악과 오디오 547</a> · <a href="MORE.ko.md#ui">UI 애니메이션 111</a>
+<a href="README.ko.md#motion">모션 그래픽 2279</a> · <a href="#3d">3D 장면 1843</a> · <a href="GAMES.ko.md#games">게임 1970</a> · <a href="MORE.ko.md#editing">영상 편집 127</a> · <a href="MORE.ko.md#physics">물리 시뮬레이션 414</a> · <a href="MORE.ko.md#audio">음악과 오디오 547</a> · <a href="MORE.ko.md#ui">UI 애니메이션 111</a>
 
 <a id="3d"></a>
 
@@ -10463,7 +10463,7 @@ GPT-6.3 Astra로 만든 영상입니다. 썸네일을 누르면 영상이, 작�
 </tr>
 </table>
 
-<a href="README.ko.md#motion">모션 그래픽 2278</a> · <a href="#3d">3D 장면 1843</a> · <a href="GAMES.ko.md#games">게임 1969</a> · <a href="MORE.ko.md#editing">영상 편집 127</a> · <a href="MORE.ko.md#physics">물리 시뮬레이션 414</a> · <a href="MORE.ko.md#audio">음악과 오디오 547</a> · <a href="MORE.ko.md#ui">UI 애니메이션 111</a>
+<a href="README.ko.md#motion">모션 그래픽 2279</a> · <a href="#3d">3D 장면 1843</a> · <a href="GAMES.ko.md#games">게임 1970</a> · <a href="MORE.ko.md#editing">영상 편집 127</a> · <a href="MORE.ko.md#physics">물리 시뮬레이션 414</a> · <a href="MORE.ko.md#audio">음악과 오디오 547</a> · <a href="MORE.ko.md#ui">UI 애니메이션 111</a>
 
 카테고리별 수집 당시 좋아요 순입니다. 권리는 각 제작자에게 있습니다. 수정이나 삭제 요청은 원문 링크와 함께 Issues에 남겨 주세요.
 

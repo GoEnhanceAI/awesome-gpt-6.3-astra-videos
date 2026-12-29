@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Видео GPT-6.3 Astra</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="SCENES.md">English</a> · <a href="SCENES.es.md">Español</a> · <a href="SCENES.pt.md">Português</a> · <a href="SCENES.ja.md">日本語</a> · <a href="SCENES.ko.md">한국어</a> · <a href="SCENES.de.md">Deutsch</a> · <a href="SCENES.fr.md">Français</a> · <a href="SCENES.it.md">Italiano</a> · <a href="SCENES.tr.md">Türkçe</a> · <a href="SCENES.ru.md">Русский</a> · <a href="SCENES.zh-CN.md">简体中文</a> · <a href="SCENES.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 Видео, созданные с GPT-6.3 Astra. Нажмите на обложку для просмотра или на имя автора для перехода к записи в X. Пересказ не является дословной цитатой.
 
-<a href="README.ru.md#motion">Моушн-дизайн 2278</a> · <a href="#3d">3D-сцены 1843</a> · <a href="GAMES.ru.md#games">Игры 1969</a> · <a href="MORE.ru.md#editing">Видеомонтаж 127</a> · <a href="MORE.ru.md#physics">Физические симуляции 414</a> · <a href="MORE.ru.md#audio">Музыка и звук 547</a> · <a href="MORE.ru.md#ui">Анимация интерфейса 111</a>
+<a href="README.ru.md#motion">Моушн-дизайн 2279</a> · <a href="#3d">3D-сцены 1843</a> · <a href="GAMES.ru.md#games">Игры 1970</a> · <a href="MORE.ru.md#editing">Видеомонтаж 127</a> · <a href="MORE.ru.md#physics">Физические симуляции 414</a> · <a href="MORE.ru.md#audio">Музыка и звук 547</a> · <a href="MORE.ru.md#ui">Анимация интерфейса 111</a>
 
 <a id="3d"></a>
 
@@ -10463,7 +10463,7 @@
 </tr>
 </table>
 
-<a href="README.ru.md#motion">Моушн-дизайн 2278</a> · <a href="#3d">3D-сцены 1843</a> · <a href="GAMES.ru.md#games">Игры 1969</a> · <a href="MORE.ru.md#editing">Видеомонтаж 127</a> · <a href="MORE.ru.md#physics">Физические симуляции 414</a> · <a href="MORE.ru.md#audio">Музыка и звук 547</a> · <a href="MORE.ru.md#ui">Анимация интерфейса 111</a>
+<a href="README.ru.md#motion">Моушн-дизайн 2279</a> · <a href="#3d">3D-сцены 1843</a> · <a href="GAMES.ru.md#games">Игры 1970</a> · <a href="MORE.ru.md#editing">Видеомонтаж 127</a> · <a href="MORE.ru.md#physics">Физические симуляции 414</a> · <a href="MORE.ru.md#audio">Музыка и звук 547</a> · <a href="MORE.ru.md#ui">Анимация интерфейса 111</a>
 
 В каждой категории ролики отсортированы по лайкам. Права принадлежат авторам. Для исправлений или удаления создайте Issue со ссылкой на оригинал.
 

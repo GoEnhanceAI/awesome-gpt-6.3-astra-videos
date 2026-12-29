@@ -1,6 +1,6 @@
 <div align="center">
 <h1>GPT-6.3 Astra Videoları</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="MORE.md">English</a> · <a href="MORE.es.md">Español</a> · <a href="MORE.pt.md">Português</a> · <a href="MORE.ja.md">日本語</a> · <a href="MORE.ko.md">한국어</a> · <a href="MORE.de.md">Deutsch</a> · <a href="MORE.fr.md">Français</a> · <a href="MORE.it.md">Italiano</a> · <a href="MORE.tr.md">Türkçe</a> · <a href="MORE.ru.md">Русский</a> · <a href="MORE.zh-CN.md">简体中文</a> · <a href="MORE.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa, X gönderisi için yazarın adına tıklayın. Özetler birebir alıntı değildir.
 
-<a href="README.tr.md#motion">Hareketli grafikler 2278</a> · <a href="SCENES.tr.md#3d">3B sahneler 1843</a> · <a href="GAMES.tr.md#games">Oyunlar 1969</a> · <a href="#editing">Video düzenleme 127</a> · <a href="#physics">Fizik simülasyonları 414</a> · <a href="#audio">Müzik ve ses 547</a> · <a href="#ui">Arayüz animasyonu 111</a>
+<a href="README.tr.md#motion">Hareketli grafikler 2279</a> · <a href="SCENES.tr.md#3d">3B sahneler 1843</a> · <a href="GAMES.tr.md#games">Oyunlar 1970</a> · <a href="#editing">Video düzenleme 127</a> · <a href="#physics">Fizik simülasyonları 414</a> · <a href="#audio">Müzik ve ses 547</a> · <a href="#ui">Arayüz animasyonu 111</a>
 
 <a id="editing"></a>
 
@@ -6836,7 +6836,7 @@ GPT-6.3 Astra ile hazırlanan videoları keşfedin. Videoyu açmak için kapağa
 </tr>
 </table>
 
-<a href="README.tr.md#motion">Hareketli grafikler 2278</a> · <a href="SCENES.tr.md#3d">3B sahneler 1843</a> · <a href="GAMES.tr.md#games">Oyunlar 1969</a> · <a href="#editing">Video düzenleme 127</a> · <a href="#physics">Fizik simülasyonları 414</a> · <a href="#audio">Müzik ve ses 547</a> · <a href="#ui">Arayüz animasyonu 111</a>
+<a href="README.tr.md#motion">Hareketli grafikler 2279</a> · <a href="SCENES.tr.md#3d">3B sahneler 1843</a> · <a href="GAMES.tr.md#games">Oyunlar 1970</a> · <a href="#editing">Video düzenleme 127</a> · <a href="#physics">Fizik simülasyonları 414</a> · <a href="#audio">Müzik ve ses 547</a> · <a href="#ui">Arayüz animasyonu 111</a>
 
 Her kategori beğeni sayısına göre sıralıdır. Haklar içerik sahiplerine aittir. Düzeltme veya kaldırma için kaynak bağlantısıyla bir issue açın.
 

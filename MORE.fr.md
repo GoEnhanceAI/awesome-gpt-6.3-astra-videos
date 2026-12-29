@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Vidéos GPT-6.3 Astra</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="MORE.md">English</a> · <a href="MORE.es.md">Español</a> · <a href="MORE.pt.md">Português</a> · <a href="MORE.ja.md">日本語</a> · <a href="MORE.ko.md">한국어</a> · <a href="MORE.de.md">Deutsch</a> · <a href="MORE.fr.md">Français</a> · <a href="MORE.it.md">Italiano</a> · <a href="MORE.tr.md">Türkçe</a> · <a href="MORE.ru.md">Русский</a> · <a href="MORE.zh-CN.md">简体中文</a> · <a href="MORE.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 Découvrez les vidéos réalisées avec GPT-6.3 Astra. Cliquez sur une vignette pour lire le MP4 ou sur le nom de l’auteur pour voir sa publication sur X. Les reformulations ne sont pas des citations.
 
-<a href="README.fr.md#motion">Graphisme animé 2278</a> · <a href="SCENES.fr.md#3d">Scènes 3D 1843</a> · <a href="GAMES.fr.md#games">Jeux 1969</a> · <a href="#editing">Montage vidéo 127</a> · <a href="#physics">Simulations physiques 414</a> · <a href="#audio">Musique et son 547</a> · <a href="#ui">Animation d’interfaces 111</a>
+<a href="README.fr.md#motion">Graphisme animé 2279</a> · <a href="SCENES.fr.md#3d">Scènes 3D 1843</a> · <a href="GAMES.fr.md#games">Jeux 1970</a> · <a href="#editing">Montage vidéo 127</a> · <a href="#physics">Simulations physiques 414</a> · <a href="#audio">Musique et son 547</a> · <a href="#ui">Animation d’interfaces 111</a>
 
 <a id="editing"></a>
 
@@ -6836,7 +6836,7 @@ Découvrez les vidéos réalisées avec GPT-6.3 Astra. Cliquez sur une vignette 
 </tr>
 </table>
 
-<a href="README.fr.md#motion">Graphisme animé 2278</a> · <a href="SCENES.fr.md#3d">Scènes 3D 1843</a> · <a href="GAMES.fr.md#games">Jeux 1969</a> · <a href="#editing">Montage vidéo 127</a> · <a href="#physics">Simulations physiques 414</a> · <a href="#audio">Musique et son 547</a> · <a href="#ui">Animation d’interfaces 111</a>
+<a href="README.fr.md#motion">Graphisme animé 2279</a> · <a href="SCENES.fr.md#3d">Scènes 3D 1843</a> · <a href="GAMES.fr.md#games">Jeux 1970</a> · <a href="#editing">Montage vidéo 127</a> · <a href="#physics">Simulations physiques 414</a> · <a href="#audio">Musique et son 547</a> · <a href="#ui">Animation d’interfaces 111</a>
 
 Classement par mentions « J’aime » dans chaque catégorie. Les droits reviennent aux créateurs. Pour une correction ou un retrait, ouvrez une issue avec le lien source.
 

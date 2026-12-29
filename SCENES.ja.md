@@ -1,6 +1,6 @@
 <div align="center">
 <h1>GPT-6.3 Astra 動画事例集</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="SCENES.md">English</a> · <a href="SCENES.es.md">Español</a> · <a href="SCENES.pt.md">Português</a> · <a href="SCENES.ja.md">日本語</a> · <a href="SCENES.ko.md">한국어</a> · <a href="SCENES.de.md">Deutsch</a> · <a href="SCENES.fr.md">Français</a> · <a href="SCENES.it.md">Italiano</a> · <a href="SCENES.tr.md">Türkçe</a> · <a href="SCENES.ru.md">Русский</a> · <a href="SCENES.zh-CN.md">简体中文</a> · <a href="SCENES.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 GPT-6.3 Astra で制作された動画を紹介します。サムネイルから動画を、作者名から X の投稿を開けます。要約はプロンプトの原文ではありません。
 
-<a href="README.ja.md#motion">モーショングラフィックス 2278</a> · <a href="#3d">3Dシーン 1843</a> · <a href="GAMES.ja.md#games">ゲーム 1969</a> · <a href="MORE.ja.md#editing">動画編集 127</a> · <a href="MORE.ja.md#physics">物理シミュレーション 414</a> · <a href="MORE.ja.md#audio">音楽と音声 547</a> · <a href="MORE.ja.md#ui">UIアニメーション 111</a>
+<a href="README.ja.md#motion">モーショングラフィックス 2279</a> · <a href="#3d">3Dシーン 1843</a> · <a href="GAMES.ja.md#games">ゲーム 1970</a> · <a href="MORE.ja.md#editing">動画編集 127</a> · <a href="MORE.ja.md#physics">物理シミュレーション 414</a> · <a href="MORE.ja.md#audio">音楽と音声 547</a> · <a href="MORE.ja.md#ui">UIアニメーション 111</a>
 
 <a id="3d"></a>
 
@@ -10463,7 +10463,7 @@ GPT-6.3 Astra で制作された動画を紹介します。サムネイルから
 </tr>
 </table>
 
-<a href="README.ja.md#motion">モーショングラフィックス 2278</a> · <a href="#3d">3Dシーン 1843</a> · <a href="GAMES.ja.md#games">ゲーム 1969</a> · <a href="MORE.ja.md#editing">動画編集 127</a> · <a href="MORE.ja.md#physics">物理シミュレーション 414</a> · <a href="MORE.ja.md#audio">音楽と音声 547</a> · <a href="MORE.ja.md#ui">UIアニメーション 111</a>
+<a href="README.ja.md#motion">モーショングラフィックス 2279</a> · <a href="#3d">3Dシーン 1843</a> · <a href="GAMES.ja.md#games">ゲーム 1970</a> · <a href="MORE.ja.md#editing">動画編集 127</a> · <a href="MORE.ja.md#physics">物理シミュレーション 414</a> · <a href="MORE.ja.md#audio">音楽と音声 547</a> · <a href="MORE.ja.md#ui">UIアニメーション 111</a>
 
 各カテゴリ内は収集時のいいね数順です。権利は各作者に帰属します。修正や削除の依頼は元の投稿のリンクを添えて Issues へ。
 

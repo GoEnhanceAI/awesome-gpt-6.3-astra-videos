@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Awesome GPT-6.3 Astra Videos</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="SCENES.md">English</a> · <a href="SCENES.es.md">Español</a> · <a href="SCENES.pt.md">Português</a> · <a href="SCENES.ja.md">日本語</a> · <a href="SCENES.ko.md">한국어</a> · <a href="SCENES.de.md">Deutsch</a> · <a href="SCENES.fr.md">Français</a> · <a href="SCENES.it.md">Italiano</a> · <a href="SCENES.tr.md">Türkçe</a> · <a href="SCENES.ru.md">Русский</a> · <a href="SCENES.zh-CN.md">简体中文</a> · <a href="SCENES.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, explore what creators made with GPT-6.3 Astra. Open a cover for the MP4 or a creator’s name for the post on X. Paraphrases are not verbatim prompts.
 
-<a href="README.md#motion">Motion graphics 2278</a> · <a href="#3d">3D scenes 1843</a> · <a href="GAMES.md#games">Games 1969</a> · <a href="MORE.md#editing">Video editing 127</a> · <a href="MORE.md#physics">Physics simulations 414</a> · <a href="MORE.md#audio">Music &amp; audio 547</a> · <a href="MORE.md#ui">UI animation 111</a>
+<a href="README.md#motion">Motion graphics 2279</a> · <a href="#3d">3D scenes 1843</a> · <a href="GAMES.md#games">Games 1970</a> · <a href="MORE.md#editing">Video editing 127</a> · <a href="MORE.md#physics">Physics simulations 414</a> · <a href="MORE.md#audio">Music &amp; audio 547</a> · <a href="MORE.md#ui">UI animation 111</a>
 
 <a id="3d"></a>
 
@@ -10463,7 +10463,7 @@ From a 3D reconstruction of the Crystal Palace to a note-by-note guitar lesson, 
 </tr>
 </table>
 
-<a href="README.md#motion">Motion graphics 2278</a> · <a href="#3d">3D scenes 1843</a> · <a href="GAMES.md#games">Games 1969</a> · <a href="MORE.md#editing">Video editing 127</a> · <a href="MORE.md#physics">Physics simulations 414</a> · <a href="MORE.md#audio">Music &amp; audio 547</a> · <a href="MORE.md#ui">UI animation 111</a>
+<a href="README.md#motion">Motion graphics 2279</a> · <a href="#3d">3D scenes 1843</a> · <a href="GAMES.md#games">Games 1970</a> · <a href="MORE.md#editing">Video editing 127</a> · <a href="MORE.md#physics">Physics simulations 414</a> · <a href="MORE.md#audio">Music &amp; audio 547</a> · <a href="MORE.md#ui">UI animation 111</a>
 
 Sorted within categories by likes at collection time. Videos, previews and prompts belong to their creators. For corrections or removal, open an issue with the source URL.
 

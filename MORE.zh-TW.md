@@ -1,6 +1,6 @@
 <div align="center">
 <h1>GPT-6.3 Astra 影片精選</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="MORE.md">English</a> · <a href="MORE.es.md">Español</a> · <a href="MORE.pt.md">Português</a> · <a href="MORE.ja.md">日本語</a> · <a href="MORE.ko.md">한국어</a> · <a href="MORE.de.md">Deutsch</a> · <a href="MORE.fr.md">Français</a> · <a href="MORE.it.md">Italiano</a> · <a href="MORE.tr.md">Türkçe</a> · <a href="MORE.ru.md">Русский</a> · <a href="MORE.zh-CN.md">简体中文</a> · <a href="MORE.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 探索創作者用 GPT-6.3 Astra 製作的影片。點選封面播放 MP4，點選作者名稱查看 X 原始貼文。轉述並非提示詞原文。
 
-<a href="README.zh-TW.md#motion">動態設計 2278</a> · <a href="SCENES.zh-TW.md#3d">3D 場景 1843</a> · <a href="GAMES.zh-TW.md#games">遊戲 1969</a> · <a href="#editing">影片剪輯 127</a> · <a href="#physics">物理模擬 414</a> · <a href="#audio">音樂與音訊 547</a> · <a href="#ui">介面動效 111</a>
+<a href="README.zh-TW.md#motion">動態設計 2279</a> · <a href="SCENES.zh-TW.md#3d">3D 場景 1843</a> · <a href="GAMES.zh-TW.md#games">遊戲 1970</a> · <a href="#editing">影片剪輯 127</a> · <a href="#physics">物理模擬 414</a> · <a href="#audio">音樂與音訊 547</a> · <a href="#ui">介面動效 111</a>
 
 <a id="editing"></a>
 
@@ -6836,7 +6836,7 @@
 </tr>
 </table>
 
-<a href="README.zh-TW.md#motion">動態設計 2278</a> · <a href="SCENES.zh-TW.md#3d">3D 場景 1843</a> · <a href="GAMES.zh-TW.md#games">遊戲 1969</a> · <a href="#editing">影片剪輯 127</a> · <a href="#physics">物理模擬 414</a> · <a href="#audio">音樂與音訊 547</a> · <a href="#ui">介面動效 111</a>
+<a href="README.zh-TW.md#motion">動態設計 2279</a> · <a href="SCENES.zh-TW.md#3d">3D 場景 1843</a> · <a href="GAMES.zh-TW.md#games">遊戲 1970</a> · <a href="#editing">影片剪輯 127</a> · <a href="#physics">物理模擬 414</a> · <a href="#audio">音樂與音訊 547</a> · <a href="#ui">介面動效 111</a>
 
 各分類依收錄時的按讚數排序。權利歸原作者所有，如需更正或移除，請在 Issues 附上原始貼文連結。
 

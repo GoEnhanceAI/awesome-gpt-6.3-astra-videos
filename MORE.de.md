@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Videos mit GPT-6.3 Astra</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="MORE.md">English</a> · <a href="MORE.es.md">Español</a> · <a href="MORE.pt.md">Português</a> · <a href="MORE.ja.md">日本語</a> · <a href="MORE.ko.md">한국어</a> · <a href="MORE.de.md">Deutsch</a> · <a href="MORE.fr.md">Français</a> · <a href="MORE.it.md">Italiano</a> · <a href="MORE.tr.md">Türkçe</a> · <a href="MORE.ru.md">Русский</a> · <a href="MORE.zh-CN.md">简体中文</a> · <a href="MORE.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 Entdecke Videos mit GPT-6.3 Astra. Das Vorschaubild öffnet das MP4, der Name den Beitrag auf X. Sinngemäße Angaben sind keine wörtlichen Zitate.
 
-<a href="README.de.md#motion">Bewegtgrafik 2278</a> · <a href="SCENES.de.md#3d">3D-Szenen 1843</a> · <a href="GAMES.de.md#games">Spiele 1969</a> · <a href="#editing">Videoschnitt 127</a> · <a href="#physics">Physiksimulationen 414</a> · <a href="#audio">Musik und Audio 547</a> · <a href="#ui">UI-Animation 111</a>
+<a href="README.de.md#motion">Bewegtgrafik 2279</a> · <a href="SCENES.de.md#3d">3D-Szenen 1843</a> · <a href="GAMES.de.md#games">Spiele 1970</a> · <a href="#editing">Videoschnitt 127</a> · <a href="#physics">Physiksimulationen 414</a> · <a href="#audio">Musik und Audio 547</a> · <a href="#ui">UI-Animation 111</a>
 
 <a id="editing"></a>
 
@@ -6836,7 +6836,7 @@ Entdecke Videos mit GPT-6.3 Astra. Das Vorschaubild öffnet das MP4, der Name de
 </tr>
 </table>
 
-<a href="README.de.md#motion">Bewegtgrafik 2278</a> · <a href="SCENES.de.md#3d">3D-Szenen 1843</a> · <a href="GAMES.de.md#games">Spiele 1969</a> · <a href="#editing">Videoschnitt 127</a> · <a href="#physics">Physiksimulationen 414</a> · <a href="#audio">Musik und Audio 547</a> · <a href="#ui">UI-Animation 111</a>
+<a href="README.de.md#motion">Bewegtgrafik 2279</a> · <a href="SCENES.de.md#3d">3D-Szenen 1843</a> · <a href="GAMES.de.md#games">Spiele 1970</a> · <a href="#editing">Videoschnitt 127</a> · <a href="#physics">Physiksimulationen 414</a> · <a href="#audio">Musik und Audio 547</a> · <a href="#ui">UI-Animation 111</a>
 
 Innerhalb jeder Kategorie nach Likes sortiert. Die Rechte liegen bei den Urhebern. Für Korrekturen oder Löschungen bitte ein Issue mit dem Quelllink öffnen.
 

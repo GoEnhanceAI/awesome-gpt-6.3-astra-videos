@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Vídeos de GPT-6.3 Astra</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="SCENES.md">English</a> · <a href="SCENES.es.md">Español</a> · <a href="SCENES.pt.md">Português</a> · <a href="SCENES.ja.md">日本語</a> · <a href="SCENES.ko.md">한국어</a> · <a href="SCENES.de.md">Deutsch</a> · <a href="SCENES.fr.md">Français</a> · <a href="SCENES.it.md">Italiano</a> · <a href="SCENES.tr.md">Türkçe</a> · <a href="SCENES.ru.md">Русский</a> · <a href="SCENES.zh-CN.md">简体中文</a> · <a href="SCENES.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 Explora vídeos creados con GPT-6.3 Astra. Abre la portada para ver el MP4 o el nombre del autor para leer la publicación en X. Las paráfrasis no son citas textuales.
 
-<a href="README.es.md#motion">Gráficos animados 2278</a> · <a href="#3d">Escenas 3D 1843</a> · <a href="GAMES.es.md#games">Juegos 1969</a> · <a href="MORE.es.md#editing">Edición de vídeo 127</a> · <a href="MORE.es.md#physics">Simulación física 414</a> · <a href="MORE.es.md#audio">Música y audio 547</a> · <a href="MORE.es.md#ui">Animación de interfaces 111</a>
+<a href="README.es.md#motion">Gráficos animados 2279</a> · <a href="#3d">Escenas 3D 1843</a> · <a href="GAMES.es.md#games">Juegos 1970</a> · <a href="MORE.es.md#editing">Edición de vídeo 127</a> · <a href="MORE.es.md#physics">Simulación física 414</a> · <a href="MORE.es.md#audio">Música y audio 547</a> · <a href="MORE.es.md#ui">Animación de interfaces 111</a>
 
 <a id="3d"></a>
 
@@ -10463,7 +10463,7 @@ Explora vídeos creados con GPT-6.3 Astra. Abre la portada para ver el MP4 o el 
 </tr>
 </table>
 
-<a href="README.es.md#motion">Gráficos animados 2278</a> · <a href="#3d">Escenas 3D 1843</a> · <a href="GAMES.es.md#games">Juegos 1969</a> · <a href="MORE.es.md#editing">Edición de vídeo 127</a> · <a href="MORE.es.md#physics">Simulación física 414</a> · <a href="MORE.es.md#audio">Música y audio 547</a> · <a href="MORE.es.md#ui">Animación de interfaces 111</a>
+<a href="README.es.md#motion">Gráficos animados 2279</a> · <a href="#3d">Escenas 3D 1843</a> · <a href="GAMES.es.md#games">Juegos 1970</a> · <a href="MORE.es.md#editing">Edición de vídeo 127</a> · <a href="MORE.es.md#physics">Simulación física 414</a> · <a href="MORE.es.md#audio">Música y audio 547</a> · <a href="MORE.es.md#ui">Animación de interfaces 111</a>
 
 Ordenados por «Me gusta» en cada categoría. Los derechos pertenecen a sus autores. Para correcciones o retiradas, abre un issue con el enlace original.
 

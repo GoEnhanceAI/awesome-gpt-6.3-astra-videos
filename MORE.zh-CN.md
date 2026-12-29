@@ -1,6 +1,6 @@
 <div align="center">
 <h1>GPT-6.3 Astra 视频精选</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="MORE.md">English</a> · <a href="MORE.es.md">Español</a> · <a href="MORE.pt.md">Português</a> · <a href="MORE.ja.md">日本語</a> · <a href="MORE.ko.md">한국어</a> · <a href="MORE.de.md">Deutsch</a> · <a href="MORE.fr.md">Français</a> · <a href="MORE.it.md">Italiano</a> · <a href="MORE.tr.md">Türkçe</a> · <a href="MORE.ru.md">Русский</a> · <a href="MORE.zh-CN.md">简体中文</a> · <a href="MORE.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 从伦敦水晶宫的 3D 复原到逐音符吉他课，这里收录了创作者在 X 分享的 GPT-6.3 Astra 作品。点击封面播放 MP4，点击作者查看原帖。作者转述不是提示词原文。
 
-<a href="README.zh-CN.md#motion">动态图形 2278</a> · <a href="SCENES.zh-CN.md#3d">3D 场景 1843</a> · <a href="GAMES.zh-CN.md#games">游戏 1969</a> · <a href="#editing">视频剪辑 127</a> · <a href="#physics">物理模拟 414</a> · <a href="#audio">音乐与音频 547</a> · <a href="#ui">界面动效 111</a>
+<a href="README.zh-CN.md#motion">动态图形 2279</a> · <a href="SCENES.zh-CN.md#3d">3D 场景 1843</a> · <a href="GAMES.zh-CN.md#games">游戏 1970</a> · <a href="#editing">视频剪辑 127</a> · <a href="#physics">物理模拟 414</a> · <a href="#audio">音乐与音频 547</a> · <a href="#ui">界面动效 111</a>
 
 <a id="editing"></a>
 
@@ -6836,7 +6836,7 @@
 </tr>
 </table>
 
-<a href="README.zh-CN.md#motion">动态图形 2278</a> · <a href="SCENES.zh-CN.md#3d">3D 场景 1843</a> · <a href="GAMES.zh-CN.md#games">游戏 1969</a> · <a href="#editing">视频剪辑 127</a> · <a href="#physics">物理模拟 414</a> · <a href="#audio">音乐与音频 547</a> · <a href="#ui">界面动效 111</a>
+<a href="README.zh-CN.md#motion">动态图形 2279</a> · <a href="SCENES.zh-CN.md#3d">3D 场景 1843</a> · <a href="GAMES.zh-CN.md#games">游戏 1970</a> · <a href="#editing">视频剪辑 127</a> · <a href="#physics">物理模拟 414</a> · <a href="#audio">音乐与音频 547</a> · <a href="#ui">界面动效 111</a>
 
 各分类按采集时的点赞数排序。视频、封面及提示词归原作者所有。如需更正或移除，请在 Issues 附上原帖链接。
 

@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Vídeos do GPT-6.3 Astra</h1>
-<img alt="Videos" src="https://img.shields.io/badge/Videos-7289-18181b">
+<img alt="Videos" src="https://img.shields.io/badge/Videos-7291-18181b">
 <img alt="Original prompt text" src="https://img.shields.io/badge/Original_text-133-00796b">
 <img alt="Paraphrases" src="https://img.shields.io/badge/Paraphrases-42-b45309">
 <p><a href="MORE.md">English</a> · <a href="MORE.es.md">Español</a> · <a href="MORE.pt.md">Português</a> · <a href="MORE.ja.md">日本語</a> · <a href="MORE.ko.md">한국어</a> · <a href="MORE.de.md">Deutsch</a> · <a href="MORE.fr.md">Français</a> · <a href="MORE.it.md">Italiano</a> · <a href="MORE.tr.md">Türkçe</a> · <a href="MORE.ru.md">Русский</a> · <a href="MORE.zh-CN.md">简体中文</a> · <a href="MORE.zh-TW.md">繁體中文</a></p>
@@ -9,7 +9,7 @@
 
 Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou no nome do autor para abrir a publicação no X. Paráfrases não são citações literais.
 
-<a href="README.pt.md#motion">Animação gráfica 2278</a> · <a href="SCENES.pt.md#3d">Cenas 3D 1843</a> · <a href="GAMES.pt.md#games">Jogos 1969</a> · <a href="#editing">Edição de vídeo 127</a> · <a href="#physics">Simulações físicas 414</a> · <a href="#audio">Música e áudio 547</a> · <a href="#ui">Animação de interfaces 111</a>
+<a href="README.pt.md#motion">Animação gráfica 2279</a> · <a href="SCENES.pt.md#3d">Cenas 3D 1843</a> · <a href="GAMES.pt.md#games">Jogos 1970</a> · <a href="#editing">Edição de vídeo 127</a> · <a href="#physics">Simulações físicas 414</a> · <a href="#audio">Música e áudio 547</a> · <a href="#ui">Animação de interfaces 111</a>
 
 <a id="editing"></a>
 
@@ -6836,7 +6836,7 @@ Veja vídeos criados com o GPT-6.3 Astra. Clique na capa para assistir ao MP4 ou
 </tr>
 </table>
 
-<a href="README.pt.md#motion">Animação gráfica 2278</a> · <a href="SCENES.pt.md#3d">Cenas 3D 1843</a> · <a href="GAMES.pt.md#games">Jogos 1969</a> · <a href="#editing">Edição de vídeo 127</a> · <a href="#physics">Simulações físicas 414</a> · <a href="#audio">Música e áudio 547</a> · <a href="#ui">Animação de interfaces 111</a>
+<a href="README.pt.md#motion">Animação gráfica 2279</a> · <a href="SCENES.pt.md#3d">Cenas 3D 1843</a> · <a href="GAMES.pt.md#games">Jogos 1970</a> · <a href="#editing">Edição de vídeo 127</a> · <a href="#physics">Simulações físicas 414</a> · <a href="#audio">Música e áudio 547</a> · <a href="#ui">Animação de interfaces 111</a>
 
 Ordem por curtidas em cada categoria. Os direitos pertencem aos criadores. Para correções ou remoções, abra uma issue com o link original.
 
