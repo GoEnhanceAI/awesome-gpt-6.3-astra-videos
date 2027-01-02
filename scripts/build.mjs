@@ -107,8 +107,15 @@ function card(v, t) {
 </td>`;
 }
 
-// Split at a category boundary to keep each localized gallery below GitHub's 1 MiB limit.
+// Keep page boundaries identical across languages and leave room below GitHub's 1 MiB limit.
 const pageFor = index => ['README', 'SCENES', 'GAMES'][index] ?? 'MORE';
+const pageSize = 2100;
+const sections = groups.map(([key, id], index) => {
+  const items = videos.filter(v => v.category === key).sort((a,b) => b.metrics.likes - a.metrics.likes);
+  const pages = Array.from({ length: Math.ceil(items.length / pageSize) }, (_, i) =>
+    i === 0 ? pageFor(index) : id.toUpperCase() + '-' + (i + 1));
+  return { index, id, items, pages };
+});
 function writeGallery(t, page) {
   const { original, paraphrased } = data.prompt_source_counts;
   const nav = groups.map(([key, id], index) => {
@@ -124,14 +131,20 @@ function writeGallery(t, page) {
 <p><a href="https://www.goenhance.ai/">GoEnhance AI</a></p>
 </div>`,
     t.intro, nav];
-  for (const [index, [key, id]] of groups.entries()) {
-    if (pageFor(index) !== page) continue;
-    const items = videos.filter(v => v.category === key).sort((a,b) => b.metrics.likes - a.metrics.likes);
+  for (const { index, id, items: all, pages } of sections) {
+    const part = pages.indexOf(page);
+    if (part < 0) continue;
+    const items = all.slice(part * pageSize, (part + 1) * pageSize);
+    const pager = pages.map((name, i) => name === page ? String(i + 1)
+      : link(pageFile(t, name) + '#' + id, String(i + 1))).join(' · ');
     const rows = [];
     for (let i = 0; i < items.length; i += 3) {
       rows.push('<tr>\n' + items.slice(i, i + 3).map(v => card(v, t)).join('\n') + '\n</tr>');
     }
-    out.push(`<a id="${id}"></a>\n\n## ${t.groups[index]} (${items.length})\n\n<table>\n${rows.join('\n')}\n</table>`);
+    out.push(`<a id="${id}"></a>\n\n## ${t.groups[index]} (${all.length})`);
+    if (pages.length > 1) out.push(pager);
+    out.push(`<table>\n${rows.join('\n')}\n</table>`);
+    if (pages.length > 1) out.push(pager);
   }
   out.push(nav, t.footer, 'X · ' + data.collected_at_taipei);
   const content = out.join('\n\n') + '\n';
@@ -141,5 +154,5 @@ function writeGallery(t, page) {
 }
 
 for (const t of locales) {
-  for (const page of new Set(groups.map((_, index) => pageFor(index)))) writeGallery(t, page);
+  for (const page of new Set(sections.flatMap(section => section.pages))) writeGallery(t, page);
 }
